@@ -1,20 +1,20 @@
 'use client';
 
-import { HeroSheetContentHandleProps } from '@/components/hero-sheet/.partials/components/content-handle/component.interface';
+import { HeroSheetSheetHandleProps } from '@/blocks/hero-sheet/.partials/components/sheet-handle/component.interface';
 import {
   HERO_SHEET_HANDLE_MARKER,
   HERO_SHEET_MIN_SWIPE_THRESHOLD,
   isHeroSheetHorizontal,
-} from '@/components/hero-sheet/.partials/constants/component.constants';
-import { useHeroSheet } from '@/components/hero-sheet/.partials/hooks/hook';
-import styles from '@/components/hero-sheet/.partials/styles/component.module.css';
+} from '@/blocks/hero-sheet/.partials/constants/component.constants';
+import { useHeroSheet } from '@/blocks/hero-sheet/.partials/hooks/hook';
+import styles from '@/blocks/hero-sheet/.partials/styles/component.module.css';
 import classNames from 'classnames';
 import React, { ElementType, useCallback, useRef } from 'react';
 
-export function HeroSheetContentHandle<C = 'div'>({
+export function HeroSheetSheetHandle<C = 'div'>({
   as,
   ...rest
-}: HeroSheetContentHandleProps<C>) {
+}: HeroSheetSheetHandleProps<C>) {
   const {
     direction,
     isDisabled,
@@ -182,7 +182,7 @@ export function HeroSheetContentHandle<C = 'div'>({
       role='presentation'
       data-direction={direction}
       className={classNames(
-        'mosuk-hero-sheet-content-handle',
+        'mosuk-hero-sheet-sheet-handle',
         styles.handle,
         rest?.className,
       )}
@@ -196,4 +196,4 @@ export function HeroSheetContentHandle<C = 'div'>({
   );
 }
 
-HeroSheetContentHandle.displayName = 'HeroSheet.Content.Handle';
+HeroSheetSheetHandle.displayName = 'HeroSheet.Sheet.Handle';

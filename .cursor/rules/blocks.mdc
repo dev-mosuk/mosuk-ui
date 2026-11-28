@@ -1,5 +1,5 @@
 ---
-description: Blocks — page-level UI blocks under src/blocks/ (breadcrumbs, yandex-map, …)
+description: Blocks — page-level UI blocks under src/blocks/ (hero-sheet, yandex-map, …)
 globs: 'src/blocks/**'
 alwaysApply: false
 ---
@@ -8,14 +8,14 @@ alwaysApply: false
 
 ## Layout
 
-Составные UI-блоки страницы — не leaf-компоненты. Плоско: `src/blocks/{feature}/` (`breadcrumbs/`, `yandex-map/`, …). Слой на одном уровне с `components/`.
+Составные UI-блоки страницы — не leaf-компоненты. Плоско: `src/blocks/{feature}/` (`hero-sheet/`, `yandex-map/`, …). Слой на одном уровне с `components/`.
 
 | Feature | Назначение |
 | ------- | ---------- |
-| breadcrumbs | цепочка навигации / путь |
+| hero-sheet | оболочка страницы: hero + sheet |
 | yandex-map | карта Yandex Maps (UI compound; SDK — `providers/yandex-map`) |
 
-Leaf controls, overlays, texts (включая accordion) — в `components/`. Сюда — только блоки, которые собирают страницу, а не атомарный UI.
+Leaf controls, overlays, texts, navigation (включая accordion и breadcrumbs) — в `components/`. Сюда — только блоки, которые собирают страницу, а не атомарный UI. Block может импортировать component. Component block не импортирует.
 
 Стили → `.cursor/rules/styling.mdc`
 Exports → `.cursor/rules/exports.mdc`
@@ -59,7 +59,7 @@ Sub-parts — **плоские** папки-соседи в `.partials/component
 
 ## Эталоны
 
-- Breadcrumbs (compound + scroll): `src/blocks/breadcrumbs/`
+- Hero sheet (оболочка страницы): `src/blocks/hero-sheet/`
 - Yandex Map (vendor UI block): `src/blocks/yandex-map/`
 - Раскладка compound-папок — как у `src/components/popover/`
 

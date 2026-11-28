@@ -1,7 +1,7 @@
 ---
 name: blocks
 description: >-
-  Creates mosuk-ui page blocks in src/blocks/{feature}/ (breadcrumbs, yandex-map).
+  Creates mosuk-ui page blocks in src/blocks/{feature}/ (hero-sheet, yandex-map).
   Use when building page-level UI blocks that are not leaf components. When the
   API shape, public sub-parts, or exemplar are not named, ask one frontier
   round and wait before writing files.
@@ -28,7 +28,7 @@ Rule: `.cursor/rules/blocks.mdc`
 
 ## 1. Факты
 
-Эталон — `src/blocks/breadcrumbs/` или `src/blocks/yandex-map/`. Primitive — поиск в `@base-ui/react`. Публичные boolean/state — `is*` / `default*` / `on*Change` (components rule § Props naming); OwnProps order — § Props order; defaults только из `.partials/constants/` (§ Props defaults).
+Эталон — `src/blocks/hero-sheet/` или `src/blocks/yandex-map/`. Primitive — поиск в `@base-ui/react`. Публичные boolean/state — `is*` / `default*` / `on*Change` (components rule § Props naming); OwnProps order — § Props order; defaults только из `.partials/constants/` (§ Props defaults).
 
 Это не вопросы пользователю.
 

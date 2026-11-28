@@ -19,10 +19,10 @@ alwaysApply: false
 | collections | таблицы, tabs, data lists | chat |
 | layouts | header, sidebar | (когда появятся) |
 | overlays | dialog, drawer, toast | dialog, drawer, tooltip, toast, observer |
-| navigation | stepper | stepper |
+| navigation | stepper, breadcrumbs | stepper, breadcrumbs |
 | forms | fieldset, form composition | fieldset |
 
-Page blocks (breadcrumbs, yandex-map) — `src/blocks/`, см. `.cursor/rules/blocks.mdc`.
+Page blocks (hero-sheet, yandex-map) — `src/blocks/`, см. `.cursor/rules/blocks.mdc`.
 
 Стили → `.cursor/rules/styling.mdc`
 Exports → `.cursor/rules/exports.mdc`
@@ -329,9 +329,9 @@ Structured lists: table, tabs, data list, chat.
 
 ## navigation
 
-Nav trajectories: stepper.
+Nav trajectories: stepper, breadcrumbs.
 
-Раскладка — canonical tree. Compound: root + step/item в `.partials/components/`. Shared step state — `.partials/providers/` + `.partials/hooks/` (эталон stepper).
+Раскладка — canonical tree. Compound: root + step/item в `.partials/components/`. Shared step state — `.partials/providers/` + `.partials/hooks/` (эталон stepper). Breadcrumbs — цепочка пути: `src/components/breadcrumbs/`.
 
 - `@layer mosuk-ui`
 - Sequence UI: orientation (horizontal/vertical) через context + `data-orientation`

@@ -1,13 +1,13 @@
-import { BreadcrumbsButton } from '@/blocks/breadcrumbs/.partials/components/button/component';
-import { BreadcrumbsProps } from '@/blocks/breadcrumbs/.partials/components/component.interface';
-import { BreadcrumbsIcon } from '@/blocks/breadcrumbs/.partials/components/icon/component';
+import { BreadcrumbsButton } from '@/components/breadcrumbs/.partials/components/button/component';
+import { BreadcrumbsProps } from '@/components/breadcrumbs/.partials/components/component.interface';
+import { BreadcrumbsIcon } from '@/components/breadcrumbs/.partials/components/icon/component';
 import {
   BREADCRUMBS_ARIA_LABEL,
   BREADCRUMBS_DEFAULT_SIZE,
   BREADCRUMBS_DEFAULT_VARIANT,
-} from '@/blocks/breadcrumbs/.partials/constants/component.constants';
-import { useScroll } from '@/blocks/breadcrumbs/.partials/hooks/scroll';
-import styles from '@/blocks/breadcrumbs/.partials/styles/component.module.css';
+} from '@/components/breadcrumbs/.partials/constants/component.constants';
+import { useScroll } from '@/components/breadcrumbs/.partials/hooks/scroll';
+import styles from '@/components/breadcrumbs/.partials/styles/component.module.css';
 import { Button } from '@/components/button';
 import classNames from 'classnames';
 import React, {

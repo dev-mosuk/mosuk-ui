@@ -1,8 +1,8 @@
 'use client';
 
-import { HeroSheetHeroProps } from '@/components/hero-sheet/.partials/components/hero/component.interface';
-import { useHeroSheet } from '@/components/hero-sheet/.partials/hooks/hook';
-import styles from '@/components/hero-sheet/.partials/styles/component.module.css';
+import { HeroSheetHeroProps } from '@/blocks/hero-sheet/.partials/components/hero/component.interface';
+import { useHeroSheet } from '@/blocks/hero-sheet/.partials/hooks/hook';
+import styles from '@/blocks/hero-sheet/.partials/styles/component.module.css';
 import classNames from 'classnames';
 import React, { ElementType } from 'react';
 

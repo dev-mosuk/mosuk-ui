@@ -9,6 +9,7 @@ export function EmptyComment<C = 'p'>({ ...rest }: EmptyCommentProps<C>) {
     <Typography
       {...rest}
       type={rest.type ?? Typography.ENUMS.Type.P3}
+      align={rest.align ?? Typography.ENUMS.Align.Center}
       variant={rest.variant ?? Typography.ENUMS.Variant.Tertiary}
       className={classNames(
         'mosuk-empty-comment',

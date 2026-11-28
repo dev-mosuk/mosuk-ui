@@ -1,5 +1,5 @@
-import { BreadcrumbsIconProps } from '@/blocks/breadcrumbs/.partials/components/icon/component.interface';
-import styles from '@/blocks/breadcrumbs/.partials/styles/component.module.css';
+import { BreadcrumbsIconProps } from '@/components/breadcrumbs/.partials/components/icon/component.interface';
+import styles from '@/components/breadcrumbs/.partials/styles/component.module.css';
 import { Button } from '@/components/button';
 import classNames from 'classnames';
 import React from 'react';

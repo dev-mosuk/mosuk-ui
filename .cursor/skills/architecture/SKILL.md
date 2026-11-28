@@ -38,7 +38,7 @@ Rule: `.cursor/rules/architecture.mdc`
 | Что | Путь |
 | --- | ---- |
 | UI component | `components/{feature}/` |
-| Page block | `blocks/{feature}/` (breadcrumbs, yandex-map) |
+| Page block | `blocks/{feature}/` (hero-sheet, yandex-map) |
 | Vendor UI | `blocks/` или `components/{hyphenated}/` (yandex-map → blocks, tbank-terminal → components) |
 | App / SDK provider | `providers/{feature}/` |
 | Hook | `hooks/{feature}/` или `.partials/hooks/` |
@@ -62,9 +62,9 @@ Rule: `.cursor/rules/architecture.mdc`
 ## Эталоны
 
 - Component: `src/components/input-otp/`
-- Block: `src/blocks/breadcrumbs/`, `src/blocks/yandex-map/`
+- Block: `src/blocks/hero-sheet/`, `src/blocks/yandex-map/`
 - Accordion: `src/components/accordion/`
-- Navigation: `src/components/stepper/`
+- Navigation: `src/components/stepper/`, `src/components/breadcrumbs/`
 - Segment: `src/components/segment/`
 - Toggle: `src/components/toggle/`
 - Popover: `src/components/popover/`

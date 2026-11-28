@@ -29,12 +29,8 @@
     text-wrap: balance;
   }
 
-  .subject + .comment {
+  .subject+.comment {
     margin-block-start: calc(var(--spacing) * -3);
-  }
-
-  .button {
-    width: calc(var(--spacing) * 56);
   }
 }
 

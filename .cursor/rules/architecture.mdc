@@ -36,7 +36,7 @@ alwaysApply: true
 
 ```
 src/
-├── blocks/             # page blocks: breadcrumbs/, yandex-map/, …
+├── blocks/             # page blocks: hero-sheet/, yandex-map/, …
 ├── components/         # плоский список features: button/, drawer/, …
 ├── providers/          # toasts, yandex-map, yandex-metrika, tbank, …
 ├── hooks/
@@ -97,11 +97,11 @@ Utilities → `.cursor/rules/utilities.mdc`
 | containers | card, section, separator, accordion |
 | collections | chat |
 | overlays | dialog, drawer, tooltip, toast, observer |
-| navigation | stepper |
+| navigation | stepper, breadcrumbs |
 | forms | fieldset |
 | primitives | skeleton |
 
-Page blocks (breadcrumbs, yandex-map, …) — слой `src/blocks/`, не роль в `components/`. См. [blocks.mdc](./blocks.mdc).
+Page blocks (hero-sheet, yandex-map, …) — слой `src/blocks/`, не роль в `components/`. См. [blocks.mdc](./blocks.mdc).
 
 Vendor UI (Yandex Maps, T-Bank Terminal) — обычные features в `components/` (hyphenated). SDK-providers — в `providers/`. См. [integrations.mdc](./integrations.mdc).
 

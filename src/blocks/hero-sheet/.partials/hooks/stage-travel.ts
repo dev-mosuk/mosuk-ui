@@ -1,6 +1,9 @@
-import { isHeroSheetHorizontal } from '@/components/hero-sheet/.partials/constants/component.constants';
-import type { HeroSheetDirection } from '@/components/hero-sheet/.partials/enums/component.enums';
-import { useLatest } from '@/components/hero-sheet/.partials/utils/util';
+import {
+  HERO_SHEET_SHEET_MARKER,
+  isHeroSheetHorizontal,
+} from '@/blocks/hero-sheet/.partials/constants/component.constants';
+import type { HeroSheetDirection } from '@/blocks/hero-sheet/.partials/enums/component.enums';
+import { useLatest } from '@/blocks/hero-sheet/.partials/utils/util';
 import { type RefObject, useCallback, useEffect, useRef } from 'react';
 
 type UseStageTravelOptions = {
@@ -8,7 +11,7 @@ type UseStageTravelOptions = {
   rootRef: RefObject<HTMLDivElement | null>;
   direction: HeroSheetDirection | `${HeroSheetDirection}`;
   shouldIgnore: () => boolean;
-  onMeasured: (travel: number) => void;
+  onMeasured: (travel: number, coverStart: number) => void;
 };
 
 export function useStageTravel({
@@ -19,6 +22,7 @@ export function useStageTravel({
   onMeasured,
 }: UseStageTravelOptions) {
   const travelRef = useRef(1);
+  const coverStartRef = useRef(0);
   const measuredRef = useRef(false);
   const directionRef = useLatest(direction);
   const shouldIgnoreRef = useLatest(shouldIgnore);
@@ -50,7 +54,31 @@ export function useStageTravel({
 
     root.removeChild(probe);
 
-    travelRef.current = Math.max(stageSize - overlap, 1);
+    const viewport = isHeroSheetHorizontal(directionRef.current)
+      ? root.clientWidth
+      : window.innerHeight;
+
+    const coverStart = viewport > 0 ? Math.max(0, stageSize - viewport) : 0;
+
+    if (viewport > 0) {
+      root.style.setProperty('--hero-sheet-stick', `${-coverStart}px`);
+    }
+
+    const heroTravel = Math.max(stageSize - overlap, 1);
+    const heroCover = Math.max(heroTravel - coverStart, 1);
+    const content = root.querySelector<HTMLElement>(
+      `[${HERO_SHEET_SHEET_MARKER}]`,
+    );
+    const contentSize = content
+      ? isHeroSheetHorizontal(directionRef.current)
+        ? content.offsetWidth
+        : content.offsetHeight
+      : 0;
+    const openSpan =
+      contentSize > 0 && stageSize > contentSize ? contentSize : heroCover;
+
+    coverStartRef.current = coverStart;
+    travelRef.current = Math.max(coverStart + openSpan, 1);
     measuredRef.current = true;
 
     return travelRef.current;
@@ -62,6 +90,14 @@ export function useStageTravel({
     }
 
     return travelRef.current;
+  }, [measureTravel]);
+
+  const getCoverStart = useCallback(() => {
+    if (!measuredRef.current) {
+      measureTravel();
+    }
+
+    return coverStartRef.current;
   }, [measureTravel]);
 
   useEffect(() => {
@@ -83,18 +119,38 @@ export function useStageTravel({
           return;
         }
 
-        onMeasuredRef.current(measureTravel());
+        measureTravel();
+        onMeasuredRef.current(travelRef.current, coverStartRef.current);
       });
       observer.observe(stage);
+
+      const content = rootRef.current?.querySelector<HTMLElement>(
+        `[${HERO_SHEET_SHEET_MARKER}]`,
+      );
+
+      if (content) {
+        observer.observe(content);
+      }
+    };
+
+    const handleResize = () => {
+      if (shouldIgnoreRef.current()) {
+        return;
+      }
+
+      measureTravel();
+      onMeasuredRef.current(travelRef.current, coverStartRef.current);
     };
 
     attach();
+    window.addEventListener('resize', handleResize);
 
     return () => {
       cancelAnimationFrame(raf);
       observer?.disconnect();
+      window.removeEventListener('resize', handleResize);
     };
   }, [measureTravel, onMeasuredRef, shouldIgnoreRef, stageRef]);
 
-  return getTravelSize;
+  return { getTravelSize, getCoverStart };
 }

@@ -4,7 +4,7 @@ description: >-
   Creates mosuk-ui UI in src/components/{feature}/: actions (InputOtp, checkbox),
   display (image, empty), overlays (drawer, dialog), popover, texts,
   collections, navigation (stepper), segment, toggle, forms. Use when building
-  components or deep compound on @base-ui/react. Page blocks (breadcrumbs,
+  components or deep compound on @base-ui/react. Page blocks (hero-sheet,
   yandex-map) → blocks skill. When the API shape, public sub-parts, or
   exemplar are not named, ask one frontier round and wait before writing files.
 ---
