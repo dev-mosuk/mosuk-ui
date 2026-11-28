@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "target": "es5",
+    "target": "ES2022",
     "lib": ["dom", "esnext"],
     "types": ["node", "react"],
     "typeRoots": ["node_modules/@types"],
@@ -11,12 +11,11 @@
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "moduleResolution": "node",
-    "baseUrl": ".",
+    "moduleResolution": "bundler",
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["./src/*"]
     }
   },
-  "include": ["src/**/*", "helpers/**/*"],
+  "include": ["src/**/*", "src/**/.partials/**/*", "helpers/**/*"],
   "exclude": ["node_modules", "dist"]
 }

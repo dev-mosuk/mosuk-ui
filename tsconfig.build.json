@@ -9,7 +9,7 @@
     "noEmit": false,
     "rootDir": "src"
   },
-  "include": ["src/**/*"],
+  "include": ["src/**/*", "src/**/.partials/**/*"],
   "tsc-alias": {
     "resolveFullPaths": true,
     "resolveFullExtension": ".js",
