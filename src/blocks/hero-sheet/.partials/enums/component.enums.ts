@@ -10,3 +10,8 @@ export enum HeroSheetVariant {
   Secondary = 'secondary',
   Tertiary = 'tertiary',
 }
+
+export enum HeroSheetMode {
+  Default = 'default',
+  Free = 'free',
+}

@@ -16,7 +16,7 @@ alwaysApply: false
 └── .partials/…
 ```
 
-Потребитель: `mosuk-ui/components/input-otp` или `mosuk-ui/blocks/breadcrumbs` (без `/component`).
+Потребитель: `mosuk-ui/components/breadcrumbs` или `mosuk-ui/blocks/hero-sheet` (без `/component`).
 
 ## Compound component
 

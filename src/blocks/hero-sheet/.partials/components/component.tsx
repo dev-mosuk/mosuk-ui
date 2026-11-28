@@ -1,16 +1,17 @@
 'use client';
 
-import { HeroSheetProps } from '@/components/hero-sheet/.partials/components/component.interface';
+import { HeroSheetProps } from '@/blocks/hero-sheet/.partials/components/component.interface';
 import {
   HERO_SHEET_DEFAULT_CLOSE_THRESHOLD,
   HERO_SHEET_DEFAULT_DIRECTION,
   HERO_SHEET_DEFAULT_IS_DISABLED,
+  HERO_SHEET_DEFAULT_MODE,
   HERO_SHEET_DEFAULT_OPEN_THRESHOLD,
   HERO_SHEET_DEFAULT_VARIANT,
-} from '@/components/hero-sheet/.partials/constants/component.constants';
-import { useHeroSheet } from '@/components/hero-sheet/.partials/hooks/hook';
-import { HeroSheetProvider } from '@/components/hero-sheet/.partials/providers/provider';
-import styles from '@/components/hero-sheet/.partials/styles/component.module.css';
+} from '@/blocks/hero-sheet/.partials/constants/component.constants';
+import { useHeroSheet } from '@/blocks/hero-sheet/.partials/hooks/hook';
+import { HeroSheetProvider } from '@/blocks/hero-sheet/.partials/providers/provider';
+import styles from '@/blocks/hero-sheet/.partials/styles/component.module.css';
 import classNames from 'classnames';
 import React, { ElementType } from 'react';
 
@@ -22,6 +23,7 @@ function HeroSheetRootHost<C = 'div'>({
   HeroSheetProps<C>,
   | 'direction'
   | 'variant'
+  | 'mode'
   | 'openThreshold'
   | 'closeThreshold'
   | 'progress'
@@ -56,6 +58,7 @@ function HeroSheetRootHost<C = 'div'>({
 export function HeroSheet<C = 'div'>({
   direction = HERO_SHEET_DEFAULT_DIRECTION,
   variant = HERO_SHEET_DEFAULT_VARIANT,
+  mode = HERO_SHEET_DEFAULT_MODE,
   openThreshold = HERO_SHEET_DEFAULT_OPEN_THRESHOLD,
   closeThreshold = HERO_SHEET_DEFAULT_CLOSE_THRESHOLD,
   progress,
@@ -70,6 +73,7 @@ export function HeroSheet<C = 'div'>({
     <HeroSheetProvider
       direction={direction}
       variant={variant}
+      mode={mode}
       openThreshold={openThreshold}
       closeThreshold={closeThreshold}
       progress={progress}

@@ -7,12 +7,13 @@ import {
   HERO_SHEET_SCROLL_END_MS,
   HERO_SHEET_SNAP_UNLOCK_MS,
   isHeroSheetHorizontal,
-} from '@/components/hero-sheet/.partials/constants/component.constants';
-import { useScrollIntent } from '@/components/hero-sheet/.partials/hooks/scroll-intent';
-import { useStageTravel } from '@/components/hero-sheet/.partials/hooks/stage-travel';
-import { HeroSheetContext } from '@/components/hero-sheet/.partials/providers/context/context';
-import type { HeroSheetProviderProps } from '@/components/hero-sheet/.partials/providers/provider.interface';
-import { scrollBehavior } from '@/components/hero-sheet/.partials/utils/util';
+} from '@/blocks/hero-sheet/.partials/constants/component.constants';
+import { HeroSheetMode } from '@/blocks/hero-sheet/.partials/enums/component.enums';
+import { useScrollIntent } from '@/blocks/hero-sheet/.partials/hooks/scroll-intent';
+import { useStageTravel } from '@/blocks/hero-sheet/.partials/hooks/stage-travel';
+import { HeroSheetContext } from '@/blocks/hero-sheet/.partials/providers/context/context';
+import type { HeroSheetProviderProps } from '@/blocks/hero-sheet/.partials/providers/provider.interface';
+import { scrollBehavior } from '@/blocks/hero-sheet/.partials/utils/util';
 import React, {
   useCallback,
   useEffect,
@@ -21,9 +22,16 @@ import React, {
   useState,
 } from 'react';
 
+function coverProgress(pos: number, coverStart: number, travel: number) {
+  const span = Math.max(travel - coverStart, 1);
+
+  return Math.min(Math.max((pos - coverStart) / span, 0), 1);
+}
+
 export function HeroSheetProvider({
   direction,
   variant,
+  mode,
   openThreshold,
   closeThreshold,
   progress: progressProp,
@@ -39,8 +47,14 @@ export function HeroSheetProvider({
   const [isOpen, setIsOpen] = useState(false);
   const [isSwiping, setIsSwipingState] = useState(false);
 
-  const cfg = useRef({ isDisabled, openThreshold, closeThreshold, direction });
-  cfg.current = { isDisabled, openThreshold, closeThreshold, direction };
+  const cfg = useRef({
+    isDisabled,
+    openThreshold,
+    closeThreshold,
+    direction,
+    mode,
+  });
+  cfg.current = { isDisabled, openThreshold, closeThreshold, direction, mode };
 
   const openRef = useRef(false);
   const progressRef = useRef(0);
@@ -117,13 +131,13 @@ export function HeroSheetProvider({
     onOpenChangeRef.current?.(nextOpen);
   }, []);
 
-  const getTravelSize = useStageTravel({
+  const { getTravelSize, getCoverStart } = useStageTravel({
     stageRef,
     rootRef,
     direction,
     shouldIgnore: () => isSwipingRef.current || touchingRef.current,
-    onMeasured: (travel) => {
-      publishProgress(getScrollPos() / travel);
+    onMeasured: (travel, coverStart) => {
+      publishProgress(coverProgress(getScrollPos(), coverStart, travel));
     },
   });
 
@@ -275,7 +289,7 @@ export function HeroSheetProvider({
     const travel = getTravelSize();
     const pos = getScrollPos();
 
-    // Past cover range: free Content scroll — do not snap back to travel
+    // Past open end: free Sheet scroll — do not snap back
     if (pos >= travel - 1) {
       publishProgress(1);
       commitOpen(true);
@@ -283,21 +297,38 @@ export function HeroSheetProvider({
       return;
     }
 
-    const current = pos / travel;
+    const coverStart = getCoverStart();
+    const current = coverProgress(pos, coverStart, travel);
+
+    if (cfg.current.mode === HeroSheetMode.Free) {
+      publishProgress(current);
+      commitOpen(false);
+
+      return;
+    }
+
+    // Hero tail above the viewport: Sheet has not started covering yet
+    if (pos <= coverStart) {
+      publishProgress(0);
+      commitOpen(false);
+
+      return;
+    }
+
     const { openThreshold: openAt, closeThreshold: closeAt } = cfg.current;
 
     const fast =
       Math.abs(velocity) >= HERO_SHEET_FAST_SWIPE_VELOCITY &&
-      Math.abs(pos) >= HERO_SHEET_MIN_SWIPE_THRESHOLD;
+      Math.abs(pos - coverStart) >= HERO_SHEET_MIN_SWIPE_THRESHOLD;
 
-    let target = 0;
+    let target = coverStart;
 
     if (fast) {
-      target = velocity > 0 ? travel : 0;
+      target = velocity > 0 ? travel : coverStart;
     } else if (openRef.current) {
-      target = current <= 1 - closeAt ? 0 : travel;
+      target = current <= 1 - closeAt ? coverStart : travel;
     } else {
-      target = current >= openAt ? travel : 0;
+      target = current >= openAt ? travel : coverStart;
     }
 
     const nextOpen = target >= travel - 1;
@@ -305,18 +336,21 @@ export function HeroSheetProvider({
     publishProgress(current);
 
     if (Math.abs(pos - target) < 1) {
-      publishProgress(target / travel);
+      publishProgress(coverProgress(target, coverStart, travel));
       commitOpen(nextOpen);
 
       return;
     }
 
     snapTo(target, () => {
-      publishProgress(getScrollPos() / getTravelSize());
+      publishProgress(
+        coverProgress(getScrollPos(), getCoverStart(), getTravelSize()),
+      );
       commitOpen(nextOpen);
     });
   }, [
     commitOpen,
+    getCoverStart,
     getScrollPos,
     getTravelSize,
     intentRef,
@@ -407,7 +441,9 @@ export function HeroSheetProvider({
 
     const update = () => {
       ticking = false;
-      publishProgress(getScrollPos() / getTravelSize());
+      publishProgress(
+        coverProgress(getScrollPos(), getCoverStart(), getTravelSize()),
+      );
     };
 
     const handleScroll = () => {
@@ -437,6 +473,7 @@ export function HeroSheetProvider({
     };
   }, [
     direction,
+    getCoverStart,
     getScrollPos,
     getTravelSize,
     intentRef,

@@ -19,7 +19,7 @@ mosuk-ui — **npm UI-библиотека**, не приложение. Упр�
 
 ```
 src/
-├── blocks/             → page blocks (breadcrumbs/, yandex-map/, …)
+├── blocks/             → page blocks (hero-sheet/, yandex-map/, …)
 ├── components/         → плоский список features (button/, drawer/, …)
 ├── providers/          → React context + SDK providers (toasts, yandex-map, tbank, …)
 ├── hooks/              → потребление providers / browser API
@@ -118,7 +118,7 @@ src/
 │   ├── architecture.mdc     ← alwaysApply
 │   ├── styling.mdc
 │   ├── exports.mdc
-│   ├── blocks.mdc           ← page blocks (breadcrumbs, yandex-map)
+│   ├── blocks.mdc           ← page blocks (hero-sheet, yandex-map)
 │   ├── components.mdc       ← actions, display, overlays, texts, layouts, collections, navigation, forms
 │   ├── integrations.mdc
 │   ├── providers.mdc        ← app-level + 4-file context
@@ -158,7 +158,7 @@ src/
 | Задача | Смотреть |
 | ------ | -------- |
 | Канонический компонент | `src/components/input-otp/` |
-| Page block | `src/blocks/breadcrumbs/`, `src/blocks/yandex-map/` |
+| Page block | `src/blocks/hero-sheet/`, `src/blocks/yandex-map/` |
 | Indicator sub-part | `src/components/checkbox/` |
 | Deep compound folders | `src/components/popover/` |
 | Deep portal behavior | `src/components/drawer/` |

@@ -2,7 +2,7 @@ import type { PointerEventHandler, ReactNode, Ref } from 'react';
 
 import type { PropsOf } from '@/types/props-of';
 
-export type HeroSheetContentHandleProps<C = 'div'> = {
+export type HeroSheetSheetHandleProps<C = 'div'> = {
   as?: C;
   ref?: Ref<any>;
   onPointerDown?: PointerEventHandler<any>;

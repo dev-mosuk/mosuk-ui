@@ -27,7 +27,7 @@
 /* Segment */
 @layer mosuk-ui {
   .segment {
-    container: segment / inline-size;
+    container: segment;
 
     scrollbar-width: none;
 
@@ -97,10 +97,7 @@
     }
 
     .indicator {
-      --indicator-inset: calc(
-        (var(--active-tab-height, 0px) - (var(--spacing) * var(--button-size))) /
-          2
-      );
+      --indicator-inset: calc((var(--active-tab-height, 0px) - (var(--spacing) * var(--button-size))) / 2);
       --button-bg: var(--segment-indicator-bg);
       --button-bg-hover: var(--segment-indicator-bg);
       --button-radius: var(--segment-indicator-radius);
@@ -112,9 +109,7 @@
       left: calc(var(--active-tab-left, 0px) + var(--indicator-inset, 0px));
       z-index: 0;
 
-      width: calc(
-        var(--active-tab-width, 0px) - (var(--indicator-inset, 0px) * 2)
-      );
+      width: calc(var(--active-tab-width, 0px) - (var(--indicator-inset, 0px) * 2));
       min-width: 0;
 
       margin: 0;

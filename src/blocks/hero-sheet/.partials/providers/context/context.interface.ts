@@ -1,7 +1,7 @@
 import type {
   HeroSheetDirection,
   HeroSheetVariant,
-} from '@/components/hero-sheet/.partials/enums/component.enums';
+} from '@/blocks/hero-sheet/.partials/enums/component.enums';
 import type { RefObject } from 'react';
 
 export type HeroSheetContextProps = {

@@ -1,9 +1,9 @@
-import { BreadcrumbsButton } from '@/blocks/breadcrumbs/.partials/components/button/component';
-import { BreadcrumbsButtonProps } from '@/blocks/breadcrumbs/.partials/components/button/component.interface';
-import { Breadcrumbs as BaseBreadcrumbs } from '@/blocks/breadcrumbs/.partials/components/component';
-import type { BreadcrumbsProps } from '@/blocks/breadcrumbs/.partials/components/component.interface';
-import { BreadcrumbsIcon } from '@/blocks/breadcrumbs/.partials/components/icon/component';
-import { BreadcrumbsIconProps } from '@/blocks/breadcrumbs/.partials/components/icon/component.interface';
+import { BreadcrumbsButton } from '@/components/breadcrumbs/.partials/components/button/component';
+import { BreadcrumbsButtonProps } from '@/components/breadcrumbs/.partials/components/button/component.interface';
+import { Breadcrumbs as BaseBreadcrumbs } from '@/components/breadcrumbs/.partials/components/component';
+import type { BreadcrumbsProps } from '@/components/breadcrumbs/.partials/components/component.interface';
+import { BreadcrumbsIcon } from '@/components/breadcrumbs/.partials/components/icon/component';
+import { BreadcrumbsIconProps } from '@/components/breadcrumbs/.partials/components/icon/component.interface';
 
 export const Breadcrumbs = Object.assign(BaseBreadcrumbs, {
   Icon: BreadcrumbsIcon,

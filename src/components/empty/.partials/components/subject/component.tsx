@@ -9,6 +9,7 @@ export function EmptySubject<C = 'p'>({ ...rest }: EmptySubjectProps<C>) {
     <Typography
       {...rest}
       type={rest.type ?? Typography.ENUMS.Type.H5}
+      align={rest.align ?? Typography.ENUMS.Align.Center}
       variant={rest.variant ?? Typography.ENUMS.Variant.Primary}
       className={classNames(
         'mosuk-empty-subject',

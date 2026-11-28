@@ -1,10 +1,10 @@
-import { isHeroSheetHorizontal } from '@/components/hero-sheet/.partials/constants/component.constants';
-import type { HeroSheetDirection } from '@/components/hero-sheet/.partials/enums/component.enums';
+import { isHeroSheetHorizontal } from '@/blocks/hero-sheet/.partials/constants/component.constants';
+import type { HeroSheetDirection } from '@/blocks/hero-sheet/.partials/enums/component.enums';
 import {
   HERO_SHEET_SCROLL_KEYS,
   isEditableTarget,
   useLatest,
-} from '@/components/hero-sheet/.partials/utils/util';
+} from '@/blocks/hero-sheet/.partials/utils/util';
 import { type RefObject, useEffect } from 'react';
 
 type UseScrollIntentOptions = {

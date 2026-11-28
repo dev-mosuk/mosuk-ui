@@ -2,7 +2,7 @@ import type { ReactNode, Ref } from 'react';
 
 import type { PropsOf } from '@/types/props-of';
 
-export type HeroSheetContentProps<C = 'div'> = {
+export type HeroSheetSheetProps<C = 'div'> = {
   as?: C;
   ref?: Ref<any>;
   className?: string;

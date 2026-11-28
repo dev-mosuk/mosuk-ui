@@ -1,12 +1,14 @@
 import type {
   HeroSheetDirection,
+  HeroSheetMode,
   HeroSheetVariant,
-} from '@/components/hero-sheet/.partials/enums/component.enums';
+} from '@/blocks/hero-sheet/.partials/enums/component.enums';
 import type { ReactNode } from 'react';
 
 export type HeroSheetProviderProps = {
   direction: HeroSheetDirection | `${HeroSheetDirection}`;
   variant: HeroSheetVariant | `${HeroSheetVariant}`;
+  mode: HeroSheetMode | `${HeroSheetMode}`;
   openThreshold: number;
   closeThreshold: number;
   progress?: number;
