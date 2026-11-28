@@ -284,21 +284,15 @@
       }
 
       &[data-danger][data-variant='primary'] {
-        --input-bg: color-mix(
-          in oklab,
-          var(--color-red-500) 25%,
-          var(--color-zinc-900)
-        );
-        --input-bg-hover: color-mix(
-          in oklab,
-          var(--color-red-500) 35%,
-          var(--color-zinc-900)
-        );
-        --input-bg-focus: color-mix(
-          in oklab,
-          var(--color-red-500) 35%,
-          var(--color-zinc-900)
-        );
+        --input-bg: color-mix(in oklab,
+            var(--color-red-500) 25%,
+            var(--color-zinc-900));
+        --input-bg-hover: color-mix(in oklab,
+            var(--color-red-500) 35%,
+            var(--color-zinc-900));
+        --input-bg-focus: color-mix(in oklab,
+            var(--color-red-500) 35%,
+            var(--color-zinc-900));
         --input-color: var(--color-white);
         --input-placeholder: var(--color-red-300);
 
@@ -308,21 +302,15 @@
       }
 
       &[data-danger][data-variant='secondary'] {
-        --input-bg: color-mix(
-          in oklab,
-          var(--color-red-500) 15%,
-          var(--color-zinc-900)
-        );
-        --input-bg-hover: color-mix(
-          in oklab,
-          var(--color-red-500) 25%,
-          var(--color-zinc-900)
-        );
-        --input-bg-focus: color-mix(
-          in oklab,
-          var(--color-red-500) 25%,
-          var(--color-zinc-900)
-        );
+        --input-bg: color-mix(in oklab,
+            var(--color-red-500) 15%,
+            var(--color-zinc-900));
+        --input-bg-hover: color-mix(in oklab,
+            var(--color-red-500) 25%,
+            var(--color-zinc-900));
+        --input-bg-focus: color-mix(in oklab,
+            var(--color-red-500) 25%,
+            var(--color-zinc-900));
         --input-color: var(--color-white);
         --input-placeholder: var(--color-red-300);
 
@@ -365,12 +353,7 @@
 @layer mosuk-ui {
   .input {
     &[data-press='scale']:active:not(:disabled):not(:read-only) {
-      transform: scale(
-        calc(
-          1 - var(--action-press-scale-inset) /
-            var(--press-inline-size, 100px)
-        )
-      );
+      transform: scale(calc(1 - var(--action-press-scale-inset) / var(--press-inline-size, 100px)));
     }
 
     &[data-press='highlight']::before {
@@ -424,9 +407,7 @@
         opacity 225ms ease-out;
     }
 
-    &[data-press='ripple']:active:not(:disabled):not(:read-only):not(
-        [data-animation='shimmer']
-      )::after {
+    &[data-press='ripple']:active:not(:disabled):not(:read-only):not([data-animation='shimmer'])::after {
       opacity: 0.1;
 
       transform: translate(-50%, -50%) scale(1);
@@ -444,14 +425,12 @@
 
       content: '';
 
-      background: linear-gradient(
-        90deg,
-        transparent 0%,
-        transparent 20%,
-        color-mix(in oklab, white 35%, transparent),
-        transparent 80%,
-        transparent 100%
-      );
+      background: linear-gradient(90deg,
+          transparent 0%,
+          transparent 20%,
+          color-mix(in oklab, white 35%, transparent),
+          transparent 80%,
+          transparent 100%);
 
       transform: translateX(-100%) skewX(-20deg);
 
