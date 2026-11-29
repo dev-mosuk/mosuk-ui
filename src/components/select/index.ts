@@ -4,8 +4,10 @@ import { SelectInput } from '@/components/select/.partials/components/input/comp
 import type { SelectInputProps } from '@/components/select/.partials/components/input/component.interface';
 import { SelectOpen } from '@/components/select/.partials/components/open/component';
 import type { SelectOpenProps } from '@/components/select/.partials/components/open/component.interface';
-import { SelectPopover } from '@/components/select/.partials/components/popover/component';
-import type { SelectPopoverProps } from '@/components/select/.partials/components/popover/component.interface';
+import { SelectOverviewPopup } from '@/components/select/.partials/components/overview-popup/component';
+import type { SelectOverviewPopupProps } from '@/components/select/.partials/components/overview-popup/component.interface';
+import { SelectOverview } from '@/components/select/.partials/components/overview/component';
+import type { SelectOverviewProps } from '@/components/select/.partials/components/overview/component.interface';
 import { SelectMode } from '@/components/select/.partials/enums/component.enums';
 import { useSelect as BaseUseSelect } from '@/components/select/.partials/hooks/hook';
 import type { UseSelectProps } from '@/components/select/.partials/hooks/hook.interface';
@@ -13,7 +15,9 @@ import type { UseSelectProps } from '@/components/select/.partials/hooks/hook.in
 export const Select = Object.assign(Component, {
   Open: SelectOpen,
   Input: SelectInput,
-  Popover: SelectPopover,
+  Overview: Object.assign(SelectOverview, {
+    Popup: SelectOverviewPopup,
+  }),
   ENUMS: {
     Mode: SelectMode,
   },
@@ -30,8 +34,12 @@ export namespace Select {
     export type Props = SelectInputProps;
   }
 
-  export namespace Popover {
-    export type Props = SelectPopoverProps;
+  export namespace Overview {
+    export type Props = SelectOverviewProps;
+
+    export namespace Popup {
+      export type Props = SelectOverviewPopupProps;
+    }
   }
 }
 

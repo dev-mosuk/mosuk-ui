@@ -8,6 +8,8 @@ import { TabsHeaderIndicator } from '@/components/tabs/.partials/components/head
 import type { TabsHeaderIndicatorProps } from '@/components/tabs/.partials/components/header-indicator/component.interface';
 import { TabsHeaderItem } from '@/components/tabs/.partials/components/header-item/component';
 import type { TabsHeaderItemProps } from '@/components/tabs/.partials/components/header-item/component.interface';
+import { TabsHeaderSeparator } from '@/components/tabs/.partials/components/header-separator/component';
+import type { TabsHeaderSeparatorProps } from '@/components/tabs/.partials/components/header-separator/component.interface';
 import { TabsHeader } from '@/components/tabs/.partials/components/header/component';
 import type { TabsHeaderProps } from '@/components/tabs/.partials/components/header/component.interface';
 import {
@@ -20,6 +22,7 @@ export const Tabs = Object.assign(Component, {
   Header: Object.assign(TabsHeader, {
     Item: TabsHeaderItem,
     Indicator: TabsHeaderIndicator,
+    Separator: TabsHeaderSeparator,
   }),
   Content: Object.assign(TabsContent, {
     Item: TabsContentItem,
@@ -45,6 +48,10 @@ export namespace Tabs {
 
     export namespace Indicator {
       export type Props<C = 'figure'> = TabsHeaderIndicatorProps<C>;
+    }
+
+    export namespace Separator {
+      export type Props = TabsHeaderSeparatorProps;
     }
   }
 

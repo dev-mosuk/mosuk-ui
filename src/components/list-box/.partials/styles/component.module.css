@@ -143,12 +143,12 @@
         --list-box-item-bg: transparent;
         --list-box-item-border: transparent;
 
-        --list-box-item-color-hover: var(--color-primary-500);
-        --list-box-item-bg-hover: var(--color-primary-100);
+        --list-box-item-color-hover: var(--color-black);
+        --list-box-item-bg-hover: var(--color-zinc-100);
         --list-box-item-border-hover: transparent;
 
-        --list-box-item-color-selected: var(--color-primary-500);
-        --list-box-item-bg-selected: var(--color-primary-100);
+        --list-box-item-color-selected: var(--color-black);
+        --list-box-item-bg-selected: var(--color-zinc-100);
         --list-box-item-border-selected: transparent;
       }
 
@@ -158,11 +158,11 @@
         --list-box-item-border: transparent;
 
         --list-box-item-color-hover: var(--color-black);
-        --list-box-item-bg-hover: var(--color-zinc-100);
+        --list-box-item-bg-hover: var(--color-zinc-50);
         --list-box-item-border-hover: transparent;
 
         --list-box-item-color-selected: var(--color-black);
-        --list-box-item-bg-selected: var(--color-zinc-100);
+        --list-box-item-bg-selected: var(--color-zinc-50);
         --list-box-item-border-selected: transparent;
       }
 
@@ -218,12 +218,12 @@
           --list-box-item-bg: transparent;
           --list-box-item-border: transparent;
 
-          --list-box-item-color-hover: var(--color-primary-400);
-          --list-box-item-bg-hover: var(--color-primary-900);
+          --list-box-item-color-hover: var(--color-white);
+          --list-box-item-bg-hover: var(--color-zinc-800);
           --list-box-item-border-hover: transparent;
 
-          --list-box-item-color-selected: var(--color-primary-400);
-          --list-box-item-bg-selected: var(--color-primary-900);
+          --list-box-item-color-selected: var(--color-white);
+          --list-box-item-bg-selected: var(--color-zinc-800);
           --list-box-item-border-selected: transparent;
         }
 
@@ -233,11 +233,11 @@
           --list-box-item-border: transparent;
 
           --list-box-item-color-hover: var(--color-white);
-          --list-box-item-bg-hover: var(--color-zinc-800);
+          --list-box-item-bg-hover: var(--color-zinc-900);
           --list-box-item-border-hover: transparent;
 
           --list-box-item-color-selected: var(--color-white);
-          --list-box-item-bg-selected: var(--color-zinc-800);
+          --list-box-item-bg-selected: var(--color-zinc-900);
           --list-box-item-border-selected: transparent;
         }
 

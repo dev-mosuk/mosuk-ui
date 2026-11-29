@@ -1,12 +1,15 @@
 'use client';
 
-import type { SelectPopoverProps } from '@/components/select/.partials/components/popover/component.interface';
-import { SELECT_POPOVER_DEFAULT_SIDE_OFFSET } from '@/components/select/.partials/constants/component.constants';
+import { ListBox } from '@/components/list-box';
+import { Popover } from '@/components/popover';
+import type { SelectOverviewPopupProps } from '@/components/select/.partials/components/overview-popup/component.interface';
+import {
+  SELECT_OVERVIEW_POPUP_DEFAULT_FINAL_FOCUS,
+  SELECT_OVERVIEW_POPUP_DEFAULT_INITIAL_FOCUS,
+} from '@/components/select/.partials/constants/component.constants';
 import { SelectMode } from '@/components/select/.partials/enums/component.enums';
 import { useSelect } from '@/components/select/.partials/hooks/hook';
 import styles from '@/components/select/.partials/styles/component.module.css';
-import { ListBox } from '@/components/list-box';
-import { Popover } from '@/components/popover';
 import classNames from 'classnames';
 import React, {
   Children,
@@ -26,14 +29,14 @@ function defaultFilter(textValue: string, query: string) {
   return textValue.toLocaleLowerCase().includes(normalized);
 }
 
-export function SelectPopover({
+export function SelectOverviewPopup({
   className,
-  contentClassName,
   children,
   empty,
-  sideOffset = SELECT_POPOVER_DEFAULT_SIDE_OFFSET,
+  initialFocus = SELECT_OVERVIEW_POPUP_DEFAULT_INITIAL_FOCUS,
+  finalFocus = SELECT_OVERVIEW_POPUP_DEFAULT_FINAL_FOCUS,
   ...rest
-}: SelectPopoverProps) {
+}: SelectOverviewPopupProps) {
   const { mode, isMultiple, selected, onSelectChange, rememberItem, query } =
     useSelect();
   const listMode = isMultiple
@@ -41,33 +44,28 @@ export function SelectPopover({
     : ListBox.ENUMS.Mode.Single;
 
   return (
-    <Popover.Overview
+    <Popover.Overview.Popup
       {...rest}
-      sideOffset={sideOffset}
-      className={classNames('mosuk-select-popover', styles.popover, className)}
+      initialFocus={initialFocus}
+      finalFocus={finalFocus}
+      className={classNames(
+        'mosuk-select-overview-popup',
+        styles.popup,
+        className,
+      )}
     >
-      <Popover.Overview.Popup
-        initialFocus={false}
-        finalFocus={false}
-        className={classNames(
-          'mosuk-select-popover-content',
-          styles.content,
-          contentClassName,
-        )}
-      >
-        {Children.map(children, (child) =>
-          bindListBoxChild(child, {
-            listMode,
-            selected,
-            onSelectChange,
-            rememberItem,
-            query,
-            empty,
-            isSearch: mode === SelectMode.Search,
-          }),
-        )}
-      </Popover.Overview.Popup>
-    </Popover.Overview>
+      {Children.map(children, (child) =>
+        bindListBoxChild(child, {
+          listMode,
+          selected,
+          onSelectChange,
+          rememberItem,
+          query,
+          empty,
+          isSearch: mode === SelectMode.Search,
+        }),
+      )}
+    </Popover.Overview.Popup>
   );
 }
 

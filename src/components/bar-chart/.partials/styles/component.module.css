@@ -3,13 +3,13 @@
   :global(:root) {
     --bar-chart-tick: var(--color-zinc-500);
     --bar-chart-grid: color-mix(in oklab, var(--color-zinc-400) 15%, transparent);
-    --bar-chart-cursor: color-mix(in oklab, var(--color-zinc-400) 12%, transparent);
+    --bar-chart-cursor: color-mix(in oklab, var(--color-black) 4%, transparent);
   }
 
   :global([data-theme='dark']) {
     --bar-chart-tick: var(--color-zinc-400);
     --bar-chart-grid: color-mix(in oklab, var(--color-zinc-500) 20%, transparent);
-    --bar-chart-cursor: color-mix(in oklab, var(--color-zinc-500) 16%, transparent);
+    --bar-chart-cursor: color-mix(in oklab, var(--color-white) 6%, transparent);
   }
 }
 
@@ -53,6 +53,8 @@
 
     :global(.recharts-tooltip-cursor) {
       fill: var(--bar-chart-cursor);
+
+      stroke: none;
     }
 
     :global(.recharts-tooltip-wrapper) {

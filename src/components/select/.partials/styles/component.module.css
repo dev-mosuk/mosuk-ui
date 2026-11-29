@@ -46,10 +46,13 @@
     }
   }
 
-  .popover {
-    .content {
+  .overview {
+    .popup {
+      overflow-y: auto;
+
       width: var(--anchor-width);
       min-width: var(--anchor-width);
+      max-height: min(calc(var(--spacing) * 80), var(--available-height, 100dvh));
     }
   }
 
