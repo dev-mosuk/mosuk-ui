@@ -1,5 +1,17 @@
+/* Tokens */
 @layer mosuk-ui {
-  .empty {
+  :global(:root) {
+    --empty-icon: var(--color-primary-500);
+  }
+
+  :global([data-theme='dark']) {
+    --empty-icon: var(--color-primary-400);
+  }
+}
+
+/* Empty */
+@layer mosuk-ui {
+  .empty.empty {
     container: empty / inline-size;
 
     display: flex;
@@ -18,7 +30,7 @@
     min-width: calc(var(--spacing) * 16);
     min-height: calc(var(--spacing) * 16);
 
-    color: var(--color-primary-500);
+    color: var(--empty-icon);
   }
 
   .subject,
@@ -31,34 +43,5 @@
 
   .subject+.comment {
     margin-block-start: calc(var(--spacing) * -3);
-  }
-}
-
-/* Variant */
-@layer mosuk-ui {
-  .empty {
-    &[data-variant='primary'] {
-      --card-bg: var(--color-zinc-100);
-      --card-border: var(--color-zinc-200);
-    }
-
-    &[data-variant='secondary'] {
-      --card-bg: var(--color-zinc-50);
-      --card-border: var(--color-zinc-100);
-    }
-  }
-
-  :global([data-theme='dark']) {
-    .empty {
-      &[data-variant='primary'] {
-        --card-bg: var(--color-zinc-800);
-        --card-border: var(--color-zinc-700);
-      }
-
-      &[data-variant='secondary'] {
-        --card-bg: var(--color-zinc-900);
-        --card-border: var(--color-zinc-800);
-      }
-    }
   }
 }

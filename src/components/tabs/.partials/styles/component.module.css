@@ -30,7 +30,7 @@
 /* Tabs */
 @layer mosuk-ui {
   .tabs {
-    container: tabs / inline-size;
+    container: tabs;
 
     display: flex;
     gap: calc(var(--spacing) * 2);
@@ -107,10 +107,7 @@
       }
 
       .headerIndicator {
-        --indicator-inset: calc(
-          (var(--active-tab-height, 0px) - (var(--spacing) * var(--button-size))) /
-            2
-        );
+        --indicator-inset: calc((var(--active-tab-height, 0px) - (var(--spacing) * var(--button-size))) / 2);
         --button-bg: var(--tabs-header-indicator-bg);
         --button-bg-hover: var(--tabs-header-indicator-bg);
         --button-radius: var(--tabs-header-indicator-radius);
@@ -122,9 +119,7 @@
         left: calc(var(--active-tab-left, 0px) + var(--indicator-inset, 0px));
         z-index: -1;
 
-        width: calc(
-          var(--active-tab-width, 0px) - (var(--indicator-inset, 0px) * 2)
-        );
+        width: calc(var(--active-tab-width, 0px) - (var(--indicator-inset, 0px) * 2));
         min-width: 0;
 
         margin: 0;
@@ -147,6 +142,30 @@
         }
       }
 
+      .separator {
+        position: relative;
+        z-index: 1;
+
+        flex-shrink: 0;
+        align-self: stretch;
+
+        color: var(--tabs-header-color);
+
+        pointer-events: none;
+
+        &::before {
+          position: absolute;
+
+          content: '';
+
+          background-color: currentColor;
+
+          border-radius: var(--radius-sm);
+
+          opacity: 0.15;
+        }
+      }
+
       &[data-orientation='horizontal'] {
         overflow-x: auto;
         overflow-y: hidden;
@@ -164,6 +183,23 @@
           height: auto;
 
           scroll-margin-inline: calc(var(--spacing) * 48);
+        }
+
+        .separator {
+          width: 0;
+
+          margin-inline: calc(var(--spacing) * -0.5);
+
+          &::before {
+            top: calc(var(--spacing) * 2);
+            bottom: calc(var(--spacing) * 2);
+            left: 50%;
+
+            width: 1px;
+            height: auto;
+
+            transform: translateX(-50%);
+          }
         }
       }
 
@@ -185,6 +221,23 @@
           width: 100%;
 
           scroll-margin-block: calc(var(--spacing) * 48);
+        }
+
+        .separator {
+          height: 0;
+
+          margin-block: calc(var(--spacing) * -0.5);
+
+          &::before {
+            top: 50%;
+            right: calc(var(--spacing) * 2);
+            left: calc(var(--spacing) * 2);
+
+            width: auto;
+            height: 1px;
+
+            transform: translateY(-50%);
+          }
         }
       }
     }

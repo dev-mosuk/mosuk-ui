@@ -1,5 +1,5 @@
-import type { SelectMode } from '@/components/select/.partials/enums/component.enums';
 import type { Popover } from '@/components/popover';
+import type { SelectMode } from '@/components/select/.partials/enums/component.enums';
 import type { ReactNode } from 'react';
 
 type SelectOwnProps = {

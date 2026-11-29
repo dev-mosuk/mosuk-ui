@@ -1,12 +1,17 @@
 /* Tokens */
 @layer mosuk-ui {
   :global(:root) {
-    --segment-bg: var(--color-zinc-100);
-    --segment-border: transparent;
     --segment-padding: calc(var(--spacing) * 0.5);
     --segment-radius: calc(infinity * 1px);
+  }
+
+  :global(:root) {
+    --segment-bg: var(--color-zinc-100);
     --segment-color: var(--color-black);
+
+    --segment-border: transparent;
     --segment-active-color: var(--color-black);
+
     --segment-indicator-bg: var(--color-white);
     --segment-indicator-shadow:
       0 0 3px 0 color-mix(in oklab, var(--color-black) 2%, transparent),
@@ -16,9 +21,11 @@
 
   :global([data-theme='dark']) {
     --segment-bg: var(--color-zinc-800);
-    --segment-border: transparent;
     --segment-color: var(--color-zinc-100);
+
+    --segment-border: transparent;
     --segment-active-color: var(--color-white);
+
     --segment-indicator-bg: var(--color-zinc-900);
     --segment-indicator-shadow: 0 0 #0000;
   }
@@ -139,6 +146,30 @@
       }
     }
 
+    .separator {
+      position: relative;
+      z-index: 1;
+
+      flex-shrink: 0;
+      align-self: stretch;
+
+      color: var(--segment-color);
+
+      pointer-events: none;
+
+      &::before {
+        position: absolute;
+
+        content: '';
+
+        background-color: currentColor;
+
+        border-radius: var(--radius-sm);
+
+        opacity: 0.15;
+      }
+    }
+
     &[data-orientation='horizontal'] {
       overflow-x: auto;
       overflow-y: hidden;
@@ -148,14 +179,23 @@
 
       width: fit-content;
       max-width: 100%;
-      height: fit-content;
+      height: auto;
 
-      .button {
-        width: fit-content;
-        min-width: fit-content;
-        height: auto;
+      .separator {
+        width: 0;
 
-        scroll-margin-inline: calc(var(--spacing) * 48);
+        margin-inline: calc(var(--spacing) * -0.5);
+
+        &::before {
+          top: calc(var(--spacing) * 2);
+          bottom: calc(var(--spacing) * 2);
+          left: 50%;
+
+          width: 1px;
+          height: auto;
+
+          transform: translateX(-50%);
+        }
       }
     }
 
@@ -173,10 +213,21 @@
       width: fit-content;
       height: fit-content;
 
-      .button {
-        width: 100%;
+      .separator {
+        height: 0;
 
-        scroll-margin-block: calc(var(--spacing) * 48);
+        margin-block: calc(var(--spacing) * -0.5);
+
+        &::before {
+          top: 50%;
+          right: calc(var(--spacing) * 2);
+          left: calc(var(--spacing) * 2);
+
+          width: auto;
+          height: 1px;
+
+          transform: translateY(-50%);
+        }
       }
     }
   }
