@@ -1,7 +1,7 @@
 'use client';
 
 import { RadarChartProps } from '@/components/radar-chart/.partials/components/component.interface';
-import styles from '@/components/radar-chart/.partials/styles/component.module.css';
+import styles from '@/components/radar-chart/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 import { RadarChart as RechartsChart, ResponsiveContainer } from 'recharts';

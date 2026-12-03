@@ -2,7 +2,7 @@
 
 import type { MultiSelectInputProps } from '@/components/multi-select/.partials/components/input/component.interface';
 import { useMultiSelect } from '@/components/multi-select/.partials/hooks/hook';
-import styles from '@/components/multi-select/.partials/styles/component.module.css';
+import styles from '@/components/multi-select/.partials/styles/styles.module.css';
 import { Input } from '@/components/input';
 import classNames from 'classnames';
 import React, { type ChangeEvent, type KeyboardEvent } from 'react';

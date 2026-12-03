@@ -6,7 +6,7 @@ import {
   CHAT_COMPOSER_DEFAULT_VALUE,
 } from '@/components/chat/.partials/constants/component.constants';
 import { ChatProvider } from '@/components/chat/.partials/providers/provider';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useCallback, useState } from 'react';
 

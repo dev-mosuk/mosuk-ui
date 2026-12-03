@@ -1,0 +1,54 @@
+/* Sortable */
+@layer mosuk-ui {
+  .sortable {
+    container: sortable / inline-size;
+
+    position: relative;
+
+    &[data-dragging='true'] {
+      cursor: grabbing;
+    }
+  }
+
+  .item {
+    &[data-dragging='true'] {
+      z-index: 50;
+    }
+
+    &[data-dragging='true']:not([data-overlay='true']) {
+      opacity: 0;
+    }
+
+    &[data-dragging='true'][data-placeholder='true']:not(
+        [data-overlay='true']
+      ) {
+      opacity: 0.5;
+    }
+
+    &[data-disabled='true'] {
+      opacity: 0.5;
+    }
+  }
+
+  .handle {
+    &[data-dragging='true'] {
+      cursor: grabbing;
+    }
+
+    &[data-cursor='true']:not([data-dragging='true']):not(
+        [data-disabled='true']
+      ) {
+      cursor: grab;
+    }
+
+    &[data-disabled='true'] {
+      pointer-events: none;
+    }
+  }
+
+  .overlay {
+    z-index: 50;
+
+    cursor: grabbing;
+  }
+}

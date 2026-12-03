@@ -1,6 +1,6 @@
 import type { LinkIconProps } from '@/components/link/.partials/components/icon/component.interface';
 import { LINK_ICON_DEFAULT_AS } from '@/components/link/.partials/constants/component.constants';
-import styles from '@/components/link/.partials/styles/component.module.css';
+import styles from '@/components/link/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import { SquareArrowOutUpRight } from 'lucide-react';
 import React, { type ElementType } from 'react';

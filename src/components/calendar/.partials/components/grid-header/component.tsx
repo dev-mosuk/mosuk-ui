@@ -7,7 +7,7 @@ import { CalendarGridHeader as CalendarGridHeaderPrimitive } from 'react-aria-co
 import { CalendarDayViewGridHeader } from '@/components/calendar/.partials/components/grid-header-day-view/component';
 import type { CalendarGridHeaderProps } from '@/components/calendar/.partials/components/grid-header/component.interface';
 import { useCalendarDayView } from '@/components/calendar/.partials/hooks/hook';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 
 export function CalendarGridHeader({
   children,

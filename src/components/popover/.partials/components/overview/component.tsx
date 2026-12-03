@@ -4,7 +4,7 @@ import {
   POPOVER_OVERVIEW_DEFAULT_SIDE_OFFSET,
 } from '@/components/popover/.partials/constants/component.constants';
 import { usePopover } from '@/components/popover/.partials/hooks/hook';
-import styles from '@/components/popover/.partials/styles/component.module.css';
+import styles from '@/components/popover/.partials/styles/styles.module.css';
 import { Popover as BaseUIPopover } from '@base-ui/react/popover';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

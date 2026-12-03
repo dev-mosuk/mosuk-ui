@@ -1,16 +1,15 @@
 import { CellSliderProps } from '@/components/slider-cell/.partials/components/component.interface';
 import {
   SLIDER_CELL_DEFAULT_ORIENTATION,
-  SLIDER_CELL_DEFAULT_SIZE,
-  SLIDER_CELL_DEFAULT_VARIANT,
+  SLIDER_CELL_DEFAULT_VARIANT
 } from '@/components/slider-cell/.partials/constants/component.constants';
-import styles from '@/components/slider-cell/.partials/styles/component.module.css';
+import styles from '@/components/slider-cell/.partials/styles/styles.module.css';
 import { Slider } from '@base-ui/react/slider';
 import classNames from 'classnames';
 import React, { type CSSProperties } from 'react';
 
 export function CellSlider({
-  size = SLIDER_CELL_DEFAULT_SIZE,
+  size,
   variant = SLIDER_CELL_DEFAULT_VARIANT,
   isDisabled,
   className,
@@ -23,11 +22,11 @@ export function CellSlider({
       orientation={SLIDER_CELL_DEFAULT_ORIENTATION}
       disabled={isDisabled}
       data-variant={variant}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       style={
         {
-          '--cell-slider-size': size,
-          ...style,
+          ...(size != null ? { '--cell-slider-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       className={classNames(

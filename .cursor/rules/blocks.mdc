@@ -28,7 +28,7 @@ Exports → `.cursor/rules/exports.mdc`
 {feature}/
 ├── index.ts
 └── .partials/
-    ├── styles/component.module.css
+    ├── styles/styles.module.css
     ├── components/
     │   ├── component.tsx
     │   ├── component.interface.ts

@@ -5,7 +5,7 @@ import {
   useStepper,
   useStepperStep,
 } from '@/components/stepper/.partials/hooks/hook';
-import styles from '@/components/stepper/.partials/styles/component.module.css';
+import styles from '@/components/stepper/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, type ElementType } from 'react';
 

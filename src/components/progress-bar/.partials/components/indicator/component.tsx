@@ -1,5 +1,5 @@
 import { ProgressBarIndicatorProps } from '@/components/progress-bar/.partials/components/indicator/component.interface';
-import styles from '@/components/progress-bar/.partials/styles/component.module.css';
+import styles from '@/components/progress-bar/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

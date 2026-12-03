@@ -1,6 +1,6 @@
 import { FieldsetHintType } from '@/components/fieldset/.partials/components/hint/component.enums';
 import { FieldsetHintProps } from '@/components/fieldset/.partials/components/hint/component.interface';
-import styles from '@/components/fieldset/.partials/styles/component.module.css';
+import styles from '@/components/fieldset/.partials/styles/styles.module.css';
 import { Hint } from '@/components/hint';
 import { HintVariant } from '@/components/hint/.partials/enums/component.enums';
 import classNames from 'classnames';

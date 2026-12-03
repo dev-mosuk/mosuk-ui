@@ -1,7 +1,7 @@
 'use client';
 
 import { ContextMenuOpenProps } from '@/components/context-menu/.partials/components/open/component.interface';
-import styles from '@/components/context-menu/.partials/styles/component.module.css';
+import styles from '@/components/context-menu/.partials/styles/styles.module.css';
 import { ContextMenu as BaseUIContextMenu } from '@base-ui/react/context-menu';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

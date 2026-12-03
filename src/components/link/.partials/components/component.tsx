@@ -5,7 +5,7 @@ import {
   LINK_DEFAULT_UNDERLINE,
   LINK_DEFAULT_VARIANT,
 } from '@/components/link/.partials/constants/component.constants';
-import styles from '@/components/link/.partials/styles/component.module.css';
+import styles from '@/components/link/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

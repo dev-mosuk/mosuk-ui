@@ -2,7 +2,7 @@
 
 import { SwiperNavigationDotProps } from '@/components/swiper/.partials/components/navigation-dot/component.interface';
 import { SWIPER_NAVIGATION_DOT_DEFAULT_IS_ACTIVE } from '@/components/swiper/.partials/constants/component.constants';
-import styles from '@/components/swiper/.partials/styles/component.module.css';
+import styles from '@/components/swiper/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

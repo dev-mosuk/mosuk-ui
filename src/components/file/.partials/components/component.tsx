@@ -4,19 +4,18 @@ import type { FileProps } from '@/components/file/.partials/components/component
 import {
   FILE_DEFAULT_ANIMATION,
   FILE_DEFAULT_PRESS,
-  FILE_DEFAULT_SIZE,
-  FILE_DEFAULT_VARIANT,
+  FILE_DEFAULT_VARIANT
 } from '@/components/file/.partials/constants/component.constants';
 import { FilePress } from '@/components/file/.partials/enums/component.enums';
 import { FileProvider } from '@/components/file/.partials/providers/provider';
-import styles from '@/components/file/.partials/styles/component.module.css';
+import styles from '@/components/file/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, type ElementType } from 'react';
 
 export function File<C = 'div'>({
   as,
   ref,
-  size = FILE_DEFAULT_SIZE,
+  size,
   variant = FILE_DEFAULT_VARIANT,
   animation = FILE_DEFAULT_ANIMATION,
   press = FILE_DEFAULT_PRESS,
@@ -43,14 +42,14 @@ export function File<C = 'div'>({
         disabled={isNativeButton ? locked : undefined}
         aria-disabled={!isNativeButton && locked ? true : undefined}
         data-variant={variant}
-        data-size={size}
+        data-size={size != null ? size : undefined}
         data-animation={animation}
         data-press={pressMode}
         data-disabled={locked || undefined}
         style={
           {
-            '--file-size': size,
-            ...style,
+            ...(size != null ? { '--file-size-prop': size } : null),
+            ...style
           } as CSSProperties
         }
         onPointerDown={(event: React.PointerEvent<HTMLElement>) => {

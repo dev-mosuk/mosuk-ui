@@ -3,7 +3,7 @@
 import { ImageLoaderProps } from '@/components/image/.partials/components/loader/component.interface';
 import { IMAGE_LOADER_DEFAULT_EXITING } from '@/components/image/.partials/constants/component.constants';
 import { watchDots } from '@/components/image/.partials/services/scheduler';
-import styles from '@/components/image/.partials/styles/component.module.css';
+import styles from '@/components/image/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useLayoutEffect, useRef, useState } from 'react';
 

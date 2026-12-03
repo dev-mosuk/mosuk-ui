@@ -1,0 +1,5 @@
+/* STEPPER SIZE */
+
+@utility stepper-size-* {
+  --stepper-size: --value(integer, [integer]);
+}

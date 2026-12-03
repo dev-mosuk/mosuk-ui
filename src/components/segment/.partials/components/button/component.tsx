@@ -1,8 +1,7 @@
 import { Button } from '@/components/button';
 import { SegmentButtonProps } from '@/components/segment/.partials/components/button/component.interface';
-import { SEGMENT_DEFAULT_SIZE } from '@/components/segment/.partials/constants/component.constants';
 import { useSegment } from '@/components/segment/.partials/hooks/hook';
-import styles from '@/components/segment/.partials/styles/component.module.css';
+import styles from '@/components/segment/.partials/styles/styles.module.css';
 import { Tabs } from '@base-ui/react/tabs';
 import classNames from 'classnames';
 import React from 'react';
@@ -15,6 +14,7 @@ export function SegmentButton<C = 'button'>({
 }: SegmentButtonProps<C>) {
   const { size: segmentSize } = useSegment();
   const nativeButton = !rest.as || rest.as === 'button';
+  const size = segmentSize ?? rest.size;
 
   return (
     <Tabs.Tab
@@ -27,7 +27,7 @@ export function SegmentButton<C = 'button'>({
         <Button
           {...(rest as Button.Props<C>)}
           as={(rest.as ?? 'button') as C}
-          size={segmentSize ?? rest.size ?? SEGMENT_DEFAULT_SIZE}
+          {...(size != null ? { size } : null)}
           variant={rest.variant ?? Button.ENUMS.Variant.Ghost}
           press={rest.press ?? Button.ENUMS.Press.None}
           isDisabled={isDisabled}

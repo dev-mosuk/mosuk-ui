@@ -1,5 +1,5 @@
 import { DrawerViewportBackdropProps } from '@/components/drawer/.partials/components/viewport-backdrop/component.interface';
-import styles from '@/components/drawer/.partials/styles/component.module.css';
+import styles from '@/components/drawer/.partials/styles/styles.module.css';
 import { Drawer as BaseUiDrawer } from '@base-ui/react';
 import classNames from 'classnames';
 import React from 'react';

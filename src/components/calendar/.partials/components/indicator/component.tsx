@@ -2,7 +2,7 @@ import classNames from 'classnames';
 import React from 'react';
 
 import type { CalendarCellIndicatorProps } from '@/components/calendar/.partials/components/indicator/component.interface';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 
 export function CalendarCellIndicator({
   className,

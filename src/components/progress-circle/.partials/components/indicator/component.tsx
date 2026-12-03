@@ -1,6 +1,6 @@
 import { ProgressCircleIndicatorProps } from '@/components/progress-circle/.partials/components/indicator/component.interface';
 import { useProgressCircle } from '@/components/progress-circle/.partials/hooks/hook';
-import styles from '@/components/progress-circle/.partials/styles/component.module.css';
+import styles from '@/components/progress-circle/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

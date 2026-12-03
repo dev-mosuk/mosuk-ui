@@ -1,4 +1,8 @@
 import type { TableHeaderProps as RacTableHeaderProps } from 'react-aria-components/Table';
 
-export type TableHeaderProps<T extends object = object> =
+type TableHeaderOwnProps = {
+  isSticky?: boolean;
+};
+
+export type TableHeaderProps<T extends object = object> = TableHeaderOwnProps &
   RacTableHeaderProps<T>;

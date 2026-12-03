@@ -1,5 +1,5 @@
 import { PopoverOpenProps } from '@/components/popover/.partials/components/open/component.interface';
-import styles from '@/components/popover/.partials/styles/component.module.css';
+import styles from '@/components/popover/.partials/styles/styles.module.css';
 import { Popover as BaseUIPopover } from '@base-ui/react/popover';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

@@ -4,7 +4,7 @@ import classNames from 'classnames';
 import React from 'react';
 
 import type { TableBodyLoadMoreContentProps } from '@/components/table/.partials/components/body-load-more-content/component.interface';
-import styles from '@/components/table/.partials/styles/component.module.css';
+import styles from '@/components/table/.partials/styles/styles.module.css';
 
 export function TableBodyLoadMoreContent({
   ref,

@@ -1,6 +1,6 @@
 import { FieldsetFieldInputProps } from '@/components/fieldset/.partials/components/field-input/component.interface';
 import { useFieldset } from '@/components/fieldset/.partials/hooks/hook';
-import styles from '@/components/fieldset/.partials/styles/component.module.css';
+import styles from '@/components/fieldset/.partials/styles/styles.module.css';
 import { Input } from '@/components/input';
 import classNames from 'classnames';
 import React, { ElementType, useEffect, useId } from 'react';

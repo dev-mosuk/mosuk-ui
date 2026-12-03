@@ -3,7 +3,7 @@
 import { InputGroup } from '@/components/input-group';
 import type { MultiSelectOpenProps } from '@/components/multi-select/.partials/components/open/component.interface';
 import { useMultiSelect } from '@/components/multi-select/.partials/hooks/hook';
-import styles from '@/components/multi-select/.partials/styles/component.module.css';
+import styles from '@/components/multi-select/.partials/styles/styles.module.css';
 import { Popover } from '@/components/popover';
 import classNames from 'classnames';
 import React from 'react';

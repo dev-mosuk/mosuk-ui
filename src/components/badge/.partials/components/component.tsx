@@ -1,6 +1,6 @@
 import type { BadgeProps } from '@/components/badge/.partials/components/component.interface';
 import { BADGE_DEFAULT_AS } from '@/components/badge/.partials/constants/component.constants';
-import styles from '@/components/badge/.partials/styles/component.module.css';
+import styles from '@/components/badge/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

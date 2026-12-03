@@ -8,7 +8,7 @@ import {
   SWIPER_DEFAULT_RESET_INACTIVE_TIMEOUT,
 } from '@/components/swiper/.partials/constants/component.constants';
 import { useSwiperResetInactive } from '@/components/swiper/.partials/hooks/hook';
-import styles from '@/components/swiper/.partials/styles/component.module.css';
+import styles from '@/components/swiper/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useCallback, useState } from 'react';
 import type { Swiper as SwiperClass } from 'swiper';

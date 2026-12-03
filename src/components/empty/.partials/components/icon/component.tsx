@@ -1,5 +1,5 @@
 import type { EmptyIconProps } from '@/components/empty/.partials/components/icon/component.interface';
-import styles from '@/components/empty/.partials/styles/component.module.css';
+import styles from '@/components/empty/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { Children, cloneElement, isValidElement } from 'react';
 

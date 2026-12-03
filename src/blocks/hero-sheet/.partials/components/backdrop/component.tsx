@@ -1,6 +1,6 @@
 import { HeroSheetBackdropProps } from '@/blocks/hero-sheet/.partials/components/backdrop/component.interface';
 import { useHeroSheet } from '@/blocks/hero-sheet/.partials/hooks/hook';
-import styles from '@/blocks/hero-sheet/.partials/styles/component.module.css';
+import styles from '@/blocks/hero-sheet/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { ElementType } from 'react';
 

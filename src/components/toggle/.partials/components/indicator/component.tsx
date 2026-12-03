@@ -1,7 +1,7 @@
 'use client';
 
 import { ToggleIndicatorProps } from '@/components/toggle/.partials/components/indicator/component.interface';
-import styles from '@/components/toggle/.partials/styles/component.module.css';
+import styles from '@/components/toggle/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   CSSProperties,

@@ -2,7 +2,7 @@
 
 import type { FileFallbackProps } from '@/components/file/.partials/components/fallback/component.interface';
 import { FileContext } from '@/components/file/.partials/providers/context/context';
-import styles from '@/components/file/.partials/styles/component.module.css';
+import styles from '@/components/file/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   type ElementType,

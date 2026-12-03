@@ -1,0 +1,5 @@
+/* KANBAN SIZE */
+
+@utility kanban-size-* {
+  --kanban-size: --value(integer, [integer]);
+}

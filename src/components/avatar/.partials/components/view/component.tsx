@@ -2,7 +2,7 @@
 
 import type { AvatarViewProps } from '@/components/avatar/.partials/components/view/component.interface';
 import { AvatarContext } from '@/components/avatar/.partials/providers/context/context';
-import styles from '@/components/avatar/.partials/styles/component.module.css';
+import styles from '@/components/avatar/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   type CSSProperties,

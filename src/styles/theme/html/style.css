@@ -1,5 +1,8 @@
 @layer theme {
-    html {
+
+    /* ! Horizontal Overflow Scroll */
+    html,
+    body {
         overflow-x: clip;
     }
 

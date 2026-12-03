@@ -6,7 +6,7 @@ import {
   CHAT_COMPOSER_TEXTAREA_DEFAULT_MIN_ROWS,
 } from '@/components/chat/.partials/constants/component.constants';
 import { useChat } from '@/components/chat/.partials/hooks/hook';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import { Textarea } from '@/components/textarea';
 import classNames from 'classnames';
 import React, { type KeyboardEvent } from 'react';

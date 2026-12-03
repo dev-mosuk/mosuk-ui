@@ -2,7 +2,7 @@
 
 import { ContextMenuOverviewPopupProps } from '@/components/context-menu/.partials/components/overview-popup/component.interface';
 import { CONTEXT_MENU_DEFAULT_VARIANT } from '@/components/context-menu/.partials/constants/component.constants';
-import styles from '@/components/context-menu/.partials/styles/component.module.css';
+import styles from '@/components/context-menu/.partials/styles/styles.module.css';
 import { ContextMenu as BaseUIContextMenu } from '@base-ui/react/context-menu';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

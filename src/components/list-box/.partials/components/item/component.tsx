@@ -7,7 +7,7 @@ import {
 } from '@/components/list-box/.partials/constants/component.constants';
 import { useListBox } from '@/components/list-box/.partials/hooks/hook';
 import { ListBoxItemContext } from '@/components/list-box/.partials/providers/context/item-context';
-import styles from '@/components/list-box/.partials/styles/component.module.css';
+import styles from '@/components/list-box/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, useEffect, useMemo } from 'react';
 
@@ -120,7 +120,7 @@ export function ListBoxItem({
         tabIndex={highlightedId === id && !isDisabled && !isHidden ? 0 : -1}
         style={
           {
-            ...(size != null ? { '--list-box-item-size': size } : null),
+            ...(size != null ? { '--list-box-item-size-prop': size } : null),
             ...style,
           } as CSSProperties
         }

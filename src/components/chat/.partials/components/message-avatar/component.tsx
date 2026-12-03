@@ -1,7 +1,7 @@
 'use client';
 
 import { ChatMessageAvatarProps } from '@/components/chat/.partials/components/message-avatar/component.interface';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import { Image } from '@/components/image';
 import classNames from 'classnames';
 import React from 'react';

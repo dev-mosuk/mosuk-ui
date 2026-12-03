@@ -3,7 +3,7 @@
 import { ChartLegendProps } from '@/components/chart-legend/.partials/components/component.interface';
 import { CHART_LEGEND_DEFAULT_INDICATOR } from '@/components/chart-legend/.partials/constants/component.constants';
 import { ChartLegendContext } from '@/components/chart-legend/.partials/providers/context/context';
-import styles from '@/components/chart-legend/.partials/styles/component.module.css';
+import styles from '@/components/chart-legend/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useMemo } from 'react';
 

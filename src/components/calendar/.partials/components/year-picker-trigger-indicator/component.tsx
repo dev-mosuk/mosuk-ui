@@ -4,7 +4,7 @@ import React from 'react';
 
 import type { CalendarYearPickerTriggerIndicatorProps } from '@/components/calendar/.partials/components/year-picker-trigger-indicator/component.interface';
 import { useCalendarYearPickerTrigger } from '@/components/calendar/.partials/components/year-picker-trigger/context';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 
 export function CalendarYearPickerTriggerIndicator({
   children,

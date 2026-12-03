@@ -2,7 +2,7 @@ import { DrawerViewportPopupProps } from '@/components/drawer/.partials/componen
 import { DRAWER_DEFAULT_VARIANT } from '@/components/drawer/.partials/constants/component.constants';
 import { DrawerDirection } from '@/components/drawer/.partials/enums/component.enums';
 import { useDrawer } from '@/components/drawer/.partials/hooks/hook';
-import styles from '@/components/drawer/.partials/styles/component.module.css';
+import styles from '@/components/drawer/.partials/styles/styles.module.css';
 import { Drawer as BaseUiDrawer } from '@base-ui/react';
 import classNames from 'classnames';
 import React from 'react';

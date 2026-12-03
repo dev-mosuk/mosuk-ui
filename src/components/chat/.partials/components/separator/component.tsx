@@ -1,5 +1,5 @@
 import { ChatSeparatorProps } from '@/components/chat/.partials/components/separator/component.interface';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

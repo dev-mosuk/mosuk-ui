@@ -1,6 +1,6 @@
 import { CheckboxIndicatorProps } from '@/components/checkbox/.partials/components/indicator/component.interface';
 import { CHECKBOX_INDICATOR_DEFAULT_KEEP_MOUNTED } from '@/components/checkbox/.partials/constants/component.constants';
-import styles from '@/components/checkbox/.partials/styles/component.module.css';
+import styles from '@/components/checkbox/.partials/styles/styles.module.css';
 import { Checkbox } from '@base-ui/react';
 import classNames from 'classnames';
 import React, { useId } from 'react';

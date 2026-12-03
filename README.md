@@ -7,7 +7,7 @@
 
 Пакет для Next.js и Tailwind CSS 4. Корневого JS-входа нет: `import` из `mosuk-ui` не собирает контролы. Каждый путь свой — `mosuk-ui/components/button`, `mosuk-ui/hooks/…`, `mosuk-ui/providers/…`, `mosuk-ui/services/…`. В бандл попадает только то, что импортировали. Маска, телефон и поиск — отдельные входы, не флаги одного Input.
 
-Внешность задаётся через `className`. Размер и вид — утилиты `size-*` и `variant-*`.
+Внешность задаётся через `className`. Для Button — `button-size-*` и `button-variant-*` (например `button-size-8 md:button-size-9 button-variant-primary`); не путать с Tailwind `size-*` (width/height).
 
 Слои объявлены в `src/index.css`: `properties`, `theme`, `base`, `mosuk-ui`, `components`, `utilities`. Слой `mosuk-ui` идёт сразу после `base`, поэтому дефолт компонента выше базовых стилей. `components` и `utilities` стоят позже: утилиты Tailwind перекрывают кит. Проп `as` меняет тег, классы остаются.
 

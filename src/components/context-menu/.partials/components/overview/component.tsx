@@ -3,7 +3,7 @@
 import { ContextMenuOverviewProps } from '@/components/context-menu/.partials/components/overview/component.interface';
 import { CONTEXT_MENU_OVERVIEW_DEFAULT_SIDE_OFFSET } from '@/components/context-menu/.partials/constants/component.constants';
 import { useContextMenu } from '@/components/context-menu/.partials/hooks/hook';
-import styles from '@/components/context-menu/.partials/styles/component.module.css';
+import styles from '@/components/context-menu/.partials/styles/styles.module.css';
 import { ContextMenu as BaseUIContextMenu } from '@base-ui/react/context-menu';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

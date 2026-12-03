@@ -9,7 +9,7 @@ import {
   CODE_DEFAULT_IS_WRAP_LONG_LINES,
 } from '@/components/code/.partials/constants/component.constants';
 import { useCodeTheme } from '@/components/code/.partials/hooks/hook';
-import styles from '@/components/code/.partials/styles/component.module.css';
+import styles from '@/components/code/.partials/styles/styles.module.css';
 import {
   syntaxDark,
   syntaxLight,

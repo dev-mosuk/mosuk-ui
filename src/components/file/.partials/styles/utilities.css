@@ -1,0 +1,5 @@
+/* FILE SIZE */
+
+@utility file-size-* {
+  --file-size: --value(integer, [integer]);
+}

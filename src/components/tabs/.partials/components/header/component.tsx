@@ -2,7 +2,7 @@
 
 import { TabsHeaderProps } from '@/components/tabs/.partials/components/header/component.interface';
 import { useTabs } from '@/components/tabs/.partials/hooks/hook';
-import styles from '@/components/tabs/.partials/styles/component.module.css';
+import styles from '@/components/tabs/.partials/styles/styles.module.css';
 import { scrollTabsOptionIntoView } from '@/components/tabs/.partials/utilities/scroll-tabs-option-into-view';
 import { Tabs as BaseUiTabs } from '@base-ui/react/tabs';
 import classNames from 'classnames';

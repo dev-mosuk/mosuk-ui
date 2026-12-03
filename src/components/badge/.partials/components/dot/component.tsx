@@ -3,18 +3,17 @@ import {
   BADGE_DOT_DEFAULT_AS,
   BADGE_DOT_DEFAULT_PLACEMENT,
   BADGE_DOT_DEFAULT_PRESS,
-  BADGE_DOT_DEFAULT_SIZE,
-  BADGE_DOT_DEFAULT_VARIANT,
+  BADGE_DOT_DEFAULT_VARIANT
 } from '@/components/badge/.partials/constants/component.constants';
 import { BadgePress } from '@/components/badge/.partials/enums/component.enums';
-import styles from '@/components/badge/.partials/styles/component.module.css';
+import styles from '@/components/badge/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, type ElementType } from 'react';
 
 export function BadgeDot<C = 'span'>({
   as,
   ref,
-  size = BADGE_DOT_DEFAULT_SIZE,
+  size,
   variant = BADGE_DOT_DEFAULT_VARIANT,
   press = BADGE_DOT_DEFAULT_PRESS,
   placement = BADGE_DOT_DEFAULT_PLACEMENT,
@@ -33,13 +32,13 @@ export function BadgeDot<C = 'span'>({
       {...rest}
       ref={ref}
       data-variant={variant}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       data-press={pressMode}
       data-placement={placement}
       style={
         {
-          '--badge-dot-size': size,
-          ...style,
+          ...(size != null ? { '--badge-dot-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       onPointerDown={(event: React.PointerEvent<HTMLElement>) => {

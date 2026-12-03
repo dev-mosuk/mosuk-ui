@@ -1,5 +1,5 @@
 import { SwitchThumbProps } from '@/components/switch/.partials/components/thumb/component.interface';
-import styles from '@/components/switch/.partials/styles/component.module.css';
+import styles from '@/components/switch/.partials/styles/styles.module.css';
 import { Switch as BaseSwitch } from '@base-ui/react/switch';
 import classNames from 'classnames';
 import React from 'react';

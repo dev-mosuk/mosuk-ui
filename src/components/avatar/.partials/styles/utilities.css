@@ -1,0 +1,5 @@
+/* AVATAR SIZE */
+
+@utility avatar-size-* {
+  --avatar-size: --value(integer, [integer]);
+}

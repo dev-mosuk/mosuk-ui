@@ -2,7 +2,7 @@
 
 import { SwiperNavigationProps } from '@/components/swiper/.partials/components/navigation/component.interface';
 import { SWIPER_NAVIGATION_DEFAULT_ORIENTATION } from '@/components/swiper/.partials/constants/component.constants';
-import styles from '@/components/swiper/.partials/styles/component.module.css';
+import styles from '@/components/swiper/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

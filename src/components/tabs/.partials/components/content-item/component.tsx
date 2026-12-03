@@ -2,7 +2,7 @@
 
 import { TabsContentItemProps } from '@/components/tabs/.partials/components/content-item/component.interface';
 import { useTabs } from '@/components/tabs/.partials/hooks/hook';
-import styles from '@/components/tabs/.partials/styles/component.module.css';
+import styles from '@/components/tabs/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 import { SwiperSlide as BaseSwiperSlide } from 'swiper/react';

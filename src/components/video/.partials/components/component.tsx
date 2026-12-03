@@ -1,5 +1,5 @@
 import type { VideoProps } from '@/components/video/.partials/components/component.interface';
-import styles from '@/components/video/.partials/styles/component.module.css';
+import styles from '@/components/video/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

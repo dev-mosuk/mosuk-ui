@@ -5,7 +5,7 @@ import React from 'react';
 import { CalendarHeading as CalendarHeadingPrimitive } from 'react-aria-components/Calendar';
 
 import type { CalendarHeadingProps } from '@/components/calendar/.partials/components/heading/component.interface';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 
 export function CalendarHeading({ className, ...rest }: CalendarHeadingProps) {
   return (

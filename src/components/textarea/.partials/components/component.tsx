@@ -3,24 +3,23 @@ import {
   TEXTAREA_DEFAULT_ANIMATION,
   TEXTAREA_DEFAULT_IS_AUTO_SIZE,
   TEXTAREA_DEFAULT_PRESS,
-  TEXTAREA_DEFAULT_SIZE,
-  TEXTAREA_DEFAULT_VARIANT,
+  TEXTAREA_DEFAULT_VARIANT
 } from '@/components/textarea/.partials/constants/component.constants';
 import { TextareaPress } from '@/components/textarea/.partials/enums/component.enums';
-import styles from '@/components/textarea/.partials/styles/component.module.css';
+import styles from '@/components/textarea/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   type CSSProperties,
   ElementType,
   useId,
   useRef,
-  useState,
+  useState
 } from 'react';
 import TextareaAutosizePrimitive from 'react-textarea-autosize';
 
 export function Textarea<C = 'textarea'>({
   as,
-  size = TEXTAREA_DEFAULT_SIZE,
+  size,
   variant = TEXTAREA_DEFAULT_VARIANT,
   animation = TEXTAREA_DEFAULT_ANIMATION,
   press = TEXTAREA_DEFAULT_PRESS,
@@ -75,8 +74,8 @@ export function Textarea<C = 'textarea'>({
       data-ios-zoom-lock={isIosZoomLocked || undefined}
       style={
         {
-          '--input-size': size,
-          ...style,
+          ...(size != null ? { '--input-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       onPointerDown={(event: React.PointerEvent<HTMLElement>) => {

@@ -5,7 +5,7 @@ import {
   AVATAR_GROUP_DEFAULT_IS_GRID,
   AVATAR_GROUP_DEFAULT_OVERLAP,
 } from '@/components/avatar-group/.partials/constants/component.constants';
-import styles from '@/components/avatar-group/.partials/styles/component.module.css';
+import styles from '@/components/avatar-group/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   Children,

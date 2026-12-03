@@ -1,7 +1,7 @@
 import { YandexMapControlsZoomMinus } from '@/blocks/yandex-map/.partials/components/controls-zoom-minus/component';
 import { YandexMapControlsZoomPlus } from '@/blocks/yandex-map/.partials/components/controls-zoom-plus/component';
 import type { YandexMapControlsZoomProps } from '@/blocks/yandex-map/.partials/components/controls-zoom/component.interface';
-import styles from '@/blocks/yandex-map/.partials/styles/component.module.css';
+import styles from '@/blocks/yandex-map/.partials/styles/styles.module.css';
 import { YandexMapContext } from '@/providers/yandex-map/.partials/context/context';
 import classNames from 'classnames';
 import React, { useContext } from 'react';

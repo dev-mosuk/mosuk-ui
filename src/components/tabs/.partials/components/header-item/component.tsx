@@ -2,9 +2,8 @@
 
 import { Button } from '@/components/button';
 import { TabsHeaderItemProps } from '@/components/tabs/.partials/components/header-item/component.interface';
-import { TABS_DEFAULT_SIZE } from '@/components/tabs/.partials/constants/component.constants';
 import { useTabs } from '@/components/tabs/.partials/hooks/hook';
-import styles from '@/components/tabs/.partials/styles/component.module.css';
+import styles from '@/components/tabs/.partials/styles/styles.module.css';
 import { Tabs as BaseUiTabs } from '@base-ui/react/tabs';
 import classNames from 'classnames';
 import React from 'react';
@@ -17,6 +16,7 @@ export function TabsHeaderItem<C = 'button'>({
 }: TabsHeaderItemProps<C>) {
   const { size: tabsSize } = useTabs();
   const nativeButton = !rest.as || rest.as === 'button';
+  const size = tabsSize ?? rest.size;
 
   return (
     <BaseUiTabs.Tab
@@ -33,7 +33,7 @@ export function TabsHeaderItem<C = 'button'>({
         <Button
           {...(rest as Button.Props<C>)}
           as={(rest.as ?? 'button') as C}
-          size={tabsSize ?? rest.size ?? TABS_DEFAULT_SIZE}
+          {...(size != null ? { size } : null)}
           variant={rest.variant ?? Button.ENUMS.Variant.Ghost}
           press={rest.press ?? Button.ENUMS.Press.None}
           isDisabled={isDisabled}

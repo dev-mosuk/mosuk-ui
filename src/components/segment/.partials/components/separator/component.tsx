@@ -1,5 +1,5 @@
 import type { SegmentSeparatorProps } from '@/components/segment/.partials/components/separator/component.interface';
-import styles from '@/components/segment/.partials/styles/component.module.css';
+import styles from '@/components/segment/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

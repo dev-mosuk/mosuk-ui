@@ -36,7 +36,7 @@ Provider внутри component → `.cursor/rules/providers.mdc`
 {feature}/
 ├── index.ts
 └── .partials/
-    ├── styles/component.module.css
+    ├── styles/styles.module.css
     ├── components/
     │   ├── component.tsx
     │   ├── component.interface.ts
@@ -282,7 +282,7 @@ Floating UI: drawer, dialog, tooltip, toast. Popover — `src/components/popover
 Drawer/dialog/popover — на `@base-ui/react`. Focus trap, portal и aria остаются у primitive.
 
 - `@layer mosuk-ui`
-- `component.module.css` в `.partials/styles/`
+- `styles.module.css` в `.partials/styles/`
 - Backdrop и popup — отдельные modules, если стили различаются
 - `group/{feature}` на **Portal** (визуальный host), не на headless Root. `container` — в модуле на `.portal`
 - `component.interface.ts` на каждом sub-part

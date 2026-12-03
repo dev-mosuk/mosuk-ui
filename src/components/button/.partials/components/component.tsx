@@ -6,18 +6,17 @@ import {
   BUTTON_DEFAULT_IS_ACTIVE,
   BUTTON_DEFAULT_IS_LOADING,
   BUTTON_DEFAULT_PRESS,
-  BUTTON_DEFAULT_SIZE,
   BUTTON_DEFAULT_TYPE,
-  BUTTON_DEFAULT_VARIANT,
+  BUTTON_DEFAULT_VARIANT
 } from '@/components/button/.partials/constants/component.constants';
 import { ButtonPress } from '@/components/button/.partials/enums/component.enums';
-import styles from '@/components/button/.partials/styles/component.module.css';
+import styles from '@/components/button/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, type ElementType } from 'react';
 
 export function Button<C = 'button'>({
   as,
-  size = BUTTON_DEFAULT_SIZE,
+  size,
   format = BUTTON_DEFAULT_FORMAT,
   variant = BUTTON_DEFAULT_VARIANT,
   animation = BUTTON_DEFAULT_ANIMATION,
@@ -51,7 +50,7 @@ export function Button<C = 'button'>({
       disabled={isNativeButton ? locked : undefined}
       aria-disabled={!isNativeButton && locked ? true : undefined}
       data-variant={variant}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       data-format={format}
       data-disabled={isDisabled || undefined}
       data-loading={isLoading || undefined}
@@ -60,8 +59,8 @@ export function Button<C = 'button'>({
       data-animation={animation}
       style={
         {
-          '--button-size': size,
-          ...style,
+          ...(size != null ? { '--button-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       onPointerDown={(event: React.PointerEvent<HTMLElement>) => {

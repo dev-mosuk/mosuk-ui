@@ -21,7 +21,7 @@ alwaysApply: false
 
 ## Логические группы `@layer` в module
 
-Внутри `{feature}/.partials/styles/component.module.css` каждый блок `@layer mosuk-ui` — **одна логическая группа**, не один класс. Дробим по **типу**, не по part.
+Внутри `{feature}/.partials/styles/styles.module.css` каждый блок `@layer mosuk-ui` — **одна логическая группа**, не один класс. Дробим по **типу**, не по part.
 
 | Группа | Комментарий | Содержимое |
 | ------ | ----------- | ---------- |
@@ -48,7 +48,7 @@ alwaysApply: false
 
 Запрещено: отдельный `@layer mosuk-ui` на каждый `.trigger` / `.content` / `.arrow` — это одна группа Component.
 
-Эталоны групп: `src/components/button/.partials/styles/component.module.css`, `src/components/drawer/.partials/styles/component.module.css`, `src/components/popover/.partials/styles/component.module.css`.
+Эталоны групп: `src/components/button/.partials/styles/styles.module.css`, `src/components/drawer/.partials/styles/styles.module.css`, `src/components/popover/.partials/styles/styles.module.css`.
 
 ## Variant hierarchy (light / dark)
 
@@ -65,7 +65,7 @@ alwaysApply: false
 
 То же для border / fade (`separator`, `input-group`), не только background.
 
-Эталоны: `src/components/input/.partials/styles/component.module.css`, `src/components/segment/.partials/styles/component.module.css`.
+Эталоны: `src/components/input/.partials/styles/styles.module.css`, `src/components/segment/.partials/styles/styles.module.css`.
 
 ## z-index
 
@@ -87,7 +87,7 @@ alwaysApply: false
 - Host-класс нового кода — `.{feature}` в camelCase от folder (`typography` → `.typography`, `checkbox` → `.checkbox`, `input-mask` → `.inputMask`)
 - Legacy `.root` не мигрируем массово; при правке стилей feature можно переименовать host в том же PR
 - Вложенность через `.{feature} .child`, не глобальные селекторы
-- Файл: `{feature}/.partials/styles/component.module.css`
+- Файл: `{feature}/.partials/styles/styles.module.css`
 
 ## CSS tree (host + nested)
 
@@ -110,7 +110,7 @@ alwaysApply: false
 - плоская сетка `composer {}` + `composerFoo {}` вместо дерева
 - `styles.composerWith…` в TSX вместо `data-*`
 
-Эталон дерева: `src/components/chat/.partials/styles/component.module.css` → `.composer`.
+Эталон дерева: `src/components/chat/.partials/styles/styles.module.css` → `.composer`.
 
 ## Порядок свойств в CSS module
 
@@ -133,7 +133,7 @@ alwaysApply: false
 
 Запрещено: смешивать spacing/overflow в блок `display`/`grid`; склеивать background / border / shadow; сваливать filters / interaction / motion в одну кучу.
 
-Эталон порядка: `src/components/chat/.partials/styles/component.module.css` → `.composer`.
+Эталон порядка: `src/components/chat/.partials/styles/styles.module.css` → `.composer`.
 
 ## classNames в TSX
 
@@ -167,7 +167,7 @@ Feature skeleton в `src/components/` нет. Стили shimmer — `src/compon
 - `font-size` — только `var(--text-*)` (`--text-4xs` … `--text-4xl` из `src/styles/theme/tailwindcss/style.css`)
 - `line-height` — только `var(--leading-*)` (named Tailwind scale из того же theme)
 - **Запрещено:** сырой unitless (`1`, `1.45`, …); `font-size` / `line-height` через `calc(var(--spacing) * N)`  
-  Исключение: относительный scale размера контрола (`calc(var(--spacing) * 0.375 * var(--button-size))` и аналоги в `[size]/`); `line-height: 1em` только для glyph/flip-анимации (эталон — `counter`)
+  Исключение: относительный scale размера контрола (`calc(var(--spacing) * 0.375 * var(--button-size, var(--button-size-prop)))` и аналоги); `line-height: 1em` только для glyph/flip-анимации (эталон — `counter`)
 
 | Token | Значение | Роль |
 | --- | --- | --- |
@@ -179,6 +179,38 @@ Feature skeleton в `src/components/` нет. Стили shimmer — `src/compon
 | `--leading-loose` | `2` | Резерв (разреженный текст) |
 
 Правило: чем крупнее кегль — тем плотнее leading. Эталон scale — `src/components/typography/`.
+
+## Colocated feature utilities
+
+Публичные Tailwind `@utility` feature (`button-size-*`, `button-variant-*`, …) **не** класть в CSS modules и **не** в `src/styles/utilities/`.
+
+| Роль | Файл |
+| --- | --- |
+| Writer (`@utility`) | `{feature}/.partials/styles/utilities.css` (plain CSS, не `.module.css`; заглушка ок, если утилит ещё нет) |
+| Consumer (токены) | `{feature}/.partials/styles/styles.module.css` |
+| Агрегатор components | [`src/styles/utilities/components/styles.css`](../../src/styles/utilities/components/styles.css) |
+| Агрегатор blocks | [`src/styles/utilities/blocks/styles.css`](../../src/styles/utilities/blocks/styles.css) |
+| Кросс-feature | `src/styles/utilities/style.css` — только scrollbar / `@custom-variant`, не button/input/… |
+
+- Module только consume: `var(--*-size, …)`, `&[data-variant]` + `:where(:global(.{feature}-variant-*))` в одних правилах (без дубля токенов)
+- **Обязательно:** при создании или изменении feature `utilities.css` — `@import` в нужный агрегатор (`utilities/components` или `utilities/blocks`) **в том же PR**. Без регистрации Tailwind не увидит `@utility`
+- Size-утилита (`{feature}-size-*`) — один раз у владельца токена (`--input-size` → `input/`, не дублировать в `textarea` / `input-group`)
+- Эталон: `src/components/button/.partials/styles/utilities.css` + import в `utilities/components/styles.css`
+
+## Control size scale
+
+Приоритет: **публичный CSS/Tailwind `--*-size` > явный prop `size` > CSS-дефолт на host**.
+
+| Канал | Имя | Кто пишет |
+| --- | --- | --- |
+| Публичный override | `--button-size` | `button-size-*` / `md:button-size-*`, `[--button-size:12]`, `style` потребителя, предок |
+| Prop / CSS default | `--button-size-prop` | host module = дефолт; React inline **только если** `size != null` |
+
+- Consume: `var(--*-size, var(--*-size-prop))` (эталон — `button`)
+- Host: `--*-size-prop: N` в module; **не** класть публичный `--*-size` на `:root`
+- React: без `size = DEFAULT`; `data-size` и `--*-size-prop` в `style` только при `size != null`; публичный `--*-size` из компонента не писать
+- Constants `*_DEFAULT_SIZE` — документированное число = CSS `N`, не runtime default prop
+- Предпочтительный className API: `button-size-8 md:button-size-9` (не путать с Tailwind `size-*` = width/height)
 
 ## Radius
 

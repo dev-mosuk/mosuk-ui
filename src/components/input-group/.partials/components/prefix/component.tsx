@@ -2,7 +2,7 @@
 
 import type { InputGroupPrefixProps } from '@/components/input-group/.partials/components/prefix/component.interface';
 import { useInputGroup } from '@/components/input-group/.partials/hooks/hook';
-import styles from '@/components/input-group/.partials/styles/component.module.css';
+import styles from '@/components/input-group/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useLayoutEffect, useRef } from 'react';
 

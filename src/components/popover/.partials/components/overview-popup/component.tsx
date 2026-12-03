@@ -1,6 +1,6 @@
 import { PopoverOverviewPopupProps } from '@/components/popover/.partials/components/overview-popup/component.interface';
 import { POPOVER_DEFAULT_VARIANT } from '@/components/popover/.partials/constants/component.constants';
-import styles from '@/components/popover/.partials/styles/component.module.css';
+import styles from '@/components/popover/.partials/styles/styles.module.css';
 import { Popover as BaseUIPopover } from '@base-ui/react/popover';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

@@ -5,7 +5,7 @@ import {
   ACCORDION_CONTENT_DEFAULT_IS_SHADOW,
   ACCORDION_CONTENT_DEFAULT_VARIANT,
 } from '@/components/accordion/.partials/constants/component.constants';
-import styles from '@/components/accordion/.partials/styles/component.module.css';
+import styles from '@/components/accordion/.partials/styles/styles.module.css';
 import { Accordion as BaseAccordion } from '@base-ui/react/accordion';
 import classNames from 'classnames';
 import React, { useCallback, useState } from 'react';

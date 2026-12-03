@@ -4,23 +4,22 @@ import {
   INPUT_DEFAULT_IS_ACTIVE,
   INPUT_DEFAULT_IS_FOCUSED,
   INPUT_DEFAULT_PRESS,
-  INPUT_DEFAULT_SIZE,
-  INPUT_DEFAULT_VARIANT,
+  INPUT_DEFAULT_VARIANT
 } from '@/components/input/.partials/constants/component.constants';
 import { InputPress } from '@/components/input/.partials/enums/component.enums';
-import styles from '@/components/input/.partials/styles/component.module.css';
+import styles from '@/components/input/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   type CSSProperties,
   ElementType,
   useId,
   useRef,
-  useState,
+  useState
 } from 'react';
 
 export function Input<C = 'input'>({
   as,
-  size = INPUT_DEFAULT_SIZE,
+  size,
   variant = INPUT_DEFAULT_VARIANT,
   animation = INPUT_DEFAULT_ANIMATION,
   press = INPUT_DEFAULT_PRESS,
@@ -85,8 +84,8 @@ export function Input<C = 'input'>({
       data-ios-zoom-lock={isIosZoomLocked || undefined}
       style={
         {
-          '--input-size': size,
-          ...style,
+          ...(size != null ? { '--input-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       onPointerDown={(event: React.PointerEvent<HTMLElement>) => {

@@ -3,7 +3,7 @@
 import { UploadProps } from '@/components/upload/.partials/components/component.interface';
 import { UPLOAD_DEFAULT_AS } from '@/components/upload/.partials/constants/component.constants';
 import { UploadProvider } from '@/components/upload/.partials/providers/provider';
-import styles from '@/components/upload/.partials/styles/component.module.css';
+import styles from '@/components/upload/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { ChangeEvent, ElementType, useId } from 'react';
 

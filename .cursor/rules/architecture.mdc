@@ -71,7 +71,7 @@ Utilities → `.cursor/rules/utilities.mdc`
 | Constants (defaults пропов) | `component.constants.ts` в `.partials/constants/` — см. components § Props defaults |
 | Utility | `util.ts` |
 | Публичный API feature | `index.ts` |
-| CSS module | `component.module.css` в `.partials/styles/` |
+| CSS module | `styles.module.css` в `.partials/styles/` |
 
 ## Экспорты
 

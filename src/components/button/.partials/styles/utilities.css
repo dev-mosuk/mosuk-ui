@@ -1,0 +1,57 @@
+/* BUTTON SIZE */
+
+@utility button-size-* {
+  --button-size: --value(integer, [integer]);
+}
+
+@utility button-variant-primary {
+  --button-variant: primary;
+}
+
+@utility button-variant-secondary {
+  --button-variant: secondary;
+}
+
+@utility button-variant-tertiary {
+  --button-variant: tertiary;
+}
+
+@utility button-variant-outline {
+  --button-variant: outline;
+}
+
+@utility button-variant-ghost {
+  --button-variant: ghost;
+}
+
+@utility button-format-button {
+  --button-format: button;
+}
+
+@utility button-format-icon {
+  --button-format: icon;
+}
+
+@utility button-animation-none {
+  --button-animation: none;
+}
+
+@utility button-animation-shimmer {
+  --button-animation: shimmer;
+}
+
+@utility button-press-none {
+  --button-press: none;
+}
+
+@utility button-press-scale {
+  --button-press: scale;
+}
+
+@utility button-press-highlight {
+  --button-press: highlight;
+}
+
+@utility button-press-ripple {
+  --button-press: ripple;
+}

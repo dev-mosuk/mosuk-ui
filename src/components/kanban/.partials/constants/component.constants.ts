@@ -1,0 +1,4 @@
+export const KANBAN_DEFAULT_SIZE = 8;
+export const KANBAN_DEFAULT_HAS_PLACEHOLDER = false;
+export const KANBAN_CARD_DEFAULT_IS_DISABLED = false;
+export const KANBAN_CARD_HANDLE_DEFAULT_IS_CURSOR = true;

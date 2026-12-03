@@ -5,7 +5,7 @@ import {
   EMPTY_DEFAULT_PRESS,
   EMPTY_DEFAULT_VARIANT,
 } from '@/components/empty/.partials/constants/component.constants';
-import styles from '@/components/empty/.partials/styles/component.module.css';
+import styles from '@/components/empty/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

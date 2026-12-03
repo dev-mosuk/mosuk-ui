@@ -7,17 +7,16 @@ import {
   CHIP_DEFAULT_IS_ACTIVE,
   CHIP_DEFAULT_IS_DISABLED,
   CHIP_DEFAULT_IS_LOADING,
-  CHIP_DEFAULT_SIZE,
   CHIP_DEFAULT_TYPE,
-  CHIP_DEFAULT_VARIANT,
+  CHIP_DEFAULT_VARIANT
 } from '@/components/chip/.partials/constants/component.constants';
-import styles from '@/components/chip/.partials/styles/component.module.css';
+import styles from '@/components/chip/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, type ElementType } from 'react';
 
 export function Chip<C = 'span'>({
   as,
-  size = CHIP_DEFAULT_SIZE,
+  size,
   format = CHIP_DEFAULT_FORMAT,
   variant = CHIP_DEFAULT_VARIANT,
   color = CHIP_DEFAULT_COLOR,
@@ -49,7 +48,7 @@ export function Chip<C = 'span'>({
       aria-disabled={!isNativeButton && locked ? true : undefined}
       data-variant={variant}
       data-color={color}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       data-format={format}
       data-disabled={isDisabled || undefined}
       data-loading={isLoading || undefined}
@@ -57,8 +56,8 @@ export function Chip<C = 'span'>({
       data-animation={animation}
       style={
         {
-          '--chip-size': size,
-          ...style,
+          ...(size != null ? { '--chip-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       className={classNames('mosuk-chip', 'group/chip', styles.chip, className)}
