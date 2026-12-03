@@ -1,1 +1,19 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* SWIPER OVERFLOW */
+
+@utility swiper-overflow-hidden {
+  --swiper-overflow: hidden;
+}
+
+@utility swiper-overflow-visible {
+  --swiper-overflow: visible;
+}
+
+/* SWIPER NAVIGATION ORIENTATION */
+
+@utility swiper-navigation-orientation-horizontal {
+  --swiper-navigation-orientation: horizontal;
+}
+
+@utility swiper-navigation-orientation-vertical {
+  --swiper-navigation-orientation: vertical;
+}

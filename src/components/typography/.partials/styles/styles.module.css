@@ -45,28 +45,122 @@
       cursor: default;
     }
 
-    &[data-align='start'] {
+    &[data-align='start'],
+    &:where(:global(.typography-align-start)) {
       justify-content: flex-start;
 
       text-align: start;
     }
 
-    &[data-align='center'] {
+    &[data-align='center'],
+    &:where(:global(.typography-align-center)) {
       justify-content: center;
 
       text-align: center;
     }
 
-    &[data-align='end'] {
+    &[data-align='end'],
+    &:where(:global(.typography-align-end)) {
       justify-content: flex-end;
 
       text-align: end;
     }
 
-    &[data-align='justify'] {
+    &[data-align='justify'],
+    &:where(:global(.typography-align-justify)) {
       justify-content: flex-start;
 
       text-align: justify;
+    }
+
+    &[data-type='h1'],
+    &:where(:global(.typography-type-h1)) {
+      font-size: var(--text-4xl);
+      font-weight: 500;
+      line-height: var(--leading-none);
+      letter-spacing: var(--tracking-tight);
+    }
+
+    &[data-type='h2'],
+    &:where(:global(.typography-type-h2)) {
+      font-size: var(--text-3xl);
+      font-weight: 500;
+      line-height: var(--leading-tight);
+      letter-spacing: var(--tracking-tight);
+    }
+
+    &[data-type='h3'],
+    &:where(:global(.typography-type-h3)) {
+      font-size: var(--text-2xl);
+      font-weight: 500;
+      line-height: var(--leading-tight);
+      letter-spacing: var(--tracking-tight);
+    }
+
+    &[data-type='h4'],
+    &:where(:global(.typography-type-h4)) {
+      font-size: var(--text-xl);
+      font-weight: 500;
+      line-height: var(--leading-snug);
+      letter-spacing: var(--tracking-tight);
+    }
+
+    &[data-type='h5'],
+    &:where(:global(.typography-type-h5)) {
+      font-size: var(--text-lg);
+      font-weight: 500;
+      line-height: var(--leading-snug);
+      letter-spacing: var(--tracking-tight);
+    }
+
+    &[data-type='h6'],
+    &:where(:global(.typography-type-h6)) {
+      font-size: var(--text-base);
+      font-weight: 500;
+      line-height: var(--leading-normal);
+      letter-spacing: var(--tracking-tight);
+    }
+
+    &[data-type='p1'],
+    &:where(:global(.typography-type-p1)) {
+      font-size: var(--text-lg);
+      font-weight: 400;
+      line-height: var(--leading-relaxed);
+    }
+
+    &[data-type='p2'],
+    &:where(:global(.typography-type-p2)) {
+      font-size: var(--text-base);
+      font-weight: 400;
+      line-height: var(--leading-relaxed);
+    }
+
+    &[data-type='p3'],
+    &:where(:global(.typography-type-p3)) {
+      font-size: var(--text-sm);
+      font-weight: 400;
+      line-height: var(--leading-relaxed);
+    }
+
+    &[data-type='p4'],
+    &:where(:global(.typography-type-p4)) {
+      font-size: var(--text-xs);
+      font-weight: 400;
+      line-height: var(--leading-relaxed);
+    }
+
+    &[data-type='p5'],
+    &:where(:global(.typography-type-p5)) {
+      font-size: var(--text-2xs);
+      font-weight: 400;
+      line-height: var(--leading-relaxed);
+    }
+
+    &[data-type='p6'],
+    &:where(:global(.typography-type-p6)) {
+      font-size: var(--text-3xs);
+      font-weight: 400;
+      line-height: var(--leading-relaxed);
     }
 
     :where(svg) {
@@ -79,126 +173,59 @@
     }
   }
 
-  .h1 {
-    font-size: var(--text-4xl);
-    font-weight: 500;
-    line-height: var(--leading-none);
-    letter-spacing: var(--tracking-tight);
-  }
-
-  .h2 {
-    font-size: var(--text-3xl);
-    font-weight: 500;
-    line-height: var(--leading-tight);
-    letter-spacing: var(--tracking-tight);
-  }
-
-  .h3 {
-    font-size: var(--text-2xl);
-    font-weight: 500;
-    line-height: var(--leading-tight);
-    letter-spacing: var(--tracking-tight);
-  }
-
-  .h4 {
-    font-size: var(--text-xl);
-    font-weight: 500;
-    line-height: var(--leading-snug);
-    letter-spacing: var(--tracking-tight);
-  }
-
-  .h5 {
-    font-size: var(--text-lg);
-    font-weight: 500;
-    line-height: var(--leading-snug);
-    letter-spacing: var(--tracking-tight);
-  }
-
-  .h6 {
-    font-size: var(--text-base);
-    font-weight: 500;
-    line-height: var(--leading-normal);
-    letter-spacing: var(--tracking-tight);
-  }
-
-  .p1 {
-    font-size: var(--text-lg);
-    font-weight: 400;
-    line-height: var(--leading-relaxed);
-  }
-
-  .p2 {
-    font-size: var(--text-base);
-    font-weight: 400;
-    line-height: var(--leading-relaxed);
-  }
-
-  .p3 {
-    font-size: var(--text-sm);
-    font-weight: 400;
-    line-height: var(--leading-relaxed);
-  }
-
-  .p4 {
-    font-size: var(--text-xs);
-    font-weight: 400;
-    line-height: var(--leading-relaxed);
-  }
-
-  .p5 {
-    font-size: var(--text-2xs);
-    font-weight: 400;
-    line-height: var(--leading-relaxed);
-  }
-
-  .p6 {
-    font-size: var(--text-3xs);
-    font-weight: 400;
-    line-height: var(--leading-relaxed);
-  }
-
   .typography {
-    &[data-weight='light'] {
+    &[data-weight='light'],
+    &:where(:global(.typography-weight-light)) {
       font-weight: 300;
     }
 
-    &[data-weight='normal'] {
+    &[data-weight='normal'],
+    &:where(:global(.typography-weight-normal)) {
       font-weight: 400;
     }
 
-    &[data-weight='medium'] {
+    &[data-weight='medium'],
+    &:where(:global(.typography-weight-medium)) {
       font-weight: 500;
     }
 
-    &[data-weight='semibold'] {
+    &[data-weight='semibold'],
+    &:where(:global(.typography-weight-semibold)) {
       font-weight: 600;
     }
 
-    &[data-weight='bold'] {
+    &[data-weight='bold'],
+    &:where(:global(.typography-weight-bold)) {
       font-weight: 700;
     }
 
-    &[data-leading='none'] {
+    &[data-leading='none'],
+    &:where(:global(.typography-leading-none)) {
       line-height: var(--leading-none);
     }
 
-    &[data-leading='tight'] {
+    &[data-leading='tight'],
+    &:where(:global(.typography-leading-tight)) {
       line-height: var(--leading-tight);
     }
 
-    &[data-leading='snug'] {
+    &[data-leading='snug'],
+    &:where(:global(.typography-leading-snug)) {
       line-height: var(--leading-snug);
     }
 
-    &[data-leading='normal'] {
+    &[data-leading='normal'],
+    &:where(:global(.typography-leading-normal)) {
       line-height: var(--leading-normal);
     }
 
-    &[data-leading='relaxed'] {
+    &[data-leading='relaxed'],
+    &:where(:global(.typography-leading-relaxed)) {
       line-height: var(--leading-relaxed);
     }
 
-    &[data-leading='loose'] {
+    &[data-leading='loose'],
+    &:where(:global(.typography-leading-loose)) {
       line-height: var(--leading-loose);
     }
   }
@@ -217,70 +244,86 @@
 /* Variant */
 @layer mosuk-ui {
   .typography {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.typography-variant-primary)) {
       --typography-color: var(--color-primary-500);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.typography-variant-secondary)) {
       --typography-color: var(--color-black);
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.typography-variant-tertiary)) {
       --typography-color: var(--color-zinc-500);
     }
 
-    &[data-variant='red'] {
+    &[data-variant='red'],
+    &:where(:global(.typography-variant-red)) {
       --typography-color: var(--color-red-500);
     }
 
-    &[data-variant='green'] {
+    &[data-variant='green'],
+    &:where(:global(.typography-variant-green)) {
       --typography-color: var(--color-green-500);
     }
 
-    &[data-variant='blue'] {
+    &[data-variant='blue'],
+    &:where(:global(.typography-variant-blue)) {
       --typography-color: var(--color-blue-500);
     }
 
-    &[data-variant='orange'] {
+    &[data-variant='orange'],
+    &:where(:global(.typography-variant-orange)) {
       --typography-color: var(--color-orange-600);
     }
 
-    &[data-variant='yellow'] {
+    &[data-variant='yellow'],
+    &:where(:global(.typography-variant-yellow)) {
       --typography-color: var(--color-yellow-600);
     }
   }
 
   :global([data-theme='dark']) {
     .typography {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.typography-variant-primary)) {
         --typography-color: var(--color-primary-400);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.typography-variant-secondary)) {
         --typography-color: var(--color-white);
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.typography-variant-tertiary)) {
         --typography-color: var(--color-zinc-400);
       }
 
-      &[data-variant='red'] {
+      &[data-variant='red'],
+      &:where(:global(.typography-variant-red)) {
         --typography-color: var(--color-red-400);
       }
 
-      &[data-variant='green'] {
+      &[data-variant='green'],
+      &:where(:global(.typography-variant-green)) {
         --typography-color: var(--color-green-400);
       }
 
-      &[data-variant='blue'] {
+      &[data-variant='blue'],
+      &:where(:global(.typography-variant-blue)) {
         --typography-color: var(--color-blue-400);
       }
 
-      &[data-variant='orange'] {
+      &[data-variant='orange'],
+      &:where(:global(.typography-variant-orange)) {
         --typography-color: var(--color-orange-500);
       }
 
-      &[data-variant='yellow'] {
+      &[data-variant='yellow'],
+      &:where(:global(.typography-variant-yellow)) {
         --typography-color: var(--color-yellow-500);
       }
     }
@@ -290,11 +333,13 @@
 /* Press */
 @layer mosuk-ui {
   .typography {
-    &[data-press='scale']:active {
+    &[data-press='scale']:active,
+    &:where(:global(.typography-press-scale)):active {
       transform: scale(calc(1 - var(--action-press-scale-inset) / var(--press-inline-size, 100px)));
     }
 
-    &[data-press='highlight']::before {
+    &[data-press='highlight']::before,
+    &:where(:global(.typography-press-highlight))::before {
       position: absolute;
       inset: 0;
       z-index: 0;
@@ -312,15 +357,18 @@
       transition: opacity 150ms ease;
     }
 
-    &[data-press='highlight']:hover::before {
+    &[data-press='highlight']:hover::before,
+    &:where(:global(.typography-press-highlight)):hover::before {
       opacity: 0.234375;
     }
 
-    &[data-press='highlight']:active::before {
+    &[data-press='highlight']:active::before,
+    &:where(:global(.typography-press-highlight)):active::before {
       opacity: 0.421875;
     }
 
-    &[data-press='ripple']:not([data-animation='shimmer'])::after {
+    &[data-press='ripple']:not([data-animation='shimmer']):not(:where(:global(.typography-animation-shimmer)))::after,
+    &:where(:global(.typography-press-ripple)):not([data-animation='shimmer']):not(:where(:global(.typography-animation-shimmer)))::after {
       position: absolute;
       top: var(--press-y, 50%);
       left: var(--press-x, 50%);
@@ -345,7 +393,8 @@
         opacity 225ms ease-out;
     }
 
-    &[data-press='ripple']:active:not([data-animation='shimmer'])::after {
+    &[data-press='ripple']:active:not([data-animation='shimmer']):not(:where(:global(.typography-animation-shimmer)))::after,
+    &:where(:global(.typography-press-ripple)):active:not([data-animation='shimmer']):not(:where(:global(.typography-animation-shimmer)))::after {
       opacity: 0.234375;
 
       transform: translate(-50%, -50%) scale(1);
@@ -377,7 +426,8 @@
 /* Animation */
 @layer mosuk-ui {
   .typography {
-    &[data-animation='shimmer']::after {
+    &[data-animation='shimmer']::after,
+    &:where(:global(.typography-animation-shimmer))::after {
       position: absolute;
       inset: 0;
       z-index: 1;
@@ -403,16 +453,20 @@
     .typography {
       transition: none;
 
-      &[data-press='scale']:active {
+      &[data-press='scale']:active,
+      &:where(:global(.typography-press-scale)):active {
         transform: none;
       }
 
       &[data-press='highlight']::before,
-      &[data-press='ripple']::after {
+      &:where(:global(.typography-press-highlight))::before,
+      &[data-press='ripple']::after,
+      &:where(:global(.typography-press-ripple))::after {
         transition: none;
       }
 
-      &[data-animation='shimmer']::after {
+      &[data-animation='shimmer']::after,
+      &:where(:global(.typography-animation-shimmer))::after {
         animation: none;
 
         opacity: 0.35;

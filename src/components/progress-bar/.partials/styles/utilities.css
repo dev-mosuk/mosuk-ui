@@ -1,1 +1,23 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* PROGRESS BAR SIZE */
+
+@utility progress-bar-size-* {
+  --progress-bar-size: --value(integer, [integer]);
+}
+
+/* PROGRESS BAR VARIANT */
+
+@utility progress-bar-variant-primary {
+  --progress-bar-variant: primary;
+}
+
+@utility progress-bar-variant-secondary {
+  --progress-bar-variant: secondary;
+}
+
+@utility progress-bar-variant-tertiary {
+  --progress-bar-variant: tertiary;
+}
+
+@utility progress-bar-variant-outline {
+  --progress-bar-variant: outline;
+}

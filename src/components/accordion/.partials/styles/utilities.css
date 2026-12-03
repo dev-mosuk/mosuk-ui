@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility accordion-content-variant-primary {
+  --accordion-content-variant: primary;
+}
+
+@utility accordion-content-variant-secondary {
+  --accordion-content-variant: secondary;
+}
+
+@utility accordion-content-variant-tertiary {
+  --accordion-content-variant: tertiary;
+}

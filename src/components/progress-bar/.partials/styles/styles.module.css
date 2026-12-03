@@ -67,28 +67,32 @@
 /* Variant */
 @layer mosuk-ui {
   .progressBar {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.progress-bar-variant-primary)) {
       --progress-bar-track: var(--color-zinc-200);
       --progress-bar-border: transparent;
       --progress-bar-outline: none;
       --progress-bar-shadow: none;
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.progress-bar-variant-secondary)) {
       --progress-bar-track: var(--color-zinc-100);
       --progress-bar-border: transparent;
       --progress-bar-outline: none;
       --progress-bar-shadow: none;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.progress-bar-variant-tertiary)) {
       --progress-bar-track: var(--color-zinc-50);
       --progress-bar-border: transparent;
       --progress-bar-outline: none;
       --progress-bar-shadow: none;
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+    &:where(:global(.progress-bar-variant-outline)) {
       --progress-bar-track: transparent;
       --progress-bar-border: var(--color-zinc-200);
       --progress-bar-outline: none;
@@ -98,28 +102,32 @@
 
   :global([data-theme='dark']) {
     .progressBar {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.progress-bar-variant-primary)) {
         --progress-bar-track: var(--color-zinc-700);
         --progress-bar-border: transparent;
         --progress-bar-outline: none;
         --progress-bar-shadow: none;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.progress-bar-variant-secondary)) {
         --progress-bar-track: var(--color-zinc-800);
         --progress-bar-border: transparent;
         --progress-bar-outline: none;
         --progress-bar-shadow: none;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.progress-bar-variant-tertiary)) {
         --progress-bar-track: var(--color-zinc-900);
         --progress-bar-border: transparent;
         --progress-bar-outline: none;
         --progress-bar-shadow: none;
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.progress-bar-variant-outline)) {
         --progress-bar-track: transparent;
         --progress-bar-border: var(--color-zinc-700);
         --progress-bar-outline: none;

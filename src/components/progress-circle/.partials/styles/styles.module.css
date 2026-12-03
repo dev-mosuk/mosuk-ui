@@ -73,38 +73,46 @@
 /* Variant */
 @layer mosuk-ui {
   .progressCircle {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.progress-circle-variant-primary)) {
       --progress-circle-track: var(--color-zinc-200);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.progress-circle-variant-secondary)) {
       --progress-circle-track: var(--color-zinc-100);
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.progress-circle-variant-tertiary)) {
       --progress-circle-track: var(--color-zinc-50);
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+    &:where(:global(.progress-circle-variant-outline)) {
       --progress-circle-track: var(--color-zinc-200);
     }
   }
 
   :global([data-theme='dark']) {
     .progressCircle {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.progress-circle-variant-primary)) {
         --progress-circle-track: var(--color-zinc-700);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.progress-circle-variant-secondary)) {
         --progress-circle-track: var(--color-zinc-800);
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.progress-circle-variant-tertiary)) {
         --progress-circle-track: var(--color-zinc-900);
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.progress-circle-variant-outline)) {
         --progress-circle-track: var(--color-zinc-700);
       }
     }

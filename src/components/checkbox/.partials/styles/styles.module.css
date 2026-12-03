@@ -81,7 +81,8 @@
 /* Variant */
 @layer mosuk-ui {
   .checkbox {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.checkbox-variant-primary)) {
       --checkbox-bg: var(--color-zinc-100);
       --checkbox-border: transparent;
       --checkbox-outline: none;
@@ -97,7 +98,9 @@
       }
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+
+    &:where(:global(.checkbox-variant-secondary)) {
       --checkbox-bg: var(--color-zinc-50);
       --checkbox-border: transparent;
       --checkbox-outline: none;
@@ -113,7 +116,9 @@
       }
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+
+    &:where(:global(.checkbox-variant-outline)) {
       --checkbox-bg: transparent;
       --checkbox-border: var(--color-zinc-200);
       --checkbox-outline: none;
@@ -136,7 +141,8 @@
 
   :global([data-theme='dark']) {
     .checkbox {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.checkbox-variant-primary)) {
         --checkbox-bg: var(--color-zinc-800);
         --checkbox-border: transparent;
         --checkbox-outline: none;
@@ -152,7 +158,9 @@
         }
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+
+      &:where(:global(.checkbox-variant-secondary)) {
         --checkbox-bg: var(--color-zinc-900);
         --checkbox-border: transparent;
         --checkbox-outline: none;
@@ -168,7 +176,9 @@
         }
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+
+      &:where(:global(.checkbox-variant-outline)) {
         --checkbox-bg: transparent;
         --checkbox-border: var(--color-zinc-600);
         --checkbox-outline: none;
@@ -232,7 +242,7 @@
     }
   }
 
-  .checkbox[data-animation='scale'] {
+  .checkbox[data-animation='scale'], .checkbox:where(:global(.checkbox-animation-scale)) {
     .indicator {
       transform: scale(0);
     }

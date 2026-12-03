@@ -15,21 +15,6 @@ import styles from '@/components/typography/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 
-const typeClassName: Record<TypographyType, string> = {
-  [TypographyType.H1]: styles.h1,
-  [TypographyType.H2]: styles.h2,
-  [TypographyType.H3]: styles.h3,
-  [TypographyType.H4]: styles.h4,
-  [TypographyType.H5]: styles.h5,
-  [TypographyType.H6]: styles.h6,
-  [TypographyType.P1]: styles.p1,
-  [TypographyType.P2]: styles.p2,
-  [TypographyType.P3]: styles.p3,
-  [TypographyType.P4]: styles.p4,
-  [TypographyType.P5]: styles.p5,
-  [TypographyType.P6]: styles.p6,
-};
-
 export function Typography<C = 'p'>({
   as,
   type = TYPOGRAPHY_DEFAULT_TYPE,
@@ -54,6 +39,7 @@ export function Typography<C = 'p'>({
   return (
     <Component
       {...rest}
+      data-type={resolvedType}
       data-variant={variant}
       data-align={align}
       data-weight={weight}
@@ -90,7 +76,6 @@ export function Typography<C = 'p'>({
         'mosuk-typography',
         'group/typography',
         styles.typography,
-        typeClassName[resolvedType],
         isTruncate && styles.truncate,
         rest?.className,
       )}

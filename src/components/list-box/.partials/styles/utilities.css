@@ -1,1 +1,23 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility list-box-variant-primary {
+  --list-box-variant: primary;
+}
+
+@utility list-box-variant-secondary {
+  --list-box-variant: secondary;
+}
+
+@utility list-box-variant-tertiary {
+  --list-box-variant: tertiary;
+}
+
+@utility list-box-variant-outline {
+  --list-box-variant: outline;
+}
+
+@utility list-box-variant-ghost {
+  --list-box-variant: ghost;
+}
+
+@utility list-box-item-size-* {
+  --list-box-item-size: --value(integer, [integer]);
+}

@@ -1,1 +1,177 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* TYPOGRAPHY TYPE */
+
+@utility typography-type-h1 {
+  --typography-type: h1;
+}
+
+@utility typography-type-h2 {
+  --typography-type: h2;
+}
+
+@utility typography-type-h3 {
+  --typography-type: h3;
+}
+
+@utility typography-type-h4 {
+  --typography-type: h4;
+}
+
+@utility typography-type-h5 {
+  --typography-type: h5;
+}
+
+@utility typography-type-h6 {
+  --typography-type: h6;
+}
+
+@utility typography-type-p1 {
+  --typography-type: p1;
+}
+
+@utility typography-type-p2 {
+  --typography-type: p2;
+}
+
+@utility typography-type-p3 {
+  --typography-type: p3;
+}
+
+@utility typography-type-p4 {
+  --typography-type: p4;
+}
+
+@utility typography-type-p5 {
+  --typography-type: p5;
+}
+
+@utility typography-type-p6 {
+  --typography-type: p6;
+}
+
+/* TYPOGRAPHY ALIGN */
+
+@utility typography-align-start {
+  --typography-align: start;
+}
+
+@utility typography-align-center {
+  --typography-align: center;
+}
+
+@utility typography-align-end {
+  --typography-align: end;
+}
+
+@utility typography-align-justify {
+  --typography-align: justify;
+}
+
+/* TYPOGRAPHY WEIGHT */
+
+@utility typography-weight-light {
+  --typography-weight: light;
+}
+
+@utility typography-weight-normal {
+  --typography-weight: normal;
+}
+
+@utility typography-weight-medium {
+  --typography-weight: medium;
+}
+
+@utility typography-weight-semibold {
+  --typography-weight: semibold;
+}
+
+@utility typography-weight-bold {
+  --typography-weight: bold;
+}
+
+/* TYPOGRAPHY LEADING */
+
+@utility typography-leading-none {
+  --typography-leading: none;
+}
+
+@utility typography-leading-tight {
+  --typography-leading: tight;
+}
+
+@utility typography-leading-snug {
+  --typography-leading: snug;
+}
+
+@utility typography-leading-normal {
+  --typography-leading: normal;
+}
+
+@utility typography-leading-relaxed {
+  --typography-leading: relaxed;
+}
+
+@utility typography-leading-loose {
+  --typography-leading: loose;
+}
+
+/* TYPOGRAPHY VARIANT */
+
+@utility typography-variant-primary {
+  --typography-variant: primary;
+}
+
+@utility typography-variant-secondary {
+  --typography-variant: secondary;
+}
+
+@utility typography-variant-tertiary {
+  --typography-variant: tertiary;
+}
+
+@utility typography-variant-red {
+  --typography-variant: red;
+}
+
+@utility typography-variant-green {
+  --typography-variant: green;
+}
+
+@utility typography-variant-blue {
+  --typography-variant: blue;
+}
+
+@utility typography-variant-orange {
+  --typography-variant: orange;
+}
+
+@utility typography-variant-yellow {
+  --typography-variant: yellow;
+}
+
+/* TYPOGRAPHY ANIMATION */
+
+@utility typography-animation-none {
+  --typography-animation: none;
+}
+
+@utility typography-animation-shimmer {
+  --typography-animation: shimmer;
+}
+
+/* TYPOGRAPHY PRESS */
+
+@utility typography-press-none {
+  --typography-press: none;
+}
+
+@utility typography-press-scale {
+  --typography-press: scale;
+}
+
+@utility typography-press-highlight {
+  --typography-press: highlight;
+}
+
+@utility typography-press-ripple {
+  --typography-press: ripple;
+}

@@ -91,28 +91,32 @@
       }
     }
 
-    &[data-placement='top-right'] {
+    &[data-placement='top-right'],
+    &:where(:global(.badge-placement-top-right)) {
       top: 0;
       right: 0;
 
       transform: translate(25%, -25%);
     }
 
-    &[data-placement='top-left'] {
+    &[data-placement='top-left'],
+    &:where(:global(.badge-placement-top-left)) {
       top: 0;
       left: 0;
 
       transform: translate(-25%, -25%);
     }
 
-    &[data-placement='bottom-right'] {
+    &[data-placement='bottom-right'],
+    &:where(:global(.badge-placement-bottom-right)) {
       right: 0;
       bottom: 0;
 
       transform: translate(25%, 25%);
     }
 
-    &[data-placement='bottom-left'] {
+    &[data-placement='bottom-left'],
+    &:where(:global(.badge-placement-bottom-left)) {
       bottom: 0;
       left: 0;
 
@@ -124,28 +128,32 @@
 /* Variant */
 @layer mosuk-ui {
   .dot {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.badge-variant-primary)) {
       --badge-dot-bg: var(--color-primary-500);
       --badge-dot-color: var(--color-white);
 
       --badge-dot-border: var(--color-primary-500);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.badge-variant-secondary)) {
       --badge-dot-bg: var(--color-zinc-100);
       --badge-dot-color: var(--color-black);
 
       --badge-dot-border: var(--color-zinc-100);
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+    &:where(:global(.badge-variant-outline)) {
       --badge-dot-bg: transparent;
       --badge-dot-color: var(--color-black);
 
       --badge-dot-border: var(--color-zinc-200);
     }
 
-    &[data-variant='ghost'] {
+    &[data-variant='ghost'],
+    &:where(:global(.badge-variant-ghost)) {
       --badge-dot-bg: transparent;
       --badge-dot-color: var(--color-black);
 
@@ -158,28 +166,32 @@
 @layer mosuk-ui {
   :global([data-theme='dark']) {
     .dot {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.badge-variant-primary)) {
         --badge-dot-bg: var(--color-primary-500);
         --badge-dot-color: var(--color-white);
 
         --badge-dot-border: var(--color-primary-500);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.badge-variant-secondary)) {
         --badge-dot-bg: var(--color-zinc-800);
         --badge-dot-color: var(--color-white);
 
         --badge-dot-border: var(--color-zinc-800);
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.badge-variant-outline)) {
         --badge-dot-bg: transparent;
         --badge-dot-color: var(--color-white);
 
         --badge-dot-border: var(--color-zinc-800);
       }
 
-      &[data-variant='ghost'] {
+      &[data-variant='ghost'],
+      &:where(:global(.badge-variant-ghost)) {
         --badge-dot-bg: transparent;
         --badge-dot-color: var(--color-white);
 
@@ -192,7 +204,8 @@
 /* Press */
 @layer mosuk-ui {
   .dot {
-    &[data-press='scale'][data-placement='top-right']:active {
+    &[data-press='scale'][data-placement='top-right']:active,
+    &:where(:global(.badge-press-scale)):where(:global(.badge-placement-top-right)):active {
       transform: translate(25%, -25%)
         scale(
           calc(
@@ -202,7 +215,8 @@
         );
     }
 
-    &[data-press='scale'][data-placement='top-left']:active {
+    &[data-press='scale'][data-placement='top-left']:active,
+    &:where(:global(.badge-press-scale)):where(:global(.badge-placement-top-left)):active {
       transform: translate(-25%, -25%)
         scale(
           calc(
@@ -212,7 +226,8 @@
         );
     }
 
-    &[data-press='scale'][data-placement='bottom-right']:active {
+    &[data-press='scale'][data-placement='bottom-right']:active,
+    &:where(:global(.badge-press-scale)):where(:global(.badge-placement-bottom-right)):active {
       transform: translate(25%, 25%)
         scale(
           calc(
@@ -222,7 +237,8 @@
         );
     }
 
-    &[data-press='scale'][data-placement='bottom-left']:active {
+    &[data-press='scale'][data-placement='bottom-left']:active,
+    &:where(:global(.badge-press-scale)):where(:global(.badge-placement-bottom-left)):active {
       transform: translate(-25%, 25%)
         scale(
           calc(

@@ -94,7 +94,8 @@
 /* Variant */
 @layer mosuk-ui {
   .content {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.context-menu-variant-primary)) {
       --context-menu-bg: var(--color-white);
       --context-menu-color: var(--color-black);
       --context-menu-border: var(--color-zinc-100);
@@ -102,7 +103,8 @@
       --context-menu-separator: var(--color-zinc-100);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.context-menu-variant-secondary)) {
       --context-menu-bg: var(--color-gray-50);
       --context-menu-color: var(--color-black);
       --context-menu-border: var(--color-zinc-100);
@@ -110,7 +112,8 @@
       --context-menu-separator: var(--color-zinc-200);
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.context-menu-variant-tertiary)) {
       --context-menu-bg: var(--color-gray-100);
       --context-menu-color: var(--color-black);
       --context-menu-border: var(--color-zinc-200);
@@ -121,7 +124,8 @@
 
   :global([data-theme='dark']) {
     .content {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.context-menu-variant-primary)) {
         --context-menu-bg: var(--color-zinc-950);
         --context-menu-color: var(--color-white);
         --context-menu-border: var(--color-zinc-900);
@@ -129,7 +133,8 @@
         --context-menu-separator: var(--color-zinc-800);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.context-menu-variant-secondary)) {
         --context-menu-bg: var(--color-zinc-900);
         --context-menu-color: var(--color-white);
         --context-menu-border: var(--color-zinc-800);
@@ -137,7 +142,8 @@
         --context-menu-separator: var(--color-zinc-700);
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.context-menu-variant-tertiary)) {
         --context-menu-bg: var(--color-zinc-800);
         --context-menu-color: var(--color-white);
         --context-menu-border: var(--color-zinc-700);

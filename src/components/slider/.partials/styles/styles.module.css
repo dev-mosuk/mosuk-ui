@@ -38,7 +38,8 @@
     }
 
     /* Thumb is abs-positioned vs control/root — avoid % sizes that resolve to root. */
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+    &:where(:global(.slider-orientation-vertical)) {
       align-items: center;
 
       height: 100%;
@@ -218,25 +219,32 @@
 /* Variant */
 @layer mosuk-ui {
   .slider {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.slider-variant-primary)) {
       --slider-track: var(--color-zinc-200);
       --slider-outline: none;
       --slider-shadow: none;
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+
+    &:where(:global(.slider-variant-secondary)) {
       --slider-track: var(--color-zinc-100);
       --slider-outline: none;
       --slider-shadow: none;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+
+    &:where(:global(.slider-variant-tertiary)) {
       --slider-track: var(--color-zinc-50);
       --slider-outline: none;
       --slider-shadow: none;
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+
+    &:where(:global(.slider-variant-outline)) {
       --slider-track: transparent;
       --slider-outline: none;
       --slider-shadow: inset 0 0 0 1px var(--color-zinc-200);
@@ -245,25 +253,32 @@
 
   :global([data-theme='dark']) {
     .slider {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.slider-variant-primary)) {
         --slider-track: var(--color-zinc-700);
         --slider-outline: none;
         --slider-shadow: none;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+
+      &:where(:global(.slider-variant-secondary)) {
         --slider-track: var(--color-zinc-800);
         --slider-outline: none;
         --slider-shadow: none;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+
+      &:where(:global(.slider-variant-tertiary)) {
         --slider-track: var(--color-zinc-900);
         --slider-outline: none;
         --slider-shadow: none;
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+
+      &:where(:global(.slider-variant-outline)) {
         --slider-track: transparent;
         --slider-outline: none;
         --slider-shadow: inset 0 0 0 1px var(--color-zinc-700);

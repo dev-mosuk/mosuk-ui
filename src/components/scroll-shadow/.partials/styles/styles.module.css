@@ -52,7 +52,8 @@
       }
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+    &:where(:global(.scroll-shadow-orientation-vertical)) {
       overflow-y: auto;
 
       &:where([data-top-scroll='true'],
@@ -101,7 +102,8 @@
       }
     }
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+    &:where(:global(.scroll-shadow-orientation-horizontal)) {
       overflow-x: auto;
 
       &:where([data-left-scroll='true'],
@@ -173,30 +175,36 @@
 /* Variant */
 @layer mosuk-ui {
   .scrollShadow {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.scroll-shadow-variant-primary)) {
       --scroll-shadow-color: var(--color-white);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.scroll-shadow-variant-secondary)) {
       --scroll-shadow-color: var(--color-zinc-50);
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.scroll-shadow-variant-tertiary)) {
       --scroll-shadow-color: var(--color-zinc-100);
     }
   }
 
   :global([data-theme='dark']) {
     .scrollShadow {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.scroll-shadow-variant-primary)) {
         --scroll-shadow-color: var(--color-zinc-950);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.scroll-shadow-variant-secondary)) {
         --scroll-shadow-color: var(--color-zinc-900);
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.scroll-shadow-variant-tertiary)) {
         --scroll-shadow-color: var(--color-zinc-800);
       }
     }
@@ -235,7 +243,8 @@
         calc(100% - var(--scroll-shadow-size, var(--scroll-shadow-size-prop)) - var(--scroll-shadow-offset)) calc(100% - var(--scroll-shadow-offset));
     }
 
-    .scrollShadow[data-orientation='vertical'][data-scroll-shadow-mode='auto']:not([data-overflow='false']) {
+    .scrollShadow[data-orientation='vertical'][data-scroll-shadow-mode='auto']:not([data-overflow='false']),
+    .scrollShadow:where(:global(.scroll-shadow-orientation-vertical))[data-scroll-shadow-mode='auto']:not([data-overflow='false']) {
       --scroll-linear-gradient:
         180deg,
         transparent 0,
@@ -246,7 +255,8 @@
       animation-timeline: scroll(self block), scroll(self block);
     }
 
-    .scrollShadow[data-orientation='horizontal'][data-scroll-shadow-mode='auto']:not([data-overflow='false']) {
+    .scrollShadow[data-orientation='horizontal'][data-scroll-shadow-mode='auto']:not([data-overflow='false']),
+    .scrollShadow:where(:global(.scroll-shadow-orientation-horizontal))[data-scroll-shadow-mode='auto']:not([data-overflow='false']) {
       --scroll-linear-gradient:
         90deg,
         transparent 0,

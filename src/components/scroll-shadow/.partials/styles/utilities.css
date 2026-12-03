@@ -1,1 +1,29 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* SCROLL SHADOW SIZE */
+
+@utility scroll-shadow-size-* {
+  --scroll-shadow-size: calc(--value(integer, [integer]) * 1px);
+}
+
+/* SCROLL SHADOW ORIENTATION */
+
+@utility scroll-shadow-orientation-vertical {
+  --scroll-shadow-orientation: vertical;
+}
+
+@utility scroll-shadow-orientation-horizontal {
+  --scroll-shadow-orientation: horizontal;
+}
+
+/* SCROLL SHADOW VARIANT */
+
+@utility scroll-shadow-variant-primary {
+  --scroll-shadow-variant: primary;
+}
+
+@utility scroll-shadow-variant-secondary {
+  --scroll-shadow-variant: secondary;
+}
+
+@utility scroll-shadow-variant-tertiary {
+  --scroll-shadow-variant: tertiary;
+}

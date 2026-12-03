@@ -1,1 +1,51 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* BADGE SIZE */
+
+@utility badge-size-* {
+  --badge-dot-size: --value(integer, [integer]);
+}
+
+/* BADGE VARIANT */
+
+@utility badge-variant-primary {
+  --badge-variant: primary;
+}
+
+@utility badge-variant-secondary {
+  --badge-variant: secondary;
+}
+
+@utility badge-variant-outline {
+  --badge-variant: outline;
+}
+
+@utility badge-variant-ghost {
+  --badge-variant: ghost;
+}
+
+/* BADGE PLACEMENT */
+
+@utility badge-placement-top-right {
+  --badge-placement: top-right;
+}
+
+@utility badge-placement-top-left {
+  --badge-placement: top-left;
+}
+
+@utility badge-placement-bottom-right {
+  --badge-placement: bottom-right;
+}
+
+@utility badge-placement-bottom-left {
+  --badge-placement: bottom-left;
+}
+
+/* BADGE PRESS */
+
+@utility badge-press-none {
+  --badge-press: none;
+}
+
+@utility badge-press-scale {
+  --badge-press: scale;
+}

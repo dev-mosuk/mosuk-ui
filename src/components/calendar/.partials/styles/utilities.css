@@ -1,1 +1,15 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility calendar-variant-primary {
+  --calendar-variant: primary;
+}
+
+@utility calendar-variant-secondary {
+  --calendar-variant: secondary;
+}
+
+@utility calendar-variant-outline {
+  --calendar-variant: outline;
+}
+
+@utility calendar-variant-ghost {
+  --calendar-variant: ghost;
+}

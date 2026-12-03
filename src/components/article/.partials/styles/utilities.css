@@ -1,1 +1,7 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility article-orientation-horizontal {
+  --article-orientation: horizontal;
+}
+
+@utility article-orientation-vertical {
+  --article-orientation: vertical;
+}

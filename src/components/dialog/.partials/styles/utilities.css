@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility dialog-variant-primary {
+  --dialog-variant: primary;
+}
+
+@utility dialog-variant-secondary {
+  --dialog-variant: secondary;
+}
+
+@utility dialog-variant-tertiary {
+  --dialog-variant: tertiary;
+}

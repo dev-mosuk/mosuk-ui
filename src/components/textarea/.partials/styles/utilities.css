@@ -1,1 +1,41 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* TEXTAREA — size uses input-size-* (owner: input/) */
+
+@utility textarea-variant-primary {
+  --textarea-variant: primary;
+}
+
+@utility textarea-variant-secondary {
+  --textarea-variant: secondary;
+}
+
+@utility textarea-variant-outline {
+  --textarea-variant: outline;
+}
+
+@utility textarea-variant-ghost {
+  --textarea-variant: ghost;
+}
+
+@utility textarea-animation-none {
+  --textarea-animation: none;
+}
+
+@utility textarea-animation-shimmer {
+  --textarea-animation: shimmer;
+}
+
+@utility textarea-press-none {
+  --textarea-press: none;
+}
+
+@utility textarea-press-scale {
+  --textarea-press: scale;
+}
+
+@utility textarea-press-highlight {
+  --textarea-press: highlight;
+}
+
+@utility textarea-press-ripple {
+  --textarea-press: ripple;
+}

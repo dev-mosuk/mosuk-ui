@@ -1,1 +1,27 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* ACTION ANIMATION */
+
+@utility action-animation-none {
+  --action-animation: none;
+}
+
+@utility action-animation-shimmer {
+  --action-animation: shimmer;
+}
+
+/* ACTION PRESS */
+
+@utility action-press-none {
+  --action-press-mode: none;
+}
+
+@utility action-press-scale {
+  --action-press-mode: scale;
+}
+
+@utility action-press-highlight {
+  --action-press-mode: highlight;
+}
+
+@utility action-press-ripple {
+  --action-press-mode: ripple;
+}

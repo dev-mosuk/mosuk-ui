@@ -1,1 +1,13 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* CHART TOOLTIP VARIANT */
+
+@utility chart-tooltip-variant-primary {
+  --chart-tooltip-variant: primary;
+}
+
+@utility chart-tooltip-variant-secondary {
+  --chart-tooltip-variant: secondary;
+}
+
+@utility chart-tooltip-variant-tertiary {
+  --chart-tooltip-variant: tertiary;
+}

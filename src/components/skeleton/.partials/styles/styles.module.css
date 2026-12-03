@@ -30,12 +30,14 @@
 /* Variant */
 @layer mosuk-ui {
   .skeleton {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.skeleton-variant-primary)) {
       --skeleton-bg: var(--color-zinc-100);
       --skeleton-shimmer: var(--color-zinc-50);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.skeleton-variant-secondary)) {
       --skeleton-bg: var(--color-zinc-200);
       --skeleton-shimmer: var(--color-zinc-100);
     }
@@ -43,12 +45,14 @@
 
   :global([data-theme='dark']) {
     .skeleton {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.skeleton-variant-primary)) {
         --skeleton-bg: var(--color-zinc-800);
         --skeleton-shimmer: var(--color-zinc-700);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.skeleton-variant-secondary)) {
         --skeleton-bg: var(--color-zinc-700);
         --skeleton-shimmer: var(--color-zinc-600);
       }
@@ -59,7 +63,8 @@
 /* Animation */
 @layer mosuk-ui {
   .skeleton {
-    &[data-animation='shimmer']::after {
+    &[data-animation='shimmer']::after,
+    &:where(:global(.skeleton-animation-shimmer))::after {
       position: absolute;
       inset: 0;
 
@@ -77,14 +82,16 @@
       animation: skeleton-shimmer 1.5s infinite;
     }
 
-    &[data-animation='pulse'] {
+    &[data-animation='pulse'],
+    &:where(:global(.skeleton-animation-pulse)) {
       animation: skeleton-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
     .skeleton {
-      &[data-animation='shimmer']::after {
+      &[data-animation='shimmer']::after,
+    &:where(:global(.skeleton-animation-shimmer))::after {
         animation: none;
 
         opacity: 0.35;
@@ -92,7 +99,8 @@
         transform: none;
       }
 
-      &[data-animation='pulse'] {
+      &[data-animation='pulse'],
+      &:where(:global(.skeleton-animation-pulse)) {
         animation: none;
 
         opacity: 0.7;

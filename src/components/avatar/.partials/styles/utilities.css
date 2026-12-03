@@ -3,3 +3,47 @@
 @utility avatar-size-* {
   --avatar-size: --value(integer, [integer]);
 }
+
+@utility avatar-variant-primary {
+  --avatar-variant: primary;
+}
+
+@utility avatar-variant-secondary {
+  --avatar-variant: secondary;
+}
+
+@utility avatar-variant-tertiary {
+  --avatar-variant: tertiary;
+}
+
+@utility avatar-variant-outline {
+  --avatar-variant: outline;
+}
+
+@utility avatar-variant-ghost {
+  --avatar-variant: ghost;
+}
+
+@utility avatar-animation-none {
+  --avatar-animation: none;
+}
+
+@utility avatar-animation-shimmer {
+  --avatar-animation: shimmer;
+}
+
+@utility avatar-press-none {
+  --avatar-press: none;
+}
+
+@utility avatar-press-scale {
+  --avatar-press: scale;
+}
+
+@utility avatar-press-highlight {
+  --avatar-press: highlight;
+}
+
+@utility avatar-press-ripple {
+  --avatar-press: ripple;
+}

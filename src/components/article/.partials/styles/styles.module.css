@@ -15,13 +15,15 @@
 
     width: 100%;
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+    &:where(:global(.article-orientation-horizontal)) {
       flex-direction: row;
       align-items: flex-start;
       justify-content: space-between;
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+    &:where(:global(.article-orientation-vertical)) {
       flex-direction: column;
     }
 

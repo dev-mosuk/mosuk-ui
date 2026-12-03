@@ -132,7 +132,8 @@
 /* Variant */
 @layer mosuk-ui {
   .file {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.file-variant-primary)) {
       --file-bg: var(--color-white);
       --file-color: var(--color-black);
       --file-border: transparent;
@@ -140,7 +141,9 @@
       --file-radius: 0;
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+
+    &:where(:global(.file-variant-secondary)) {
       --file-bg: var(--color-zinc-50);
       --file-color: var(--color-black);
       --file-border: transparent;
@@ -148,7 +151,9 @@
       --file-radius: 0;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+
+    &:where(:global(.file-variant-tertiary)) {
       --file-bg: var(--color-zinc-100);
       --file-color: var(--color-black);
       --file-border: transparent;
@@ -156,7 +161,9 @@
       --file-radius: 0;
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+
+    &:where(:global(.file-variant-outline)) {
       --file-bg: transparent;
       --file-color: var(--color-black);
       --file-border: transparent;
@@ -164,7 +171,9 @@
       --file-radius: 0;
     }
 
-    &[data-variant='ghost'] {
+    &[data-variant='ghost'],
+
+    &:where(:global(.file-variant-ghost)) {
       --file-bg: transparent;
       --file-color: var(--color-black);
       --file-border: transparent;
@@ -175,7 +184,8 @@
 
   :global([data-theme='dark']) {
     .file {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.file-variant-primary)) {
         --file-bg: var(--color-zinc-900);
         --file-color: var(--color-white);
         --file-border: transparent;
@@ -183,7 +193,9 @@
         --file-radius: 0;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+
+      &:where(:global(.file-variant-secondary)) {
         --file-bg: var(--color-zinc-800);
         --file-color: var(--color-white);
         --file-border: transparent;
@@ -191,7 +203,9 @@
         --file-radius: 0;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+
+      &:where(:global(.file-variant-tertiary)) {
         --file-bg: var(--color-zinc-700);
         --file-color: var(--color-white);
         --file-border: transparent;
@@ -199,7 +213,9 @@
         --file-radius: 0;
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+
+      &:where(:global(.file-variant-outline)) {
         --file-bg: transparent;
         --file-color: var(--color-white);
         --file-border: transparent;
@@ -207,7 +223,9 @@
         --file-radius: 0;
       }
 
-      &[data-variant='ghost'] {
+      &[data-variant='ghost'],
+
+      &:where(:global(.file-variant-ghost)) {
         --file-bg: transparent;
         --file-color: var(--color-white);
         --file-border: transparent;
@@ -221,7 +239,8 @@
 /* Animation */
 @layer mosuk-ui {
   .file {
-    &[data-animation='shimmer']::after {
+    &[data-animation='shimmer'],
+    &:where(:global(.file-animation-shimmer))::after {
       position: absolute;
       inset: 0;
       z-index: 1;
@@ -247,7 +266,8 @@
     .file {
       transition: none;
 
-      &[data-animation='shimmer']::after {
+      &[data-animation='shimmer']::after,
+      &:where(:global(.file-animation-shimmer))::after {
         animation: none;
 
         opacity: 0.35;
@@ -267,7 +287,8 @@
 /* Press */
 @layer mosuk-ui {
   .file {
-    &[data-press='scale']:active:not(:disabled):not([data-disabled]) {
+    &[data-press='scale']:active:not(:disabled):not([data-disabled]),
+    &:where(:global(.file-press-scale)):active:not(:disabled):not([data-disabled]) {
       transform: scale(
         calc(
           1 - var(--action-press-scale-inset) /
@@ -276,7 +297,8 @@
       );
     }
 
-    &[data-press='highlight']::before {
+    &[data-press='highlight']::before,
+    &:where(:global(.file-press-highlight))::before {
       position: absolute;
       inset: 0;
       z-index: 0;
@@ -293,15 +315,18 @@
       transition: opacity 150ms ease;
     }
 
-    &[data-press='highlight']:hover:not(:disabled):not([data-disabled])::before {
+    &[data-press='highlight']:hover:not(:disabled):not([data-disabled])::before,
+    &:where(:global(.file-press-highlight)):hover:not(:disabled):not([data-disabled])::before {
       opacity: 0.1;
     }
 
-    &[data-press='highlight']:active:not(:disabled):not([data-disabled])::before {
+    &[data-press='highlight']:active:not(:disabled):not([data-disabled])::before,
+    &:where(:global(.file-press-highlight)):active:not(:disabled):not([data-disabled])::before {
       opacity: 0.18;
     }
 
-    &[data-press='ripple']:not([data-animation='shimmer'])::after {
+    &[data-press='ripple']:not([data-animation='shimmer']):not(:where(:global(.file-animation-shimmer)))::after,
+    &:where(:global(.file-press-ripple)):not([data-animation='shimmer']):not(:where(:global(.file-animation-shimmer)))::after {
       position: absolute;
       top: var(--press-y, 50%);
       left: var(--press-x, 50%);
@@ -326,7 +351,8 @@
         opacity 225ms ease-out;
     }
 
-    &[data-press='ripple']:active:not(:disabled):not([data-disabled]):not([data-animation='shimmer'])::after {
+    &[data-press='ripple']:active:not(:disabled):not([data-disabled]):not([data-animation='shimmer']):not(:where(:global(.file-animation-shimmer)))::after,
+    &:where(:global(.file-press-ripple)):active:not(:disabled):not([data-disabled]):not([data-animation='shimmer']):not(:where(:global(.file-animation-shimmer)))::after {
       opacity: 0.1;
 
       transform: translate(-50%, -50%) scale(1);
@@ -335,12 +361,15 @@
 
   @media (prefers-reduced-motion: reduce) {
     .file {
-      &[data-press='scale']:active {
+      &[data-press='scale']:active,
+      &:where(:global(.file-press-scale)):active {
         transform: none;
       }
 
       &[data-press='highlight']::before,
-      &[data-press='ripple']::after {
+      &:where(:global(.file-press-highlight))::before,
+      &[data-press='ripple']::after,
+      &:where(:global(.file-press-ripple))::after {
         transition: none;
       }
     }

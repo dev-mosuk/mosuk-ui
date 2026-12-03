@@ -1,1 +1,9 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* AVATAR GROUP OVERLAP */
+
+@utility avatar-group-overlap-clip {
+  --avatar-group-overlap-mode: clip;
+}
+
+@utility avatar-group-overlap-ring {
+  --avatar-group-overlap-mode: ring;
+}

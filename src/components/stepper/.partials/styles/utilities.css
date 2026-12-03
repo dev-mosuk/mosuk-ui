@@ -3,3 +3,23 @@
 @utility stepper-size-* {
   --stepper-size: --value(integer, [integer]);
 }
+
+@utility stepper-stroke-* {
+  --stepper-stroke: --value(integer, [integer]);
+}
+
+@utility stepper-variant-fill {
+  --stepper-variant: fill;
+}
+
+@utility stepper-variant-outline {
+  --stepper-variant: outline;
+}
+
+@utility stepper-orientation-horizontal {
+  --stepper-orientation: horizontal;
+}
+
+@utility stepper-orientation-vertical {
+  --stepper-orientation: vertical;
+}

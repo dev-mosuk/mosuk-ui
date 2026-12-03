@@ -489,7 +489,8 @@
 /* Variant */
 @layer mosuk-ui {
   .table {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.table-variant-primary)) {
       padding-inline: calc(var(--spacing) * 1);
       padding-bottom: calc(var(--spacing) * 1);
 
@@ -499,7 +500,8 @@
 
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.table-variant-secondary)) {
       background-color: transparent;
 
       .header {

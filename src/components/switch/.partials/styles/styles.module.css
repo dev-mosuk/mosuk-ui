@@ -117,22 +117,29 @@
 /* Variant */
 @layer mosuk-ui {
   .switch {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.switch-variant-primary)) {
       --switch-track-off: var(--color-zinc-200);
       --switch-border: transparent;
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+
+    &:where(:global(.switch-variant-secondary)) {
       --switch-track-off: var(--color-zinc-100);
       --switch-border: transparent;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+
+    &:where(:global(.switch-variant-tertiary)) {
       --switch-track-off: var(--color-zinc-50);
       --switch-border: transparent;
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+
+    &:where(:global(.switch-variant-outline)) {
       --switch-track-off: transparent;
       --switch-border: var(--color-zinc-200);
     }
@@ -140,22 +147,29 @@
 
   :global([data-theme='dark']) {
     .switch {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.switch-variant-primary)) {
         --switch-track-off: var(--color-zinc-700);
         --switch-border: transparent;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+
+      &:where(:global(.switch-variant-secondary)) {
         --switch-track-off: var(--color-zinc-800);
         --switch-border: transparent;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+
+      &:where(:global(.switch-variant-tertiary)) {
         --switch-track-off: var(--color-zinc-900);
         --switch-border: transparent;
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+
+      &:where(:global(.switch-variant-outline)) {
         --switch-track-off: transparent;
         --switch-border: var(--color-zinc-700);
       }

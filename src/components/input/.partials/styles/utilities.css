@@ -3,3 +3,43 @@
 @utility input-size-* {
   --input-size: --value(integer, [integer]);
 }
+
+@utility input-variant-primary {
+  --input-variant: primary;
+}
+
+@utility input-variant-secondary {
+  --input-variant: secondary;
+}
+
+@utility input-variant-outline {
+  --input-variant: outline;
+}
+
+@utility input-variant-ghost {
+  --input-variant: ghost;
+}
+
+@utility input-animation-none {
+  --input-animation: none;
+}
+
+@utility input-animation-shimmer {
+  --input-animation: shimmer;
+}
+
+@utility input-press-none {
+  --input-press: none;
+}
+
+@utility input-press-scale {
+  --input-press: scale;
+}
+
+@utility input-press-highlight {
+  --input-press: highlight;
+}
+
+@utility input-press-ripple {
+  --input-press: ripple;
+}

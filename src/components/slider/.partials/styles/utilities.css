@@ -3,3 +3,27 @@
 @utility slider-size-* {
   --slider-size: --value(integer, [integer]);
 }
+
+@utility slider-variant-primary {
+  --slider-variant: primary;
+}
+
+@utility slider-variant-secondary {
+  --slider-variant: secondary;
+}
+
+@utility slider-variant-tertiary {
+  --slider-variant: tertiary;
+}
+
+@utility slider-variant-outline {
+  --slider-variant: outline;
+}
+
+@utility slider-orientation-horizontal {
+  --slider-orientation: horizontal;
+}
+
+@utility slider-orientation-vertical {
+  --slider-orientation: vertical;
+}

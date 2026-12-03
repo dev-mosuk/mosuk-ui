@@ -1,1 +1,23 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility toggle-orientation-horizontal {
+  --toggle-orientation: horizontal;
+}
+
+@utility toggle-orientation-vertical {
+  --toggle-orientation: vertical;
+}
+
+@utility toggle-variant-primary {
+  --toggle-variant: primary;
+}
+
+@utility toggle-variant-secondary {
+  --toggle-variant: secondary;
+}
+
+@utility toggle-variant-tertiary {
+  --toggle-variant: tertiary;
+}
+
+@utility toggle-variant-outline {
+  --toggle-variant: outline;
+}

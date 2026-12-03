@@ -134,7 +134,8 @@
       }
     }
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+    &:where(:global(.toggle-orientation-horizontal)) {
       overflow-x: auto;
       overflow-y: hidden;
 
@@ -154,7 +155,8 @@
       }
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+    &:where(:global(.toggle-orientation-vertical)) {
       --toggle-radius: var(--radius-2xl);
       --toggle-indicator-radius: calc(var(--radius-2xl) - var(--toggle-padding));
 
@@ -182,7 +184,8 @@
 /* Variant */
 @layer mosuk-ui {
   .toggle {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.toggle-variant-primary)) {
       --toggle-bg: transparent;
       --toggle-border: transparent;
       --toggle-color: var(--color-black);
@@ -192,7 +195,8 @@
       --toggle-indicator-shadow: 0 0 #0000;
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.toggle-variant-secondary)) {
       --toggle-bg: transparent;
       --toggle-border: transparent;
       --toggle-color: var(--color-black);
@@ -202,7 +206,8 @@
       --toggle-indicator-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.toggle-variant-tertiary)) {
       --toggle-bg: transparent;
       --toggle-border: transparent;
       --toggle-color: var(--color-black);
@@ -212,7 +217,8 @@
       --toggle-indicator-shadow: 0 0 #0000;
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+    &:where(:global(.toggle-variant-outline)) {
       --toggle-bg: transparent;
       --toggle-border: transparent;
       --toggle-color: var(--color-black);
@@ -225,28 +231,32 @@
 
   :global([data-theme='dark']) {
     .toggle {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.toggle-variant-primary)) {
         --toggle-color: var(--color-white);
         --toggle-active-color: var(--color-primary-400);
         --toggle-indicator-bg: var(--color-primary-900);
         --toggle-indicator-border: transparent;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.toggle-variant-secondary)) {
         --toggle-color: var(--color-white);
         --toggle-active-color: var(--color-white);
         --toggle-indicator-bg: var(--color-zinc-800);
         --toggle-indicator-border: transparent;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.toggle-variant-tertiary)) {
         --toggle-color: var(--color-white);
         --toggle-active-color: var(--color-white);
         --toggle-indicator-bg: var(--color-zinc-900);
         --toggle-indicator-border: transparent;
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.toggle-variant-outline)) {
         --toggle-color: var(--color-white);
         --toggle-active-color: var(--color-white);
         --toggle-indicator-bg: transparent;

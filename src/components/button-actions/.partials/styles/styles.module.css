@@ -16,45 +16,55 @@
 
     width: 100%;
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+    &:where(:global(.button-actions-orientation-horizontal)) {
       flex-direction: row;
 
-      &[data-align='start'] {
+      &[data-align='start'],
+      &:where(:global(.button-actions-align-start)) {
         justify-content: flex-start;
       }
 
-      &[data-align='center'] {
+      &[data-align='center'],
+      &:where(:global(.button-actions-align-center)) {
         justify-content: center;
       }
 
-      &[data-align='end'] {
+      &[data-align='end'],
+      &:where(:global(.button-actions-align-end)) {
         justify-content: flex-end;
       }
 
-      &[data-align='justify'] {
+      &[data-align='justify'],
+      &:where(:global(.button-actions-align-justify)) {
         justify-content: space-between;
       }
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+    &:where(:global(.button-actions-orientation-vertical)) {
       flex-direction: column;
 
-      &[data-align='start'] {
+      &[data-align='start'],
+      &:where(:global(.button-actions-align-start)) {
         justify-content: flex-start;
         align-items: flex-start;
       }
 
-      &[data-align='center'] {
+      &[data-align='center'],
+      &:where(:global(.button-actions-align-center)) {
         justify-content: flex-start;
         align-items: center;
       }
 
-      &[data-align='end'] {
+      &[data-align='end'],
+      &:where(:global(.button-actions-align-end)) {
         justify-content: flex-start;
         align-items: flex-end;
       }
 
-      &[data-align='justify'] {
+      &[data-align='justify'],
+      &:where(:global(.button-actions-align-justify)) {
         justify-content: space-between;
         align-items: stretch;
       }

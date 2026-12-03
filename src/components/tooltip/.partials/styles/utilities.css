@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility tooltip-variant-primary {
+  --tooltip-variant: primary;
+}
+
+@utility tooltip-variant-secondary {
+  --tooltip-variant: secondary;
+}
+
+@utility tooltip-variant-tertiary {
+  --tooltip-variant: tertiary;
+}

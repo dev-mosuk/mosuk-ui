@@ -1,1 +1,43 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility link-variant-primary {
+  --link-variant: primary;
+}
+
+@utility link-variant-secondary {
+  --link-variant: secondary;
+}
+
+@utility link-variant-tertiary {
+  --link-variant: tertiary;
+}
+
+@utility link-variant-red {
+  --link-variant: red;
+}
+
+@utility link-variant-green {
+  --link-variant: green;
+}
+
+@utility link-variant-blue {
+  --link-variant: blue;
+}
+
+@utility link-variant-orange {
+  --link-variant: orange;
+}
+
+@utility link-variant-yellow {
+  --link-variant: yellow;
+}
+
+@utility link-underline-none {
+  --link-underline: none;
+}
+
+@utility link-underline-hover {
+  --link-underline: hover;
+}
+
+@utility link-underline-always {
+  --link-underline: always;
+}
