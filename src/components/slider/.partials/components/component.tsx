@@ -5,13 +5,12 @@ import {
   SLIDER_DEFAULT_MAX,
   SLIDER_DEFAULT_MIN,
   SLIDER_DEFAULT_ORIENTATION,
-  SLIDER_DEFAULT_SIZE,
   SLIDER_DEFAULT_STEP,
   SLIDER_DEFAULT_THUMB_ALIGNMENT,
-  SLIDER_DEFAULT_VARIANT,
+  SLIDER_DEFAULT_VARIANT
 } from '@/components/slider/.partials/constants/component.constants';
 import { SliderProvider } from '@/components/slider/.partials/providers/provider';
-import styles from '@/components/slider/.partials/styles/component.module.css';
+import styles from '@/components/slider/.partials/styles/styles.module.css';
 import { Slider as BaseSlider } from '@base-ui/react/slider';
 import classNames from 'classnames';
 import React, { useState, type CSSProperties } from 'react';
@@ -32,7 +31,7 @@ function toValues(
 }
 
 export function Slider({
-  size = SLIDER_DEFAULT_SIZE,
+  size,
   variant = SLIDER_DEFAULT_VARIANT,
   orientation = SLIDER_DEFAULT_ORIENTATION,
   thumbAlignment = SLIDER_DEFAULT_THUMB_ALIGNMENT,
@@ -73,7 +72,7 @@ export function Slider({
         defaultValue={defaultValue}
         thumbAlignment={thumbAlignment}
         disabled={isDisabled}
-        data-size={size}
+        data-size={size != null ? size : undefined}
         data-variant={variant}
         onValueChange={(next, details) => {
           setValues(toValues(next, min));
@@ -81,8 +80,8 @@ export function Slider({
         }}
         style={
           {
-            '--slider-size': size,
-            ...style,
+            ...(size != null ? { '--slider-size-prop': size } : null),
+            ...style
           } as CSSProperties
         }
         className={classNames(

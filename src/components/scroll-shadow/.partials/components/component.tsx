@@ -6,12 +6,11 @@ import {
   SCROLL_SHADOW_DEFAULT_OFFSET,
   SCROLL_SHADOW_DEFAULT_ORIENTATION,
   SCROLL_SHADOW_DEFAULT_SCROLLBAR,
-  SCROLL_SHADOW_DEFAULT_SIZE,
   SCROLL_SHADOW_DEFAULT_VARIANT,
-  SCROLL_SHADOW_DEFAULT_VISIBILITY,
+  SCROLL_SHADOW_DEFAULT_VISIBILITY
 } from '@/components/scroll-shadow/.partials/constants/component.constants';
 import { useScrollShadow } from '@/components/scroll-shadow/.partials/hooks/hook';
-import styles from '@/components/scroll-shadow/.partials/styles/component.module.css';
+import styles from '@/components/scroll-shadow/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { CSSProperties, Ref, useCallback, useRef } from 'react';
 
@@ -30,7 +29,7 @@ function assignRef<T>(ref: Ref<T> | undefined, value: T | null) {
 export function ScrollShadow({
   ref,
   orientation = SCROLL_SHADOW_DEFAULT_ORIENTATION,
-  size = SCROLL_SHADOW_DEFAULT_SIZE,
+  size,
   offset = SCROLL_SHADOW_DEFAULT_OFFSET,
   scrollbar = SCROLL_SHADOW_DEFAULT_SCROLLBAR,
   isEnabled = SCROLL_SHADOW_DEFAULT_IS_ENABLED,
@@ -56,7 +55,7 @@ export function ScrollShadow({
     offset,
     onVisibilityChange,
     orientation,
-    visibility,
+    visibility
   });
 
   return (
@@ -71,10 +70,10 @@ export function ScrollShadow({
       data-variant={variant}
       style={
         {
-          '--scroll-shadow-size': `${size}px`,
+          ...(size != null ? { '--scroll-shadow-size-prop': `${size}px` } : null),
           '--scroll-shadow-offset': `${offset}px`,
           '--scroll-shadow-scrollbar': scrollbar,
-          ...style,
+          ...style
         } as CSSProperties
       }
       className={classNames(

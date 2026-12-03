@@ -1,16 +1,15 @@
 import { SwitchProps } from '@/components/switch/.partials/components/component.interface';
 import {
-  SWITCH_DEFAULT_SIZE,
-  SWITCH_DEFAULT_VARIANT,
+  SWITCH_DEFAULT_VARIANT
 } from '@/components/switch/.partials/constants/component.constants';
-import styles from '@/components/switch/.partials/styles/component.module.css';
+import styles from '@/components/switch/.partials/styles/styles.module.css';
 import { Switch as BaseSwitch } from '@base-ui/react/switch';
 import classNames from 'classnames';
 import React, { type CSSProperties, useId } from 'react';
 
 export function Switch({
   ref,
-  size = SWITCH_DEFAULT_SIZE,
+  size,
   variant = SWITCH_DEFAULT_VARIANT,
   defaultSelected,
   isSelected,
@@ -42,12 +41,12 @@ export function Switch({
       required={isRequired}
       aria-invalid={isInvalid || undefined}
       data-invalid={isInvalid || undefined}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       data-variant={variant}
       style={
         {
-          '--switch-size': size,
-          ...style,
+          ...(size != null ? { '--switch-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       onCheckedChange={(checked) => onChange?.(checked)}

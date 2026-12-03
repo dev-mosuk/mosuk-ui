@@ -5,7 +5,7 @@ import {
   TOOLTIP_CONTENT_DEFAULT_SIDE_OFFSET,
   TOOLTIP_DEFAULT_VARIANT,
 } from '@/components/tooltip/.partials/constants/component.constants';
-import styles from '@/components/tooltip/.partials/styles/component.module.css';
+import styles from '@/components/tooltip/.partials/styles/styles.module.css';
 import { Tooltip as BaseUITooltip } from '@base-ui/react/tooltip';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

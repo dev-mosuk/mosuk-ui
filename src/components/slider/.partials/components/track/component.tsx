@@ -1,6 +1,6 @@
 import { SliderThumb } from '@/components/slider/.partials/components/thumb/component';
 import { SliderTrackProps } from '@/components/slider/.partials/components/track/component.interface';
-import styles from '@/components/slider/.partials/styles/component.module.css';
+import styles from '@/components/slider/.partials/styles/styles.module.css';
 import { Slider } from '@base-ui/react/slider';
 import classNames from 'classnames';
 import React, {

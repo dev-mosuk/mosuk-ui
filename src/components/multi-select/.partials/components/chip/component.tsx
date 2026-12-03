@@ -4,7 +4,7 @@ import { Button } from '@/components/button';
 import type { MultiSelectChipProps } from '@/components/multi-select/.partials/components/chip/component.interface';
 import { MULTI_SELECT_CHIP_SIZE } from '@/components/multi-select/.partials/constants/component.constants';
 import { useMultiSelect } from '@/components/multi-select/.partials/hooks/hook';
-import styles from '@/components/multi-select/.partials/styles/component.module.css';
+import styles from '@/components/multi-select/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

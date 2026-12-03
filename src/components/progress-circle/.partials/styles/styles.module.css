@@ -1,0 +1,125 @@
+/* Tokens */
+@layer mosuk-ui {
+  :global(:root) {
+    --progress-circle-stroke: 1;
+    --progress-circle-track: var(--color-zinc-200);
+  }
+
+  :global([data-theme='dark']) {
+    --progress-circle-track: var(--color-zinc-700);
+  }
+}
+
+/* ProgressCircle */
+@layer mosuk-ui {
+  .progressCircle {
+    container: progress-circle;
+
+    --progress-circle-size-prop: 12;
+
+    display: inline-grid;
+    place-items: center;
+
+    width: calc(var(--spacing) * var(--progress-circle-size, var(--progress-circle-size-prop)));
+    aspect-ratio: 1;
+
+    > * {
+      z-index: 1;
+
+      grid-area: 1 / 1;
+    }
+
+    &[data-loading] {
+      .fill {
+        animation: mosuk-progress-circle-indeterminate 1s linear infinite;
+      }
+    }
+
+    &[data-empty] {
+      .fill {
+        stroke: none;
+      }
+    }
+
+    .indicator {
+      z-index: 0;
+
+      width: 100%;
+      height: 100%;
+    }
+
+    .track {
+      fill: none;
+
+      stroke: var(--progress-circle-track);
+      stroke-width: calc(var(--spacing) * var(--progress-circle-stroke));
+    }
+
+    .fill {
+      fill: none;
+
+      stroke: var(--color-primary-500);
+      stroke-width: calc(var(--spacing) * var(--progress-circle-stroke));
+      stroke-linecap: round;
+
+      transform: rotate(-90deg);
+      transform-origin: center;
+
+      transition: stroke-dashoffset 500ms ease;
+    }
+  }
+}
+
+/* Variant */
+@layer mosuk-ui {
+  .progressCircle {
+    &[data-variant='primary'] {
+      --progress-circle-track: var(--color-zinc-200);
+    }
+
+    &[data-variant='secondary'] {
+      --progress-circle-track: var(--color-zinc-100);
+    }
+
+    &[data-variant='tertiary'] {
+      --progress-circle-track: var(--color-zinc-50);
+    }
+
+    &[data-variant='outline'] {
+      --progress-circle-track: var(--color-zinc-200);
+    }
+  }
+
+  :global([data-theme='dark']) {
+    .progressCircle {
+      &[data-variant='primary'] {
+        --progress-circle-track: var(--color-zinc-700);
+      }
+
+      &[data-variant='secondary'] {
+        --progress-circle-track: var(--color-zinc-800);
+      }
+
+      &[data-variant='tertiary'] {
+        --progress-circle-track: var(--color-zinc-900);
+      }
+
+      &[data-variant='outline'] {
+        --progress-circle-track: var(--color-zinc-700);
+      }
+    }
+  }
+}
+
+/* Animation */
+@layer mosuk-ui {
+  @keyframes mosuk-progress-circle-indeterminate {
+    from {
+      transform: rotate(-90deg);
+    }
+
+    to {
+      transform: rotate(270deg);
+    }
+  }
+}

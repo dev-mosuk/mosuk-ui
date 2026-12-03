@@ -6,7 +6,7 @@ import {
   BAR_CHART_DEFAULT_MARGIN,
   BAR_CHART_Y_AXIS_DEFAULT_WIDTH,
 } from '@/components/bar-chart/.partials/constants/component.constants';
-import styles from '@/components/bar-chart/.partials/styles/component.module.css';
+import styles from '@/components/bar-chart/.partials/styles/styles.module.css';
 import { adaptAxisChildren } from '@/components/bar-chart/.partials/utilities/adapt-axis-children';
 import classNames from 'classnames';
 import { BarChart as RechartsBarChart, ResponsiveContainer } from 'recharts';

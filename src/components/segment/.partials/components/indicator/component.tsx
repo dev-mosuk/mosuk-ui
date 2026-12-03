@@ -2,9 +2,8 @@
 
 import { Button } from '@/components/button';
 import { SegmentIndicatorProps } from '@/components/segment/.partials/components/indicator/component.interface';
-import { SEGMENT_DEFAULT_SIZE } from '@/components/segment/.partials/constants/component.constants';
 import { useSegment } from '@/components/segment/.partials/hooks/hook';
-import styles from '@/components/segment/.partials/styles/component.module.css';
+import styles from '@/components/segment/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   CSSProperties,
@@ -42,8 +41,9 @@ export function SegmentIndicator<C = 'figure'>({
   ...rest
 }: SegmentIndicatorProps<C>) {
   const { size: segmentSize } = useSegment();
-  const parentSize = segmentSize ?? SEGMENT_DEFAULT_SIZE;
-  const indicatorSize = sizeProp ?? Math.max(1, parentSize - 0.25);
+  const indicatorSize =
+    sizeProp ??
+    (segmentSize != null ? Math.max(1, segmentSize - 0.25) : undefined);
 
   const nodeRef = useRef<HTMLElement | null>(null);
   const lastLayoutRef = useRef<IndicatorLayout | null>(null);
@@ -129,7 +129,7 @@ export function SegmentIndicator<C = 'figure'>({
       {...(rest as Button.Props<C>)}
       as={(as ?? 'figure') as C}
       ref={setRefs}
-      size={indicatorSize}
+      {...(indicatorSize != null ? { size: indicatorSize } : null)}
       variant={rest.variant ?? Button.ENUMS.Variant.Ghost}
       press={rest.press ?? Button.ENUMS.Press.None}
       role='presentation'

@@ -1,5 +1,5 @@
 import type { ObserverProps } from '@/components/observer/.partials/components/component.interface';
-import styles from '@/components/observer/.partials/styles/component.module.css';
+import styles from '@/components/observer/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

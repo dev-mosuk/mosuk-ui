@@ -5,7 +5,7 @@ import {
   ACTION_DEFAULT_PRESS,
 } from '@/components/action/.partials/constants/component.constants';
 import { ActionPress } from '@/components/action/.partials/enums/component.enums';
-import styles from '@/components/action/.partials/styles/component.module.css';
+import styles from '@/components/action/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

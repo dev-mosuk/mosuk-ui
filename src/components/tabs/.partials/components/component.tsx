@@ -7,7 +7,7 @@ import {
 } from '@/components/tabs/.partials/constants/component.constants';
 import { useTabs } from '@/components/tabs/.partials/hooks/hook';
 import { TabsProvider } from '@/components/tabs/.partials/providers/provider';
-import styles from '@/components/tabs/.partials/styles/component.module.css';
+import styles from '@/components/tabs/.partials/styles/styles.module.css';
 import { Tabs as BaseUiTabs } from '@base-ui/react/tabs';
 import classNames from 'classnames';
 import React, {
@@ -15,6 +15,7 @@ import React, {
   useCallback,
   useEffect,
   useState,
+  type CSSProperties,
   type ElementType,
 } from 'react';
 
@@ -82,7 +83,12 @@ export function Tabs<C = 'div'>({
         data-orientation={orientation}
         data-variant={variant}
         data-size={size != null ? size : undefined}
-        style={style}
+        style={
+          {
+            ...(size != null ? { '--button-size-prop': size } : null),
+            ...style,
+          } as CSSProperties
+        }
         className={classNames(
           'mosuk-tabs',
           'group/tabs',

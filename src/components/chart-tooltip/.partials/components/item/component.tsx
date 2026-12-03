@@ -1,5 +1,5 @@
 import { ChartTooltipItemProps } from '@/components/chart-tooltip/.partials/components/item/component.interface';
-import styles from '@/components/chart-tooltip/.partials/styles/component.module.css';
+import styles from '@/components/chart-tooltip/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

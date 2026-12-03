@@ -7,7 +7,7 @@ import {
   MULTI_SELECT_OVERVIEW_POPUP_DEFAULT_INITIAL_FOCUS,
 } from '@/components/multi-select/.partials/constants/component.constants';
 import { useMultiSelect } from '@/components/multi-select/.partials/hooks/hook';
-import styles from '@/components/multi-select/.partials/styles/component.module.css';
+import styles from '@/components/multi-select/.partials/styles/styles.module.css';
 import { Popover } from '@/components/popover';
 import classNames from 'classnames';
 import React, {

@@ -4,19 +4,18 @@ import type { AvatarProps } from '@/components/avatar/.partials/components/compo
 import {
   AVATAR_DEFAULT_ANIMATION,
   AVATAR_DEFAULT_PRESS,
-  AVATAR_DEFAULT_SIZE,
-  AVATAR_DEFAULT_VARIANT,
+  AVATAR_DEFAULT_VARIANT
 } from '@/components/avatar/.partials/constants/component.constants';
 import { AvatarPress } from '@/components/avatar/.partials/enums/component.enums';
 import { AvatarProvider } from '@/components/avatar/.partials/providers/provider';
-import styles from '@/components/avatar/.partials/styles/component.module.css';
+import styles from '@/components/avatar/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, type ElementType } from 'react';
 
 export function Avatar<C = 'div'>({
   as,
   ref,
-  size = AVATAR_DEFAULT_SIZE,
+  size,
   variant = AVATAR_DEFAULT_VARIANT,
   animation = AVATAR_DEFAULT_ANIMATION,
   press = AVATAR_DEFAULT_PRESS,
@@ -41,14 +40,14 @@ export function Avatar<C = 'div'>({
         disabled={isNativeButton ? locked : undefined}
         aria-disabled={!isNativeButton && locked ? true : undefined}
         data-variant={variant}
-        data-size={size}
+        data-size={size != null ? size : undefined}
         data-animation={animation}
         data-press={pressMode}
         data-disabled={locked || undefined}
         style={
           {
-            '--avatar-size': size,
-            ...style,
+            ...(size != null ? { '--avatar-size-prop': size } : null),
+            ...style
           } as CSSProperties
         }
         onPointerDown={(event: React.PointerEvent<HTMLElement>) => {

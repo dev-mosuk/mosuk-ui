@@ -2,7 +2,7 @@
 
 import { TooltipOpenProps } from '@/components/tooltip/.partials/components/open/component.interface';
 import { TOOLTIP_OPEN_DEFAULT_DELAY } from '@/components/tooltip/.partials/constants/component.constants';
-import styles from '@/components/tooltip/.partials/styles/component.module.css';
+import styles from '@/components/tooltip/.partials/styles/styles.module.css';
 import { Tooltip as BaseUITooltip } from '@base-ui/react/tooltip';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

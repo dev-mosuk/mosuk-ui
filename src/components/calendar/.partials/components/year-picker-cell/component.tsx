@@ -5,7 +5,7 @@ import { Button } from 'react-aria-components/Button';
 
 import type { CalendarYearPickerCellProps } from '@/components/calendar/.partials/components/year-picker-cell/component.interface';
 import { useCalendarYearPickerGrid } from '@/components/calendar/.partials/components/year-picker-grid/context';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 import { calendarClassName } from '@/components/calendar/.partials/utilities/util';
 
 export function CalendarYearPickerCell({

@@ -11,7 +11,7 @@ import {
 } from '@/blocks/hero-sheet/.partials/constants/component.constants';
 import { useHeroSheet } from '@/blocks/hero-sheet/.partials/hooks/hook';
 import { HeroSheetProvider } from '@/blocks/hero-sheet/.partials/providers/provider';
-import styles from '@/blocks/hero-sheet/.partials/styles/component.module.css';
+import styles from '@/blocks/hero-sheet/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { ElementType } from 'react';
 

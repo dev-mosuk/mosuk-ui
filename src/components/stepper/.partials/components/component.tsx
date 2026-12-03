@@ -7,22 +7,21 @@ import {
   STEPPER_CHAIN_EASE,
   STEPPER_CHAIN_LANDING,
   STEPPER_DEFAULT_ORIENTATION,
-  STEPPER_DEFAULT_SIZE,
   STEPPER_DEFAULT_STEP,
   STEPPER_DEFAULT_STROKE,
   STEPPER_DEFAULT_VARIANT,
   STEPPER_EASE,
   STEPPER_LINE_DURATION,
   STEPPER_STEP_DELAY,
-  STEPPER_STEP_DURATION,
+  STEPPER_STEP_DURATION
 } from '@/components/stepper/.partials/constants/component.constants';
 import { useScroll } from '@/components/stepper/.partials/hooks/scroll';
 import type { StepperStepStatus } from '@/components/stepper/.partials/providers/context/context.interface';
 import {
   StepperProvider,
-  StepperStepProvider,
+  StepperStepProvider
 } from '@/components/stepper/.partials/providers/provider';
-import styles from '@/components/stepper/.partials/styles/component.module.css';
+import styles from '@/components/stepper/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   Children,
@@ -34,7 +33,7 @@ import React, {
   useState,
   type CSSProperties,
   type ReactElement,
-  type ReactNode,
+  type ReactNode
 } from 'react';
 
 function hopTiming(distance: number, hopIndex: number) {
@@ -44,7 +43,7 @@ function hopTiming(distance: number, hopIndex: number) {
       delay: STEPPER_STEP_DELAY,
       duration: STEPPER_STEP_DURATION,
       hop: STEPPER_STEP_DELAY + STEPPER_STEP_DURATION,
-      ease: STEPPER_EASE,
+      ease: STEPPER_EASE
     };
   }
 
@@ -60,7 +59,7 @@ function hopTiming(distance: number, hopIndex: number) {
     delay,
     duration: Math.max(span - delay, 1),
     hop: span,
-    ease: index === distance - 1 ? STEPPER_EASE : STEPPER_CHAIN_EASE,
+    ease: index === distance - 1 ? STEPPER_EASE : STEPPER_CHAIN_EASE
   };
 }
 
@@ -85,7 +84,7 @@ function resolveStatus(
 }
 
 export function Stepper({
-  size = STEPPER_DEFAULT_SIZE,
+  size,
   stroke = STEPPER_DEFAULT_STROKE,
   variant = STEPPER_DEFAULT_VARIANT,
   orientation = STEPPER_DEFAULT_ORIENTATION,
@@ -112,7 +111,7 @@ export function Stepper({
     onPointerMove,
     onPointerUp,
     onPointerCancel,
-    onClickCapture,
+    onClickCapture
   } = useScroll(orientation === 'vertical' ? 'y' : 'x');
 
   if (targetRef.current !== step) {
@@ -208,7 +207,7 @@ export function Stepper({
         status={resolveStatus(index, playedStep, stepCount)}
       >
         {cloneElement(child as ReactElement<{ stroke?: number }>, {
-          stroke: props.stroke ?? stroke,
+          stroke: props.stroke ?? stroke
         })}
       </StepperStepProvider>
     );
@@ -227,17 +226,17 @@ export function Stepper({
         {...rest}
         data-variant={variant}
         data-orientation={orientation}
-        data-size={size}
+        data-size={size != null ? size : undefined}
         data-stroke={stroke}
         style={
           {
-            '--stepper-size': size,
+            ...(size != null ? { '--stepper-size-prop': size } : null),
             '--stepper-stroke': stroke,
             '--stepper-duration-line': `${timing.line}ms`,
             '--stepper-duration-step': `${timing.duration}ms`,
             '--stepper-duration-delay': `${timing.delay}ms`,
             '--stepper-ease': timing.ease,
-            ...style,
+            ...style
           } as CSSProperties
         }
         className={classNames(

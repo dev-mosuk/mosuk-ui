@@ -2,16 +2,16 @@ import type { ButtonGroupProps } from '@/components/button-group/.partials/compo
 import { ButtonGroupSeparator } from '@/components/button-group/.partials/components/separator/component';
 import {
   BUTTON_GROUP_DEFAULT_IS_DETACHED,
-  BUTTON_GROUP_DEFAULT_ORIENTATION,
-  BUTTON_GROUP_DEFAULT_SIZE,
+  BUTTON_GROUP_DEFAULT_ORIENTATION
 } from '@/components/button-group/.partials/constants/component.constants';
-import styles from '@/components/button-group/.partials/styles/component.module.css';
+import styles from '@/components/button-group/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   Children,
   cloneElement,
   isValidElement,
-  type ReactElement,
+  type CSSProperties,
+  type ReactElement
 } from 'react';
 
 type InheritProps = {
@@ -22,16 +22,15 @@ type InheritProps = {
 
 export function ButtonGroup({
   variant,
-  size = BUTTON_GROUP_DEFAULT_SIZE,
+  size,
   isDisabled,
   isDetached = BUTTON_GROUP_DEFAULT_IS_DETACHED,
   orientation = BUTTON_GROUP_DEFAULT_ORIENTATION,
   className,
+  style,
   children,
   ...rest
 }: ButtonGroupProps) {
-  const childSize = Math.max(1, size - 1);
-
   const wrappedChildren = Children.map(children, (child) => {
     if (!isValidElement(child) || child.type === ButtonGroupSeparator) {
       return child;
@@ -40,7 +39,7 @@ export function ButtonGroup({
     const props = child.props as InheritProps;
 
     return cloneElement(child as ReactElement<InheritProps>, {
-      size: childSize,
+      ...(size != null ? { size } : null),
       ...(props.variant == null ? { variant } : null),
       ...(props.isDisabled == null ? { isDisabled } : null),
     });
@@ -52,7 +51,14 @@ export function ButtonGroup({
       role='group'
       data-orientation={orientation}
       data-variant={variant || undefined}
+      data-size={size != null ? size : undefined}
       data-detached={isDetached || undefined}
+      style={
+        {
+          ...(size != null ? { '--button-group-size-prop': size } : null),
+          ...style
+        } as CSSProperties
+      }
       className={classNames(
         'mosuk-button-group',
         'group/button-group',

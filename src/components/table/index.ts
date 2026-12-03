@@ -12,6 +12,8 @@ import { TableBody } from '@/components/table/.partials/components/body/componen
 import type { TableBodyProps } from '@/components/table/.partials/components/body/component.interface';
 import { Table as Component } from '@/components/table/.partials/components/component';
 import type { TableProps } from '@/components/table/.partials/components/component.interface';
+import { TableContent } from '@/components/table/.partials/components/content/component';
+import type { TableContentProps } from '@/components/table/.partials/components/content/component.interface';
 import { TableFooterColumn } from '@/components/table/.partials/components/footer-column/component';
 import type { TableFooterColumnProps } from '@/components/table/.partials/components/footer-column/component.interface';
 import { TableFooter } from '@/components/table/.partials/components/footer/component';
@@ -24,9 +26,16 @@ import { TableHeaderColumn } from '@/components/table/.partials/components/heade
 import type { TableHeaderColumnProps } from '@/components/table/.partials/components/header-column/component.interface';
 import { TableHeader } from '@/components/table/.partials/components/header/component';
 import type { TableHeaderProps } from '@/components/table/.partials/components/header/component.interface';
-import { TableVariant } from '@/components/table/.partials/enums/component.enums';
+import { TableScroll } from '@/components/table/.partials/components/scroll/component';
+import type { TableScrollProps } from '@/components/table/.partials/components/scroll/component.interface';
+import {
+  TableStickyEdge,
+  TableVariant,
+} from '@/components/table/.partials/enums/component.enums';
 
 export const Table = Object.assign(Component, {
+  Scroll: TableScroll,
+  Content: TableContent,
   Header: Object.assign(TableHeader, {
     Column: Object.assign(TableHeaderColumn, {
       Sortable: TableHeaderColumnSortable,
@@ -47,11 +56,20 @@ export const Table = Object.assign(Component, {
   }),
   ENUMS: {
     Variant: TableVariant,
+    StickyEdge: TableStickyEdge,
   },
 });
 
 export namespace Table {
   export type Props = TableProps;
+
+  export namespace Scroll {
+    export type Props = TableScrollProps;
+  }
+
+  export namespace Content {
+    export type Props = TableContentProps;
+  }
 
   export namespace Header {
     export type Props<T extends object = object> = TableHeaderProps<T>;

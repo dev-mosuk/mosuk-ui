@@ -3,7 +3,7 @@ import {
   SKELETON_DEFAULT_ANIMATION,
   SKELETON_DEFAULT_VARIANT,
 } from '@/components/skeleton/.partials/constants/component.constants';
-import styles from '@/components/skeleton/.partials/styles/component.module.css';
+import styles from '@/components/skeleton/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

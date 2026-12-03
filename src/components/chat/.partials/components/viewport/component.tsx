@@ -5,7 +5,7 @@ import {
   CHAT_VIEWPORT_DEFAULT_HAS_MORE,
   CHAT_VIEWPORT_DEFAULT_IS_LOADING,
 } from '@/components/chat/.partials/constants/component.constants';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useCallback, useEffect, useLayoutEffect, useRef } from 'react';
 

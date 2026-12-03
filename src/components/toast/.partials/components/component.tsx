@@ -3,7 +3,7 @@ import {
   TOAST_ROOT_DEFAULT_IS_DISABLED,
   TOAST_ROOT_DEFAULT_IS_OPEN,
 } from '@/components/toast/.partials/constants/component.constants';
-import styles from '@/components/toast/.partials/styles/component.module.css';
+import styles from '@/components/toast/.partials/styles/styles.module.css';
 import { Toast as BaseUiToast } from '@base-ui/react/toast';
 import classNames from 'classnames';
 import React from 'react';

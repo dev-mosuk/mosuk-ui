@@ -3,7 +3,7 @@
 import { ImageViewProps } from '@/components/image/.partials/components/view/component.interface';
 import { IMAGE_VIEW_DEFAULT_LOADING } from '@/components/image/.partials/constants/component.constants';
 import { useImage } from '@/components/image/.partials/hooks/hook';
-import styles from '@/components/image/.partials/styles/component.module.css';
+import styles from '@/components/image/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   type ElementType,

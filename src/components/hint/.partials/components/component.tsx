@@ -5,7 +5,7 @@ import {
   HINT_DEFAULT_TYPE,
   HINT_DEFAULT_VARIANT,
 } from '@/components/hint/.partials/constants/component.constants';
-import styles from '@/components/hint/.partials/styles/component.module.css';
+import styles from '@/components/hint/.partials/styles/styles.module.css';
 import { Typography } from '@/components/typography';
 import classNames from 'classnames';
 import React from 'react';

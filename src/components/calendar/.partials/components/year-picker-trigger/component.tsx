@@ -7,7 +7,7 @@ import {
   useCalendarState,
   useCalendarYearPickerState,
 } from '@/components/calendar/.partials/hooks/hook';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 import { calendarClassName } from '@/components/calendar/.partials/utilities/util';
 import React, { useCallback, useMemo } from 'react';
 import { Button as RacButton } from 'react-aria-components/Button';

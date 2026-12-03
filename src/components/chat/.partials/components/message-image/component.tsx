@@ -1,7 +1,7 @@
 'use client';
 
 import { ChatMessageImageProps } from '@/components/chat/.partials/components/message-image/component.interface';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import { Image } from '@/components/image';
 import classNames from 'classnames';
 import { Images } from 'lucide-react';

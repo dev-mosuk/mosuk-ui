@@ -1,0 +1,5 @@
+/* SLIDER SIZE */
+
+@utility slider-size-* {
+  --slider-size: --value(integer, [integer]);
+}

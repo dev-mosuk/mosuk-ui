@@ -15,7 +15,7 @@ import {
 import { ImagePress } from '@/components/image/.partials/enums/component.enums';
 import { useImage } from '@/components/image/.partials/hooks/hook';
 import { ImageProvider } from '@/components/image/.partials/providers/provider';
-import styles from '@/components/image/.partials/styles/component.module.css';
+import styles from '@/components/image/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   Children,
@@ -129,7 +129,7 @@ function ImageFrame<C = 'div'>({
       data-disabled={locked || undefined}
       style={
         {
-          ...(size != null ? { '--image-size': size } : undefined),
+          ...(size != null ? { '--image-size-prop': size } : undefined),
           ...style,
         } as CSSProperties
       }

@@ -1,5 +1,5 @@
 import { BreadcrumbsButtonProps } from '@/components/breadcrumbs/.partials/components/button/component.interface';
-import styles from '@/components/breadcrumbs/.partials/styles/component.module.css';
+import styles from '@/components/breadcrumbs/.partials/styles/styles.module.css';
 import { Button } from '@/components/button';
 import classNames from 'classnames';
 import React from 'react';

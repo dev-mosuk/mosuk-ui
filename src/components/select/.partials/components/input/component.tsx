@@ -3,7 +3,7 @@
 import type { SelectInputProps } from '@/components/select/.partials/components/input/component.interface';
 import { SelectMode } from '@/components/select/.partials/enums/component.enums';
 import { useSelect } from '@/components/select/.partials/hooks/hook';
-import styles from '@/components/select/.partials/styles/component.module.css';
+import styles from '@/components/select/.partials/styles/styles.module.css';
 import { Input } from '@/components/input';
 import classNames from 'classnames';
 import React, { type ChangeEvent } from 'react';

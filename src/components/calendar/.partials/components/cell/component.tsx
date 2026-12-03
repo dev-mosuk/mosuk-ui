@@ -4,7 +4,7 @@ import React from 'react';
 import { CalendarCell as CalendarCellPrimitive } from 'react-aria-components/Calendar';
 
 import type { CalendarCellProps } from '@/components/calendar/.partials/components/cell/component.interface';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 import { calendarClassName } from '@/components/calendar/.partials/utilities/util';
 
 export function CalendarCell({

@@ -5,7 +5,7 @@ import {
   BUTTON_ACTIONS_DEFAULT_IS_DISABLED,
   BUTTON_ACTIONS_DEFAULT_ORIENTATION,
 } from '@/components/button-actions/.partials/constants/component.constants';
-import styles from '@/components/button-actions/.partials/styles/component.module.css';
+import styles from '@/components/button-actions/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

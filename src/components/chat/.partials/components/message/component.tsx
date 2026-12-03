@@ -1,7 +1,7 @@
 import { ChatMessageAvatar } from '@/components/chat/.partials/components/message-avatar/component';
 import { ChatMessageStatus } from '@/components/chat/.partials/components/message/component.enums';
 import { ChatMessageProps } from '@/components/chat/.partials/components/message/component.interface';
-import styles from '@/components/chat/.partials/styles/component.module.css';
+import styles from '@/components/chat/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import { Check, CheckCheck } from 'lucide-react';
 import React, { Children, isValidElement, type ReactNode } from 'react';

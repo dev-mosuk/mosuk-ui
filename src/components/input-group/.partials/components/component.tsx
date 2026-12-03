@@ -3,9 +3,8 @@
 import type { InputGroupProps } from '@/components/input-group/.partials/components/component.interface';
 import { InputGroupPostfix } from '@/components/input-group/.partials/components/postfix/component';
 import { InputGroupPrefix } from '@/components/input-group/.partials/components/prefix/component';
-import { INPUT_GROUP_DEFAULT_SIZE } from '@/components/input-group/.partials/constants/component.constants';
 import { InputGroupContext } from '@/components/input-group/.partials/providers/context/context';
-import styles from '@/components/input-group/.partials/styles/component.module.css';
+import styles from '@/components/input-group/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   Children,
@@ -59,7 +58,7 @@ export function InputGroup({
     [setPrefixWidth, setPostfixWidth],
   );
 
-  let resolvedSize = size ?? INPUT_GROUP_DEFAULT_SIZE;
+  let resolvedSize = size;
 
   const wrappedChildren = Children.map(children, (child) => {
     if (!isValidElement(child) || isInputGroupSlot(child.type)) {
@@ -67,7 +66,7 @@ export function InputGroup({
     }
 
     const props = child.props as InheritProps;
-    resolvedSize = props.size ?? size ?? INPUT_GROUP_DEFAULT_SIZE;
+    resolvedSize = props.size ?? size;
 
     return cloneElement(child as ReactElement<InheritProps>, {
       size: props.size ?? size,
@@ -89,7 +88,9 @@ export function InputGroup({
         data-variant={variant || undefined}
         style={
           {
-            '--input-size': resolvedSize,
+            ...(resolvedSize != null
+              ? { '--input-size-prop': resolvedSize }
+              : null),
             '--input-group-prefix': `${prefixWidth}px`,
             '--input-group-postfix': `${postfixWidth}px`,
             ...style,

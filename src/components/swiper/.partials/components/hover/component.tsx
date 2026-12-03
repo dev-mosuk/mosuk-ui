@@ -1,7 +1,7 @@
 'use client';
 
 import { SwiperHoverProps } from '@/components/swiper/.partials/components/hover/component.interface';
-import styles from '@/components/swiper/.partials/styles/component.module.css';
+import styles from '@/components/swiper/.partials/styles/styles.module.css';
 import { swiperSlideCount } from '@/components/swiper/.partials/utilities/util';
 import classNames from 'classnames';
 import React, { useEffect, useState } from 'react';

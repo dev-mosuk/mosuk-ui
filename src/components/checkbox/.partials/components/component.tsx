@@ -1,17 +1,16 @@
 import { CheckboxProps } from '@/components/checkbox/.partials/components/component.interface';
 import {
   CHECKBOX_DEFAULT_ANIMATION,
-  CHECKBOX_DEFAULT_SIZE,
-  CHECKBOX_DEFAULT_VARIANT,
+  CHECKBOX_DEFAULT_VARIANT
 } from '@/components/checkbox/.partials/constants/component.constants';
-import styles from '@/components/checkbox/.partials/styles/component.module.css';
+import styles from '@/components/checkbox/.partials/styles/styles.module.css';
 import { Checkbox as BaseCheckbox } from '@base-ui/react';
 import classNames from 'classnames';
 import React, { type CSSProperties, useId } from 'react';
 
 export function Checkbox({
   ref,
-  size = CHECKBOX_DEFAULT_SIZE,
+  size,
   variant = CHECKBOX_DEFAULT_VARIANT,
   animation = CHECKBOX_DEFAULT_ANIMATION,
   defaultSelected,
@@ -48,11 +47,11 @@ export function Checkbox({
       data-invalid={isInvalid || undefined}
       data-variant={variant}
       data-animation={animation}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       style={
         {
-          '--checkbox-size': size,
-          ...style,
+          ...(size != null ? { '--checkbox-size-prop': size } : null),
+          ...style
         } as CSSProperties
       }
       onCheckedChange={(checked) => onChange?.(checked)}

@@ -17,7 +17,7 @@ import {
   useCalendarState,
   useCalendarYearPickerState,
 } from '@/components/calendar/.partials/hooks/hook';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 import { getYearRange } from '@/components/calendar/.partials/utilities/util';
 
 export function CalendarYearPickerGrid({

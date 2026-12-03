@@ -1,6 +1,6 @@
 import { Input } from '@/components/input';
 import type { InputOtpInputProps } from '@/components/input-otp/.partials/components/input/component.interface';
-import styles from '@/components/input-otp/.partials/styles/component.module.css';
+import styles from '@/components/input-otp/.partials/styles/styles.module.css';
 import { OTPField } from '@base-ui/react/otp-field';
 import classNames from 'classnames';
 import React from 'react';

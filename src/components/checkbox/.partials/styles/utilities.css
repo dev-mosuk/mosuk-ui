@@ -1,0 +1,5 @@
+/* CHECKBOX SIZE */
+
+@utility checkbox-size-* {
+  --checkbox-size: --value(integer, [integer]);
+}

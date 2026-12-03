@@ -7,7 +7,7 @@ import {
   BREADCRUMBS_DEFAULT_VARIANT,
 } from '@/components/breadcrumbs/.partials/constants/component.constants';
 import { useScroll } from '@/components/breadcrumbs/.partials/hooks/scroll';
-import styles from '@/components/breadcrumbs/.partials/styles/component.module.css';
+import styles from '@/components/breadcrumbs/.partials/styles/styles.module.css';
 import { Button } from '@/components/button';
 import classNames from 'classnames';
 import React, {

@@ -1,6 +1,6 @@
 import { Button } from '@/components/button';
 import type { EmptyButtonProps } from '@/components/empty/.partials/components/button/component.interface';
-import styles from '@/components/empty/.partials/styles/component.module.css';
+import styles from '@/components/empty/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

@@ -1,6 +1,6 @@
 import { CellSliderThumb } from '@/components/slider-cell/.partials/components/thumb/component';
 import { CellSliderTrackProps } from '@/components/slider-cell/.partials/components/track/component.interface';
-import styles from '@/components/slider-cell/.partials/styles/component.module.css';
+import styles from '@/components/slider-cell/.partials/styles/styles.module.css';
 import { Slider } from '@base-ui/react/slider';
 import classNames from 'classnames';
 import React, { Children, isValidElement, type ReactElement, type ReactNode } from 'react';

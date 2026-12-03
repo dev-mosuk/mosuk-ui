@@ -2,7 +2,7 @@
 
 import type { CounterFlipProps } from '@/components/counter/.partials/components/flip/component.interface';
 import { useCounter } from '@/components/counter/.partials/hooks/hook';
-import styles from '@/components/counter/.partials/styles/component.module.css';
+import styles from '@/components/counter/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType, useMemo } from 'react';
 

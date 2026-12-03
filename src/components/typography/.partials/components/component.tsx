@@ -11,7 +11,7 @@ import {
   TypographyPress,
   TypographyType,
 } from '@/components/typography/.partials/enums/component.enums';
-import styles from '@/components/typography/.partials/styles/component.module.css';
+import styles from '@/components/typography/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

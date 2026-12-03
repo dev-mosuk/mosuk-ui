@@ -2,7 +2,7 @@
 
 import type { ImageFallbackProps } from '@/components/image/.partials/components/fallback/component.interface';
 import { useImage } from '@/components/image/.partials/hooks/hook';
-import styles from '@/components/image/.partials/styles/component.module.css';
+import styles from '@/components/image/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType, useEffect, useState } from 'react';
 

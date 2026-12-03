@@ -4,7 +4,7 @@ import {
   NAVIGATION_MENU_OVERVIEW_DEFAULT_SIDE_OFFSET,
 } from '@/components/navigation-menu/.partials/constants/component.constants';
 import { useNavigationMenu } from '@/components/navigation-menu/.partials/hooks/hook';
-import styles from '@/components/navigation-menu/.partials/styles/component.module.css';
+import styles from '@/components/navigation-menu/.partials/styles/styles.module.css';
 import { NavigationMenu as BaseUINavigationMenu } from '@base-ui/react/navigation-menu';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';

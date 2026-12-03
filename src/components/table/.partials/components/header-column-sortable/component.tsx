@@ -6,7 +6,7 @@ import React from 'react';
 
 import type { TableHeaderColumnSortableProps } from '@/components/table/.partials/components/header-column-sortable/component.interface';
 import { TABLE_HEADER_COLUMN_SORTABLE_DEFAULT_SHOW_INDICATOR } from '@/components/table/.partials/constants/component.constants';
-import styles from '@/components/table/.partials/styles/component.module.css';
+import styles from '@/components/table/.partials/styles/styles.module.css';
 
 export function TableHeaderColumnSortable({
   ref,

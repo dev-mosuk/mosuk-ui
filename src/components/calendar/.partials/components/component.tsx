@@ -24,7 +24,7 @@ import {
   CalendarDayViewProvider,
   CalendarYearPickerProvider,
 } from '@/components/calendar/.partials/providers/provider';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 import {
   calendarClassName,
   getGregorianYearOffset,

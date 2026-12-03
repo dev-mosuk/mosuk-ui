@@ -3,10 +3,9 @@ import {
   PROGRESS_BAR_DEFAULT_IS_LOADING,
   PROGRESS_BAR_DEFAULT_MAX,
   PROGRESS_BAR_DEFAULT_MIN,
-  PROGRESS_BAR_DEFAULT_SIZE,
-  PROGRESS_BAR_DEFAULT_VARIANT,
+  PROGRESS_BAR_DEFAULT_VARIANT
 } from '@/components/progress-bar/.partials/constants/component.constants';
-import styles from '@/components/progress-bar/.partials/styles/component.module.css';
+import styles from '@/components/progress-bar/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties } from 'react';
 
@@ -20,7 +19,7 @@ function progressBarPercent(value: number, min: number, max: number) {
 }
 
 export function ProgressBar({
-  size = PROGRESS_BAR_DEFAULT_SIZE,
+  size,
   variant = PROGRESS_BAR_DEFAULT_VARIANT,
   value = PROGRESS_BAR_DEFAULT_MIN,
   min = PROGRESS_BAR_DEFAULT_MIN,
@@ -41,7 +40,7 @@ export function ProgressBar({
       aria-valuemin={min}
       aria-valuemax={max}
       aria-valuenow={isLoading ? undefined : value}
-      data-size={size}
+      data-size={size != null ? size : undefined}
       data-variant={variant}
       data-min={min}
       data-max={max}
@@ -49,11 +48,11 @@ export function ProgressBar({
       data-loading={isLoading || undefined}
       style={
         {
-          '--progress-bar-size': size,
+          ...(size != null ? { '--progress-bar-size-prop': size } : null),
           ...(isLoading
             ? undefined
             : { '--progress-bar-value': `${percent}%` }),
-          ...style,
+          ...style
         } as CSSProperties
       }
       className={classNames(

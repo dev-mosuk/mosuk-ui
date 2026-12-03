@@ -1,5 +1,5 @@
 import { ChartLegendItemProps } from '@/components/chart-legend/.partials/components/item/component.interface';
-import styles from '@/components/chart-legend/.partials/styles/component.module.css';
+import styles from '@/components/chart-legend/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

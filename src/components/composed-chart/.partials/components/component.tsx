@@ -5,7 +5,7 @@ import {
   COMPOSED_CHART_DEFAULT_MARGIN,
   COMPOSED_CHART_Y_AXIS_DEFAULT_WIDTH,
 } from '@/components/composed-chart/.partials/constants/component.constants';
-import styles from '@/components/composed-chart/.partials/styles/component.module.css';
+import styles from '@/components/composed-chart/.partials/styles/styles.module.css';
 import { adaptAxisChildren } from '@/components/composed-chart/.partials/utilities/adapt-axis-children';
 import classNames from 'classnames';
 import React from 'react';

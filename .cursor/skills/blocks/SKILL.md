@@ -17,7 +17,7 @@ Rule: `.cursor/rules/blocks.mdc`
 {feature}/
 ├── index.ts
 └── .partials/
-    ├── styles/component.module.css
+    ├── styles/styles.module.css
     ├── components/{component.tsx, component.interface.ts, {part}/, {part}-{child}/}
     ├── constants/component.constants.ts  ← defaults пропов, если есть
     ├── providers/                    ← если sub-parts делят state

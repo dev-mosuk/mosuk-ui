@@ -1,5 +1,5 @@
 import { DialogViewportPopupBodyProps } from '@/components/dialog/.partials/components/viewport-popup-body/component.interface';
-import styles from '@/components/dialog/.partials/styles/component.module.css';
+import styles from '@/components/dialog/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type ElementType } from 'react';
 

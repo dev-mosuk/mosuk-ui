@@ -1,0 +1,5 @@
+/* CHIP SIZE */
+
+@utility chip-size-* {
+  --chip-size: --value(integer, [integer]);
+}

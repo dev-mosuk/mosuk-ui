@@ -2,9 +2,8 @@
 
 import { Button } from '@/components/button';
 import { TabsHeaderIndicatorProps } from '@/components/tabs/.partials/components/header-indicator/component.interface';
-import { TABS_DEFAULT_SIZE } from '@/components/tabs/.partials/constants/component.constants';
 import { useTabs } from '@/components/tabs/.partials/hooks/hook';
-import styles from '@/components/tabs/.partials/styles/component.module.css';
+import styles from '@/components/tabs/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   CSSProperties,
@@ -42,8 +41,8 @@ export function TabsHeaderIndicator<C = 'figure'>({
   ...rest
 }: TabsHeaderIndicatorProps<C>) {
   const { size: tabsSize } = useTabs();
-  const parentSize = tabsSize ?? TABS_DEFAULT_SIZE;
-  const indicatorSize = sizeProp ?? Math.max(1, parentSize - 0.25);
+  const indicatorSize =
+    sizeProp ?? (tabsSize != null ? Math.max(1, tabsSize - 0.25) : undefined);
 
   const nodeRef = useRef<HTMLElement | null>(null);
   const lastLayoutRef = useRef<IndicatorLayout | null>(null);
@@ -128,7 +127,7 @@ export function TabsHeaderIndicator<C = 'figure'>({
       {...(rest as Button.Props<C>)}
       as={(as ?? 'figure') as C}
       ref={setRefs}
-      size={indicatorSize}
+      {...(indicatorSize != null ? { size: indicatorSize } : null)}
       variant={rest.variant ?? Button.ENUMS.Variant.Ghost}
       press={rest.press ?? Button.ENUMS.Press.None}
       role='presentation'

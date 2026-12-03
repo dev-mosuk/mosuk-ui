@@ -3,7 +3,7 @@
 import { Popover } from '@/components/popover';
 import type { SelectOverviewProps } from '@/components/select/.partials/components/overview/component.interface';
 import { SELECT_OVERVIEW_DEFAULT_SIDE_OFFSET } from '@/components/select/.partials/constants/component.constants';
-import styles from '@/components/select/.partials/styles/component.module.css';
+import styles from '@/components/select/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 

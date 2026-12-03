@@ -1,7 +1,7 @@
 'use client';
 
 import { SwiperPrevProps } from '@/components/swiper/.partials/components/prev/component.interface';
-import styles from '@/components/swiper/.partials/styles/component.module.css';
+import styles from '@/components/swiper/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import { ChevronLeft } from 'lucide-react';
 import React, {

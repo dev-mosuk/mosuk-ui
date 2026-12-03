@@ -7,7 +7,7 @@ import { CalendarGridBody as CalendarGridBodyPrimitive } from 'react-aria-compon
 import { CalendarDayViewGridBody } from '@/components/calendar/.partials/components/grid-body-day-view/component';
 import type { CalendarGridBodyProps } from '@/components/calendar/.partials/components/grid-body/component.interface';
 import { useCalendarDayView } from '@/components/calendar/.partials/hooks/hook';
-import styles from '@/components/calendar/.partials/styles/component.module.css';
+import styles from '@/components/calendar/.partials/styles/styles.module.css';
 
 export function CalendarGridBody({
   children,

@@ -1,6 +1,6 @@
 import { FieldsetProps } from '@/components/fieldset/.partials/components/component.interface';
 import { FieldsetProvider } from '@/components/fieldset/.partials/providers/provider';
-import styles from '@/components/fieldset/.partials/styles/component.module.css';
+import styles from '@/components/fieldset/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { ElementType } from 'react';
 

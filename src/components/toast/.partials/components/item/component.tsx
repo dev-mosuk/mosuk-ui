@@ -5,7 +5,7 @@ import {
   TOAST_DEFAULT_VARIANT,
   ToastTypeConstant,
 } from '@/components/toast/.partials/constants/component.constants';
-import styles from '@/components/toast/.partials/styles/component.module.css';
+import styles from '@/components/toast/.partials/styles/styles.module.css';
 import { Typography } from '@/components/typography';
 import { ToastsService } from '@/services/toasts';
 import { Toast as BaseUiToast } from '@base-ui/react/toast';

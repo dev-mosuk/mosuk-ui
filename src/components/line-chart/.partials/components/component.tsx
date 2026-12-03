@@ -5,7 +5,7 @@ import {
   LINE_CHART_DEFAULT_MARGIN,
   LINE_CHART_Y_AXIS_DEFAULT_WIDTH,
 } from '@/components/line-chart/.partials/constants/component.constants';
-import styles from '@/components/line-chart/.partials/styles/component.module.css';
+import styles from '@/components/line-chart/.partials/styles/styles.module.css';
 import { adaptAxisChildren } from '@/components/line-chart/.partials/utilities/adapt-axis-children';
 import classNames from 'classnames';
 import React from 'react';

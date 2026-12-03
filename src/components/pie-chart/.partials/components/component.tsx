@@ -1,7 +1,7 @@
 'use client';
 
 import { PieChartProps } from '@/components/pie-chart/.partials/components/component.interface';
-import styles from '@/components/pie-chart/.partials/styles/component.module.css';
+import styles from '@/components/pie-chart/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 import { PieChart as RechartsChart, ResponsiveContainer } from 'recharts';

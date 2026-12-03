@@ -8,7 +8,7 @@ import {
   RADIAL_CHART_DEFAULT_OUTER_RADIUS,
   RADIAL_CHART_DEFAULT_START_ANGLE,
 } from '@/components/radial-chart/.partials/constants/component.constants';
-import styles from '@/components/radial-chart/.partials/styles/component.module.css';
+import styles from '@/components/radial-chart/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React from 'react';
 import { RadialBarChart as RechartsChart, ResponsiveContainer } from 'recharts';

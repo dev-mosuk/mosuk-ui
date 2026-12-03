@@ -4,7 +4,7 @@ import {
   SEGMENT_DEFAULT_VARIANT,
 } from '@/components/segment/.partials/constants/component.constants';
 import { SegmentProvider } from '@/components/segment/.partials/providers/provider';
-import styles from '@/components/segment/.partials/styles/component.module.css';
+import styles from '@/components/segment/.partials/styles/styles.module.css';
 import { scrollSegmentOptionIntoView } from '@/components/segment/.partials/utilities/scroll-segment-option-into-view';
 import { Tabs } from '@base-ui/react/tabs';
 import classNames from 'classnames';
@@ -13,6 +13,7 @@ import React, {
   useCallback,
   useEffect,
   useRef,
+  type CSSProperties,
   type ElementType,
 } from 'react';
 
@@ -165,7 +166,12 @@ export function Segment<C = 'div'>({
             onClickCapture={handleClickCapture}
             data-size={size != null ? size : undefined}
             data-variant={variant}
-            style={style}
+            style={
+              {
+                ...(size != null ? { '--button-size-prop': size } : null),
+                ...style,
+              } as CSSProperties
+            }
             className={classNames(
               'mosuk-segment',
               'group/segment',

@@ -6,7 +6,7 @@ export interface StepperContextProps {
   step: number;
   onStepChange?: (step: number) => void;
   orientation: StepperOrientation;
-  size: number;
+  size?: number;
   isClickable: boolean;
   stepCount: number;
 }

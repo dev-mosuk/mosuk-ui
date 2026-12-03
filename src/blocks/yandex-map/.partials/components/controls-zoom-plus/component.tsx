@@ -1,6 +1,6 @@
 import type { YandexMapControlsZoomPlusProps } from '@/blocks/yandex-map/.partials/components/controls-zoom-plus/component.interface';
 import { YMapZoomContext } from '@/blocks/yandex-map/.partials/providers/context/context';
-import styles from '@/blocks/yandex-map/.partials/styles/component.module.css';
+import styles from '@/blocks/yandex-map/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import { Plus } from 'lucide-react';
 import React, { useContext } from 'react';

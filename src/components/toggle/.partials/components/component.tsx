@@ -4,7 +4,7 @@ import {
   TOGGLE_DEFAULT_VARIANT,
 } from '@/components/toggle/.partials/constants/component.constants';
 import { ToggleProvider } from '@/components/toggle/.partials/providers/provider';
-import styles from '@/components/toggle/.partials/styles/component.module.css';
+import styles from '@/components/toggle/.partials/styles/styles.module.css';
 import { scrollToggleOptionIntoView } from '@/components/toggle/.partials/utilities/scroll-toggle-option-into-view';
 import { Tabs } from '@base-ui/react/tabs';
 import classNames from 'classnames';

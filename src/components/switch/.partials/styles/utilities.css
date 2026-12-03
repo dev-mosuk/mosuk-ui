@@ -1,0 +1,5 @@
+/* SWITCH SIZE */
+
+@utility switch-size-* {
+  --switch-size: --value(integer, [integer]);
+}

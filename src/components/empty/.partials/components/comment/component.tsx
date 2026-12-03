@@ -1,5 +1,5 @@
 import type { EmptyCommentProps } from '@/components/empty/.partials/components/comment/component.interface';
-import styles from '@/components/empty/.partials/styles/component.module.css';
+import styles from '@/components/empty/.partials/styles/styles.module.css';
 import { Typography } from '@/components/typography';
 import classNames from 'classnames';
 import React from 'react';

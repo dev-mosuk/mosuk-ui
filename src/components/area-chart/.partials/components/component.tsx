@@ -5,7 +5,7 @@ import {
   AREA_CHART_DEFAULT_MARGIN,
   AREA_CHART_Y_AXIS_DEFAULT_WIDTH,
 } from '@/components/area-chart/.partials/constants/component.constants';
-import styles from '@/components/area-chart/.partials/styles/component.module.css';
+import styles from '@/components/area-chart/.partials/styles/styles.module.css';
 import { adaptAxisChildren } from '@/components/area-chart/.partials/utilities/adapt-axis-children';
 import classNames from 'classnames';
 import React from 'react';

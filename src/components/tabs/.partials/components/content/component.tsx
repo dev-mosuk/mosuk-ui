@@ -7,7 +7,7 @@ import {
   TABS_CONTENT_DEFAULT_VARIANT,
 } from '@/components/tabs/.partials/constants/component.constants';
 import { useTabs } from '@/components/tabs/.partials/hooks/hook';
-import styles from '@/components/tabs/.partials/styles/component.module.css';
+import styles from '@/components/tabs/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {
   Children,

@@ -1,0 +1,5 @@
+/* INPUT SIZE */
+
+@utility input-size-* {
+  --input-size: --value(integer, [integer]);
+}
