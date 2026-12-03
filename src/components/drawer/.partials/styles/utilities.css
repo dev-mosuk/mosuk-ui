@@ -1,1 +1,31 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility drawer-direction-top {
+  --drawer-direction: top;
+}
+
+@utility drawer-direction-left {
+  --drawer-direction: left;
+}
+
+@utility drawer-direction-right {
+  --drawer-direction: right;
+}
+
+@utility drawer-direction-bottom {
+  --drawer-direction: bottom;
+}
+
+@utility drawer-direction-center {
+  --drawer-direction: center;
+}
+
+@utility drawer-variant-primary {
+  --drawer-variant: primary;
+}
+
+@utility drawer-variant-secondary {
+  --drawer-variant: secondary;
+}
+
+@utility drawer-variant-tertiary {
+  --drawer-variant: tertiary;
+}

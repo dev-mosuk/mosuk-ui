@@ -146,15 +146,18 @@
           }
         }
 
-        &[data-variant='primary'] {
+        &[data-variant='primary'],
+        &:where(:global(.accordion-content-variant-primary)) {
           --accordion-content-bg: var(--color-white);
         }
 
-        &[data-variant='secondary'] {
+        &[data-variant='secondary'],
+        &:where(:global(.accordion-content-variant-secondary)) {
           --accordion-content-bg: var(--color-zinc-50);
         }
 
-        &[data-variant='tertiary'] {
+        &[data-variant='tertiary'],
+        &:where(:global(.accordion-content-variant-tertiary)) {
           --accordion-content-bg: var(--color-zinc-100);
         }
       }
@@ -167,15 +170,18 @@
     .accordion {
       .item {
         .content {
-          &[data-variant='primary'] {
+          &[data-variant='primary'],
+          &:where(:global(.accordion-content-variant-primary)) {
             --accordion-content-bg: var(--color-zinc-950);
           }
 
-          &[data-variant='secondary'] {
+          &[data-variant='secondary'],
+          &:where(:global(.accordion-content-variant-secondary)) {
             --accordion-content-bg: var(--color-zinc-900);
           }
 
-          &[data-variant='tertiary'] {
+          &[data-variant='tertiary'],
+          &:where(:global(.accordion-content-variant-tertiary)) {
             --accordion-content-bg: var(--color-zinc-800);
           }
         }

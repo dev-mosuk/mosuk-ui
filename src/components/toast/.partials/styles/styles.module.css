@@ -138,7 +138,8 @@
       width: 100%;
     }
 
-    &[data-type='default'] {
+    &[data-type='default'],
+    &:where(:global(.toast-type-default)) {
       .icon {
         color: var(--color-zinc-500);
       }
@@ -149,7 +150,8 @@
       }
     }
 
-    &[data-type='primary'] {
+    &[data-type='primary'],
+    &:where(:global(.toast-type-primary)) {
       .icon {
         color: var(--color-primary-500);
       }
@@ -160,7 +162,8 @@
       }
     }
 
-    &[data-type='success'] {
+    &[data-type='success'],
+    &:where(:global(.toast-type-success)) {
       .icon {
         color: var(--color-green-500);
       }
@@ -171,7 +174,8 @@
       }
     }
 
-    &[data-type='warning'] {
+    &[data-type='warning'],
+    &:where(:global(.toast-type-warning)) {
       .icon {
         color: var(--color-orange-500);
       }
@@ -182,7 +186,8 @@
       }
     }
 
-    &[data-type='danger'] {
+    &[data-type='danger'],
+    &:where(:global(.toast-type-danger)) {
       .icon {
         color: var(--color-red-500);
       }
@@ -196,7 +201,8 @@
 
   :global([data-theme='dark']) {
     .toast {
-      &[data-type='default'] {
+      &[data-type='default'],
+    &:where(:global(.toast-type-default)) {
         .icon {
           color: var(--color-zinc-400);
         }
@@ -207,7 +213,8 @@
         }
       }
 
-      &[data-type='primary'] {
+      &[data-type='primary'],
+    &:where(:global(.toast-type-primary)) {
         .icon {
           color: var(--color-primary-400);
         }
@@ -218,7 +225,8 @@
         }
       }
 
-      &[data-type='success'] {
+      &[data-type='success'],
+    &:where(:global(.toast-type-success)) {
         .icon {
           color: var(--color-green-400);
         }
@@ -229,7 +237,8 @@
         }
       }
 
-      &[data-type='warning'] {
+      &[data-type='warning'],
+    &:where(:global(.toast-type-warning)) {
         .icon {
           color: var(--color-orange-400);
         }
@@ -240,7 +249,8 @@
         }
       }
 
-      &[data-type='danger'] {
+      &[data-type='danger'],
+    &:where(:global(.toast-type-danger)) {
         .icon {
           color: var(--color-red-400);
         }
@@ -270,21 +280,24 @@
 /* Variant */
 @layer mosuk-ui {
   .toast {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+      &:where(:global(.toast-variant-primary)) {
       --toast-bg: var(--color-white);
       --toast-color: var(--color-black);
       --toast-border: var(--color-zinc-100);
       --toast-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 2%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+      &:where(:global(.toast-variant-secondary)) {
       --toast-bg: var(--color-gray-50);
       --toast-color: var(--color-black);
       --toast-border: var(--color-zinc-100);
       --toast-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+      &:where(:global(.toast-variant-tertiary)) {
       --toast-bg: var(--color-gray-100);
       --toast-color: var(--color-black);
       --toast-border: var(--color-zinc-200);
@@ -294,21 +307,24 @@
 
   :global([data-theme='dark']) {
     .toast {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.toast-variant-primary)) {
         --toast-bg: var(--color-zinc-950);
         --toast-color: var(--color-white);
         --toast-border: var(--color-zinc-900);
         --toast-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.toast-variant-secondary)) {
         --toast-bg: var(--color-zinc-900);
         --toast-color: var(--color-white);
         --toast-border: var(--color-zinc-800);
         --toast-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.toast-variant-tertiary)) {
         --toast-bg: var(--color-zinc-800);
         --toast-color: var(--color-white);
         --toast-border: var(--color-zinc-700);

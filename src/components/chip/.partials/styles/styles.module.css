@@ -70,7 +70,9 @@
       pointer-events: none;
     }
 
-    &[data-format='icon'] {
+    &[data-format='icon'],
+
+    &:where(:global(.chip-format-icon)) {
       width: calc(var(--spacing) * var(--chip-size, var(--chip-size-prop)));
       height: calc(var(--spacing) * var(--chip-size, var(--chip-size-prop)));
       min-width: calc(var(--spacing) * var(--chip-size, var(--chip-size-prop)));
@@ -93,27 +95,36 @@
 /* Variant */
 @layer mosuk-ui {
   .chip {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.chip-variant-primary)) {
       --chip-bg: var(--chip-fill);
       --chip-color: var(--chip-on-fill);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+
+    &:where(:global(.chip-variant-secondary)) {
       --chip-bg: var(--chip-soft);
       --chip-color: var(--chip-on-soft);
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+
+    &:where(:global(.chip-variant-tertiary)) {
       --chip-bg: var(--chip-neutral);
       --chip-color: var(--chip-ink);
     }
 
-    &[data-variant='ghost'] {
+    &[data-variant='ghost'],
+
+    &:where(:global(.chip-variant-ghost)) {
       --chip-bg: transparent;
       --chip-color: var(--chip-ink);
     }
 
-    &[data-color='accent'] {
+    &[data-color='accent'],
+
+    &:where(:global(.chip-color-accent)) {
       --chip-fill: var(--color-primary-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: var(--color-primary-100);
@@ -121,7 +132,9 @@
       --chip-ink: var(--color-primary-500);
     }
 
-    &[data-color='default'] {
+    &[data-color='default'],
+
+    &:where(:global(.chip-color-default)) {
       --chip-fill: var(--color-zinc-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: var(--color-zinc-100);
@@ -130,7 +143,9 @@
       --chip-neutral: var(--color-zinc-100);
     }
 
-    &[data-color='success'] {
+    &[data-color='success'],
+
+    &:where(:global(.chip-color-success)) {
       --chip-fill: var(--color-green-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: var(--color-green-100);
@@ -138,7 +153,9 @@
       --chip-ink: var(--color-green-500);
     }
 
-    &[data-color='warning'] {
+    &[data-color='warning'],
+
+    &:where(:global(.chip-color-warning)) {
       --chip-fill: var(--color-yellow-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: var(--color-yellow-100);
@@ -146,7 +163,9 @@
       --chip-ink: var(--color-yellow-500);
     }
 
-    &[data-color='danger'] {
+    &[data-color='danger'],
+
+    &:where(:global(.chip-color-danger)) {
       --chip-fill: var(--color-red-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: var(--color-red-100);
@@ -156,7 +175,8 @@
   }
 
   :global([data-theme='dark']) .chip {
-    &[data-color='accent'] {
+    &[data-color='accent'],
+    &:where(:global(.chip-color-accent)) {
       --chip-fill: var(--color-primary-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: color-mix(in oklab,
@@ -167,7 +187,9 @@
       --chip-neutral: var(--color-zinc-800);
     }
 
-    &[data-color='default'] {
+    &[data-color='default'],
+
+    &:where(:global(.chip-color-default)) {
       --chip-fill: var(--color-zinc-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: color-mix(in oklab,
@@ -178,7 +200,9 @@
       --chip-neutral: var(--color-zinc-800);
     }
 
-    &[data-color='success'] {
+    &[data-color='success'],
+
+    &:where(:global(.chip-color-success)) {
       --chip-fill: var(--color-green-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: color-mix(in oklab,
@@ -189,7 +213,9 @@
       --chip-neutral: var(--color-zinc-800);
     }
 
-    &[data-color='warning'] {
+    &[data-color='warning'],
+
+    &:where(:global(.chip-color-warning)) {
       --chip-fill: var(--color-yellow-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: color-mix(in oklab,
@@ -200,7 +226,9 @@
       --chip-neutral: var(--color-zinc-800);
     }
 
-    &[data-color='danger'] {
+    &[data-color='danger'],
+
+    &:where(:global(.chip-color-danger)) {
       --chip-fill: var(--color-red-500);
       --chip-on-fill: var(--color-white);
       --chip-soft: color-mix(in oklab,
@@ -218,7 +246,8 @@
   .chip {
 
     &[data-loading]::after,
-    &[data-animation='shimmer']::after {
+    &[data-animation='shimmer'],
+    &:where(:global(.chip-animation-shimmer))::after {
       position: absolute;
       inset: 0;
       z-index: 1;
@@ -244,7 +273,8 @@
     .chip {
 
       &[data-loading]::after,
-      &[data-animation='shimmer']::after {
+      &[data-animation='shimmer'],
+      &:where(:global(.chip-animation-shimmer))::after {
         animation: none;
 
         opacity: 0.35;

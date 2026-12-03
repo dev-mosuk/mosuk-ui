@@ -1,1 +1,55 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* IMAGE SIZE */
+
+@utility image-size-* {
+  --image-size: --value(integer, [integer]);
+}
+
+/* IMAGE VARIANT */
+
+@utility image-variant-primary {
+  --image-variant: primary;
+}
+
+@utility image-variant-secondary {
+  --image-variant: secondary;
+}
+
+@utility image-variant-tertiary {
+  --image-variant: tertiary;
+}
+
+@utility image-variant-outline {
+  --image-variant: outline;
+}
+
+@utility image-variant-transparent {
+  --image-variant: transparent;
+}
+
+/* IMAGE ANIMATION */
+
+@utility image-animation-none {
+  --image-animation: none;
+}
+
+@utility image-animation-shimmer {
+  --image-animation: shimmer;
+}
+
+/* IMAGE PRESS */
+
+@utility image-press-none {
+  --image-press-mode: none;
+}
+
+@utility image-press-scale {
+  --image-press-mode: scale;
+}
+
+@utility image-press-highlight {
+  --image-press-mode: highlight;
+}
+
+@utility image-press-ripple {
+  --image-press-mode: ripple;
+}

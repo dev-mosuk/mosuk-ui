@@ -22,13 +22,17 @@
     }
 
     &[data-overlap='ring']:not([data-grid]) :global(.mosuk-avatar),
-    &[data-overlap='ring']:not([data-grid]) .count {
+    &:where(:global(.avatar-group-overlap-ring)):not([data-grid]) :global(.mosuk-avatar),
+    &[data-overlap='ring']:not([data-grid]) .count,
+    &:where(:global(.avatar-group-overlap-ring)):not([data-grid]) .count {
       position: relative;
 
       box-shadow: 0 0 0 var(--avatar-group-seam) var(--color-white);
     }
 
     &[data-overlap='clip']:not([data-grid])
+      :global(.mosuk-avatar:not(:last-child)),
+    &:where(:global(.avatar-group-overlap-clip)):not([data-grid])
       :global(.mosuk-avatar:not(:last-child)) {
       --avatar-group-cut-size: calc(
         var(--avatar-length, 2.5rem) + 2 * var(--avatar-group-seam)
@@ -90,8 +94,13 @@
 
     &[data-overlap='clip']:not([data-grid]):dir(rtl)
       :global(.mosuk-avatar:not(:last-child)),
+    &:where(:global(.avatar-group-overlap-clip)):not([data-grid]):dir(rtl)
+      :global(.mosuk-avatar:not(:last-child)),
     :dir(rtl)
       &[data-overlap='clip']:not([data-grid])
+      :global(.mosuk-avatar:not(:last-child)),
+    :dir(rtl)
+      &:where(:global(.avatar-group-overlap-clip)):not([data-grid])
       :global(.mosuk-avatar:not(:last-child)) {
       --avatar-group-cut-x: calc(
         var(--avatar-group-overlap) - var(--avatar-length, 2.5rem) -
@@ -100,6 +109,9 @@
     }
 
     &[data-overlap='clip']:not([data-grid])
+      :global(.mosuk-avatar:not(:last-child))
+      :global(.mosuk-avatar-fallback),
+    &:where(:global(.avatar-group-overlap-clip)):not([data-grid])
       :global(.mosuk-avatar:not(:last-child))
       :global(.mosuk-avatar-fallback) {
       box-sizing: border-box;

@@ -1,1 +1,29 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* PROGRESS CIRCLE SIZE */
+
+@utility progress-circle-size-* {
+  --progress-circle-size: --value(integer, [integer]);
+}
+
+/* PROGRESS CIRCLE STROKE */
+
+@utility progress-circle-stroke-* {
+  --progress-circle-stroke: --value(integer, [integer]);
+}
+
+/* PROGRESS CIRCLE VARIANT */
+
+@utility progress-circle-variant-primary {
+  --progress-circle-variant: primary;
+}
+
+@utility progress-circle-variant-secondary {
+  --progress-circle-variant: secondary;
+}
+
+@utility progress-circle-variant-tertiary {
+  --progress-circle-variant: tertiary;
+}
+
+@utility progress-circle-variant-outline {
+  --progress-circle-variant: outline;
+}

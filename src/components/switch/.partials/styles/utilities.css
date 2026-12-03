@@ -3,3 +3,19 @@
 @utility switch-size-* {
   --switch-size: --value(integer, [integer]);
 }
+
+@utility switch-variant-primary {
+  --switch-variant: primary;
+}
+
+@utility switch-variant-secondary {
+  --switch-variant: secondary;
+}
+
+@utility switch-variant-tertiary {
+  --switch-variant: tertiary;
+}
+
+@utility switch-variant-outline {
+  --switch-variant: outline;
+}

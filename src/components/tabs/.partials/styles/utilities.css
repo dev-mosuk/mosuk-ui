@@ -1,1 +1,31 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility tabs-orientation-horizontal {
+  --tabs-orientation: horizontal;
+}
+
+@utility tabs-orientation-vertical {
+  --tabs-orientation: vertical;
+}
+
+@utility tabs-variant-primary {
+  --tabs-variant: primary;
+}
+
+@utility tabs-variant-secondary {
+  --tabs-variant: secondary;
+}
+
+@utility tabs-variant-tertiary {
+  --tabs-variant: tertiary;
+}
+
+@utility tabs-content-variant-primary {
+  --tabs-content-variant: primary;
+}
+
+@utility tabs-content-variant-secondary {
+  --tabs-content-variant: secondary;
+}
+
+@utility tabs-content-variant-tertiary {
+  --tabs-content-variant: tertiary;
+}

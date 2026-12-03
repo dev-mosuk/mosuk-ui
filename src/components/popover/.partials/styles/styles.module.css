@@ -68,21 +68,24 @@
 /* Variant */
 @layer mosuk-ui {
   .content {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.popover-variant-primary)) {
       --popover-bg: var(--color-white);
       --popover-color: var(--color-black);
       --popover-border: var(--color-zinc-100);
       --popover-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 3%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.popover-variant-secondary)) {
       --popover-bg: var(--color-gray-50);
       --popover-color: var(--color-black);
       --popover-border: var(--color-zinc-100);
       --popover-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.popover-variant-tertiary)) {
       --popover-bg: var(--color-gray-100);
       --popover-color: var(--color-black);
       --popover-border: var(--color-zinc-200);
@@ -92,21 +95,24 @@
 
   :global([data-theme='dark']) {
     .content {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.popover-variant-primary)) {
         --popover-bg: var(--color-zinc-950);
         --popover-color: var(--color-white);
         --popover-border: var(--color-zinc-900);
         --popover-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.popover-variant-secondary)) {
         --popover-bg: var(--color-zinc-900);
         --popover-color: var(--color-white);
         --popover-border: var(--color-zinc-800);
         --popover-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.popover-variant-tertiary)) {
         --popover-bg: var(--color-zinc-800);
         --popover-color: var(--color-white);
         --popover-border: var(--color-zinc-700);

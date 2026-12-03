@@ -1,1 +1,23 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility segment-orientation-horizontal {
+  --segment-orientation: horizontal;
+}
+
+@utility segment-orientation-vertical {
+  --segment-orientation: vertical;
+}
+
+@utility segment-variant-primary {
+  --segment-variant: primary;
+}
+
+@utility segment-variant-secondary {
+  --segment-variant: secondary;
+}
+
+@utility segment-variant-outline {
+  --segment-variant: outline;
+}
+
+@utility segment-variant-ghost {
+  --segment-variant: ghost;
+}

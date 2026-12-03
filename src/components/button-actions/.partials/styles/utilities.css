@@ -1,1 +1,23 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility button-actions-orientation-horizontal {
+  --button-actions-orientation: horizontal;
+}
+
+@utility button-actions-orientation-vertical {
+  --button-actions-orientation: vertical;
+}
+
+@utility button-actions-align-start {
+  --button-actions-align: start;
+}
+
+@utility button-actions-align-center {
+  --button-actions-align: center;
+}
+
+@utility button-actions-align-end {
+  --button-actions-align: end;
+}
+
+@utility button-actions-align-justify {
+  --button-actions-align: justify;
+}

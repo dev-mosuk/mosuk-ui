@@ -46,13 +46,15 @@
     outline: none;
 
     .item {
+      --list-box-item-size-prop: 8;
+
       display: flex;
       align-items: center;
       gap: calc(var(--spacing) * 2);
 
       width: 100%;
 
-      padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3);
+      padding: calc(var(--spacing) * 0.25 * var(--list-box-item-size, var(--list-box-item-size-prop))) calc(var(--spacing) * 0.375 * var(--list-box-item-size, var(--list-box-item-size-prop)));
 
       color: var(--list-box-item-color);
       font-size: var(--text-base);
@@ -138,7 +140,8 @@
 @layer mosuk-ui {
   .listBox {
     .item {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.list-box-variant-primary)) {
         --list-box-item-color: var(--color-black);
         --list-box-item-bg: transparent;
         --list-box-item-border: transparent;
@@ -152,7 +155,8 @@
         --list-box-item-border-selected: transparent;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.list-box-variant-secondary)) {
         --list-box-item-color: var(--color-black);
         --list-box-item-bg: transparent;
         --list-box-item-border: transparent;
@@ -166,7 +170,8 @@
         --list-box-item-border-selected: transparent;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.list-box-variant-tertiary)) {
         --list-box-item-color: var(--color-black);
         --list-box-item-bg: transparent;
         --list-box-item-border: transparent;
@@ -180,7 +185,8 @@
         --list-box-item-border-selected: transparent;
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.list-box-variant-outline)) {
         --list-box-item-color: var(--color-black);
         --list-box-item-bg: transparent;
         --list-box-item-border: var(--color-primary-200);
@@ -194,7 +200,8 @@
         --list-box-item-border-selected: var(--color-primary-200);
       }
 
-      &[data-variant='ghost'] {
+      &[data-variant='ghost'],
+      &:where(:global(.list-box-variant-ghost)) {
         --list-box-item-color: var(--color-black);
         --list-box-item-bg: transparent;
         --list-box-item-border: transparent;
@@ -213,7 +220,8 @@
   :global([data-theme='dark']) {
     .listBox {
       .item {
-        &[data-variant='primary'] {
+        &[data-variant='primary'],
+      &:where(:global(.list-box-variant-primary)) {
           --list-box-item-color: var(--color-white);
           --list-box-item-bg: transparent;
           --list-box-item-border: transparent;
@@ -227,7 +235,8 @@
           --list-box-item-border-selected: transparent;
         }
 
-        &[data-variant='secondary'] {
+        &[data-variant='secondary'],
+      &:where(:global(.list-box-variant-secondary)) {
           --list-box-item-color: var(--color-white);
           --list-box-item-bg: transparent;
           --list-box-item-border: transparent;
@@ -241,7 +250,8 @@
           --list-box-item-border-selected: transparent;
         }
 
-        &[data-variant='tertiary'] {
+        &[data-variant='tertiary'],
+      &:where(:global(.list-box-variant-tertiary)) {
           --list-box-item-color: var(--color-white);
           --list-box-item-bg: transparent;
           --list-box-item-border: transparent;
@@ -255,7 +265,8 @@
           --list-box-item-border-selected: transparent;
         }
 
-        &[data-variant='outline'] {
+        &[data-variant='outline'],
+      &:where(:global(.list-box-variant-outline)) {
           --list-box-item-color: var(--color-white);
           --list-box-item-bg: transparent;
           --list-box-item-border: var(--color-primary-700);
@@ -269,7 +280,8 @@
           --list-box-item-border-selected: var(--color-primary-700);
         }
 
-        &[data-variant='ghost'] {
+        &[data-variant='ghost'],
+      &:where(:global(.list-box-variant-ghost)) {
           --list-box-item-color: var(--color-white);
           --list-box-item-bg: transparent;
           --list-box-item-border: transparent;

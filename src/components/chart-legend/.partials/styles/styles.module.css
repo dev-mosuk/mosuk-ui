@@ -19,6 +19,22 @@
     flex-wrap: wrap;
     align-items: center;
     gap: calc(var(--spacing) * 3);
+
+    &[data-indicator='dot'] .indicator,
+    &:where(:global(.chart-legend-indicator-dot)) .indicator {
+      width: calc(var(--spacing) * 2);
+      height: calc(var(--spacing) * 2);
+
+      border-radius: calc(infinity * 1px);
+    }
+
+    &[data-indicator='line'] .indicator,
+    &:where(:global(.chart-legend-indicator-line)) .indicator {
+      width: calc(var(--spacing) * 1);
+      height: calc(var(--spacing) * 3);
+
+      border-radius: var(--radius-xs);
+    }
   }
 
   .item {
@@ -32,34 +48,41 @@
 
     background-color: var(--chart-legend-swatch);
 
-    &[data-tone='1'] {
+    &[data-tone='1'],
+    &:where(:global(.chart-legend-tone-1)) {
       --chart-legend-swatch: var(--color-chart-1);
     }
 
-    &[data-tone='2'] {
+    &[data-tone='2'],
+    &:where(:global(.chart-legend-tone-2)) {
       --chart-legend-swatch: var(--color-chart-2);
     }
 
-    &[data-tone='3'] {
+    &[data-tone='3'],
+    &:where(:global(.chart-legend-tone-3)) {
       --chart-legend-swatch: var(--color-chart-3);
     }
 
-    &[data-tone='4'] {
+    &[data-tone='4'],
+    &:where(:global(.chart-legend-tone-4)) {
       --chart-legend-swatch: var(--color-chart-4);
     }
 
-    &[data-tone='5'] {
+    &[data-tone='5'],
+    &:where(:global(.chart-legend-tone-5)) {
       --chart-legend-swatch: var(--color-chart-5);
     }
 
-    &[data-shape='dot'] {
+    &[data-shape='dot'],
+    &:where(:global(.chart-legend-indicator-dot)) {
       width: calc(var(--spacing) * 2);
       height: calc(var(--spacing) * 2);
 
       border-radius: calc(infinity * 1px);
     }
 
-    &[data-shape='line'] {
+    &[data-shape='line'],
+    &:where(:global(.chart-legend-indicator-line)) {
       width: calc(var(--spacing) * 1);
       height: calc(var(--spacing) * 3);
 

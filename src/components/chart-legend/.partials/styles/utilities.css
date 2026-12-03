@@ -1,1 +1,31 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* CHART LEGEND INDICATOR */
+
+@utility chart-legend-indicator-dot {
+  --chart-legend-indicator: dot;
+}
+
+@utility chart-legend-indicator-line {
+  --chart-legend-indicator: line;
+}
+
+/* CHART LEGEND TONE */
+
+@utility chart-legend-tone-1 {
+  --chart-legend-tone: 1;
+}
+
+@utility chart-legend-tone-2 {
+  --chart-legend-tone: 2;
+}
+
+@utility chart-legend-tone-3 {
+  --chart-legend-tone: 3;
+}
+
+@utility chart-legend-tone-4 {
+  --chart-legend-tone: 4;
+}
+
+@utility chart-legend-tone-5 {
+  --chart-legend-tone: 5;
+}

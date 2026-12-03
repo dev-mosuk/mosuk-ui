@@ -1,1 +1,19 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* SKELETON VARIANT */
+
+@utility skeleton-variant-primary {
+  --skeleton-variant: primary;
+}
+
+@utility skeleton-variant-secondary {
+  --skeleton-variant: secondary;
+}
+
+/* SKELETON ANIMATION */
+
+@utility skeleton-animation-shimmer {
+  --skeleton-animation: shimmer;
+}
+
+@utility skeleton-animation-pulse {
+  --skeleton-animation: pulse;
+}

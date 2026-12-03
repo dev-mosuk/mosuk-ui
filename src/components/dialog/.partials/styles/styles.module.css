@@ -141,7 +141,8 @@
 /* Variant */
 @layer mosuk-ui {
   .popup {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.dialog-variant-primary)) {
       --dialog-bg: var(--color-white);
       --dialog-color: var(--color-black);
       --dialog-border: var(--color-zinc-100);
@@ -150,14 +151,16 @@
         0 0 4px -2px color-mix(in oklab, var(--color-black) 2%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.dialog-variant-secondary)) {
       --dialog-bg: var(--color-gray-50);
       --dialog-color: var(--color-black);
       --dialog-border: var(--color-zinc-100);
       --dialog-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.dialog-variant-tertiary)) {
       --dialog-bg: var(--color-gray-100);
       --dialog-color: var(--color-black);
       --dialog-border: var(--color-zinc-200);
@@ -167,21 +170,24 @@
 
   :global([data-theme='dark']) {
     .popup {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.dialog-variant-primary)) {
         --dialog-bg: var(--color-zinc-950);
         --dialog-color: var(--color-white);
         --dialog-border: var(--color-zinc-900);
         --dialog-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.dialog-variant-secondary)) {
         --dialog-bg: var(--color-zinc-900);
         --dialog-color: var(--color-white);
         --dialog-border: var(--color-zinc-800);
         --dialog-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.dialog-variant-tertiary)) {
         --dialog-bg: var(--color-zinc-800);
         --dialog-color: var(--color-white);
         --dialog-border: var(--color-zinc-700);

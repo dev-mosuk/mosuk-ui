@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility popover-variant-primary {
+  --popover-variant: primary;
+}
+
+@utility popover-variant-secondary {
+  --popover-variant: secondary;
+}
+
+@utility popover-variant-tertiary {
+  --popover-variant: tertiary;
+}

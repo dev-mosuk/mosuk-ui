@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility navigation-menu-variant-primary {
+  --navigation-menu-variant: primary;
+}
+
+@utility navigation-menu-variant-secondary {
+  --navigation-menu-variant: secondary;
+}
+
+@utility navigation-menu-variant-tertiary {
+  --navigation-menu-variant: tertiary;
+}

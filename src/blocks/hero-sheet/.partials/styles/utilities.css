@@ -1,1 +1,31 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* HERO SHEET DIRECTION */
+
+@utility hero-sheet-direction-top {
+  --hero-sheet-direction: top;
+}
+
+@utility hero-sheet-direction-left {
+  --hero-sheet-direction: left;
+}
+
+@utility hero-sheet-direction-right {
+  --hero-sheet-direction: right;
+}
+
+@utility hero-sheet-direction-bottom {
+  --hero-sheet-direction: bottom;
+}
+
+/* HERO SHEET VARIANT */
+
+@utility hero-sheet-variant-primary {
+  --hero-sheet-variant: primary;
+}
+
+@utility hero-sheet-variant-secondary {
+  --hero-sheet-variant: secondary;
+}
+
+@utility hero-sheet-variant-tertiary {
+  --hero-sheet-variant: tertiary;
+}

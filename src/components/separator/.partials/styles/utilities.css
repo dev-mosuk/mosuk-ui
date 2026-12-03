@@ -1,1 +1,15 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility separator-orientation-horizontal {
+  --separator-orientation: horizontal;
+}
+
+@utility separator-orientation-vertical {
+  --separator-orientation: vertical;
+}
+
+@utility separator-variant-primary {
+  --separator-variant: primary;
+}
+
+@utility separator-variant-secondary {
+  --separator-variant: secondary;
+}

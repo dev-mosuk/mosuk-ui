@@ -172,29 +172,34 @@
 /* Direction */
 @layer mosuk-ui {
   .viewport {
-    &:has(.popup[data-direction='bottom']) {
+    &:has(.popup[data-direction='bottom']),
+    &:has(.popup:where(:global(.drawer-direction-bottom))) {
       display: flex;
       align-items: flex-end;
       justify-content: center;
     }
 
-    &:has(.popup[data-direction='top']) {
+    &:has(.popup[data-direction='top']),
+    &:has(.popup:where(:global(.drawer-direction-top))) {
       display: flex;
       align-items: flex-start;
       justify-content: center;
     }
 
-    &:has(.popup[data-direction='left']) {
+    &:has(.popup[data-direction='left']),
+    &:has(.popup:where(:global(.drawer-direction-left))) {
       display: flex;
       justify-content: flex-start;
     }
 
-    &:has(.popup[data-direction='right']) {
+    &:has(.popup[data-direction='right']),
+    &:has(.popup:where(:global(.drawer-direction-right))) {
       display: flex;
       justify-content: flex-end;
     }
 
-    &:has(.popup[data-direction='center']) {
+    &:has(.popup[data-direction='center']),
+    &:has(.popup:where(:global(.drawer-direction-center))) {
       display: flex;
       align-items: center;
       justify-content: center;
@@ -203,13 +208,17 @@
     .popup {
 
       &[data-direction='bottom'],
+      &:where(:global(.drawer-direction-bottom)),
       &[data-direction='top'],
-      &[data-direction='center'] {
+      &:where(:global(.drawer-direction-top)),
+      &[data-direction='center'],
+      &:where(:global(.drawer-direction-center)) {
         height: fit-content;
         max-height: calc(100dvh - var(--bleed));
       }
 
-      &[data-direction='bottom'] {
+      &[data-direction='bottom'],
+      &:where(:global(.drawer-direction-bottom)) {
         width: 100%;
         max-width: 100%;
 
@@ -260,7 +269,8 @@
         }
       }
 
-      &[data-direction='top'] {
+      &[data-direction='top'],
+      &:where(:global(.drawer-direction-top)) {
         width: 100%;
         max-width: 100%;
 
@@ -311,7 +321,8 @@
         }
       }
 
-      &[data-direction='left'] {
+      &[data-direction='left'],
+      &:where(:global(.drawer-direction-left)) {
         height: 100%;
         max-width: var(--container-sm);
         max-height: 100%;
@@ -354,7 +365,8 @@
         }
       }
 
-      &[data-direction='right'] {
+      &[data-direction='right'],
+      &:where(:global(.drawer-direction-right)) {
         height: 100%;
         max-width: var(--container-sm);
         max-height: 100%;
@@ -397,7 +409,8 @@
         }
       }
 
-      &[data-direction='center'] {
+      &[data-direction='center'],
+      &:where(:global(.drawer-direction-center)) {
         position: relative;
 
         max-width: var(--container-sm);
@@ -433,7 +446,8 @@
 /* Variant */
 @layer mosuk-ui {
   .popup {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.drawer-variant-primary)) {
       --drawer-bg: var(--color-white);
       --drawer-color: var(--color-black);
       --drawer-border: var(--color-zinc-100);
@@ -442,14 +456,16 @@
         0 0 4px -2px color-mix(in oklab, var(--color-black) 2%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.drawer-variant-secondary)) {
       --drawer-bg: var(--color-gray-50);
       --drawer-color: var(--color-black);
       --drawer-border: var(--color-zinc-100);
       --drawer-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.drawer-variant-tertiary)) {
       --drawer-bg: var(--color-gray-100);
       --drawer-color: var(--color-black);
       --drawer-border: var(--color-zinc-200);
@@ -459,21 +475,24 @@
 
   :global([data-theme='dark']) {
     .popup {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.drawer-variant-primary)) {
         --drawer-bg: var(--color-zinc-950);
         --drawer-color: var(--color-white);
         --drawer-border: var(--color-zinc-900);
         --drawer-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.drawer-variant-secondary)) {
         --drawer-bg: var(--color-zinc-900);
         --drawer-color: var(--color-white);
         --drawer-border: var(--color-zinc-800);
         --drawer-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.drawer-variant-tertiary)) {
         --drawer-bg: var(--color-zinc-800);
         --drawer-color: var(--color-white);
         --drawer-border: var(--color-zinc-700);

@@ -1,1 +1,15 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+/* SLIDER CELL SIZE */
+
+@utility slider-cell-size-* {
+  --cell-slider-size: --value(integer, [integer]);
+}
+
+/* SLIDER CELL VARIANT */
+
+@utility slider-cell-variant-primary {
+  --cell-slider-variant: primary;
+}
+
+@utility slider-cell-variant-secondary {
+  --cell-slider-variant: secondary;
+}

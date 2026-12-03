@@ -162,7 +162,8 @@
 /* Variant */
 @layer mosuk-ui {
   .cellSlider {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.slider-cell-variant-primary)) {
       --cell-slider-bg: var(--color-white);
       --cell-slider-fill: var(--color-zinc-100);
       --cell-slider-border: transparent;
@@ -175,7 +176,8 @@
       --cell-slider-thumb: var(--color-black);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.slider-cell-variant-secondary)) {
       --cell-slider-bg: var(--color-zinc-100);
       --cell-slider-fill: var(--color-white);
       --cell-slider-border: transparent;
@@ -188,7 +190,8 @@
 
   :global([data-theme='dark']) {
     .cellSlider {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.slider-cell-variant-primary)) {
         --cell-slider-bg: var(--color-zinc-900);
         --cell-slider-fill: var(--color-zinc-800);
         --cell-slider-border: transparent;
@@ -198,7 +201,8 @@
         --cell-slider-thumb: var(--color-white);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.slider-cell-variant-secondary)) {
         --cell-slider-bg: var(--color-zinc-800);
         --cell-slider-fill: var(--color-zinc-700);
         --cell-slider-border: transparent;

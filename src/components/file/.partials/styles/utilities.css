@@ -3,3 +3,47 @@
 @utility file-size-* {
   --file-size: --value(integer, [integer]);
 }
+
+@utility file-variant-primary {
+  --file-variant: primary;
+}
+
+@utility file-variant-secondary {
+  --file-variant: secondary;
+}
+
+@utility file-variant-tertiary {
+  --file-variant: tertiary;
+}
+
+@utility file-variant-outline {
+  --file-variant: outline;
+}
+
+@utility file-variant-ghost {
+  --file-variant: ghost;
+}
+
+@utility file-animation-none {
+  --file-animation: none;
+}
+
+@utility file-animation-shimmer {
+  --file-animation: shimmer;
+}
+
+@utility file-press-none {
+  --file-press: none;
+}
+
+@utility file-press-scale {
+  --file-press: scale;
+}
+
+@utility file-press-highlight {
+  --file-press: highlight;
+}
+
+@utility file-press-ripple {
+  --file-press: ripple;
+}

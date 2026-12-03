@@ -50,11 +50,13 @@
 
     box-shadow: var(--button-group-shadow);
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+     &:where(:global(.button-group-orientation-horizontal)) {
       flex-direction: row;
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+     &:where(:global(.button-group-orientation-vertical)) {
       --button-group-radius: var(--radius-2xl);
 
       flex-direction: column;
@@ -90,7 +92,8 @@
         transform: none;
       }
 
-      &[data-orientation='horizontal'] {
+      &[data-orientation='horizontal'],
+     &:where(:global(.button-group-orientation-horizontal)) {
         :global(.mosuk-button:first-child) {
           border-start-start-radius: calc(infinity * 1px);
           border-end-start-radius: calc(infinity * 1px);
@@ -118,7 +121,8 @@
         }
       }
 
-      &[data-orientation='vertical'] {
+      &[data-orientation='vertical'],
+     &:where(:global(.button-group-orientation-vertical)) {
         :global(.mosuk-button:first-child) {
           border-start-start-radius: var(--radius-2xl);
           border-start-end-radius: var(--radius-2xl);
@@ -212,7 +216,8 @@
   .buttonGroup {
 
     /* line: 100% − 4·spacing (2 inset each side) */
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+     &:where(:global(.button-group-orientation-horizontal)) {
       .separator::before {
         top: calc(var(--spacing) * 2);
         bottom: calc(var(--spacing) * 2);
@@ -225,7 +230,8 @@
       }
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+     &:where(:global(.button-group-orientation-vertical)) {
       .separator::before {
         top: 50%;
         right: calc(var(--spacing) * 2);
@@ -240,21 +246,25 @@
 
     /* slot: flex gap only */
     &:not([data-detached]) {
-      &[data-orientation='horizontal'] .separator {
+      &[data-orientation='horizontal'] .separator,
+      &:where(:global(.button-group-orientation-horizontal)) .separator {
         width: 0;
       }
 
-      &[data-orientation='vertical'] .separator {
+      &[data-orientation='vertical'] .separator,
+      &:where(:global(.button-group-orientation-vertical)) .separator {
         height: 0;
       }
     }
 
     &[data-detached] {
-      &[data-orientation='horizontal'] .separator {
+      &[data-orientation='horizontal'] .separator,
+      &:where(:global(.button-group-orientation-horizontal)) .separator {
         width: calc(var(--spacing) * 1);
       }
 
-      &[data-orientation='vertical'] .separator {
+      &[data-orientation='vertical'] .separator,
+      &:where(:global(.button-group-orientation-vertical)) .separator {
         height: calc(var(--spacing) * 1);
       }
     }

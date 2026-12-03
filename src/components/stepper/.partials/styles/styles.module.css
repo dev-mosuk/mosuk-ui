@@ -57,7 +57,9 @@
       }
     }
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+
+    &:where(:global(.stepper-orientation-horizontal)) {
       > .track {
         overflow-x: auto;
         overscroll-behavior-x: contain;
@@ -90,7 +92,8 @@
         background-clip: padding-box, border-box;
       }
 
-      &[data-variant='fill'] .step::before {
+      &[data-variant='fill'] .step::before,
+      &:where(:global(.stepper-variant-fill)) .step::before {
         background-image: radial-gradient(
           ellipse 80% 80% at 72% 50%,
           transparent 0,
@@ -111,7 +114,9 @@
       }
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+
+    &:where(:global(.stepper-orientation-vertical)) {
       height: 100%;
       min-height: 0;
 
@@ -149,7 +154,8 @@
         background-clip: padding-box, border-box;
       }
 
-      &[data-variant='fill'] .step::before {
+      &[data-variant='fill'] .step::before,
+      &:where(:global(.stepper-variant-fill)) .step::before {
         background-image: radial-gradient(
           ellipse 80% 80% at 50% 72%,
           transparent 0,
@@ -170,11 +176,13 @@
       }
     }
 
-    &[data-orientation='horizontal'] .fill {
+    &[data-orientation='horizontal'] .fill,
+    &:where(:global(.stepper-orientation-horizontal)) .fill {
       transform-origin: left center;
     }
 
-    &[data-orientation='vertical'] .fill {
+    &[data-orientation='vertical'] .fill,
+    &:where(:global(.stepper-orientation-vertical)) .fill {
       transform-origin: top center;
     }
 
@@ -306,6 +314,7 @@
       .step[data-status='active']::before,
       .step[data-status='complete'],
       &[data-variant='fill'] .step[data-status='complete'],
+      &:where(:global(.stepper-variant-fill)) .step[data-status='complete'],
       .fill {
         transition: none;
         animation: none;
@@ -323,11 +332,14 @@
 /* Variant */
 @layer mosuk-ui {
   .stepper {
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+    &:where(:global(.stepper-variant-outline)) {
       --stepper-secondary-color: var(--color-zinc-200);
     }
 
-    &[data-variant='fill'] {
+    &[data-variant='fill'],
+
+    &:where(:global(.stepper-variant-fill)) {
       --stepper-secondary-color: var(--color-zinc-100);
 
       .step {
@@ -367,11 +379,13 @@
 
   :global([data-theme='dark']) {
     .stepper {
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.stepper-variant-outline)) {
         --stepper-secondary-color: var(--color-zinc-700);
       }
 
-      &[data-variant='fill'] {
+      &[data-variant='fill'],
+      &:where(:global(.stepper-variant-fill)) {
         --stepper-secondary-color: var(--color-zinc-800);
       }
     }

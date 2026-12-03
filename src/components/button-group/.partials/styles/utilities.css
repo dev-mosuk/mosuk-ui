@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility button-group-size-* {
+  --button-group-size: --value(integer, [integer]);
+}
+
+@utility button-group-orientation-horizontal {
+  --button-group-orientation: horizontal;
+}
+
+@utility button-group-orientation-vertical {
+  --button-group-orientation: vertical;
+}

@@ -1,1 +1,11 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility context-menu-variant-primary {
+  --context-menu-variant: primary;
+}
+
+@utility context-menu-variant-secondary {
+  --context-menu-variant: secondary;
+}
+
+@utility context-menu-variant-tertiary {
+  --context-menu-variant: tertiary;
+}

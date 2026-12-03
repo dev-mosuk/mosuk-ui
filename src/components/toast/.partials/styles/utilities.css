@@ -1,1 +1,31 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility toast-type-default {
+  --toast-type: default;
+}
+
+@utility toast-type-primary {
+  --toast-type: primary;
+}
+
+@utility toast-type-success {
+  --toast-type: success;
+}
+
+@utility toast-type-warning {
+  --toast-type: warning;
+}
+
+@utility toast-type-danger {
+  --toast-type: danger;
+}
+
+@utility toast-variant-primary {
+  --toast-variant: primary;
+}
+
+@utility toast-variant-secondary {
+  --toast-variant: secondary;
+}
+
+@utility toast-variant-tertiary {
+  --toast-variant: tertiary;
+}

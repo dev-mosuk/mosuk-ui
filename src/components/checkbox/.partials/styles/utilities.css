@@ -3,3 +3,23 @@
 @utility checkbox-size-* {
   --checkbox-size: --value(integer, [integer]);
 }
+
+@utility checkbox-variant-primary {
+  --checkbox-variant: primary;
+}
+
+@utility checkbox-variant-secondary {
+  --checkbox-variant: secondary;
+}
+
+@utility checkbox-variant-outline {
+  --checkbox-variant: outline;
+}
+
+@utility checkbox-animation-opacity {
+  --checkbox-animation: opacity;
+}
+
+@utility checkbox-animation-scale {
+  --checkbox-animation: scale;
+}

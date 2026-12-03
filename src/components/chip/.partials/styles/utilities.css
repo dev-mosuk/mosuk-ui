@@ -3,3 +3,55 @@
 @utility chip-size-* {
   --chip-size: --value(integer, [integer]);
 }
+
+@utility chip-format-button {
+  --chip-format: button;
+}
+
+@utility chip-format-icon {
+  --chip-format: icon;
+}
+
+@utility chip-variant-primary {
+  --chip-variant: primary;
+}
+
+@utility chip-variant-secondary {
+  --chip-variant: secondary;
+}
+
+@utility chip-variant-tertiary {
+  --chip-variant: tertiary;
+}
+
+@utility chip-variant-ghost {
+  --chip-variant: ghost;
+}
+
+@utility chip-color-accent {
+  --chip-color: accent;
+}
+
+@utility chip-color-default {
+  --chip-color: default;
+}
+
+@utility chip-color-success {
+  --chip-color: success;
+}
+
+@utility chip-color-warning {
+  --chip-color: warning;
+}
+
+@utility chip-color-danger {
+  --chip-color: danger;
+}
+
+@utility chip-animation-none {
+  --chip-animation: none;
+}
+
+@utility chip-animation-shimmer {
+  --chip-animation: shimmer;
+}

@@ -17,7 +17,8 @@
 
     font-variant-numeric: tabular-nums;
 
-    &[data-animation='count'] {
+    &[data-animation='count'],
+    &:where(:global(.counter-animation-count)) {
       display: inline;
 
       transition: --value 200ms cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -27,7 +28,8 @@
       }
     }
 
-    &[data-animation='flip'] {
+    &[data-animation='flip'],
+    &:where(:global(.counter-animation-flip)) {
       gap: 0;
     }
   }
@@ -85,7 +87,8 @@
 
   @media (prefers-reduced-motion: reduce) {
     .counter {
-      &[data-animation='count'] {
+      &[data-animation='count'],
+      &:where(:global(.counter-animation-count)) {
         transition: none;
       }
     }

@@ -122,7 +122,8 @@
 /* Variant */
 @layer mosuk-ui {
   .content {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.tooltip-variant-primary)) {
       --tooltip-bg: var(--color-white);
       --tooltip-color: var(--color-black);
       --tooltip-border: var(--color-zinc-100);
@@ -130,14 +131,16 @@
         color-mix(in oklab, var(--color-black) 3%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.tooltip-variant-secondary)) {
       --tooltip-bg: var(--color-zinc-50);
       --tooltip-color: var(--color-black);
       --tooltip-border: var(--color-zinc-100);
       --tooltip-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.tooltip-variant-tertiary)) {
       --tooltip-bg: var(--color-zinc-100);
       --tooltip-color: var(--color-black);
       --tooltip-border: color-mix(in oklab, var(--color-zinc-200) 50%, transparent);
@@ -147,21 +150,24 @@
 
   :global([data-theme='dark']) {
     .content {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.tooltip-variant-primary)) {
         --tooltip-bg: var(--color-zinc-900);
         --tooltip-color: var(--color-white);
         --tooltip-border: var(--color-zinc-800);
         --tooltip-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.tooltip-variant-secondary)) {
         --tooltip-bg: var(--color-zinc-800);
         --tooltip-color: var(--color-white);
         --tooltip-border: var(--color-zinc-700);
         --tooltip-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.tooltip-variant-tertiary)) {
         --tooltip-bg: var(--color-zinc-700);
         --tooltip-color: var(--color-white);
         --tooltip-border: var(--color-zinc-600);

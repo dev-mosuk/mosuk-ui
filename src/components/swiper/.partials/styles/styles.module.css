@@ -45,12 +45,28 @@
     container: swiper / inline-size;
 
     width: 100%;
+
+    &[data-overflow='visible'],
+    &:where(:global(.swiper-overflow-visible)) {
+      overflow: visible;
+
+      position: relative;
+    }
   }
 
-  :global(.mosuk-swiper[data-overflow='visible']) {
-    overflow: visible;
+  .navigation {
+    display: flex;
+    align-items: center;
 
-    position: relative;
+    &[data-orientation='horizontal'],
+    &:where(:global(.swiper-navigation-orientation-horizontal)) {
+      flex-direction: row;
+    }
+
+    &[data-orientation='vertical'],
+    &:where(:global(.swiper-navigation-orientation-vertical)) {
+      flex-direction: column;
+    }
   }
 
   .hover {

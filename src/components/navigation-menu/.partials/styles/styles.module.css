@@ -168,21 +168,24 @@
 /* Variant */
 @layer mosuk-ui {
   .popup {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.navigation-menu-variant-primary)) {
       --navigation-menu-bg: var(--color-white);
       --navigation-menu-color: var(--color-black);
       --navigation-menu-border: var(--color-zinc-100);
       --navigation-menu-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 3%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.navigation-menu-variant-secondary)) {
       --navigation-menu-bg: var(--color-gray-50);
       --navigation-menu-color: var(--color-black);
       --navigation-menu-border: var(--color-zinc-100);
       --navigation-menu-shadow: 0 0 #0000;
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.navigation-menu-variant-tertiary)) {
       --navigation-menu-bg: var(--color-gray-100);
       --navigation-menu-color: var(--color-black);
       --navigation-menu-border: var(--color-zinc-200);
@@ -192,21 +195,24 @@
 
   :global([data-theme='dark']) {
     .popup {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.navigation-menu-variant-primary)) {
         --navigation-menu-bg: var(--color-zinc-950);
         --navigation-menu-color: var(--color-white);
         --navigation-menu-border: var(--color-zinc-900);
         --navigation-menu-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.navigation-menu-variant-secondary)) {
         --navigation-menu-bg: var(--color-zinc-900);
         --navigation-menu-color: var(--color-white);
         --navigation-menu-border: var(--color-zinc-800);
         --navigation-menu-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.navigation-menu-variant-tertiary)) {
         --navigation-menu-bg: var(--color-zinc-800);
         --navigation-menu-color: var(--color-white);
         --navigation-menu-border: var(--color-zinc-700);

@@ -284,7 +284,8 @@
 /* Variant */
 @layer mosuk-ui {
   .calendar {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.calendar-variant-primary)) {
       --calendar-bg: var(--color-zinc-100);
       --calendar-color: var(--color-black);
       --calendar-border: transparent;
@@ -293,7 +294,8 @@
       --calendar-year-grid-bg: var(--color-zinc-100);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.calendar-variant-secondary)) {
       --calendar-bg: var(--color-zinc-50);
       --calendar-color: var(--color-black);
       --calendar-border: transparent;
@@ -302,7 +304,8 @@
       --calendar-year-grid-bg: var(--color-zinc-50);
     }
 
-    &[data-variant='outline'] {
+    &[data-variant='outline'],
+    &:where(:global(.calendar-variant-outline)) {
       --calendar-bg: var(--color-white);
       --calendar-color: var(--color-black);
       --calendar-border: var(--color-zinc-200);
@@ -311,7 +314,8 @@
       --calendar-year-grid-bg: var(--color-white);
     }
 
-    &[data-variant='ghost'] {
+    &[data-variant='ghost'],
+    &:where(:global(.calendar-variant-ghost)) {
       --calendar-bg: transparent;
       --calendar-color: var(--color-black);
       --calendar-border: transparent;
@@ -326,7 +330,8 @@
 @layer mosuk-ui {
   :global([data-theme='dark']) {
     .calendar {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.calendar-variant-primary)) {
         --calendar-bg: var(--color-zinc-800);
         --calendar-color: var(--color-white);
         --calendar-border: transparent;
@@ -335,7 +340,8 @@
         --calendar-year-grid-bg: var(--color-zinc-800);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.calendar-variant-secondary)) {
         --calendar-bg: var(--color-zinc-900);
         --calendar-color: var(--color-white);
         --calendar-border: transparent;
@@ -344,7 +350,8 @@
         --calendar-year-grid-bg: var(--color-zinc-900);
       }
 
-      &[data-variant='outline'] {
+      &[data-variant='outline'],
+      &:where(:global(.calendar-variant-outline)) {
         --calendar-bg: var(--color-zinc-950);
         --calendar-color: var(--color-white);
         --calendar-border: var(--color-zinc-800);
@@ -353,7 +360,8 @@
         --calendar-year-grid-bg: var(--color-zinc-950);
       }
 
-      &[data-variant='ghost'] {
+      &[data-variant='ghost'],
+      &:where(:global(.calendar-variant-ghost)) {
         --calendar-bg: transparent;
         --calendar-color: var(--color-white);
         --calendar-border: transparent;

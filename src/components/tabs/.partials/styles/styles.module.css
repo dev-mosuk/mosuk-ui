@@ -37,11 +37,13 @@
     display: flex;
     gap: calc(var(--spacing) * 2);
 
-    &[data-orientation='horizontal'] {
+    &[data-orientation='horizontal'],
+    &:where(:global(.tabs-orientation-horizontal)) {
       flex-direction: column;
     }
 
-    &[data-orientation='vertical'] {
+    &[data-orientation='vertical'],
+    &:where(:global(.tabs-orientation-vertical)) {
       flex-direction: row;
       align-items: flex-start;
     }
@@ -168,7 +170,8 @@
         }
       }
 
-      &[data-orientation='horizontal'] {
+      &[data-orientation='horizontal'],
+      &:where(:global(.tabs-orientation-horizontal)) {
         overflow-x: auto;
         overflow-y: hidden;
 
@@ -205,7 +208,8 @@
         }
       }
 
-      &[data-orientation='vertical'] {
+      &[data-orientation='vertical'],
+      &:where(:global(.tabs-orientation-vertical)) {
         --tabs-header-padding: calc(var(--spacing) * 1);
         --tabs-header-radius: var(--radius-2xl);
         --tabs-header-indicator-radius: calc(var(--radius-2xl) - var(--tabs-header-padding));
@@ -284,7 +288,8 @@
           }
         }
 
-        &[data-orientation='horizontal'] {
+        &[data-orientation='horizontal'],
+        &:where(:global(.tabs-orientation-horizontal)) {
 
           &::before,
           &::after {
@@ -311,7 +316,8 @@
           }
         }
 
-        &[data-orientation='vertical'] {
+        &[data-orientation='vertical'],
+        &:where(:global(.tabs-orientation-vertical)) {
 
           &::before,
           &::after {
@@ -339,15 +345,18 @@
         }
       }
 
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.tabs-content-variant-primary)) {
         --tabs-content-bg: var(--color-white);
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.tabs-content-variant-secondary)) {
         --tabs-content-bg: var(--color-zinc-50);
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.tabs-content-variant-tertiary)) {
         --tabs-content-bg: var(--color-zinc-100);
       }
     }
@@ -363,7 +372,8 @@
 /* Variant */
 @layer mosuk-ui {
   .tabs {
-    &[data-variant='primary'] {
+    &[data-variant='primary'],
+    &:where(:global(.tabs-variant-primary)) {
       --tabs-header-bg: var(--color-zinc-100);
       --tabs-header-border: transparent;
       --tabs-header-color: var(--color-black);
@@ -374,7 +384,8 @@
         0 0 2px -1px color-mix(in oklab, var(--color-black) 2%, transparent);
     }
 
-    &[data-variant='secondary'] {
+    &[data-variant='secondary'],
+    &:where(:global(.tabs-variant-secondary)) {
       --tabs-header-bg: var(--color-zinc-50);
       --tabs-header-border: transparent;
       --tabs-header-color: var(--color-black);
@@ -385,7 +396,8 @@
         0 0 2px -1px color-mix(in oklab, var(--color-black) 2%, transparent);
     }
 
-    &[data-variant='tertiary'] {
+    &[data-variant='tertiary'],
+    &:where(:global(.tabs-variant-tertiary)) {
       --tabs-header-bg: transparent;
       --tabs-header-border: transparent;
       --tabs-header-color: var(--color-black);
@@ -397,7 +409,8 @@
 
   :global([data-theme='dark']) {
     .tabs {
-      &[data-variant='primary'] {
+      &[data-variant='primary'],
+      &:where(:global(.tabs-variant-primary)) {
         --tabs-header-bg: var(--color-zinc-800);
         --tabs-header-color: var(--color-zinc-100);
         --tabs-header-active-color: var(--color-white);
@@ -405,7 +418,8 @@
         --tabs-header-indicator-shadow: 0 0 #0000;
       }
 
-      &[data-variant='secondary'] {
+      &[data-variant='secondary'],
+      &:where(:global(.tabs-variant-secondary)) {
         --tabs-header-bg: var(--color-zinc-900);
         --tabs-header-color: var(--color-zinc-100);
         --tabs-header-active-color: var(--color-white);
@@ -413,7 +427,8 @@
         --tabs-header-indicator-shadow: 0 0 #0000;
       }
 
-      &[data-variant='tertiary'] {
+      &[data-variant='tertiary'],
+      &:where(:global(.tabs-variant-tertiary)) {
         --tabs-header-bg: transparent;
         --tabs-header-border: transparent;
         --tabs-header-color: var(--color-zinc-100);
@@ -423,15 +438,18 @@
       }
 
       .content {
-        &[data-variant='primary'] {
+        &[data-variant='primary'],
+        &:where(:global(.tabs-content-variant-primary)) {
           --tabs-content-bg: var(--color-zinc-950);
         }
 
-        &[data-variant='secondary'] {
+        &[data-variant='secondary'],
+        &:where(:global(.tabs-content-variant-secondary)) {
           --tabs-content-bg: var(--color-zinc-900);
         }
 
-        &[data-variant='tertiary'] {
+        &[data-variant='tertiary'],
+        &:where(:global(.tabs-content-variant-tertiary)) {
           --tabs-content-bg: var(--color-zinc-800);
         }
       }

@@ -1,1 +1,43 @@
-/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+@utility card-variant-primary {
+  --card-variant: primary;
+}
+
+@utility card-variant-secondary {
+  --card-variant: secondary;
+}
+
+@utility card-variant-tertiary {
+  --card-variant: tertiary;
+}
+
+@utility card-variant-outline {
+  --card-variant: outline;
+}
+
+@utility card-variant-ghost {
+  --card-variant: ghost;
+}
+
+@utility card-animation-none {
+  --card-animation: none;
+}
+
+@utility card-animation-shimmer {
+  --card-animation: shimmer;
+}
+
+@utility card-press-none {
+  --card-press: none;
+}
+
+@utility card-press-scale {
+  --card-press: scale;
+}
+
+@utility card-press-highlight {
+  --card-press: highlight;
+}
+
+@utility card-press-ripple {
+  --card-press: ripple;
+}
