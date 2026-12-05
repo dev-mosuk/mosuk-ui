@@ -2,4 +2,5 @@
 /dist
 
 /.temp
-/playgrounds
+/playgrounds/
+/dev/

@@ -1,11 +1,20 @@
 import { Chat as Component } from '@/components/chat/.partials/components/component';
 import { ChatProps } from '@/components/chat/.partials/components/component.interface';
-import { ChatComposerIcon } from '@/components/chat/.partials/components/composer-icon/component';
-import { ChatComposerIconProps } from '@/components/chat/.partials/components/composer-icon/component.interface';
-import { ChatComposerTextarea } from '@/components/chat/.partials/components/composer-textarea/component';
-import { ChatComposerTextareaProps } from '@/components/chat/.partials/components/composer-textarea/component.interface';
+import { ChatComposerButton } from '@/components/chat/.partials/components/composer-button/component';
+import { ChatComposerButtonProps } from '@/components/chat/.partials/components/composer-button/component.interface';
+import { ChatComposerChip } from '@/components/chat/.partials/components/composer-chip/component';
+import { ChatComposerChipProps } from '@/components/chat/.partials/components/composer-chip/component.interface';
+import { ChatComposerInput } from '@/components/chat/.partials/components/composer-input/component';
+import { ChatComposerInputProps } from '@/components/chat/.partials/components/composer-input/component.interface';
 import { ChatComposer } from '@/components/chat/.partials/components/composer/component';
-import { ChatComposerProps } from '@/components/chat/.partials/components/composer/component.interface';
+import {
+  ChatComposerChipSegment,
+  ChatComposerDocument,
+  ChatComposerInsertChip,
+  ChatComposerProps,
+  ChatComposerSegment,
+  ChatComposerTextSegment,
+} from '@/components/chat/.partials/components/composer/component.interface';
 import { ChatMessageAvatar } from '@/components/chat/.partials/components/message-avatar/component';
 import { ChatMessageAvatarProps } from '@/components/chat/.partials/components/message-avatar/component.interface';
 import { ChatMessageFile } from '@/components/chat/.partials/components/message-file/component';
@@ -19,6 +28,14 @@ import { ChatSeparator } from '@/components/chat/.partials/components/separator/
 import { ChatSeparatorProps } from '@/components/chat/.partials/components/separator/component.interface';
 import { ChatViewport } from '@/components/chat/.partials/components/viewport/component';
 import { ChatViewportProps } from '@/components/chat/.partials/components/viewport/component.interface';
+import { useChat as useChatHook } from '@/components/chat/.partials/hooks/hook';
+import type { UseChatProps } from '@/components/chat/.partials/hooks/hook.interface';
+
+export const useChat = useChatHook;
+
+export namespace useChat {
+  export type Props = UseChatProps;
+}
 
 export const Chat = Object.assign(Component, {
   Viewport: Object.assign(ChatViewport, {
@@ -33,8 +50,9 @@ export const Chat = Object.assign(Component, {
     }),
   }),
   Composer: Object.assign(ChatComposer, {
-    Icon: ChatComposerIcon,
-    Textarea: ChatComposerTextarea,
+    Input: ChatComposerInput,
+    Button: ChatComposerButton,
+    Chip: ChatComposerChip,
   }),
 });
 
@@ -71,13 +89,22 @@ export namespace Chat {
 
   export namespace Composer {
     export type Props = ChatComposerProps;
+    export type Document = ChatComposerDocument;
+    export type Segment = ChatComposerSegment;
+    export type TextSegment = ChatComposerTextSegment;
+    export type ChipSegment = ChatComposerChipSegment;
+    export type InsertChip = ChatComposerInsertChip;
 
-    export namespace Icon {
-      export type Props<C = 'button'> = ChatComposerIconProps<C>;
+    export namespace Input {
+      export type Props = ChatComposerInputProps;
     }
 
-    export namespace Textarea {
-      export type Props = ChatComposerTextareaProps;
+    export namespace Button {
+      export type Props<C = 'button'> = ChatComposerButtonProps<C>;
+    }
+
+    export namespace Chip {
+      export type Props = ChatComposerChipProps;
     }
   }
 }

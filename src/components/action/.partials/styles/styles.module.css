@@ -2,7 +2,6 @@
 @layer mosuk-ui {
   :global(:root) {
     --action-press: var(--color-white);
-    --action-press-scale-inset: 3px;
   }
 
   :global([data-theme='dark']) {

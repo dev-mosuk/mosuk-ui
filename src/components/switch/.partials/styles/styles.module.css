@@ -117,6 +117,7 @@
 /* Variant */
 @layer mosuk-ui {
   .switch {
+
     &[data-variant='primary'],
     &:where(:global(.switch-variant-primary)) {
       --switch-track-off: var(--color-zinc-200);
@@ -147,6 +148,7 @@
 
   :global([data-theme='dark']) {
     .switch {
+
       &[data-variant='primary'],
       &:where(:global(.switch-variant-primary)) {
         --switch-track-off: var(--color-zinc-700);

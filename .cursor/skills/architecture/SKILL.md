@@ -39,6 +39,7 @@ Rule: `.cursor/rules/architecture.mdc`
 | --- | ---- |
 | UI component | `components/{feature}/` |
 | Page block | `blocks/{feature}/` (hero-sheet, yandex-map) |
+| App-shell layout | `layout/{feature}/` (resizable) |
 | Vendor UI | `blocks/` или `components/{hyphenated}/` (yandex-map → blocks, tbank-terminal → components) |
 | App / SDK provider | `providers/{feature}/` |
 | Hook | `hooks/{feature}/` или `.partials/hooks/` |
@@ -50,6 +51,7 @@ Rule: `.cursor/rules/architecture.mdc`
 | Слой | Skill |
 | ---- | ----- |
 | Blocks | [blocks/SKILL.md](../blocks/SKILL.md) |
+| Layout | [layout/SKILL.md](../layout/SKILL.md) |
 | Components | [components/SKILL.md](../components/SKILL.md) |
 | Integrations | [integrations/SKILL.md](../integrations/SKILL.md) |
 | Styling | [styling/SKILL.md](../styling/SKILL.md) |
@@ -63,6 +65,7 @@ Rule: `.cursor/rules/architecture.mdc`
 
 - Component: `src/components/input-otp/`
 - Block: `src/blocks/hero-sheet/`, `src/blocks/yandex-map/`
+- Layout: `src/layout/resizable/`
 - Accordion: `src/components/accordion/`
 - Navigation: `src/components/stepper/`, `src/components/breadcrumbs/`
 - Segment: `src/components/segment/`

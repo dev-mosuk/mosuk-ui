@@ -1,5 +1,6 @@
 'use client';
 
+import type { ChatComposerEditorApi } from '@/components/chat/.partials/components/composer/component.interface';
 import { ChatComposerProps } from '@/components/chat/.partials/components/composer/component.interface';
 import {
   CHAT_COMPOSER_DEFAULT_IS_DISABLED,
@@ -7,25 +8,27 @@ import {
 } from '@/components/chat/.partials/constants/component.constants';
 import { ChatProvider } from '@/components/chat/.partials/providers/provider';
 import styles from '@/components/chat/.partials/styles/styles.module.css';
+import { chatComposerCanSubmit } from '@/components/chat/.partials/utilities/composer-document';
 import classNames from 'classnames';
-import React, { useCallback, useState } from 'react';
+import React, { useCallback, useRef, useState } from 'react';
 
 export function ChatComposer({
   value: controlledValue,
   defaultValue = CHAT_COMPOSER_DEFAULT_VALUE,
   onValueChange,
   onSubmit,
+  renderChip,
   isDisabled = CHAT_COMPOSER_DEFAULT_IS_DISABLED,
   children,
   ...rest
 }: ChatComposerProps) {
   const [uncontrolledValue, setUncontrolledValue] = useState(defaultValue);
-  const [focused, setFocused] = useState(false);
+  const editorApiRef = useRef<ChatComposerEditorApi | null>(null);
   const isControlled = controlledValue !== undefined;
   const value = isControlled ? controlledValue : uncontrolledValue;
 
   const setValue = useCallback(
-    (next: string) => {
+    (next: typeof value) => {
       if (!isControlled) {
         setUncontrolledValue(next);
       }
@@ -35,20 +38,35 @@ export function ChatComposer({
     [isControlled, onValueChange],
   );
 
-  const canSubmit = value.trim().length > 0 && !isDisabled;
-  const expanded = focused || value.trim().length > 0;
+  const canSubmit = chatComposerCanSubmit(value) && !isDisabled;
+
+  const registerEditor = useCallback((api: ChatComposerEditorApi | null) => {
+    editorApiRef.current = api;
+  }, []);
+
+  const insertChip = useCallback(
+    (chip: Parameters<ChatComposerEditorApi['insertChip']>[0]) => {
+      editorApiRef.current?.insertChip(chip);
+    },
+    [],
+  );
+
+  const removeChip = useCallback((id: string) => {
+    editorApiRef.current?.removeChip(id);
+  }, []);
 
   const submit = useCallback(() => {
-    const next = value.trim();
+    const next = editorApiRef.current?.getDocument() ?? value;
 
-    if (!next || isDisabled) {
+    if (!chatComposerCanSubmit(next) || isDisabled) {
       return;
     }
 
     onSubmit?.(next);
 
     if (!isControlled) {
-      setUncontrolledValue('');
+      setUncontrolledValue(CHAT_COMPOSER_DEFAULT_VALUE);
+      editorApiRef.current?.clear();
     }
   }, [isDisabled, isControlled, onSubmit, value]);
 
@@ -57,25 +75,15 @@ export function ChatComposer({
       value={value}
       setValue={setValue}
       submit={submit}
+      insertChip={insertChip}
+      removeChip={removeChip}
+      registerEditor={registerEditor}
+      renderChip={renderChip}
       isDisabled={isDisabled}
       canSubmit={canSubmit}
     >
       <form
         {...rest}
-        data-expanded={expanded ? 'true' : undefined}
-        onFocus={(event) => {
-          rest?.onFocus?.(event);
-          setFocused(true);
-        }}
-        onBlur={(event) => {
-          rest?.onBlur?.(event);
-
-          const next = event.relatedTarget as Node | null;
-
-          if (!event.currentTarget.contains(next)) {
-            setFocused(false);
-          }
-        }}
         onSubmit={(event) => {
           event.preventDefault();
           submit();

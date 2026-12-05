@@ -190,10 +190,11 @@ Feature skeleton в `src/components/` нет. Стили shimmer — `src/compon
 | Consumer (токены) | `{feature}/.partials/styles/styles.module.css` |
 | Агрегатор components | [`src/styles/utilities/components/styles.css`](../../src/styles/utilities/components/styles.css) |
 | Агрегатор blocks | [`src/styles/utilities/blocks/styles.css`](../../src/styles/utilities/blocks/styles.css) |
+| Агрегатор layout | [`src/styles/utilities/layout/styles.css`](../../src/styles/utilities/layout/styles.css) |
 | Кросс-feature | `src/styles/utilities/style.css` — только scrollbar / `@custom-variant`, не button/input/… |
 
 - Module только consume: `var(--*-size, …)`, `&[data-variant]` + `:where(:global(.{feature}-variant-*))` в одних правилах (без дубля токенов)
-- **Обязательно:** при создании или изменении feature `utilities.css` — `@import` в нужный агрегатор (`utilities/components` или `utilities/blocks`) **в том же PR**. Без регистрации Tailwind не увидит `@utility`
+- **Обязательно:** при создании или изменении feature `utilities.css` — `@import` в нужный агрегатор (`utilities/components`, `utilities/blocks` или `utilities/layout`) **в том же PR**. Без регистрации Tailwind не увидит `@utility`
 - Size-утилита (`{feature}-size-*`) — один раз у владельца токена (`--input-size` → `input/`, не дублировать в `textarea` / `input-group`)
 - Эталон: `src/components/button/.partials/styles/utilities.css` + import в `utilities/components/styles.css`
 
@@ -223,6 +224,6 @@ Feature skeleton в `src/components/` нет. Стили shimmer — `src/compon
 - Стили вне `@layer mosuk-ui` для component modules
 - Отдельный `@layer mosuk-ui` на каждый part одного Component (`.trigger` / `.content` / …) — см. «Логические группы»
 - Hardcoded z-index вне согласованных диапазонов README
-- `!important` без крайней необходимости
+- CSS `!important` и Tailwind important-prefix (`!flex`, `!p-4`, …) **не использовать**. Только по **явному** запросу пользователя
 - Плоские state-классы модуля (`*With*`, `*Expanded`) вместо nested `&[data-*]`
 - `font-size` / `line-height` / `border-radius` из `calc(var(--spacing) * N)` (см. Typography / Radius)

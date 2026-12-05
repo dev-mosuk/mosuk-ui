@@ -17,7 +17,7 @@ alwaysApply: false
 | display | media, empty states | image, video, file, empty, specifications |
 | containers | секции, grid, accordion | card, section, separator, accordion |
 | collections | таблицы, tabs, data lists | chat |
-| layouts | header, sidebar | (когда появятся) |
+| layouts | header, sidebar | (см. также `src/layout/`) |
 | overlays | dialog, drawer, toast | dialog, drawer, tooltip, toast, observer |
 | navigation | stepper, breadcrumbs | stepper, breadcrumbs |
 | forms | fieldset, form composition | fieldset |
@@ -306,7 +306,7 @@ Drawer/dialog/popover — на `@base-ui/react`. Focus trap, portal и aria ос
 
 ## layouts
 
-App shell primitives: header, sidebar, footer, tabbar.
+App shell chrome в `components/` (header, sidebar, footer, tabbar — когда появятся). Resizable split panes — слой `src/layout/` (`mosuk-ui/layout/resizable`), см. `.cursor/rules/layout.mdc`.
 
 Раскладка — canonical tree. Regions — compound sub-parts или `children` slots.
 

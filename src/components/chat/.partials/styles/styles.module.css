@@ -13,6 +13,14 @@
     --chat-chip-bg: var(--color-zinc-100);
     --chat-chip-border: var(--color-zinc-100);
 
+    --chat-composer-chip-bg: color-mix(
+      in oklab,
+      var(--color-primary-500) 14%,
+      transparent
+    );
+    --chat-composer-chip-color: var(--color-primary-600);
+    --chat-composer-editor-max-height: calc(var(--spacing) * 40);
+
     --chat-avatar-bg: var(--color-zinc-200);
     --chat-avatar-border: var(--color-zinc-200);
     --chat-avatar-color: var(--color-zinc-700);
@@ -33,6 +41,13 @@
 
     --chat-chip-bg: var(--color-zinc-800);
     --chat-chip-border: var(--color-zinc-800);
+
+    --chat-composer-chip-bg: color-mix(
+      in oklab,
+      var(--color-primary-400) 18%,
+      transparent
+    );
+    --chat-composer-chip-color: var(--color-primary-300);
 
     --chat-avatar-bg: var(--color-zinc-800);
     --chat-avatar-border: var(--color-zinc-800);
@@ -89,11 +104,7 @@
     }
 
     &:has(.composer) .viewport {
-      padding-bottom: calc(var(--spacing) * 18);
-    }
-
-    &:has(.composer[data-expanded='true']) .viewport {
-      padding-bottom: calc(var(--spacing) * 26);
+      padding-bottom: calc(var(--spacing) * 24);
     }
 
     .separator {
@@ -364,12 +375,13 @@
 
       display: grid;
       grid-template-columns: auto 1fr auto;
-      grid-template-areas: 'start main end';
-      align-items: center;
+      grid-template-areas:
+        'main main main'
+        'start . end';
+      align-items: end;
       gap: calc(var(--spacing) * 1.5);
 
       width: calc(100% - var(--spacing) * 4);
-      min-height: calc(var(--spacing) * 12);
       max-width: calc(100% - var(--spacing) * 4);
       margin-inline: auto;
 
@@ -384,27 +396,25 @@
 
       box-shadow: var(--chat-surface-shadow);
 
-      transition: all 200ms ease-in-out;
+      transition:
+        border-color 200ms ease-in-out,
+        box-shadow 200ms ease-in-out;
 
       &::-webkit-scrollbar {
         display: none;
       }
 
-      &[data-expanded='true'] {
-        grid-template-areas:
-          'main main main'
-          'start . end';
-        gap: calc(var(--spacing) * 2);
+      .button {
+        --button-bg: transparent;
+        --button-bg-hover: transparent;
+        --button-bg-focus: transparent;
+        --button-border: transparent;
+        --button-border-hover: transparent;
+        --button-radius: var(--radius-md);
+        --button-shadow: none;
 
-        min-height: calc(var(--spacing) * 22);
+        align-self: center;
 
-        padding-block: calc(var(--spacing) * 2);
-        padding-inline: calc(var(--spacing) * 2);
-
-        border-radius: var(--radius-2xl);
-      }
-
-      .icon {
         &:first-of-type {
           grid-area: start;
         }
@@ -416,28 +426,55 @@
         }
       }
 
-      .textarea {
-        --input-bg: transparent;
-        --input-bg-hover: transparent;
-        --input-bg-focus: transparent;
-        --input-border: transparent;
-        --input-border-hover: transparent;
-        --input-border-focus: transparent;
-        --input-shadow: none;
-        --input-outline: none;
-        --input-size: 0;
+      .chipHost {
+        display: inline-flex;
+        align-items: center;
+        vertical-align: middle;
 
+        max-width: 100%;
+
+        margin-inline: calc(var(--spacing) * 0.5);
+
+        user-select: none;
+      }
+
+      .chip {
+        display: inline-flex;
+        align-items: center;
+        gap: calc(var(--spacing) * 1);
+
+        max-width: 100%;
+        min-height: calc(var(--spacing) * 5);
+
+        padding-block: calc(var(--spacing) * 0.5);
+        padding-inline: calc(var(--spacing) * 1.5);
+
+        color: var(--chat-composer-chip-color);
+        font-size: var(--text-sm);
+        font-weight: 400;
+        line-height: var(--leading-tight);
+        white-space: nowrap;
+
+        background: var(--chat-composer-chip-bg);
+
+        border-radius: var(--radius-md);
+
+        user-select: none;
+      }
+
+      .input {
         overflow-x: hidden;
         overflow-y: auto;
         scrollbar-width: none;
 
+        position: relative;
+
         grid-area: main;
+        align-self: stretch;
 
         min-width: 0;
-        min-height: 0;
-        max-height: calc(var(--spacing) * 16);
-
-        resize: none;
+        min-height: calc(1em * var(--leading-normal, 1.5));
+        max-height: var(--chat-composer-editor-max-height);
 
         margin: 0;
         padding: 0;
@@ -446,9 +483,10 @@
         font-size: var(--text-base);
         font-weight: 300;
         line-height: var(--leading-normal);
+        white-space: pre-wrap;
+        word-break: break-word;
 
         background: transparent;
-        background-color: transparent;
 
         border: 0;
         border-radius: 0;
@@ -456,42 +494,28 @@
 
         box-shadow: none;
 
-        -webkit-mask-image: linear-gradient(
-          to bottom,
-          transparent 0,
-          var(--color-black) calc(var(--spacing) * 1),
-          var(--color-black) calc(100% - var(--spacing) * 1),
-          transparent 100%
-        );
-        mask-image: linear-gradient(
-          to bottom,
-          transparent 0,
-          var(--color-black) calc(var(--spacing) * 1),
-          var(--color-black) calc(100% - var(--spacing) * 1),
-          transparent 100%
-        );
-
         &::-webkit-scrollbar {
           display: none;
         }
 
-        &::placeholder {
+        &[data-empty='true']::before {
+          content: attr(data-placeholder);
+
+          position: absolute;
+          inset-inline-start: 0;
+          top: 0;
+
           color: var(--chat-placeholder);
+          font-weight: 300;
+          pointer-events: none;
         }
 
-        &:hover:not(:disabled):not(:read-only),
-        &:focus:not(:disabled):not(:read-only),
-        &:focus-visible:not(:disabled):not(:read-only) {
-          background: transparent;
-          background-color: transparent;
-
-          border-color: transparent;
-
-          box-shadow: none;
+        &:focus,
+        &:focus-visible {
           outline: none;
         }
 
-        &:disabled {
+        &[aria-disabled='true'] {
           opacity: 0.6;
 
           cursor: not-allowed;

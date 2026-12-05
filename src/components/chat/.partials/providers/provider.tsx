@@ -9,6 +9,10 @@ export function ChatProvider({
   value,
   setValue,
   submit,
+  insertChip,
+  removeChip,
+  registerEditor,
+  renderChip,
   isDisabled,
   canSubmit,
 }: ChatProviderProps) {
@@ -17,10 +21,24 @@ export function ChatProvider({
       value,
       setValue,
       submit,
+      insertChip,
+      removeChip,
+      registerEditor,
+      renderChip,
       isDisabled,
       canSubmit,
     }),
-    [value, setValue, submit, isDisabled, canSubmit],
+    [
+      value,
+      setValue,
+      submit,
+      insertChip,
+      removeChip,
+      registerEditor,
+      renderChip,
+      isDisabled,
+      canSubmit,
+    ],
   );
 
   return (

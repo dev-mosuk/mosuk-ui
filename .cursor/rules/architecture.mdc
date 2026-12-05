@@ -38,6 +38,7 @@ alwaysApply: true
 src/
 ├── blocks/             # page blocks: hero-sheet/, yandex-map/, …
 ├── components/         # плоский список features: button/, drawer/, …
+├── layout/             # app-shell layout: resizable/, …
 ├── providers/          # toasts, yandex-map, yandex-metrika, tbank, …
 ├── hooks/
 ├── services/
@@ -48,6 +49,7 @@ src/
 
 Blocks → `.cursor/rules/blocks.mdc`
 Components → `.cursor/rules/components.mdc`
+Layout → `.cursor/rules/layout.mdc`
 Vendor (UI/SDK) → `.cursor/rules/integrations.mdc` (features в `components/` + `providers/`)
 Стили → `.cursor/rules/styling.mdc`
 Exports → `.cursor/rules/exports.mdc`
@@ -102,6 +104,7 @@ Utilities → `.cursor/rules/utilities.mdc`
 | primitives | skeleton |
 
 Page blocks (hero-sheet, yandex-map, …) — слой `src/blocks/`, не роль в `components/`. См. [blocks.mdc](./blocks.mdc).
+App-shell layout (resizable, …) — слой `src/layout/`, не роль в `components/`. См. [layout.mdc](./layout.mdc).
 
 Vendor UI (Yandex Maps, T-Bank Terminal) — обычные features в `components/` (hyphenated). SDK-providers — в `providers/`. См. [integrations.mdc](./integrations.mdc).
 
@@ -140,13 +143,13 @@ Sub-parts лежат **плоско** в `.partials/components/{part}/`. Глу�
 
 Feature `{Name}Skeleton` не создаём. Shimmer-примитив — `src/components/skeleton`.
 
-Публичный import: `mosuk-ui/components/{feature}` или `mosuk-ui/blocks/{feature}` — **без** `/component`.
+Публичный import: `mosuk-ui/components/{feature}`, `mosuk-ui/blocks/{feature}` или `mosuk-ui/layout/{feature}` — **без** `/component`.
 
-Тот же layout (`index.ts` + `.partials/`) — для `blocks/`, `hooks/`, `services/`, `providers/` (плоские hyphenated имена: `storage-local`, `yandex-metrika`).
+Тот же layout (`index.ts` + `.partials/`) — для `blocks/`, `layout/`, `hooks/`, `services/`, `providers/` (плоские hyphenated имена: `storage-local`, `yandex-metrika`).
 
 | Паттерн | Пример | Статус |
 | ------- | ------ | ------ |
-| `.partials/` + compound | `input-otp/`, `checkbox/`, `popover/`, `blocks/yandex-map/` | **canonical** — новый feature |
+| `.partials/` + compound | `input-otp/`, `checkbox/`, `popover/`, `blocks/yandex-map/`, `layout/resizable/` | **canonical** — новый feature |
 | Flat files у корня feature | `textarea/component.tsx` | только при правке самого textarea |
 
 ## Playgrounds

@@ -2,4 +2,5 @@
 @import './theme/style.css';
 @import './utilities/components/styles.css';
 @import './utilities/blocks/styles.css';
+@import './utilities/layout/styles.css';
 @import './utilities/style.css';
