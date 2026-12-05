@@ -1,5 +1,9 @@
 import { Button } from '@/components/button';
 import { SegmentButtonProps } from '@/components/segment/.partials/components/button/component.interface';
+import {
+  SEGMENT_DEFAULT_ORIENTATION,
+  SEGMENT_DEFAULT_SIZE,
+} from '@/components/segment/.partials/constants/component.constants';
 import { useSegment } from '@/components/segment/.partials/hooks/hook';
 import styles from '@/components/segment/.partials/styles/styles.module.css';
 import { Tabs } from '@base-ui/react/tabs';
@@ -12,9 +16,18 @@ export function SegmentButton<C = 'button'>({
   className,
   ...rest
 }: SegmentButtonProps<C>) {
-  const { size: segmentSize } = useSegment();
+  const { size: segmentSize, orientation = SEGMENT_DEFAULT_ORIENTATION } =
+    useSegment();
   const nativeButton = !rest.as || rest.as === 'button';
-  const size = segmentSize ?? rest.size;
+  const isVertical = orientation === 'vertical';
+  const size = isVertical
+    ? (segmentSize ?? rest.size)
+    : Math.max(
+        1,
+        segmentSize != null
+          ? segmentSize - 1
+          : (rest.size ?? SEGMENT_DEFAULT_SIZE - 1),
+      );
 
   return (
     <Tabs.Tab

@@ -150,7 +150,7 @@ export function Segment<C = 'div'>({
     value !== undefined ? undefined : (defaultValue ?? null);
 
   return (
-    <SegmentProvider size={size}>
+    <SegmentProvider size={size} orientation={orientation}>
       <Tabs.Root
         value={value}
         defaultValue={rootDefaultValue}

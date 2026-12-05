@@ -15,6 +15,7 @@
     --kanban-card-bg: var(--color-zinc-100);
     --kanban-color: var(--color-black);
     --kanban-muted: var(--color-zinc-500);
+    --kanban-scrollbar: var(--color-zinc-300);
     --kanban-border: color-mix(in oklab, var(--color-zinc-200) 70%, transparent);
     --kanban-hover: color-mix(in oklab,
         var(--color-zinc-200) 55%,
@@ -33,6 +34,7 @@
     --kanban-card-bg: var(--color-zinc-800);
     --kanban-color: var(--color-white);
     --kanban-muted: var(--color-zinc-400);
+    --kanban-scrollbar: var(--color-zinc-700);
     --kanban-border: color-mix(in oklab, var(--color-zinc-700) 70%, transparent);
     --kanban-hover: color-mix(in oklab, var(--color-white) 6%, var(--kanban-card-bg));
     --kanban-drop: color-mix(in oklab,
@@ -121,6 +123,8 @@
 
   .columnBody {
     overflow: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--kanban-scrollbar) transparent;
 
     display: flex;
     flex: 1;
@@ -131,28 +135,6 @@
 
     background-color: var(--kanban-body-bg);
     border-radius: var(--kanban-radius);
-
-    /* Firefox: thin is the minimum non-hidden size */
-    scrollbar-width: thin;
-    scrollbar-color: var(--color-zinc-700) transparent;
-  }
-
-  /* Flat selectors — beat theme `html ::-webkit-scrollbar` (1.5 spacing) */
-  .columnBody::-webkit-scrollbar,
-  :global(.mosuk-kanban-column-body)::-webkit-scrollbar {
-    width: 2px !important;
-    height: 2px !important;
-  }
-
-  .columnBody::-webkit-scrollbar-track,
-  :global(.mosuk-kanban-column-body)::-webkit-scrollbar-track {
-    background: transparent;
-  }
-
-  .columnBody::-webkit-scrollbar-thumb,
-  :global(.mosuk-kanban-column-body)::-webkit-scrollbar-thumb {
-    background-color: var(--kanban-muted);
-    border-radius: calc(infinity * 1px);
   }
 
 

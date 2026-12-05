@@ -157,11 +157,11 @@
 @layer mosuk-ui {
   .buttonGroup {
     &[data-detached] {
-      /* typography matches content-box: padding 0.5+0.5 = 1 unit */
+      /* 0.5 step per side, 1px border included, so content is exactly size - 1 */
       --button-size: calc(var(--button-group-size, var(--button-group-size-prop)) - 1);
 
       gap: 0;
-      padding: calc(var(--spacing) * 0.5);
+      padding: calc(var(--spacing) * 0.5 - 1px);
 
       :global(.mosuk-button) {
         height: 100%;

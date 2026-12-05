@@ -1,7 +1,7 @@
 /* Tokens */
 @layer mosuk-ui {
   :global(:root) {
-    --segment-padding: calc(var(--spacing) * 0.5);
+    --segment-padding: calc(var(--spacing) * 0.5 - 1px);
     --segment-radius: calc(infinity * 1px);
   }
 
@@ -182,7 +182,13 @@
 
       width: fit-content;
       max-width: 100%;
-      height: auto;
+      height: calc(var(--spacing) * var(--button-size-prop));
+      min-height: calc(var(--spacing) * var(--button-size-prop));
+
+      .button {
+        height: 100%;
+        min-height: 0;
+      }
 
       .separator {
         width: 0;
