@@ -30,7 +30,7 @@ export function ChatComposerSubmit({
     <Button
       {...(rest as Button.Props<'button'>)}
       as={as ?? 'button'}
-      size={size ?? 8}
+      size={size ?? 7}
       format={format ?? Button.ENUMS.Format.Icon}
       variant={
         variant ??

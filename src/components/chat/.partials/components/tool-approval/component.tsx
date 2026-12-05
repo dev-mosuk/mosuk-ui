@@ -1,5 +1,6 @@
 'use client';
 
+import { Button } from '@/components/button';
 import { ChatToolApprovalProps } from '@/components/chat/.partials/components/tool-approval/component.interface';
 import { ChatToolState } from '@/components/chat/.partials/components/tool/component.enums';
 import {
@@ -26,12 +27,22 @@ export function ChatToolApproval({
     <div {...rest} className={classNames(styles.toolApproval, className)}>
       {children ?? (
         <>
-          <button type='button' onClick={() => onReject?.()}>
+          <Button
+            type='button'
+            variant={Button.ENUMS.Variant.Secondary}
+            size={6}
+            onClick={() => onReject?.()}
+          >
             {CHAT_TOOL_LABEL_REJECT}
-          </button>
-          <button type='button' onClick={() => onApprove?.()}>
+          </Button>
+          <Button
+            type='button'
+            variant={Button.ENUMS.Variant.Primary}
+            size={6}
+            onClick={() => onApprove?.()}
+          >
             {CHAT_TOOL_LABEL_APPROVE}
-          </button>
+          </Button>
         </>
       )}
     </div>

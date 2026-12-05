@@ -11,7 +11,6 @@ import { ChatApprovalOptions } from '@/components/chat/.partials/components/appr
 import { ChatApprovalSkip } from '@/components/chat/.partials/components/approval-skip/component';
 import { ChatApprovalSkippedCount } from '@/components/chat/.partials/components/approval-skipped-count/component';
 import { ChatApprovalStepCount } from '@/components/chat/.partials/components/approval-step-count/component';
-import { ChatApprovalSteps } from '@/components/chat/.partials/components/approval-steps/component';
 import { ChatApprovalTitle } from '@/components/chat/.partials/components/approval-title/component';
 import type { ChatApprovalAnswer } from '@/components/chat/.partials/components/approval/component.interface';
 import { ChatApprovalProps } from '@/components/chat/.partials/components/approval/component.interface';
@@ -139,19 +138,20 @@ export function ChatApproval({
               <ChatApprovalTitle />
               <ChatApprovalDismiss />
             </ChatApprovalHeader>
-            <ChatApprovalContent>
-              <ChatApprovalOptions />
-              <ChatApprovalCustomInput />
-            </ChatApprovalContent>
-            <ChatApprovalFooter>
-              <ChatApprovalSteps />
-              <ChatApprovalStepCount />
-              <ChatApprovalSkippedCount />
-              <ChatApprovalActions>
-                <ChatApprovalSkip />
-                <ChatApprovalContinue />
-              </ChatApprovalActions>
-            </ChatApprovalFooter>
+            <div className={styles.approvalBody}>
+              <ChatApprovalContent>
+                <ChatApprovalOptions />
+                <ChatApprovalCustomInput />
+              </ChatApprovalContent>
+              <ChatApprovalFooter>
+                <ChatApprovalStepCount />
+                <ChatApprovalSkippedCount />
+                <ChatApprovalActions>
+                  <ChatApprovalSkip />
+                  <ChatApprovalContinue />
+                </ChatApprovalActions>
+              </ChatApprovalFooter>
+            </div>
           </>
         )}
       </div>

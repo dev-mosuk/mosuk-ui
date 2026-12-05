@@ -1,5 +1,6 @@
 'use client';
 
+import { Button } from '@/components/button';
 import { ChatMessageBranchesProps } from '@/components/chat/.partials/components/message-branches/component.interface';
 import {
   CHAT_BRANCH_NEXT_LABEL,
@@ -25,25 +26,31 @@ export function ChatMessageBranches({
 
   return (
     <div {...rest} className={classNames(styles.branches, className)}>
-      <button
+      <Button
         type='button'
+        size={6}
+        format={Button.ENUMS.Format.Icon}
+        variant={Button.ENUMS.Variant.Ghost}
         aria-label={CHAT_BRANCH_PREVIOUS_LABEL}
-        disabled={current <= 0}
+        isDisabled={current <= 0}
         onClick={() => onChange?.(current - 1)}
       >
         <ChevronLeft className='size-4' strokeWidth={1.75} aria-hidden />
-      </button>
+      </Button>
       <span>
         {current + 1} / {count}
       </span>
-      <button
+      <Button
         type='button'
+        size={6}
+        format={Button.ENUMS.Format.Icon}
+        variant={Button.ENUMS.Variant.Ghost}
         aria-label={CHAT_BRANCH_NEXT_LABEL}
-        disabled={current >= count - 1}
+        isDisabled={current >= count - 1}
         onClick={() => onChange?.(current + 1)}
       >
         <ChevronRight className='size-4' strokeWidth={1.75} aria-hidden />
-      </button>
+      </Button>
     </div>
   );
 }

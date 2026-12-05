@@ -1,6 +1,6 @@
-import type { TextareaHTMLAttributes } from 'react';
+import type { Textarea } from '@/components/textarea';
 
 export type ChatApprovalCustomInputProps = Omit<
-  TextareaHTMLAttributes<HTMLTextAreaElement>,
+  Textarea.Props,
   'value' | 'defaultValue' | 'onChange'
 >;

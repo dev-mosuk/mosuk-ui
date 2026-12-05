@@ -32,6 +32,7 @@ export function ChatApprovalOptionButton({
       }}
       className={classNames(styles.approvalOption, className)}
     >
+      <span className={styles.approvalOptionMark} aria-hidden='true' />
       {children ?? option?.label ?? value}
     </button>
   );

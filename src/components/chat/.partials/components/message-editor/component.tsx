@@ -1,11 +1,13 @@
 'use client';
 
+import { Button } from '@/components/button';
 import { ChatMessageEditorProps } from '@/components/chat/.partials/components/message-editor/component.interface';
 import {
   CHAT_EDITOR_CANCEL_LABEL,
   CHAT_EDITOR_SAVE_LABEL,
 } from '@/components/chat/.partials/constants/component.constants';
 import styles from '@/components/chat/.partials/styles/styles.module.css';
+import { Textarea } from '@/components/textarea';
 import classNames from 'classnames';
 import React from 'react';
 
@@ -33,9 +35,11 @@ export function ChatMessageEditor({
         onSubmit?.(next);
       }}
     >
-      <textarea
+      <Textarea
         value={value}
-        rows={3}
+        isAutoSize
+        minRows={1}
+        variant={Textarea.ENUMS.Variant.Secondary}
         aria-label={CHAT_EDITOR_SAVE_LABEL}
         onChange={(event) => onValueChange?.(event.target.value)}
         onKeyDown={(event) => {
@@ -51,10 +55,17 @@ export function ChatMessageEditor({
         }}
       />
       <div className={styles.editorActions}>
-        <button type='button' onClick={() => onCancel?.()}>
+        <Button
+          type='button'
+          variant={Button.ENUMS.Variant.Secondary}
+          size={6}
+          onClick={() => onCancel?.()}
+        >
           {CHAT_EDITOR_CANCEL_LABEL}
-        </button>
-        <button type='submit'>{CHAT_EDITOR_SAVE_LABEL}</button>
+        </Button>
+        <Button type='submit' size={6} variant={Button.ENUMS.Variant.Primary}>
+          {CHAT_EDITOR_SAVE_LABEL}
+        </Button>
       </div>
     </form>
   );

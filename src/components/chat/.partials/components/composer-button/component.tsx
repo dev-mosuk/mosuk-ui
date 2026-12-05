@@ -29,9 +29,9 @@ export function ChatComposerButton<C = 'button'>({
     <Button
       {...(rest as Button.Props<C>)}
       as={(as ?? 'button') as C}
-      size={size ?? 8}
+      size={size ?? 7}
       format={format ?? Button.ENUMS.Format.Icon}
-      variant={variant ?? Button.ENUMS.Variant.Ghost}
+      variant={variant ?? Button.ENUMS.Variant.Secondary}
       press={press ?? Button.ENUMS.Press.None}
       isDisabled={isDisabledProp ?? isDisabled}
       className={classNames(
