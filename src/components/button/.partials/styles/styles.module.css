@@ -117,6 +117,7 @@
 /* Variant */
 @layer mosuk-ui {
   .button {
+
     &[data-variant='primary'],
     &:where(:global(.button-variant-primary)) {
       --button-bg: var(--color-primary-500);
@@ -198,6 +199,7 @@
 @layer mosuk-ui {
   :global([data-theme='dark']) {
     .button {
+
       &[data-variant='primary'],
       &:where(:global(.button-variant-primary)) {
         --button-bg: var(--color-primary-500);
@@ -279,6 +281,7 @@
 /* Press */
 @layer mosuk-ui {
   .button {
+
     &[data-press='scale']:active:not([data-disabled]):not([data-loading]),
     &:where(:global(.button-press-scale)):active:not([data-disabled]):not([data-loading]) {
       transform: scale(calc(1 - var(--action-press-scale-inset) / var(--press-inline-size, 100px)));

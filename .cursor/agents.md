@@ -106,6 +106,7 @@ src/
 5. **Не over-engineer** — без лишних абстракций и преждевременных generic.
 6. **Playgrounds** — `playgrounds/**` не создавать и не обновлять, пока пользователь явно не попросил.
 7. **Build** — не запускать `npm run build` / `link:dist` после каждой правки. Только по явному запросу пользователя или перед publish. Для CRM-link — `npm run build:watch` (пользователь сам).
+8. **`!important`** — CSS `!important` и Tailwind important-prefix (`!flex`, `!p-4`, …) не использовать, пока пользователь явно не попросил.
 
 ---
 

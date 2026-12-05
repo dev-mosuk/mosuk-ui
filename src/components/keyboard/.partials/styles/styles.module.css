@@ -1,0 +1,102 @@
+/* Tokens */
+@layer mosuk-ui {
+  :global(:root) {
+    --keyboard-bg: var(--color-zinc-100);
+    --keyboard-color: var(--color-black);
+    --keyboard-border: transparent;
+    --keyboard-radius: var(--radius-md);
+  }
+
+  :global([data-theme='dark']) {
+    --keyboard-bg: var(--color-zinc-800);
+    --keyboard-color: var(--color-white);
+    --keyboard-border: transparent;
+    --keyboard-radius: var(--radius-md);
+  }
+}
+
+/* Keyboard */
+@layer mosuk-ui {
+  .keyboard {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--spacing) * 0.5);
+
+    box-sizing: border-box;
+    min-width: calc(var(--spacing) * 6);
+    min-height: calc(var(--spacing) * 6);
+
+    padding-block: calc(var(--spacing) * 1);
+    padding-inline: calc(var(--spacing) * 2);
+
+    color: var(--keyboard-color);
+    font-family: var(--font-sans, inherit);
+    font-size: var(--text-xs);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    line-height: var(--leading-none);
+    white-space: nowrap;
+    vertical-align: middle;
+    word-spacing: -0.25rem;
+    text-align: center;
+
+    background-color: var(--keyboard-bg);
+
+    border: 1px solid var(--keyboard-border);
+    border-radius: var(--keyboard-radius);
+
+    pointer-events: none;
+    user-select: none;
+
+    /* Button secondary */
+    &[data-variant='primary'] {
+      --keyboard-bg: var(--color-zinc-100);
+      --keyboard-color: var(--color-black);
+    }
+
+    /* Button tertiary */
+    &[data-variant='secondary'] {
+      --keyboard-bg: var(--color-zinc-50);
+      --keyboard-color: var(--color-black);
+    }
+
+    .symbol {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      &,
+      &[title] {
+        text-decoration: none;
+        text-decoration-line: none;
+
+        border-bottom: none;
+      }
+    }
+
+    .key {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+}
+
+/* Dark */
+@layer mosuk-ui {
+  :global([data-theme='dark']) {
+    .keyboard {
+      &[data-variant='primary'] {
+        --keyboard-bg: var(--color-zinc-800);
+        --keyboard-color: var(--color-white);
+      }
+
+      &[data-variant='secondary'] {
+        --keyboard-bg: var(--color-zinc-900);
+        --keyboard-color: var(--color-white);
+      }
+    }
+  }
+}

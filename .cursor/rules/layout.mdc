@@ -1,0 +1,61 @@
+---
+description: Layout — app-shell layout features under src/layout/ (resizable, …)
+globs: 'src/layout/**'
+alwaysApply: false
+---
+
+# layout
+
+## Layout
+
+App-shell layout primitives (split panes и будущий shell chrome). Плоско: `src/layout/{feature}/` (`resizable/`, …). Слой на одном уровне с `components/` и `blocks/`.
+
+| Feature | Назначение |
+| ------- | ---------- |
+| resizable | 1D split: Group / Panel / Handle (`react-resizable-panels`) |
+
+Leaf controls, overlays, texts — в `components/`. Page blocks — в `blocks/`. Сюда — раскладка приложения (resizable regions), не атомарный UI и не page block. Layout-feature может импортировать component. Component / block layout-feature не импортируют без нужды.
+
+Стили → `.cursor/rules/styling.mdc`
+Exports → `.cursor/rules/exports.mdc`
+
+## Canonical structure
+
+Тот же layout, что у components / blocks:
+
+```
+{feature}/
+├── index.ts
+└── .partials/
+    ├── styles/styles.module.css
+    ├── components/
+    │   ├── component.tsx
+    │   ├── component.interface.ts
+    │   ├── {part}/
+    │   └── {part}-{child}/
+    ├── constants/
+    ├── providers/
+    └── hooks/
+```
+
+Импорты везде `@/` (например `@/layout/resizable/...`). Публичный API — `{feature}/index.ts` → `mosuk-ui/layout/{feature}` (без `/component`).
+
+## Идиома
+
+Как у components (см. `.cursor/rules/components.mdc`):
+
+- `export function {Name}`
+- Публичные boolean/state — `is*` / `has*` / `can*` / `default*` / `on*Change`
+- OwnProps order + defaults из `.partials/constants/`
+- `classNames`: `mosuk-{feature}` → `group/{feature}` → `styles.*` → `rest?.className`
+- CSS: `@layer mosuk-ui`
+- z-index 0–49
+
+## Эталоны
+
+- Resizable split: `src/layout/resizable/`
+- Раскладка compound-папок — как у `src/components/popover/`
+
+## Playgrounds
+
+`playgrounds/**` не создавать и не обновлять — только по явному запросу.

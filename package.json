@@ -23,6 +23,7 @@
     "react-aria": "^3.53.1",
     "react-aria-components": "^1.22.1",
     "react-file-icon": "^1.6.0",
+    "react-resizable-panels": "^4.27.1",
     "react-syntax-highlighter": "^16.1.2",
     "react-textarea-autosize": "^8.5.9",
     "swiper": "^11.2.10"
