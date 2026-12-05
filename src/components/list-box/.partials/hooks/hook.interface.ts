@@ -1,4 +1,4 @@
-import type { ListBoxContextProps } from '@/components/list-box/.partials/providers/context/context.interface';
+import type { ListBoxContextProps } from '@/components/list-box/.partials/contexts/context.interface';
 import type { KeyboardEvent, RefObject } from 'react';
 
 export type UseListBoxProps = ListBoxContextProps;

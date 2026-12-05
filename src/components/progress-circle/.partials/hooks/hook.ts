@@ -1,5 +1,5 @@
 import type { UseProgressCircleProps } from '@/components/progress-circle/.partials/hooks/hook.interface';
-import { ProgressCircleContext } from '@/components/progress-circle/.partials/providers/context/context';
+import { ProgressCircleContext } from '@/components/progress-circle/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useProgressCircle(): UseProgressCircleProps {

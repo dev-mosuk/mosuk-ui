@@ -1,7 +1,7 @@
 'use client';
 
 import { SliderStepsProps } from '@/components/slider/.partials/components/steps/component.interface';
-import { SliderContext } from '@/components/slider/.partials/providers/context/context';
+import { SliderContext } from '@/components/slider/.partials/contexts/context';
 import styles from '@/components/slider/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useContext, type CSSProperties } from 'react';

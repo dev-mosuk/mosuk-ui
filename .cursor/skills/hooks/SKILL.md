@@ -14,7 +14,7 @@ Rule: `.cursor/rules/hooks.mdc`
 ```
 - [ ] Layout: {feature}/index.ts + .partials/{hook.ts, hook.interface.ts}
 - [ ] Naming: use{Name} → Use{Name}Props; feature — hyphenated flat
-- [ ] Context hook: import context из providers/, guard throw обязателен
+- [ ] Context hook: import context из contexts/, guard throw обязателен
 - [ ] index.ts: re-export hook + namespace use{Name} { export type Props }
 - [ ] Без JSX (кроме rare render hooks — избегать)
 - [ ] Без axios/SWR — это concern приложения-потребителя

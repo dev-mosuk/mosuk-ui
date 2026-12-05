@@ -48,6 +48,7 @@
     .scroll {
       overflow-x: auto;
       scrollbar-gutter: auto;
+      scrollbar-width: thin;
 
       min-width: 0;
 
@@ -483,6 +484,12 @@
 
       padding-block: calc(var(--spacing) * 2);
     }
+  }
+
+  .scroll::-webkit-scrollbar,
+  :global(.mosuk-table-scroll)::-webkit-scrollbar {
+    width: calc(var(--spacing) * 0.75);
+    height: calc(var(--spacing) * 0.75);
   }
 }
 

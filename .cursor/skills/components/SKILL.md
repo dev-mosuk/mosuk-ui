@@ -22,7 +22,8 @@ Rule: `.cursor/rules/components.mdc`
     ├── styles/styles.module.css
     ├── components/{component.tsx, component.interface.ts, {part}/, {part}-{child}/}
     ├── constants/component.constants.ts  ← defaults пропов
-    ├── providers/                    ← если sub-parts делят state
+    ├── contexts/                     ← createContext (сосед providers)
+    ├── providers/                    ← отдельный provider-слой
     └── hooks/
 ```
 

@@ -21,7 +21,7 @@ import {
   SortableIsOverlayContext,
   SortableItemContext,
   SortableRootContext,
-} from '@/components/sortable/.partials/providers/context/context';
+} from '@/components/sortable/.partials/contexts/context';
 import styles from '@/components/sortable/.partials/styles/styles.module.css';
 
 const animateLayoutChanges: AnimateLayoutChanges = (args) =>

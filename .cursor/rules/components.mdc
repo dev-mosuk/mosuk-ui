@@ -43,7 +43,8 @@ Provider внутри component → `.cursor/rules/providers.mdc`
     │   ├── {part}/
     │   └── {part}-{child}/
     ├── constants/               ← defaults пропов (component.constants.ts)
-    ├── providers/               ← если sub-parts делят state
+    ├── contexts/                ← createContext (сосед providers, не внутри)
+    ├── providers/               ← отдельный provider-слой
     └── hooks/
 ```
 
@@ -82,7 +83,7 @@ Sub-parts — **плоские** папки-соседи в `.partials/component
 - Sub-part indicator — `src/components/checkbox/`
 - Deep compound folders — `src/components/popover/`
 - Deep portal behavior — `src/components/drawer/`
-- Shared state внутри feature — `src/components/stepper/`, `src/components/image/`
+- Shared state внутри feature — `src/components/multi-select/` (`contexts/` + `providers/`); legacy — stepper, image
 
 ## Общие правила
 
@@ -213,8 +214,9 @@ Target naming для нового/будущего кода: `isSelected` (не 
 | `components/` | root + sub-parts |
 | `styles/` | CSS modules + layers |
 | `constants/` | defaults пропов (`component.constants.ts`) |
-| `providers/` | feature-local context (stepper, image) |
-| `hooks/` | feature-local hooks (stepper) |
+| `contexts/` | createContext + value shape (сосед `providers/`) |
+| `providers/` | feature-local provider layer (multi-select) |
+| `hooks/` | feature-local hooks (multi-select, stepper) |
 | `utilities/` | feature-local pure helpers |
 
 ### @base-ui
@@ -251,7 +253,7 @@ Overlays и часть actions строятся на `@base-ui/react`. Обор�
 | `Segment` | button, indicator | `Segment.Button`, `Segment.Indicator` |
 | `Toggle` | button, indicator | `Toggle.Button`, `Toggle.Indicator` |
 
-Shared state между sub-parts — `{feature}/.partials/providers/` и `.partials/hooks/`. Эталон — stepper. → `.cursor/rules/providers.mdc`
+Shared state между sub-parts — `{feature}/.partials/contexts/` (+ `.partials/providers/` при отдельном слое) и `.partials/hooks/`. Эталон — multi-select. → `.cursor/rules/providers.mdc`
 
 Input-like controls оборачивают `@base-ui/react` primitives. Сохранять ref forwarding и accessibility props.
 
@@ -313,7 +315,7 @@ App shell chrome в `components/` (header, sidebar, footer, tabbar — когд�
 - Responsive behavior через CSS module + utilities
 - `@layer mosuk-ui`
 - z-index 0–49 для fixed layout chrome (ниже overlays)
-- Layout state (collapsed sidebar) — provider в `.partials/providers/` или внешний `providers/`
+- Layout state (collapsed sidebar) — `.partials/contexts/` + `.partials/providers/` или внешний `src/providers/`
 
 ## collections
 
@@ -331,7 +333,7 @@ Structured lists: table, tabs, data list, chat.
 
 Nav trajectories: stepper, breadcrumbs.
 
-Раскладка — canonical tree. Compound: root + step/item в `.partials/components/`. Shared step state — `.partials/providers/` + `.partials/hooks/` (эталон stepper). Breadcrumbs — цепочка пути: `src/components/breadcrumbs/`.
+Раскладка — canonical tree. Compound: root + step/item в `.partials/components/`. Shared step state — `.partials/contexts/` + `.partials/providers/` + `.partials/hooks/` (target; эталон split — multi-select). Breadcrumbs — цепочка пути: `src/components/breadcrumbs/`.
 
 - `@layer mosuk-ui`
 - Sequence UI: orientation (horizontal/vertical) через context + `data-orientation`

@@ -1,4 +1,4 @@
-import { DrawerContext } from '@/components/drawer/.partials/providers/context/context';
+import { DrawerContext } from '@/components/drawer/.partials/contexts/context';
 import type { DrawerProviderProps } from '@/components/drawer/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

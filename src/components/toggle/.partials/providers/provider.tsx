@@ -1,6 +1,6 @@
 'use client';
 
-import { ToggleContext } from '@/components/toggle/.partials/providers/context/context';
+import { ToggleContext } from '@/components/toggle/.partials/contexts/context';
 import type { ToggleProviderProps } from '@/components/toggle/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

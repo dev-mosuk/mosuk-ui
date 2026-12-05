@@ -1,4 +1,4 @@
-import { PopoverContext } from '@/components/popover/.partials/providers/context/context';
+import { PopoverContext } from '@/components/popover/.partials/contexts/context';
 import type { PopoverProviderProps } from '@/components/popover/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

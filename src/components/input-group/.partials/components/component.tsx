@@ -3,7 +3,7 @@
 import type { InputGroupProps } from '@/components/input-group/.partials/components/component.interface';
 import { InputGroupPostfix } from '@/components/input-group/.partials/components/postfix/component';
 import { InputGroupPrefix } from '@/components/input-group/.partials/components/prefix/component';
-import { InputGroupContext } from '@/components/input-group/.partials/providers/context/context';
+import { InputGroupContext } from '@/components/input-group/.partials/contexts/context';
 import styles from '@/components/input-group/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {

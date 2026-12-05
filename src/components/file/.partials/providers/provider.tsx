@@ -1,7 +1,7 @@
 'use client';
 
-import { FileContext } from '@/components/file/.partials/providers/context/context';
-import type { FileLoadStatus } from '@/components/file/.partials/providers/context/context.interface';
+import { FileContext } from '@/components/file/.partials/contexts/context';
+import type { FileLoadStatus } from '@/components/file/.partials/contexts/context.interface';
 import type { FileProviderProps } from '@/components/file/.partials/providers/provider.interface';
 import { parseFileExtension } from '@/components/file/.partials/utilities/parse-file-extension';
 import React, { useMemo, useState } from 'react';

@@ -1,9 +1,10 @@
 ---
-description: Providers — app-level React context и 4-file pattern (provider, context, interfaces)
+description: Providers и contexts — соседние иерархии (createContext + provider layer)
 globs:
   - 'src/providers/**'
   - 'src/**/providers/**'
   - 'src/**/provider/**'
+  - 'src/**/contexts/**'
   - 'src/**/context/**'
 alwaysApply: false
 ---
@@ -16,7 +17,11 @@ index: **0–9** (зарезервировано)
 
 React providers: инициализация SDK, context value, side effects (useEffect).
 
-## Структура feature
+`contexts/` и provider — **соседние** иерархии. Context — базовый артефакт (`createContext`); provider зависит от context, не наоборот. **Не** вкладывать `context/` / `contexts/` в `providers/`.
+
+Legacy: `…/providers/context/` или `…/context/` — до касания feature; новый код — только `contexts/`.
+
+## App-level feature (`src/providers/{feature}/`)
 
 ```
 {feature}/
@@ -25,11 +30,27 @@ React providers: инициализация SDK, context value, side effects (us
     ├── provider.tsx
     ├── provider.interface.ts
     ├── provider.module.css      ← optional
-    ├── context/
+    ├── contexts/
     │   ├── context.ts
     │   └── context.interface.ts
     └── {sub}/                   ← optional UI (ToastList)
 ```
+
+## Component-local (`.partials/` внутри UI feature)
+
+```
+.partials/
+├── contexts/
+│   ├── context.ts
+│   └── context.interface.ts
+└── providers/                   ← когда есть отдельный provider-слой
+    ├── provider.tsx
+    └── provider.interface.ts
+```
+
+- `contexts/` — когда sub-parts делят state через context
+- `providers/` — когда provider — отдельная сущность (не когда Root только инлайнит `<Context.Provider>`)
+- Эталон split: `src/components/multi-select/`
 
 ## index.ts
 
@@ -49,7 +70,8 @@ export namespace ToastsProvider {
 
 ## Связь с hooks
 
-Hook потребляет context → `src/hooks/{feature}/` (`index.ts` + `.partials/hook.ts`)
+Hook потребляет context → `src/hooks/{feature}/` (`index.ts` + `.partials/hook.ts`) или `{feature}/.partials/hooks/`
+Import context из `.partials/contexts/`, не duplicate `createContext`
 **Не** export hook из provider index — отдельный path.
 
 ## Связь с services
@@ -63,31 +85,38 @@ Imperative API в `src/services/{feature}/` — provider wiring, service logic.
 
 ## Эталоны
 
-- `src/providers/toasts/` — provider + list sub-component + service
+- `src/providers/toasts/` — provider + list sub-component + service (app-level; legacy `context/` → target `contexts/`)
 - External SDK → `src/providers/yandex-map/`, `src/providers/tbank/`, …
-- Component-local: `src/components/stepper/.partials/providers/`, `src/components/image/.partials/providers/`
-- Form: `src/components/fieldset/.partials/providers/`
+- Component-local split: `src/components/multi-select/.partials/{contexts,providers}/`
+- Form: `src/components/fieldset/.partials/providers/` (legacy nested context до касания)
 
-## 4-file context
+## Contexts + provider files
 
 ### Когда
 
-- Shared state между compound sub-parts (stepper, image)
+- Shared state между compound sub-parts → `contexts/` (+ `providers/` если отдельный слой)
 - App-level API через context (toasts)
 - Feature-scoped form state (fieldset)
 
-### 4 файла (минимум)
+### Файлы
+
+**contexts/** (минимум при shared state):
+
+```
+contexts/
+├── context.ts
+└── context.interface.ts
+```
+
+**providers/** (component-local) или `provider.tsx` рядом (app-level):
 
 ```
 providers/
 ├── provider.tsx
-├── provider.interface.ts
-└── context/
-    ├── context.ts
-    └── context.interface.ts
+└── provider.interface.ts
 ```
 
-+ `index.ts` на уровне feature для публичного export provider.
++ `index.ts` на уровне feature для публичного export provider (app-level / публичный provider).
 
 ### context.ts
 
@@ -123,7 +152,7 @@ export function FeatureProvider({ children, ...config }: FeatureProviderProps) {
 
 ### Consumer hook
 
-Отдельный файл `src/hooks/{feature}/hook.ts` или `{feature}/.partials/hooks/hook.ts` (эталон — `src/components/stepper/.partials/hooks/hook.ts`):
+Отдельный файл `src/hooks/{feature}/hook.ts` или `{feature}/.partials/hooks/hook.ts` (эталон — `src/components/multi-select/.partials/hooks/hook.ts`):
 
 ```ts
 export function useFeature(): UseFeatureProps {
@@ -137,15 +166,15 @@ export function useFeature(): UseFeatureProps {
 
 ### Расположение
 
-| Scope | Path |
-| ----- | ---- |
-| App-level | `src/providers/{feature}/` (`index.ts` + `.partials/`) |
-| External SDK | `src/providers/{hyphenated}/` (yandex-map, tbank, …) |
-| Component-local | `{feature}/.partials/providers/` |
-| Form feature | `src/components/fieldset/.partials/providers/` |
+| Scope | Context | Provider |
+| ----- | ------- | -------- |
+| App-level | `src/providers/{feature}/.partials/contexts/` | `.partials/provider.tsx` |
+| External SDK | то же | то же |
+| Component-local | `{feature}/.partials/contexts/` | `{feature}/.partials/providers/` |
+| Form feature | `fieldset/.partials/contexts/` (target) | `fieldset/.partials/providers/` |
 
 ### Export
 
 - Provider — через feature `index.ts` + namespace
 - Context — **не** export наружу (internal)
-- Hook — через `src/hooks/{feature}/index.ts`
+- Hook — через `src/hooks/{feature}/index.ts` или feature-local hooks

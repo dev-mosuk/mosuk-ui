@@ -17,7 +17,7 @@ import {
   KanbanCardContext,
   KanbanIsOverlayContext,
   KanbanRootContext,
-} from '@/components/kanban/.partials/providers/context/context';
+} from '@/components/kanban/.partials/contexts/context';
 import styles from '@/components/kanban/.partials/styles/styles.module.css';
 
 export function KanbanCard({

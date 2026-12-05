@@ -7,7 +7,7 @@ import {
 } from '@/components/list-box/.partials/constants/component.constants';
 import { ListBoxMode } from '@/components/list-box/.partials/enums/component.enums';
 import { useListBoxKeyboard } from '@/components/list-box/.partials/hooks/hook';
-import type { ListBoxItemRegistration } from '@/components/list-box/.partials/providers/context/context.interface';
+import type { ListBoxItemRegistration } from '@/components/list-box/.partials/contexts/context.interface';
 import { ListBoxProvider } from '@/components/list-box/.partials/providers/provider';
 import styles from '@/components/list-box/.partials/styles/styles.module.css';
 import classNames from 'classnames';

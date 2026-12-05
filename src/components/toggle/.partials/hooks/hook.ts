@@ -1,5 +1,5 @@
 import type { UseToggleProps } from '@/components/toggle/.partials/hooks/hook.interface';
-import { ToggleContext } from '@/components/toggle/.partials/providers/context/context';
+import { ToggleContext } from '@/components/toggle/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useToggle(): UseToggleProps {

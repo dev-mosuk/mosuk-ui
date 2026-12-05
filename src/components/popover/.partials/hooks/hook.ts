@@ -1,5 +1,5 @@
 import type { UsePopoverProps } from '@/components/popover/.partials/hooks/hook.interface';
-import { PopoverContext } from '@/components/popover/.partials/providers/context/context';
+import { PopoverContext } from '@/components/popover/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function usePopover(): UsePopoverProps {

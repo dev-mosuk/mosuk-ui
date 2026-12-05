@@ -36,7 +36,7 @@ Architecture: [architecture.mdc](./architecture.mdc)
 ```
 
 - Components: `.partials/components|styles|…` (как input-otp/drawer)
-- Providers: `.partials/` (provider, context) — как `providers/toasts`
+- Providers: `.partials/` (provider + `contexts/`) — как `providers/toasts` (target; legacy `context/`)
 
 ## Разделение
 

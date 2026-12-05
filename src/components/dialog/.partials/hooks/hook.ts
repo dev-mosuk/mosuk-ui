@@ -1,5 +1,5 @@
 import type { UseDialogProps } from '@/components/dialog/.partials/hooks/hook.interface';
-import { DialogContext } from '@/components/dialog/.partials/providers/context/context';
+import { DialogContext } from '@/components/dialog/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useDialog(): UseDialogProps {

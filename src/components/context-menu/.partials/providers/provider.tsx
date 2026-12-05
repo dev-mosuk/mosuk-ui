@@ -1,6 +1,6 @@
 'use client';
 
-import { ContextMenuContext } from '@/components/context-menu/.partials/providers/context/context';
+import { ContextMenuContext } from '@/components/context-menu/.partials/contexts/context';
 import type { ContextMenuProviderProps } from '@/components/context-menu/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

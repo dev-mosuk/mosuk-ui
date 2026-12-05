@@ -1,9 +1,7 @@
 'use client';
 
-import {
-  StepperContext,
-  StepperStepContext,
-} from '@/components/stepper/.partials/providers/context/context';
+import { StepperContext } from '@/components/stepper/.partials/contexts/context';
+import { StepperStepContext } from '@/components/stepper/.partials/contexts/step/context';
 import type {
   StepperProviderProps,
   StepperStepProviderProps,

@@ -2,10 +2,8 @@
 
 import React, { useMemo } from 'react';
 
-import {
-  CalendarDayViewContext,
-  CalendarYearPickerContext,
-} from '@/components/calendar/.partials/providers/context/context';
+import { CalendarDayViewContext } from '@/components/calendar/.partials/contexts/day-view/context';
+import { CalendarYearPickerContext } from '@/components/calendar/.partials/contexts/year-picker/context';
 import type {
   CalendarDayViewProviderProps,
   CalendarYearPickerProviderProps,

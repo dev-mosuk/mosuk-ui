@@ -27,7 +27,7 @@ Rule: `.cursor/rules/architecture.mdc`
 
 | Маркер | Когда |
 | ------ | ----- |
-| `.partials/` | component-local UI, styles, constants, hooks, providers |
+| `.partials/` | component-local UI, styles, constants, contexts, providers, hooks |
 | `(autosize)/` | редкая группа в `src/`, не часть export-имени |
 | `[id]/` | dynamic/param (если появится) |
 

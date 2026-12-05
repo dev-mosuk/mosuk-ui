@@ -1,8 +1,8 @@
 'use client';
 
 import { IMAGE_DEFAULT_IS_LOADING } from '@/components/image/.partials/constants/component.constants';
-import { ImageContext } from '@/components/image/.partials/providers/context/context';
-import type { ImageLoadStatus } from '@/components/image/.partials/providers/context/context.interface';
+import { ImageContext } from '@/components/image/.partials/contexts/context';
+import type { ImageLoadStatus } from '@/components/image/.partials/contexts/context.interface';
 import { ImageProviderProps } from '@/components/image/.partials/providers/provider.interface';
 import { isNearViewport } from '@/components/image/.partials/services/scheduler';
 import React, {

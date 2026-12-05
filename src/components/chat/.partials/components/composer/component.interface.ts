@@ -41,5 +41,7 @@ export interface ChatComposerProps extends Omit<
   onSubmit?: (value: ChatComposerDocument) => void;
   renderChip?: (segment: ChatComposerChipSegment) => ReactNode;
   isDisabled?: boolean;
+  isPending?: boolean;
+  onStop?: () => void;
   children?: ReactNode;
 }

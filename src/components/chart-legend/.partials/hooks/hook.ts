@@ -1,4 +1,4 @@
-import { ChartLegendContext } from '@/components/chart-legend/.partials/providers/context/context';
+import { ChartLegendContext } from '@/components/chart-legend/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useChartLegend() {

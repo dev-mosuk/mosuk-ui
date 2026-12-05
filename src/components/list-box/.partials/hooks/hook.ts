@@ -4,7 +4,7 @@ import type {
   UseListBoxKeyboardProps,
   UseListBoxProps,
 } from '@/components/list-box/.partials/hooks/hook.interface';
-import { ListBoxContext } from '@/components/list-box/.partials/providers/context/context';
+import { ListBoxContext } from '@/components/list-box/.partials/contexts/context';
 import {
   type KeyboardEvent,
   type RefObject,
@@ -20,7 +20,7 @@ export function useListBox(): UseListBoxProps {
   const context = useContext(ListBoxContext);
 
   if (!context) {
-    throw new Error('useListBox must be used within ListBox');
+    throw new Error('useListBox must be used within <ListBoxProvider>');
   }
 
   return context;

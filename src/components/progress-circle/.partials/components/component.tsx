@@ -6,7 +6,7 @@ import {
   PROGRESS_CIRCLE_DEFAULT_STROKE,
   PROGRESS_CIRCLE_DEFAULT_VARIANT
 } from '@/components/progress-circle/.partials/constants/component.constants';
-import { ProgressCircleContext } from '@/components/progress-circle/.partials/providers/context/context';
+import { ProgressCircleContext } from '@/components/progress-circle/.partials/contexts/context';
 import styles from '@/components/progress-circle/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useMemo, type CSSProperties } from 'react';

@@ -1,5 +1,5 @@
 import type { UseNavigationMenuProps } from '@/components/navigation-menu/.partials/hooks/hook.interface';
-import { NavigationMenuContext } from '@/components/navigation-menu/.partials/providers/context/context';
+import { NavigationMenuContext } from '@/components/navigation-menu/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useNavigationMenu(): UseNavigationMenuProps {

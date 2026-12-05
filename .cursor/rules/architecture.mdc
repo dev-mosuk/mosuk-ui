@@ -17,7 +17,7 @@ alwaysApply: true
 
 ### `.` — private
 
-- `.partials/` — component-local реализация (components, styles, constants, providers, hooks)
+- `.partials/` — component-local реализация (components, styles, constants, contexts, providers, hooks)
 - Не импортировать `.partials` извне feature-папки
 
 ### `()` — group
@@ -121,7 +121,7 @@ Vendor UI (Yandex Maps, T-Bank Terminal) — обычные features в `compone
 | Контекст | Пример |
 | -------- | ------ |
 | tsconfig | `"paths": { "@/*": ["src/*"] }` |
-| cross-feature | `import { ToastsContext } from '@/providers/toasts/.partials/context/context'` |
+| cross-feature | `import { MultiSelectContext } from '@/components/multi-select/.partials/contexts/context'` |
 | same feature | `import { UseToastsProps } from '@/hooks/toasts/.partials/hook.interface'` |
 
 `tsc` **не** переписывает `@/` в emit — build копирует CSS в `dist/`, затем `tsc-alias` заменяет `@/` на относительные пути (включая `*.module.css`). Без CSS до alias потребитель Next.js резолвит `@/` в свой `src/`.

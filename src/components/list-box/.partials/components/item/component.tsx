@@ -6,7 +6,7 @@ import {
   LIST_BOX_ITEM_DEFAULT_IS_DISABLED,
 } from '@/components/list-box/.partials/constants/component.constants';
 import { useListBox } from '@/components/list-box/.partials/hooks/hook';
-import { ListBoxItemContext } from '@/components/list-box/.partials/providers/context/item-context';
+import { ListBoxItemContext } from '@/components/list-box/.partials/contexts/item/context';
 import styles from '@/components/list-box/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { type CSSProperties, useEffect, useMemo } from 'react';

@@ -1,5 +1,5 @@
-import { InputGroupContext } from '@/components/input-group/.partials/providers/context/context';
-import type { InputGroupContextProps } from '@/components/input-group/.partials/providers/context/context.interface';
+import { InputGroupContext } from '@/components/input-group/.partials/contexts/context';
+import type { InputGroupContextProps } from '@/components/input-group/.partials/contexts/context.interface';
 import { useContext } from 'react';
 
 export function useInputGroup(): InputGroupContextProps {

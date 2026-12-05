@@ -122,7 +122,7 @@ src/
 │   ├── blocks.mdc           ← page blocks (hero-sheet, yandex-map)
 │   ├── components.mdc       ← actions, display, overlays, texts, layouts, collections, navigation, forms
 │   ├── integrations.mdc
-│   ├── providers.mdc        ← app-level + 4-file context
+│   ├── providers.mdc        ← app-level + sibling contexts/providers
 │   ├── hooks.mdc
 │   ├── services.mdc
 │   └── utilities.mdc
@@ -147,7 +147,7 @@ src/
 | Page blocks | `.cursor/rules/blocks.mdc` | `.cursor/skills/blocks/SKILL.md` |
 | Компоненты (все категории) | `.cursor/rules/components.mdc` | `.cursor/skills/components/SKILL.md` |
 | Vendor UI/SDK (в components + providers) | `.cursor/rules/integrations.mdc` | `.cursor/skills/integrations/SKILL.md` |
-| Providers + 4-file context | `.cursor/rules/providers.mdc` | `.cursor/skills/providers/SKILL.md` |
+| Providers + contexts (siblings) | `.cursor/rules/providers.mdc` | `.cursor/skills/providers/SKILL.md` |
 | Hooks | `.cursor/rules/hooks.mdc` | `.cursor/skills/hooks/SKILL.md` |
 | Services | `.cursor/rules/services.mdc` | `.cursor/skills/services/SKILL.md` |
 | Utilities | `.cursor/rules/utilities.mdc` | `.cursor/skills/utilities/SKILL.md` |
@@ -163,7 +163,7 @@ src/
 | Indicator sub-part | `src/components/checkbox/` |
 | Deep compound folders | `src/components/popover/` |
 | Deep portal behavior | `src/components/drawer/` |
-| Shared state в `.partials` | `src/components/stepper/`, `src/components/image/` |
+| Shared state в `.partials` | `src/components/multi-select/` (`contexts/` + `providers/`) |
 | Vendor UI / SDK provider | `src/blocks/yandex-map/`, `src/providers/tbank/` |
 | Provider + service | `src/providers/toasts/` |
 | Hook over context | `src/hooks/toasts/` |

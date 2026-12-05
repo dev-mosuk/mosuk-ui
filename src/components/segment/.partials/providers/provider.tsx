@@ -1,6 +1,6 @@
 'use client';
 
-import { SegmentContext } from '@/components/segment/.partials/providers/context/context';
+import { SegmentContext } from '@/components/segment/.partials/contexts/context';
 import type { SegmentProviderProps } from '@/components/segment/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

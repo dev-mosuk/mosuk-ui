@@ -5,7 +5,7 @@ import React, { useContext, useEffect } from 'react';
 
 import type { KanbanCardHandleProps } from '@/components/kanban/.partials/components/card-handle/component.interface';
 import { KANBAN_CARD_HANDLE_DEFAULT_IS_CURSOR } from '@/components/kanban/.partials/constants/component.constants';
-import { KanbanCardContext } from '@/components/kanban/.partials/providers/context/context';
+import { KanbanCardContext } from '@/components/kanban/.partials/contexts/context';
 import styles from '@/components/kanban/.partials/styles/styles.module.css';
 
 export function KanbanCardHandle({

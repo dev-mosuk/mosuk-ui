@@ -1,3 +1,3 @@
-import { UploadContextProps } from '@/components/upload/.partials/providers/context/context.interface';
+import { UploadContextProps } from '@/components/upload/.partials/contexts/context.interface';
 
 export interface UseUploadProps extends UploadContextProps {}

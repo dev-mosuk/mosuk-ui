@@ -28,7 +28,7 @@ import { sortableKeyboardCoordinates } from '@dnd-kit/sortable';
 
 import type { KanbanProps } from '@/components/kanban/.partials/components/component.interface';
 import { KANBAN_DEFAULT_HAS_PLACEHOLDER } from '@/components/kanban/.partials/constants/component.constants';
-import { KanbanRootContext } from '@/components/kanban/.partials/providers/context/context';
+import { KanbanRootContext } from '@/components/kanban/.partials/contexts/context';
 import styles from '@/components/kanban/.partials/styles/styles.module.css';
 import {
   getItemIndexByValue,

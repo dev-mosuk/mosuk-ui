@@ -1,7 +1,7 @@
 'use client';
 
 import type { ListBoxItemIndicatorProps } from '@/components/list-box/.partials/components/item-indicator/component.interface';
-import { ListBoxItemContext } from '@/components/list-box/.partials/providers/context/item-context';
+import { ListBoxItemContext } from '@/components/list-box/.partials/contexts/item/context';
 import styles from '@/components/list-box/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import { Check } from 'lucide-react';

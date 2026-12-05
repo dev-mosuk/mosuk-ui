@@ -1,4 +1,4 @@
-import { ChartTooltipIndicator } from '@/components/chart-tooltip/.partials/providers/context/context.interface';
+import { ChartTooltipIndicator } from '@/components/chart-tooltip/.partials/contexts/context.interface';
 import { TooltipVariant } from '@/components/tooltip/.partials/enums/component.enums';
 import type { HTMLAttributes } from 'react';
 
