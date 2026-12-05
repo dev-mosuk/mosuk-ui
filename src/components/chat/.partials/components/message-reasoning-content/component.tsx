@@ -4,6 +4,7 @@ import { ChatMessageReasoningContentProps } from '@/components/chat/.partials/co
 import { ChatReasoningStatus } from '@/components/chat/.partials/components/message-reasoning/component.enums';
 import { useChatReasoning } from '@/components/chat/.partials/hooks/part';
 import styles from '@/components/chat/.partials/styles/styles.module.css';
+import { ScrollShadow } from '@/components/scroll-shadow';
 import classNames from 'classnames';
 import React, { useLayoutEffect, useRef } from 'react';
 
@@ -35,11 +36,12 @@ export function ChatMessageReasoningContent({
   });
 
   return (
-    <div
+    <ScrollShadow
       {...rest}
       ref={ref}
       id={contentId}
       hidden={!isOpen}
+      orientation='vertical'
       onScroll={(event) => {
         onScroll?.(event);
 
@@ -56,6 +58,6 @@ export function ChatMessageReasoningContent({
       className={classNames(styles.reasoningContent, className)}
     >
       {children}
-    </div>
+    </ScrollShadow>
   );
 }

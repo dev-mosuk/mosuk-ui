@@ -2,6 +2,7 @@
 
 import { ChatComposerInput } from '@/components/chat/.partials/components/composer-input/component';
 import { ChatComposerSuggestions } from '@/components/chat/.partials/components/composer-suggestions/component';
+import { ChatComposerToolbar } from '@/components/chat/.partials/components/composer-toolbar/component';
 import type { ChatComposerEditorApi } from '@/components/chat/.partials/components/composer/component.interface';
 import { ChatComposerProps } from '@/components/chat/.partials/components/composer/component.interface';
 import {
@@ -17,10 +18,13 @@ import React, {
   Children,
   isValidElement,
   useCallback,
+  useLayoutEffect,
   useRef,
   useState,
   type ReactNode,
 } from 'react';
+
+const COMPOSER_OFFSET_PROPERTY = '--chat-composer-offset';
 
 function isComposerPart(child: ReactNode, type: unknown): boolean {
   return isValidElement(child) && child.type === type;
@@ -39,6 +43,7 @@ export function ChatComposer({
   ...rest
 }: ChatComposerProps) {
   const [uncontrolledValue, setUncontrolledValue] = useState(defaultValue);
+  const formRef = useRef<HTMLFormElement>(null);
   const editorApiRef = useRef<ChatComposerEditorApi | null>(null);
   const isControlled = controlledValue !== undefined;
   const value = isControlled ? controlledValue : uncontrolledValue;
@@ -107,13 +112,52 @@ export function ChatComposer({
   const inputs = childList.filter((child) =>
     isComposerPart(child, ChatComposerInput),
   );
+  const toolbars = childList.filter((child) =>
+    isComposerPart(child, ChatComposerToolbar),
+  );
   const restChildren = childList.filter(
     (child) =>
       !isComposerPart(child, ChatComposerSuggestions) &&
-      !isComposerPart(child, ChatComposerInput),
+      !isComposerPart(child, ChatComposerInput) &&
+      !isComposerPart(child, ChatComposerToolbar),
   );
   const hasSuggestions = suggestions.length > 0;
-  const hasToolbar = restChildren.length > 0;
+  const hasToolbar = toolbars.length > 0;
+
+  useLayoutEffect(() => {
+    const form = formRef.current;
+
+    if (!form) {
+      return;
+    }
+
+    const chat = form.closest('.mosuk-chat');
+
+    if (!(chat instanceof HTMLElement)) {
+      return;
+    }
+
+    const publish = () => {
+      const offset = Math.ceil(
+        chat.getBoundingClientRect().bottom - form.getBoundingClientRect().top,
+      );
+
+      chat.style.setProperty(
+        COMPOSER_OFFSET_PROPERTY,
+        `${Math.max(offset, 0)}px`,
+      );
+    };
+
+    publish();
+
+    const observer = new ResizeObserver(publish);
+    observer.observe(form);
+
+    return () => {
+      observer.disconnect();
+      chat.style.removeProperty(COMPOSER_OFFSET_PROPERTY);
+    };
+  }, []);
 
   return (
     <ChatProvider
@@ -132,6 +176,7 @@ export function ChatComposer({
     >
       <form
         {...rest}
+        ref={formRef}
         data-suggestions={hasSuggestions ? 'true' : 'false'}
         data-toolbar={hasToolbar ? 'true' : 'false'}
         onSubmit={(event) => {
@@ -147,9 +192,8 @@ export function ChatComposer({
       >
         {suggestions}
         {inputs}
-        {hasToolbar ? (
-          <div className={styles.toolbar}>{restChildren}</div>
-        ) : null}
+        {toolbars}
+        {restChildren}
       </form>
     </ChatProvider>
   );

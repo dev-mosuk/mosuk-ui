@@ -1,5 +1,6 @@
 'use client';
 
+import { Button } from '@/components/button';
 import { ChatSourcesTriggerProps } from '@/components/chat/.partials/components/sources-trigger/component.interface';
 import { CHAT_SOURCES_LABEL } from '@/components/chat/.partials/constants/component.constants';
 import { useChatSources } from '@/components/chat/.partials/hooks/part';
@@ -21,9 +22,11 @@ export function ChatSourcesTrigger({
   const marks = sources.slice(0, 3);
 
   return (
-    <button
+    <Button
       {...rest}
       type='button'
+      size={6}
+      variant={Button.ENUMS.Variant.Secondary}
       aria-expanded={isOpen}
       aria-controls={contentId}
       onClick={(event) => {
@@ -49,7 +52,7 @@ export function ChatSourcesTrigger({
           <span className={styles.sourcesCount}>{sources.length}</span>
         </>
       )}
-    </button>
+    </Button>
   );
 }
 

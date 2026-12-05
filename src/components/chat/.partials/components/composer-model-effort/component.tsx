@@ -1,5 +1,6 @@
 'use client';
 
+import { Button } from '@/components/button';
 import { ChatComposerModelEffortProps } from '@/components/chat/.partials/components/composer-model-effort/component.interface';
 import { CHAT_MODEL_EFFORT_LABEL } from '@/components/chat/.partials/constants/component.constants';
 import { useChatModel } from '@/components/chat/.partials/hooks/part';
@@ -24,15 +25,21 @@ export function ChatComposerModelEffortControl({
       {children ?? (
         <div className={styles.modelEffortRow}>
           {efforts.map((item) => (
-            <button
+            <Button
               key={item.id}
               type='button'
+              size={7}
+              variant={
+                effort === item.id
+                  ? Button.ENUMS.Variant.Primary
+                  : Button.ENUMS.Variant.Secondary
+              }
               data-tone={item.tone}
               aria-pressed={effort === item.id}
               onClick={() => setEffort(item.id)}
             >
               {item.name}
-            </button>
+            </Button>
           ))}
         </div>
       )}

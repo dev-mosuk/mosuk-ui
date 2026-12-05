@@ -1,3 +1,3 @@
-import type { ButtonHTMLAttributes } from 'react';
+import type { Button } from '@/components/button';
 
-export type ChatSourcesTriggerProps = ButtonHTMLAttributes<HTMLButtonElement>;
+export type ChatSourcesTriggerProps = Button.Props;

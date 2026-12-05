@@ -1,5 +1,6 @@
 'use client';
 
+import { Card } from '@/components/card';
 import { ChatReasoningStepStatus } from '@/components/chat/.partials/components/message-reasoning-step/component.enums';
 import { ChatMessageReasoningStepProps } from '@/components/chat/.partials/components/message-reasoning-step/component.interface';
 import { ChatReasoningStatus } from '@/components/chat/.partials/components/message-reasoning/component.enums';
@@ -57,8 +58,11 @@ export function ChatMessageReasoningStep({
   const current = display === ChatReasoningStepStatus.Active;
 
   return (
-    <li
+    <Card
       {...rest}
+      as='li'
+      variant={Card.ENUMS.Variant.Secondary}
+      press={Card.ENUMS.Press.None}
       data-status={display}
       aria-current={current ? 'step' : undefined}
       className={classNames(styles.step, className)}
@@ -89,6 +93,6 @@ export function ChatMessageReasoningStep({
         ) : null}
         {children}
       </div>
-    </li>
+    </Card>
   );
 }

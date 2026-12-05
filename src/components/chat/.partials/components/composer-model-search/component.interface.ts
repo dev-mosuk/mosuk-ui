@@ -1,6 +1,6 @@
-import type { InputHTMLAttributes } from 'react';
+import type { Input } from '@/components/input';
 
 export type ChatComposerModelSearchProps = Omit<
-  InputHTMLAttributes<HTMLInputElement>,
+  Input.Props,
   'value' | 'defaultValue' | 'onChange'
 >;

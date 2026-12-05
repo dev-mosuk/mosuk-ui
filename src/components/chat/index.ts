@@ -71,6 +71,8 @@ import { ChatComposerSuggestionsItem } from '@/components/chat/.partials/compone
 import { ChatComposerSuggestionsItemProps } from '@/components/chat/.partials/components/composer-suggestions-item/component.interface';
 import { ChatComposerSuggestions } from '@/components/chat/.partials/components/composer-suggestions/component';
 import { ChatComposerSuggestionsProps } from '@/components/chat/.partials/components/composer-suggestions/component.interface';
+import { ChatComposerToolbar } from '@/components/chat/.partials/components/composer-toolbar/component';
+import { ChatComposerToolbarProps } from '@/components/chat/.partials/components/composer-toolbar/component.interface';
 import { ChatComposer } from '@/components/chat/.partials/components/composer/component';
 import {
   ChatComposerChipSegment,
@@ -218,6 +220,7 @@ export const Chat = Object.assign(Component, {
   }),
   Composer: Object.assign(ChatComposer, {
     Input: ChatComposerInput,
+    Toolbar: ChatComposerToolbar,
     Button: ChatComposerButton,
     Submit: ChatComposerSubmit,
     Chip: ChatComposerChip,
@@ -379,6 +382,10 @@ export namespace Chat {
 
     export namespace Input {
       export type Props = ChatComposerInputProps;
+    }
+
+    export namespace Toolbar {
+      export type Props = ChatComposerToolbarProps;
     }
 
     export namespace Button {
