@@ -1,4 +1,4 @@
-import { ChartTooltipContext } from '@/components/chart-tooltip/.partials/providers/context/context';
+import { ChartTooltipContext } from '@/components/chart-tooltip/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useChartTooltip() {

@@ -11,7 +11,7 @@ import {
 import { HeroSheetMode } from '@/blocks/hero-sheet/.partials/enums/component.enums';
 import { useScrollIntent } from '@/blocks/hero-sheet/.partials/hooks/scroll-intent';
 import { useStageTravel } from '@/blocks/hero-sheet/.partials/hooks/stage-travel';
-import { HeroSheetContext } from '@/blocks/hero-sheet/.partials/providers/context/context';
+import { HeroSheetContext } from '@/blocks/hero-sheet/.partials/contexts/context';
 import type { HeroSheetProviderProps } from '@/blocks/hero-sheet/.partials/providers/provider.interface';
 import { scrollBehavior } from '@/blocks/hero-sheet/.partials/utils/util';
 import React, {

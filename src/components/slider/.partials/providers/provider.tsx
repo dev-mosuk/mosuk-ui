@@ -1,6 +1,6 @@
 'use client';
 
-import { SliderContext } from '@/components/slider/.partials/providers/context/context';
+import { SliderContext } from '@/components/slider/.partials/contexts/context';
 import type { SliderProviderProps } from '@/components/slider/.partials/providers/provider.interface';
 import React from 'react';
 

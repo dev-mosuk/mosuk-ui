@@ -1,5 +1,5 @@
 import type { UseContextMenuProps } from '@/components/context-menu/.partials/hooks/hook.interface';
-import { ContextMenuContext } from '@/components/context-menu/.partials/providers/context/context';
+import { ContextMenuContext } from '@/components/context-menu/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useContextMenu(): UseContextMenuProps {

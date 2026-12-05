@@ -44,7 +44,7 @@ export function useToasts(): UseToastsProps {
 }
 ```
 
-- Import context из `providers/`, не duplicate createContext
+- Import context из `.partials/contexts/` (или app-level `providers/{feature}/.partials/contexts/`), не duplicate createContext
 - Guard throw — обязателен
 
 ## Storage hooks

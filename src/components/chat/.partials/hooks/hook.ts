@@ -1,5 +1,5 @@
+import { ChatContext } from '@/components/chat/.partials/contexts/context';
 import type { UseChatProps } from '@/components/chat/.partials/hooks/hook.interface';
-import { ChatContext } from '@/components/chat/.partials/providers/context/context';
 import { useContext } from 'react';
 
 export function useChat(): UseChatProps {

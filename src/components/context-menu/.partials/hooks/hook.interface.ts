@@ -1,3 +1,3 @@
-import type { ContextMenuContextProps } from '@/components/context-menu/.partials/providers/context/context.interface';
+import type { ContextMenuContextProps } from '@/components/context-menu/.partials/contexts/context.interface';
 
 export type UseContextMenuProps = ContextMenuContextProps;

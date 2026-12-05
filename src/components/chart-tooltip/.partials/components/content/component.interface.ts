@@ -1,4 +1,4 @@
-import { ChartTooltipIndicator } from '@/components/chart-tooltip/.partials/providers/context/context.interface';
+import { ChartTooltipIndicator } from '@/components/chart-tooltip/.partials/contexts/context.interface';
 import type { ReactNode } from 'react';
 import type { NameType, Payload, ValueType } from 'recharts/types/component/DefaultTooltipContent';
 

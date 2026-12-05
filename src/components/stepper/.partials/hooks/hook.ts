@@ -2,10 +2,8 @@ import type {
   UseStepperProps,
   UseStepperStepProps,
 } from '@/components/stepper/.partials/hooks/hook.interface';
-import {
-  StepperContext,
-  StepperStepContext,
-} from '@/components/stepper/.partials/providers/context/context';
+import { StepperContext } from '@/components/stepper/.partials/contexts/context';
+import { StepperStepContext } from '@/components/stepper/.partials/contexts/step/context';
 import { useContext } from 'react';
 
 export function useStepper(): UseStepperProps {

@@ -1,6 +1,6 @@
 'use client';
 
-import { UploadContext } from '@/components/upload/.partials/providers/context/context';
+import { UploadContext } from '@/components/upload/.partials/contexts/context';
 import { UploadProviderProps } from '@/components/upload/.partials/providers/provider.interface';
 import React from 'react';
 

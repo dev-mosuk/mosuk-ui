@@ -1,5 +1,5 @@
 import type { UseSegmentProps } from '@/components/segment/.partials/hooks/hook.interface';
-import { SegmentContext } from '@/components/segment/.partials/providers/context/context';
+import { SegmentContext } from '@/components/segment/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useSegment(): UseSegmentProps {

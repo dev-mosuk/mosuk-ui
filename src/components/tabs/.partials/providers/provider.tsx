@@ -1,6 +1,6 @@
 'use client';
 
-import { TabsContext } from '@/components/tabs/.partials/providers/context/context';
+import { TabsContext } from '@/components/tabs/.partials/contexts/context';
 import type { TabsProviderProps } from '@/components/tabs/.partials/providers/provider.interface';
 import React, { useCallback, useMemo, useRef } from 'react';
 import type { Swiper as SwiperClass } from 'swiper';

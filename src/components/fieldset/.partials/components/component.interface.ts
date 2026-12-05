@@ -1,4 +1,4 @@
-import { FieldsetContextProps } from '@/components/fieldset/.partials/providers/context/context.interface';
+import { FieldsetContextProps } from '@/components/fieldset/.partials/contexts/context.interface';
 import { ReactNode, Ref } from 'react';
 
 import type { PropsOf } from '@/types/props-of';

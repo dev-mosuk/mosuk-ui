@@ -2,7 +2,7 @@
 name: providers
 description: >-
   Creates app-level React providers in src/providers/ (toasts, yandex-map,
-  tbank). Use for context wiring, service injection. Vendor SDK → providers/.
+  tbank) and component-local providers/contexts. Vendor SDK → providers/.
 ---
 
 # providers
@@ -12,17 +12,18 @@ Rule: `.cursor/rules/providers.mdc`
 ## Checklist
 
 ```
-- [ ] Layout: {feature}/index.ts + .partials/ (provider, context)
-- [ ] 4-file pattern в .partials/: provider.tsx, provider.interface.ts, context/…
+- [ ] contexts/ и provider — соседние иерархии (не providers/context/)
+- [ ] App-level: {feature}/index.ts + .partials/ (provider.tsx, contexts/)
+- [ ] Component-local: .partials/contexts/ + .partials/providers/ при отдельном слое
 - [ ] index.ts: thin wrapper + export namespace {Name} { export type Props }
-- [ ] useEffect: inject service (toastsService.manager) + cleanup
+- [ ] useEffect: inject service (toastsService.manager) + cleanup где нужно
 - [ ] Context value: methods + state (useMemo где нужно)
-- [ ] Hook — отдельно в src/hooks/{feature}/, не в provider index
+- [ ] Hook — отдельно; import context из contexts/, не из provider index
 - [ ] CSS: @layer mosuk-ui, provider.module.css optional
 - [ ] Boolean fields в provider/context — `is*` / `has*` / `can*` (components rule § Props naming)
 ```
 
-## Структура
+## App-level структура
 
 ```
 {feature}/
@@ -31,15 +32,25 @@ Rule: `.cursor/rules/providers.mdc`
     ├── provider.tsx
     ├── provider.interface.ts
     ├── provider.module.css      ← optional
-    ├── context/
+    ├── contexts/
     │   ├── context.ts
     │   └── context.interface.ts
     └── {sub}/                   ← optional UI (ToastList)
 ```
 
-## Component-local provider
+## Component-local
 
-Shared state между sub-parts → `{feature}/.partials/providers/` — 4-file pattern в `providers.mdc`.
+```
+.partials/
+├── contexts/
+│   ├── context.ts
+│   └── context.interface.ts
+└── providers/                   ← если отдельный provider-слой
+    ├── provider.tsx
+    └── provider.interface.ts
+```
+
+Shared state → `contexts/`. Отдельный provider-слой → `providers/`. Не вкладывать context в `providers/`.
 
 ## Эталоны
 
@@ -47,5 +58,4 @@ Shared state между sub-parts → `{feature}/.partials/providers/` — 4-fil
 | ----- | ---- |
 | App + service | `src/providers/toasts/` |
 | External SDK | `src/providers/yandex-map/`, `src/providers/tbank/` |
-| Component-local | `src/components/stepper/.partials/providers/` |
-| Component-local | `src/components/image/.partials/providers/` |
+| Component-local split | `src/components/multi-select/.partials/{contexts,providers}/` |

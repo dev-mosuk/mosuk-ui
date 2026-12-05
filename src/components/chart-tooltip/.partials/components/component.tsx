@@ -5,7 +5,7 @@ import {
   CHART_TOOLTIP_DEFAULT_INDICATOR,
   CHART_TOOLTIP_DEFAULT_IS_ACTIVE,
 } from '@/components/chart-tooltip/.partials/constants/component.constants';
-import { ChartTooltipContext } from '@/components/chart-tooltip/.partials/providers/context/context';
+import { ChartTooltipContext } from '@/components/chart-tooltip/.partials/contexts/context';
 import styles from '@/components/chart-tooltip/.partials/styles/styles.module.css';
 import { TOOLTIP_DEFAULT_VARIANT } from '@/components/tooltip/.partials/constants/component.constants';
 import classNames from 'classnames';

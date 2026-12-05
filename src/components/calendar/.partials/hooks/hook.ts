@@ -9,10 +9,8 @@ import type {
   UseCalendarYearPickerStateProps,
   UseYearPickerOpenProps,
 } from '@/components/calendar/.partials/hooks/hook.interface';
-import {
-  CalendarDayViewContext,
-  CalendarYearPickerContext,
-} from '@/components/calendar/.partials/providers/context/context';
+import { CalendarDayViewContext } from '@/components/calendar/.partials/contexts/day-view/context';
+import { CalendarYearPickerContext } from '@/components/calendar/.partials/contexts/year-picker/context';
 
 export function useCalendarState(): UseCalendarStateProps {
   const state = useContext(CalendarStateContext);

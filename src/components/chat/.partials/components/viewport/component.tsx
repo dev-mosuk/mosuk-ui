@@ -1,16 +1,32 @@
 'use client';
 
+import { ChatViewportScrollButton } from '@/components/chat/.partials/components/viewport-scroll-button/component';
 import { ChatViewportProps } from '@/components/chat/.partials/components/viewport/component.interface';
 import {
   CHAT_VIEWPORT_DEFAULT_HAS_MORE,
   CHAT_VIEWPORT_DEFAULT_IS_LOADING,
 } from '@/components/chat/.partials/constants/component.constants';
+import { ChatViewportContext } from '@/components/chat/.partials/contexts/viewport-context';
 import styles from '@/components/chat/.partials/styles/styles.module.css';
 import classNames from 'classnames';
-import React, { useCallback, useEffect, useLayoutEffect, useRef } from 'react';
+import React, {
+  Children,
+  isValidElement,
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react';
 
 const BOTTOM_THRESHOLD = 80;
 const TOP_THRESHOLD = 64;
+
+function isScrollButton(child: ReactNode): boolean {
+  return isValidElement(child) && child.type === ChatViewportScrollButton;
+}
 
 export function ChatViewport({
   onLoadMore,
@@ -27,6 +43,12 @@ export function ChatViewport({
   const scrollHeightRef = useRef(0);
   const isAtBottomRef = useRef(true);
   const loadMoreLockRef = useRef(false);
+  const [isAtBottom, setIsAtBottom] = useState(true);
+
+  const commitAtBottom = useCallback((next: boolean) => {
+    isAtBottomRef.current = next;
+    setIsAtBottom((current) => (current === next ? current : next));
+  }, []);
 
   const measureAtBottom = useCallback(() => {
     const element = scrollRef.current;
@@ -62,7 +84,8 @@ export function ChatViewport({
     }
 
     scrollHeightRef.current = nextHeight;
-  }, []);
+    commitAtBottom(isAtBottomRef.current);
+  }, [commitAtBottom]);
 
   useLayoutEffect(() => {
     const element = scrollRef.current;
@@ -73,8 +96,8 @@ export function ChatViewport({
 
     element.scrollTop = element.scrollHeight;
     scrollHeightRef.current = element.scrollHeight;
-    isAtBottomRef.current = true;
-  }, []);
+    commitAtBottom(true);
+  }, [commitAtBottom]);
 
   useLayoutEffect(() => {
     syncScrollHeight();
@@ -116,7 +139,7 @@ export function ChatViewport({
         return;
       }
 
-      isAtBottomRef.current = measureAtBottom();
+      commitAtBottom(measureAtBottom());
 
       if (
         element.scrollTop <= TOP_THRESHOLD &&
@@ -129,24 +152,53 @@ export function ChatViewport({
         void onLoadMore();
       }
     },
-    [hasMore, isLoading, measureAtBottom, onLoadMore, onScroll],
+    [commitAtBottom, hasMore, isLoading, measureAtBottom, onLoadMore, onScroll],
   );
 
+  const scrollToBottom = useCallback(() => {
+    const element = scrollRef.current;
+
+    if (!element) {
+      return;
+    }
+
+    element.scrollTop = element.scrollHeight;
+    scrollHeightRef.current = element.scrollHeight;
+    commitAtBottom(true);
+  }, [commitAtBottom]);
+
+  const viewportContext = useMemo(
+    () => ({
+      isAtBottom,
+      scrollToBottom,
+    }),
+    [isAtBottom, scrollToBottom],
+  );
+
+  const childList = Children.toArray(children);
+  const scrollButtons = childList.filter(isScrollButton);
+  const content = childList.filter((child) => !isScrollButton(child));
+
   return (
-    <div
-      {...rest}
-      ref={scrollRef}
-      tabIndex={tabIndex ?? 0}
-      aria-label={ariaLabel ?? 'Conversation'}
-      onScroll={handleScroll}
-      className={classNames(
-        'mosuk-chat-viewport',
-        'group/chat-viewport',
-        styles.viewport,
-        className,
-      )}
-    >
-      {children}
-    </div>
+    <ChatViewportContext.Provider value={viewportContext}>
+      <div className={classNames('mosuk-chat-viewport-frame', styles.frame)}>
+        <div
+          {...rest}
+          ref={scrollRef}
+          tabIndex={tabIndex ?? 0}
+          aria-label={ariaLabel ?? 'Conversation'}
+          onScroll={handleScroll}
+          className={classNames(
+            'mosuk-chat-viewport',
+            'group/chat-viewport',
+            styles.viewport,
+            className,
+          )}
+        >
+          {content}
+        </div>
+        {scrollButtons}
+      </div>
+    </ChatViewportContext.Provider>
   );
 }

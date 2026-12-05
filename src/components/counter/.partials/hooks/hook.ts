@@ -1,5 +1,5 @@
 import type { UseCounterProps } from '@/components/counter/.partials/hooks/hook.interface';
-import { CounterContext } from '@/components/counter/.partials/providers/context/context';
+import { CounterContext } from '@/components/counter/.partials/contexts/context';
 import { useContext, useEffect, type RefObject } from 'react';
 
 export function useCounter(): UseCounterProps {

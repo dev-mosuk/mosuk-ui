@@ -1,6 +1,6 @@
 'use client';
 
-import { ListBoxContext } from '@/components/list-box/.partials/providers/context/context';
+import { ListBoxContext } from '@/components/list-box/.partials/contexts/context';
 import type { ListBoxProviderProps } from '@/components/list-box/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

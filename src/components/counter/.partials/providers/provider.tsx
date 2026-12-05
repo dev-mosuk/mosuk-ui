@@ -1,7 +1,7 @@
 'use client';
 
 import { COUNTER_LOCALE } from '@/components/counter/.partials/constants/component.constants';
-import { CounterContext } from '@/components/counter/.partials/providers/context/context';
+import { CounterContext } from '@/components/counter/.partials/contexts/context';
 import type { CounterProviderProps } from '@/components/counter/.partials/providers/provider.interface';
 import { counterFormatValue } from '@/components/counter/.partials/utilities/util';
 import React, { useMemo } from 'react';

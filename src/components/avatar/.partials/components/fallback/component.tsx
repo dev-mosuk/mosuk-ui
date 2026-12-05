@@ -1,7 +1,7 @@
 'use client';
 
 import type { AvatarFallbackProps } from '@/components/avatar/.partials/components/fallback/component.interface';
-import { AvatarContext } from '@/components/avatar/.partials/providers/context/context';
+import { AvatarContext } from '@/components/avatar/.partials/contexts/context';
 import styles from '@/components/avatar/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, {

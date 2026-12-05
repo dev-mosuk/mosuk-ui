@@ -1,3 +1,3 @@
-import type { SegmentContextProps } from '@/components/segment/.partials/providers/context/context.interface';
+import type { SegmentContextProps } from '@/components/segment/.partials/contexts/context.interface';
 
 export type UseSegmentProps = SegmentContextProps;

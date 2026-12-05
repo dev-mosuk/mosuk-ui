@@ -1,5 +1,5 @@
 import { useFieldsetProps } from '@/components/fieldset/.partials/hooks/hook.interface';
-import { FieldsetContext } from '@/components/fieldset/.partials/providers/context/context';
+import { FieldsetContext } from '@/components/fieldset/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useFieldset(): useFieldsetProps {

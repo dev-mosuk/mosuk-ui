@@ -1,4 +1,4 @@
-import { DialogContext } from '@/components/dialog/.partials/providers/context/context';
+import { DialogContext } from '@/components/dialog/.partials/contexts/context';
 import type { DialogProviderProps } from '@/components/dialog/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

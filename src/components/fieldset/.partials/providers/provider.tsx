@@ -1,6 +1,6 @@
 'use client';
 
-import { FieldsetContext } from '@/components/fieldset/.partials/providers/context/context';
+import { FieldsetContext } from '@/components/fieldset/.partials/contexts/context';
 import { FieldsetProviderProps } from '@/components/fieldset/.partials/providers/provider.interface';
 import React, { useState } from 'react';
 

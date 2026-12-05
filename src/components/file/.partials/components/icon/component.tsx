@@ -1,7 +1,7 @@
 'use client';
 
 import type { FileIconProps } from '@/components/file/.partials/components/icon/component.interface';
-import { FileContext } from '@/components/file/.partials/providers/context/context';
+import { FileContext } from '@/components/file/.partials/contexts/context';
 import styles from '@/components/file/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import React, { useContext } from 'react';

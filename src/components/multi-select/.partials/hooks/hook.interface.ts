@@ -1,3 +1,3 @@
-import type { MultiSelectContextProps } from '@/components/multi-select/.partials/providers/context/context.interface';
+import type { MultiSelectContextProps } from '@/components/multi-select/.partials/contexts/context.interface';
 
 export type UseMultiSelectProps = MultiSelectContextProps;

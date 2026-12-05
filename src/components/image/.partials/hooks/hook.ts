@@ -1,5 +1,5 @@
 import type { UseImageProps } from '@/components/image/.partials/hooks/hook.interface';
-import { ImageContext } from '@/components/image/.partials/providers/context/context';
+import { ImageContext } from '@/components/image/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useImage(): UseImageProps {

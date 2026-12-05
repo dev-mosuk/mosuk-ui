@@ -35,7 +35,8 @@ Exports → `.cursor/rules/exports.mdc`
     │   ├── {part}/
     │   └── {part}-{child}/
     ├── constants/               ← defaults пропов, если есть
-    ├── providers/               ← если sub-parts делят state
+    ├── contexts/                ← createContext (сосед providers)
+    ├── providers/               ← отдельный provider-слой
     └── hooks/
 ```
 

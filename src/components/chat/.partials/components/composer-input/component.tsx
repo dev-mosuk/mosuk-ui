@@ -1,13 +1,13 @@
 'use client';
 
 import { ChatComposerChip } from '@/components/chat/.partials/components/composer-chip/component';
+import { ChatComposerInputProps } from '@/components/chat/.partials/components/composer-input/component.interface';
 import type {
   ChatComposerChipSegment,
   ChatComposerDocument,
   ChatComposerEditorApi,
   ChatComposerInsertChip,
 } from '@/components/chat/.partials/components/composer/component.interface';
-import { ChatComposerInputProps } from '@/components/chat/.partials/components/composer-input/component.interface';
 import { useChat } from '@/components/chat/.partials/hooks/hook';
 import styles from '@/components/chat/.partials/styles/styles.module.css';
 import {
@@ -69,6 +69,8 @@ export function ChatComposerInput({
     setValue,
     submit,
     canSubmit,
+    isPending,
+    stop,
     isDisabled: contextDisabled,
     registerEditor,
     renderChip: contextRenderChip,
@@ -83,8 +85,7 @@ export function ChatComposerInput({
 
   const disabled = isDisabled ?? contextDisabled;
   const readOnly = isReadOnly ?? false;
-  const renderChip =
-    renderChipProp ?? contextRenderChip ?? defaultRenderChip;
+  const renderChip = renderChipProp ?? contextRenderChip ?? defaultRenderChip;
 
   const syncMounts = useCallback((next: ChipMount[]) => {
     mountsRef.current = next;
@@ -98,8 +99,8 @@ export function ChatComposerInput({
       return;
     }
 
-    const connected = mountsRef.current.filter((mount) =>
-      mount.element.isConnected,
+    const connected = mountsRef.current.filter(
+      (mount) => mount.element.isConnected,
     );
 
     if (connected.length !== mountsRef.current.length) {
@@ -213,14 +214,7 @@ export function ChatComposerInput({
       syncMounts(nextMounts);
       emitDocument();
     },
-    [
-      disabled,
-      emitDocument,
-      placeCaretAfter,
-      readOnly,
-      renderChip,
-      syncMounts,
-    ],
+    [disabled, emitDocument, placeCaretAfter, readOnly, renderChip, syncMounts],
   );
 
   const removeChipById = useCallback(
@@ -332,6 +326,7 @@ export function ChatComposerInput({
   useLayoutEffect(() => {
     if (skipSyncRef.current) {
       skipSyncRef.current = false;
+
       return;
     }
 
@@ -345,6 +340,7 @@ export function ChatComposerInput({
 
     if (chatComposerDocumentsEqual(current, value)) {
       setIsEmpty(value.length === 0);
+
       return;
     }
 
@@ -359,8 +355,8 @@ export function ChatComposerInput({
     }
 
     const mutationObserver = new MutationObserver(() => {
-      const connected = mountsRef.current.filter((mount) =>
-        mount.element.isConnected,
+      const connected = mountsRef.current.filter(
+        (mount) => mount.element.isConnected,
       );
 
       if (connected.length !== mountsRef.current.length) {
@@ -384,6 +380,12 @@ export function ChatComposerInput({
 
     if (event.key === 'Enter' && !event.shiftKey) {
       event.preventDefault();
+
+      if (isPending) {
+        stop();
+
+        return;
+      }
 
       if (canSubmit) {
         submit();

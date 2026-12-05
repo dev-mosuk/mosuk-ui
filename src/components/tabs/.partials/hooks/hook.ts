@@ -1,5 +1,5 @@
 import type { UseTabsProps } from '@/components/tabs/.partials/hooks/hook.interface';
-import { TabsContext } from '@/components/tabs/.partials/providers/context/context';
+import { TabsContext } from '@/components/tabs/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useTabs(): UseTabsProps {

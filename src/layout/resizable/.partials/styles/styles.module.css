@@ -1,7 +1,7 @@
 /* Tokens */
 @layer mosuk-ui {
   :global(:root) {
-    --resizable-handle-color: var(--color-zinc-50);
+    --resizable-handle-color: var(--color-zinc-100);
     --resizable-handle-color-active: var(--color-zinc-100);
   }
 

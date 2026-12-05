@@ -1,7 +1,7 @@
 'use client';
 
-import { AvatarContext } from '@/components/avatar/.partials/providers/context/context';
-import type { AvatarLoadStatus } from '@/components/avatar/.partials/providers/context/context.interface';
+import { AvatarContext } from '@/components/avatar/.partials/contexts/context';
+import type { AvatarLoadStatus } from '@/components/avatar/.partials/contexts/context.interface';
 import type { AvatarProviderProps } from '@/components/avatar/.partials/providers/provider.interface';
 import React, { useMemo, useState } from 'react';
 

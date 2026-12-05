@@ -16,7 +16,7 @@ import {
   STEPPER_STEP_DURATION
 } from '@/components/stepper/.partials/constants/component.constants';
 import { useScroll } from '@/components/stepper/.partials/hooks/scroll';
-import type { StepperStepStatus } from '@/components/stepper/.partials/providers/context/context.interface';
+import type { StepperStepStatus } from '@/components/stepper/.partials/contexts/context.interface';
 import {
   StepperProvider,
   StepperStepProvider

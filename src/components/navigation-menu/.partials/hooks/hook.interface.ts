@@ -1,3 +1,3 @@
-import type { NavigationMenuContextProps } from '@/components/navigation-menu/.partials/providers/context/context.interface';
+import type { NavigationMenuContextProps } from '@/components/navigation-menu/.partials/contexts/context.interface';
 
 export type UseNavigationMenuProps = NavigationMenuContextProps;

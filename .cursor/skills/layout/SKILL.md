@@ -20,6 +20,7 @@ Rule: `.cursor/rules/layout.mdc`
     ├── styles/styles.module.css
     ├── components/{component.tsx, component.interface.ts, {part}/, {part}-{child}/}
     ├── constants/component.constants.ts
+    ├── contexts/
     ├── providers/
     └── hooks/
 ```

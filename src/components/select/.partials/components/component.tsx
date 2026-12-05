@@ -9,7 +9,7 @@ import {
   SELECT_DEFAULT_SELECTED,
 } from '@/components/select/.partials/constants/component.constants';
 import { SelectMode } from '@/components/select/.partials/enums/component.enums';
-import { SelectContext } from '@/components/select/.partials/providers/context/context';
+import { SelectContext } from '@/components/select/.partials/contexts/context';
 import { Popover } from '@/components/popover';
 import React, { useCallback, useMemo, useRef, useState } from 'react';
 

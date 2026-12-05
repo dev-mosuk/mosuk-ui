@@ -15,7 +15,7 @@ Rule: `.cursor/rules/integrations.mdc`
 - [ ] Vendor UI → components/{hyphenated-feature}/ (index.ts + .partials/)
 - [ ] SDK script/context → providers/{hyphenated-feature}/ (index.ts + .partials/)
 - [ ] Нет src/integrations/ — только обычные слои
-- [ ] Provider: 4-file pattern в .partials/ (см. providers skill)
+- [ ] Provider: provider.tsx + contexts/ в .partials/ (см. providers skill)
 - [ ] Component: как input-otp/drawer; @layer mosuk-ui
 - [ ] Export: index.ts + namespace (subpath в dist — при следующем build; не гонять build здесь)
 ```

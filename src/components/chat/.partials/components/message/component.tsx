@@ -1,6 +1,11 @@
 import { ChatMessageAvatar } from '@/components/chat/.partials/components/message-avatar/component';
 import { ChatMessageStatus } from '@/components/chat/.partials/components/message/component.enums';
 import { ChatMessageProps } from '@/components/chat/.partials/components/message/component.interface';
+import {
+  CHAT_MESSAGE_DEFAULT_SIDE,
+  CHAT_MESSAGE_DEFAULT_STATUS,
+  CHAT_MESSAGE_DEFAULT_VARIANT,
+} from '@/components/chat/.partials/constants/component.constants';
 import styles from '@/components/chat/.partials/styles/styles.module.css';
 import classNames from 'classnames';
 import { Check, CheckCheck } from 'lucide-react';
@@ -11,22 +16,25 @@ function isAvatarElement(child: ReactNode): boolean {
 }
 
 export function ChatMessage({
-  side = 'start',
+  variant = CHAT_MESSAGE_DEFAULT_VARIANT,
+  side = CHAT_MESSAGE_DEFAULT_SIDE,
   time,
-  status = null,
+  status = CHAT_MESSAGE_DEFAULT_STATUS,
   children,
   ...rest
 }: ChatMessageProps) {
   const childList = Children.toArray(children);
   const avatars = childList.filter(isAvatarElement);
   const content = childList.filter((child) => !isAvatarElement(child));
+  const isPlain = variant === 'plain';
   const showStatus =
     status === ChatMessageStatus.Send || status === ChatMessageStatus.Read;
-  const showFooter = time != null || showStatus;
+  const showFooter = !isPlain && (time != null || showStatus);
 
   return (
     <div
       {...rest}
+      data-variant={variant}
       data-side={side}
       className={classNames(
         'mosuk-chat-message',

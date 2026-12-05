@@ -1,5 +1,5 @@
 import type { UseDrawerProps } from '@/components/drawer/.partials/hooks/hook.interface';
-import { DrawerContext } from '@/components/drawer/.partials/providers/context/context';
+import { DrawerContext } from '@/components/drawer/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useDrawer(): UseDrawerProps {

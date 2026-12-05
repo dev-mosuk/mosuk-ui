@@ -1,3 +1,3 @@
-import type { CounterContextProps } from '@/components/counter/.partials/providers/context/context.interface';
+import type { CounterContextProps } from '@/components/counter/.partials/contexts/context.interface';
 
 export type UseCounterProps = CounterContextProps;

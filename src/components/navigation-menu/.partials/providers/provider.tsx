@@ -1,4 +1,4 @@
-import { NavigationMenuContext } from '@/components/navigation-menu/.partials/providers/context/context';
+import { NavigationMenuContext } from '@/components/navigation-menu/.partials/contexts/context';
 import type { NavigationMenuProviderProps } from '@/components/navigation-menu/.partials/providers/provider.interface';
 import React, { useMemo } from 'react';
 

@@ -1,5 +1,5 @@
 import type { UseHeroSheetProps } from '@/blocks/hero-sheet/.partials/hooks/hook.interface';
-import { HeroSheetContext } from '@/blocks/hero-sheet/.partials/providers/context/context';
+import { HeroSheetContext } from '@/blocks/hero-sheet/.partials/contexts/context';
 import { useContext } from 'react';
 
 export function useHeroSheet(): UseHeroSheetProps {

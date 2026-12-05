@@ -1,9 +1,7 @@
 import type { ReactNode } from 'react';
 
-import type {
-  CalendarDayViewContextProps,
-  CalendarYearPickerContextProps,
-} from '@/components/calendar/.partials/providers/context/context.interface';
+import type { CalendarDayViewContextProps } from '@/components/calendar/.partials/contexts/day-view/context.interface';
+import type { CalendarYearPickerContextProps } from '@/components/calendar/.partials/contexts/year-picker/context.interface';
 
 export interface CalendarYearPickerProviderProps extends CalendarYearPickerContextProps {
   children?: ReactNode;

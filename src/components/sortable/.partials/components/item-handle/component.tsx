@@ -5,7 +5,7 @@ import React, { useContext, useEffect } from 'react';
 
 import type { SortableItemHandleProps } from '@/components/sortable/.partials/components/item-handle/component.interface';
 import { SORTABLE_ITEM_HANDLE_DEFAULT_IS_CURSOR } from '@/components/sortable/.partials/constants/component.constants';
-import { SortableItemContext } from '@/components/sortable/.partials/providers/context/context';
+import { SortableItemContext } from '@/components/sortable/.partials/contexts/context';
 import styles from '@/components/sortable/.partials/styles/styles.module.css';
 
 export function SortableItemHandle({

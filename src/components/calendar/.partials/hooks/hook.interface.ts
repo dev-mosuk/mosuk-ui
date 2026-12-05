@@ -3,10 +3,8 @@ import type {
   CalendarState,
 } from 'react-stately/useCalendarState';
 
-import type {
-  CalendarDayViewContextProps,
-  CalendarYearPickerContextProps,
-} from '@/components/calendar/.partials/providers/context/context.interface';
+import type { CalendarDayViewContextProps } from '@/components/calendar/.partials/contexts/day-view/context.interface';
+import type { CalendarYearPickerContextProps } from '@/components/calendar/.partials/contexts/year-picker/context.interface';
 
 export type UseCalendarStateProps = CalendarState<CalendarSelectionMode>;
 
