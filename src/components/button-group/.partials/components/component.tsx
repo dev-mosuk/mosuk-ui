@@ -39,7 +39,7 @@ export function ButtonGroup({
     const props = child.props as InheritProps;
 
     return cloneElement(child as ReactElement<InheritProps>, {
-      ...(size != null ? { size } : null),
+      ...(size != null && props.size == null ? { size } : null),
       ...(props.variant == null ? { variant } : null),
       ...(props.isDisabled == null ? { isDisabled } : null),
     });

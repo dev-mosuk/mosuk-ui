@@ -2,6 +2,10 @@
 
 import { Button } from '@/components/button';
 import { SegmentIndicatorProps } from '@/components/segment/.partials/components/indicator/component.interface';
+import {
+  SEGMENT_DEFAULT_ORIENTATION,
+  SEGMENT_DEFAULT_SIZE,
+} from '@/components/segment/.partials/constants/component.constants';
 import { useSegment } from '@/components/segment/.partials/hooks/hook';
 import styles from '@/components/segment/.partials/styles/styles.module.css';
 import classNames from 'classnames';
@@ -40,10 +44,15 @@ export function SegmentIndicator<C = 'figure'>({
   ref,
   ...rest
 }: SegmentIndicatorProps<C>) {
-  const { size: segmentSize } = useSegment();
+  const { size: segmentSize, orientation = SEGMENT_DEFAULT_ORIENTATION } =
+    useSegment();
+  const isVertical = orientation === 'vertical';
+  const trackSize = isVertical
+    ? segmentSize
+    : (segmentSize ?? SEGMENT_DEFAULT_SIZE) - 1;
   const indicatorSize =
     sizeProp ??
-    (segmentSize != null ? Math.max(1, segmentSize - 0.25) : undefined);
+    (trackSize != null ? Math.max(1, trackSize - 0.25) : undefined);
 
   const nodeRef = useRef<HTMLElement | null>(null);
   const lastLayoutRef = useRef<IndicatorLayout | null>(null);
