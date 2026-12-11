@@ -32,6 +32,8 @@
 
     z-index: 50;
 
+    overflow: visible;
+
     display: flex;
     flex-direction: column;
     gap: calc(var(--spacing) * 1.5);

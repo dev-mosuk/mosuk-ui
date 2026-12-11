@@ -59,13 +59,14 @@ export function InputOtp({
       required={isRequired}
       style={
         {
-          ...(size != null ? { '--input-size-prop': size } : null),
+          ...(size != null ? { '--input-otp-size-prop': size } : null),
           ...style,
         } as CSSProperties
       }
       className={classNames(
         'mosuk-input-otp',
         'group/input-otp',
+        styles.root,
         styles.inputOtp,
         className,
       )}

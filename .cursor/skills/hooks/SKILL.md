@@ -12,7 +12,7 @@ Rule: `.cursor/rules/hooks.mdc`
 ## Checklist
 
 ```
-- [ ] Layout: {feature}/index.ts + .partials/{hook.ts, hook.interface.ts}
+- [ ] Layout: {feature}/index.ts + .partials (flat hook.ts или constants/enums/hooks/utilities — см. hooks.mdc)
 - [ ] Naming: use{Name} → Use{Name}Props; feature — hyphenated flat
 - [ ] Context hook: import context из contexts/, guard throw обязателен
 - [ ] index.ts: re-export hook + namespace use{Name} { export type Props }

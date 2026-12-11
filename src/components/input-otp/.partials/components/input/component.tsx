@@ -1,6 +1,5 @@
 import { Input } from '@/components/input';
 import type { InputOtpInputProps } from '@/components/input-otp/.partials/components/input/component.interface';
-import styles from '@/components/input-otp/.partials/styles/styles.module.css';
 import { OTPField } from '@base-ui/react/otp-field';
 import classNames from 'classnames';
 import React from 'react';
@@ -23,11 +22,7 @@ export function InputOtpInput({
           isDisabled={isDisabled}
           isReadOnly={isReadOnly}
           isRequired={isRequired}
-          className={classNames(
-            'mosuk-input-otp-input',
-            styles.input,
-            className,
-          )}
+          className={classNames('mosuk-input-otp-input', className)}
         />
       }
     />

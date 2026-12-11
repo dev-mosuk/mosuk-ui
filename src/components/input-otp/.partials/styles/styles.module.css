@@ -1,19 +1,29 @@
+/* Tokens */
+@layer mosuk-ui {
+  .root {
+    --input-otp-size-prop: 9;
+  }
+}
+
+/* InputOtp */
 @layer mosuk-ui {
   .inputOtp {
     container: input-otp;
 
-    --input-size-prop: 9;
-
     display: flex;
-    flex-direction: row;
+    flex-flow: row nowrap;
     align-items: center;
     justify-content: center;
     gap: calc(var(--spacing) * 2);
 
-    .input {
-      width: calc(var(--spacing) * var(--input-size, var(--input-size-prop)));
+    :global(.mosuk-input-otp-input) {
+      flex: 0 0 auto;
 
-      padding-inline: calc(var(--spacing) * 0.25 * var(--input-size, var(--input-size-prop)));
+      width: calc(var(--spacing) * var(--input-otp-size, var(--input-size, var(--input-otp-size-prop))));
+      min-width: calc(var(--spacing) * var(--input-otp-size, var(--input-size, var(--input-otp-size-prop))));
+      max-width: calc(var(--spacing) * var(--input-otp-size, var(--input-size, var(--input-otp-size-prop))));
+
+      padding-inline: calc(var(--spacing) * 0.25 * var(--input-otp-size, var(--input-size, var(--input-otp-size-prop))));
 
       text-align: center;
 
