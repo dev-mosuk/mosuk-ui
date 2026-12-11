@@ -1,29 +1,21 @@
 import {
   SCREEN_SIZE_MIN_WIDTH,
   SCREEN_SIZE_ORDER,
-} from '@/hooks/screen-size/.partials/hook.constants';
-import { ScreenSize } from '@/hooks/screen-size/.partials/hook.enums';
-import type { UseScreenSizeProps } from '@/hooks/screen-size/.partials/hook.interface';
+} from '@/hooks/screen-size/.partials/constants/hook.constants';
+import { ScreenSize } from '@/hooks/screen-size/.partials/enums/hook.enums';
+import type { UseScreenSizeProps } from '@/hooks/screen-size/.partials/hooks/hook.interface';
+import {
+  getScreenSizeCategoryFlags,
+  resolveScreenSizeWidth,
+} from '@/hooks/screen-size/.partials/utilities/util';
 import { useEffect, useState } from 'react';
-
-function resolveSize(width: number): ScreenSize {
-  let result = ScreenSize.TwoXs;
-
-  for (const size of SCREEN_SIZE_ORDER) {
-    if (width >= SCREEN_SIZE_MIN_WIDTH[size]) {
-      result = size;
-    }
-  }
-
-  return result;
-}
 
 function getSize(): ScreenSize {
   if (typeof window === 'undefined') {
     return ScreenSize.TwoXs;
   }
 
-  return resolveSize(window.innerWidth);
+  return resolveScreenSizeWidth(window.innerWidth);
 }
 
 export function useScreenSize(): UseScreenSizeProps {
@@ -53,14 +45,8 @@ export function useScreenSize(): UseScreenSizeProps {
     };
   }, []);
 
-  const sizeIndex = SCREEN_SIZE_ORDER.indexOf(size);
-  const smIndex = SCREEN_SIZE_ORDER.indexOf(ScreenSize.Sm);
-  const lgIndex = SCREEN_SIZE_ORDER.indexOf(ScreenSize.Lg);
-
   return {
     size,
-    isMobile: sizeIndex < smIndex,
-    isTablet: sizeIndex >= smIndex && sizeIndex < lgIndex,
-    isDesktop: sizeIndex >= lgIndex,
+    ...getScreenSizeCategoryFlags(size),
   };
 }

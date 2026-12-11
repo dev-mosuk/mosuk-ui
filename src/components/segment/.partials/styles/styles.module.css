@@ -26,7 +26,7 @@
     --segment-border: transparent;
     --segment-active-color: var(--color-white);
 
-    --segment-indicator-bg: var(--color-zinc-900);
+    --segment-indicator-bg: var(--color-zinc-700);
     --segment-indicator-shadow: 0 0 #0000;
   }
 }
@@ -246,6 +246,7 @@
 /* Variant */
 @layer mosuk-ui {
   .segment {
+
     &[data-variant='primary'],
     &:where(:global(.segment-variant-primary)) {
       --segment-bg: var(--color-zinc-100);
@@ -293,12 +294,13 @@
 
   :global([data-theme='dark']) {
     .segment {
+
       &[data-variant='primary'],
       &:where(:global(.segment-variant-primary)) {
         --segment-bg: var(--color-zinc-800);
         --segment-color: var(--color-zinc-100);
         --segment-active-color: var(--color-white);
-        --segment-indicator-bg: var(--color-zinc-950);
+        --segment-indicator-bg: var(--color-zinc-700);
         --segment-indicator-shadow: 0 0 #0000;
       }
 
@@ -307,7 +309,7 @@
         --segment-bg: var(--color-zinc-900);
         --segment-color: var(--color-zinc-100);
         --segment-active-color: var(--color-white);
-        --segment-indicator-bg: var(--color-zinc-950);
+        --segment-indicator-bg: var(--color-zinc-800);
         --segment-indicator-shadow: 0 0 #0000;
       }
 
@@ -317,7 +319,7 @@
         --segment-border: var(--color-zinc-700);
         --segment-color: var(--color-zinc-100);
         --segment-active-color: var(--color-white);
-        --segment-indicator-bg: var(--color-zinc-900);
+        --segment-indicator-bg: var(--color-zinc-800);
         --segment-indicator-shadow: 0 0 2px 0 color-mix(in oklab, var(--color-black) 3%, transparent);
       }
 
@@ -327,7 +329,7 @@
         --segment-border: transparent;
         --segment-color: var(--color-zinc-100);
         --segment-active-color: var(--color-white);
-        --segment-indicator-bg: var(--color-zinc-900);
+        --segment-indicator-bg: var(--color-zinc-800);
         --segment-indicator-shadow: 0 0 2px 0 color-mix(in oklab, var(--color-black) 3%, transparent);
       }
     }

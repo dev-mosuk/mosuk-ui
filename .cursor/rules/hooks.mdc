@@ -14,6 +14,8 @@ React hooks: context consumers, browser API wrappers.
 
 ## Структура
 
+Простой hook (`toasts`, `storage-local`):
+
 ```
 {feature}/
 ├── index.ts
@@ -22,6 +24,22 @@ React hooks: context consumers, browser API wrappers.
     ├── hook.interface.ts
     └── …
 ```
+
+Hook с enum / constants / util — подпапки как у components:
+
+```
+{feature}/
+├── index.ts
+└── .partials/
+    ├── constants/hook.constants.ts
+    ├── enums/hook.enums.ts
+    ├── hooks/
+    │   ├── hook.ts
+    │   └── hook.interface.ts
+    └── utilities/util.ts
+```
+
+Эталон: `src/hooks/screen-size/`, `src/hooks/container-size/`.
 
 Feature-имена — **плоские hyphenated** (`storage-local`, `storage-cookie`, `screen-size`).
 

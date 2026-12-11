@@ -1,0 +1,56 @@
+// Keep in sync with `--container-*` in src/styles/theme/tailwindcss/style.css
+import { ContainerSize } from '@/hooks/container-size/.partials/enums/hook.enums';
+
+export const CONTAINER_SIZE_MIN_WIDTH_REM: Record<ContainerSize, number> = {
+  [ContainerSize.ThirteenXs]: 2,
+  [ContainerSize.TwelveXs]: 3,
+  [ContainerSize.ElevenXs]: 4,
+  [ContainerSize.TenXs]: 5,
+  [ContainerSize.NineXs]: 6,
+  [ContainerSize.EightXs]: 7,
+  [ContainerSize.SevenXs]: 8,
+  [ContainerSize.SixXs]: 10,
+  [ContainerSize.FiveXs]: 12,
+  [ContainerSize.FourXs]: 14,
+  [ContainerSize.ThreeXs]: 16,
+  [ContainerSize.TwoXs]: 18,
+  [ContainerSize.Xs]: 20,
+  [ContainerSize.Sm]: 24,
+  [ContainerSize.Md]: 28,
+  [ContainerSize.Lg]: 32,
+  [ContainerSize.Xl]: 36,
+  [ContainerSize.TwoXl]: 42,
+  [ContainerSize.ThreeXl]: 48,
+  [ContainerSize.FourXl]: 56,
+  [ContainerSize.FiveXl]: 64,
+  [ContainerSize.SixXl]: 72,
+  [ContainerSize.SevenXl]: 80,
+};
+
+export const CONTAINER_SIZE_ORDER: ContainerSize[] = [
+  ContainerSize.ThirteenXs,
+  ContainerSize.TwelveXs,
+  ContainerSize.ElevenXs,
+  ContainerSize.TenXs,
+  ContainerSize.NineXs,
+  ContainerSize.EightXs,
+  ContainerSize.SevenXs,
+  ContainerSize.SixXs,
+  ContainerSize.FiveXs,
+  ContainerSize.FourXs,
+  ContainerSize.ThreeXs,
+  ContainerSize.TwoXs,
+  ContainerSize.Xs,
+  ContainerSize.Sm,
+  ContainerSize.Md,
+  ContainerSize.Lg,
+  ContainerSize.Xl,
+  ContainerSize.TwoXl,
+  ContainerSize.ThreeXl,
+  ContainerSize.FourXl,
+  ContainerSize.FiveXl,
+  ContainerSize.SixXl,
+  ContainerSize.SevenXl,
+];
+
+export const CONTAINER_SIZE_DEFAULT_REM_PX = 16;

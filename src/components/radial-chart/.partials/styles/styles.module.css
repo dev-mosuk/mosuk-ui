@@ -17,6 +17,8 @@
     width: 100%;
     height: 100%;
 
+    overflow: visible;
+
     outline: none;
 
     :global(svg),
@@ -28,8 +30,14 @@
     }
 
     :global(.recharts-responsive-container) {
-      width: 100% !important;
-      height: 100% !important;
+      overflow: visible;
+
+      width: 100%;
+      height: 100%;
+
+      :global(svg) {
+        overflow: visible;
+      }
     }
 
     :global(.recharts-radial-bar-background-sector) {
@@ -42,6 +50,9 @@
 
     :global(.recharts-tooltip-wrapper) {
       z-index: 50;
+
+      overflow: visible;
+
       outline: none;
     }
   }

@@ -1,4 +1,4 @@
-import { ScreenSize } from '@/hooks/screen-size/.partials/hook.enums';
+import { ScreenSize } from '@/hooks/screen-size/.partials/enums/hook.enums';
 
 export const SCREEN_SIZE_MIN_WIDTH: Record<ScreenSize, number> = {
   [ScreenSize.TwoXs]: 0,

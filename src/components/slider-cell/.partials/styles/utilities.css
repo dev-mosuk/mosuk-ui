@@ -13,3 +13,7 @@
 @utility slider-cell-variant-secondary {
   --cell-slider-variant: secondary;
 }
+
+@utility slider-cell-variant-outline {
+  --cell-slider-variant: outline;
+}
