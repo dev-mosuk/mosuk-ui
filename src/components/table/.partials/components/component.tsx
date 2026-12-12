@@ -10,6 +10,7 @@ import styles from '@/components/table/.partials/styles/styles.module.css';
 export function Table({
   ref,
   variant = TABLE_DEFAULT_VARIANT,
+  'data-virtualized': isVirtualized,
   style,
   className,
   children,
@@ -18,6 +19,7 @@ export function Table({
     <div
       ref={ref}
       data-variant={variant}
+      data-virtualized={isVirtualized ? '' : undefined}
       style={style}
       className={classNames(
         'mosuk-table',

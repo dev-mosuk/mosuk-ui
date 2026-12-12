@@ -1,6 +1,5 @@
-import type { ReactNode } from 'react';
-import type { TableFooterProps as RacTableFooterProps } from 'react-aria-components/Table';
+import type { HTMLAttributes, ReactNode } from 'react';
 
-export type TableFooterProps = Omit<RacTableFooterProps<object>, 'children'> & {
+export type TableFooterProps = HTMLAttributes<HTMLDivElement> & {
   children?: ReactNode;
 };

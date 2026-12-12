@@ -14,8 +14,10 @@ import { Table as Component } from '@/components/table/.partials/components/comp
 import type { TableProps } from '@/components/table/.partials/components/component.interface';
 import { TableContent } from '@/components/table/.partials/components/content/component';
 import type { TableContentProps } from '@/components/table/.partials/components/content/component.interface';
-import { TableFooterColumn } from '@/components/table/.partials/components/footer-column/component';
-import type { TableFooterColumnProps } from '@/components/table/.partials/components/footer-column/component.interface';
+import { TableContentFootColumn } from '@/components/table/.partials/components/content-foot-column/component';
+import type { TableContentFootColumnProps } from '@/components/table/.partials/components/content-foot-column/component.interface';
+import { TableContentFoot } from '@/components/table/.partials/components/content-foot/component';
+import type { TableContentFootProps } from '@/components/table/.partials/components/content-foot/component.interface';
 import { TableFooter } from '@/components/table/.partials/components/footer/component';
 import type { TableFooterProps } from '@/components/table/.partials/components/footer/component.interface';
 import { TableHeaderColumnResizer } from '@/components/table/.partials/components/header-column-resizer/component';
@@ -35,7 +37,11 @@ import {
 
 export const Table = Object.assign(Component, {
   Scroll: TableScroll,
-  Content: TableContent,
+  Content: Object.assign(TableContent, {
+    Foot: Object.assign(TableContentFoot, {
+      Column: TableContentFootColumn,
+    }),
+  }),
   Header: Object.assign(TableHeader, {
     Column: Object.assign(TableHeaderColumn, {
       Sortable: TableHeaderColumnSortable,
@@ -51,9 +57,7 @@ export const Table = Object.assign(Component, {
       Content: TableBodyLoadMoreContent,
     }),
   }),
-  Footer: Object.assign(TableFooter, {
-    Column: TableFooterColumn,
-  }),
+  Footer: TableFooter,
   ENUMS: {
     Variant: TableVariant,
     StickyEdge: TableStickyEdge,
@@ -69,6 +73,14 @@ export namespace Table {
 
   export namespace Content {
     export type Props = TableContentProps;
+
+    export namespace Foot {
+      export type Props = TableContentFootProps;
+
+      export namespace Column {
+        export type Props = TableContentFootColumnProps;
+      }
+    }
   }
 
   export namespace Header {
@@ -113,9 +125,5 @@ export namespace Table {
 
   export namespace Footer {
     export type Props = TableFooterProps;
-
-    export namespace Column {
-      export type Props = TableFooterColumnProps;
-    }
   }
 }
