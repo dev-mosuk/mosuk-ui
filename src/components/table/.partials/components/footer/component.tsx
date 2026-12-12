@@ -1,10 +1,7 @@
 'use client';
 
-import React, { useId } from 'react';
-import {
-  Row as RowPrimitive,
-  TableFooter as TableFooterPrimitive,
-} from 'react-aria-components/Table';
+import classNames from 'classnames';
+import React from 'react';
 
 import type { TableFooterProps } from '@/components/table/.partials/components/footer/component.interface';
 import styles from '@/components/table/.partials/styles/styles.module.css';
@@ -15,16 +12,17 @@ export function TableFooter({
   children,
   ...rest
 }: TableFooterProps) {
-  const rowId = useId();
-
   return (
-    <TableFooterPrimitive
+    <div
       {...rest}
-      className={tableClassName(className, 'mosuk-table-footer', styles.footer)}
+      data-slot='table-footer'
+      className={tableClassName(
+        className,
+        'mosuk-table-footer',
+        styles.footerBar,
+      )}
     >
-      <RowPrimitive className={styles.footerRow} id={rowId}>
-        {children}
-      </RowPrimitive>
-    </TableFooterPrimitive>
+      {children}
+    </div>
   );
 }
