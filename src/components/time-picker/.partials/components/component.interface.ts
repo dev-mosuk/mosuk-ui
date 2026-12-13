@@ -13,7 +13,7 @@ export type TimePickerProps = {
   isOpen?: boolean;
   style?: CSSProperties;
   className?: string;
-  onChange?: (value: Time) => void;
+  onChange?: (value: Time | null) => void;
   onOpenChange?: (isOpen: boolean) => void;
   id?: string;
   'aria-label'?: AriaAttributes['aria-label'];

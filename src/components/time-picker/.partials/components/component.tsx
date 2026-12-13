@@ -1,5 +1,6 @@
 'use client';
 
+import { Button } from '@/components/button';
 import { Popover } from '@/components/popover';
 import type { TimePickerProps } from '@/components/time-picker/.partials/components/component.interface';
 import {
@@ -128,6 +129,22 @@ export function TimePicker({
     onOpenChange?.(next);
   };
 
+  const commit = (next: Time | null) => {
+    if (isLocked) {
+      return;
+    }
+
+    setHighlightedHour(next?.hour ?? null);
+    setHighlightedMinute(next?.minute ?? null);
+
+    if (!isValueControlled) {
+      setUncontrolledValue(next);
+    }
+
+    onChange?.(next);
+    handleOpenChange(false);
+  };
+
   const highlightHour = (hour: number) => {
     if (isLocked) {
       return;
@@ -137,22 +154,26 @@ export function TimePicker({
   };
 
   const commitMinute = (minute: number) => {
-    if (isLocked) {
-      return;
-    }
-
     const hour = highlightedHour ?? value?.hour ?? 0;
-    const next = new Time(hour, minute);
 
-    setHighlightedHour(hour);
-    setHighlightedMinute(minute);
+    commit(new Time(hour, minute));
+  };
 
-    if (!isValueControlled) {
-      setUncontrolledValue(next);
-    }
+  const commitNow = () => {
+    const now = new Date();
 
-    onChange?.(next);
-    handleOpenChange(false);
+    commit(new Time(now.getHours(), now.getMinutes()));
+  };
+
+  const commitSelection = () => {
+    const hour = highlightedHour ?? value?.hour ?? 0;
+    const minute = highlightedMinute ?? value?.minute ?? 0;
+
+    commit(new Time(hour, minute));
+  };
+
+  const clearValue = () => {
+    commit(null);
   };
 
   const labelledBy =
@@ -194,30 +215,61 @@ export function TimePicker({
           className={classNames('mosuk-time-picker-popup', styles.popup)}
           initialFocus={() => focusTimeOption(hourColumnRef.current)}
         >
-          <TimePickerColumn
-            label='Hours'
-            length={TIME_PICKER_HOUR_COUNT}
-            highlighted={highlightedHour}
-            isReadOnly={isLocked}
-            listRef={hourColumnRef}
-            onHighlight={highlightHour}
-            onActivate={highlightHour}
-          />
-          <TimePickerColumn
-            label='Minutes'
-            length={TIME_PICKER_MINUTE_COUNT}
-            highlighted={highlightedMinute}
-            isReadOnly={isLocked}
-            listRef={minuteColumnRef}
-            onHighlight={(minute) => {
-              if (isLocked) {
-                return;
-              }
+          <div className={styles.columns}>
+            <TimePickerColumn
+              label='Час'
+              length={TIME_PICKER_HOUR_COUNT}
+              highlighted={highlightedHour}
+              isReadOnly={isLocked}
+              listRef={hourColumnRef}
+              onHighlight={highlightHour}
+              onActivate={highlightHour}
+            />
+            <TimePickerColumn
+              label='Минута'
+              length={TIME_PICKER_MINUTE_COUNT}
+              highlighted={highlightedMinute}
+              isReadOnly={isLocked}
+              listRef={minuteColumnRef}
+              onHighlight={(minute) => {
+                if (isLocked) {
+                  return;
+                }
 
-              setHighlightedMinute(minute);
-            }}
-            onActivate={commitMinute}
-          />
+                setHighlightedMinute(minute);
+              }}
+              onActivate={commitMinute}
+            />
+          </div>
+          <div className={styles.actions}>
+            <Button
+              type='button'
+              variant='ghost'
+              size={6}
+              isDisabled={isLocked}
+              onClick={commitNow}
+            >
+              Сейчас
+            </Button>
+            <Button
+              type='button'
+              variant='ghost'
+              size={6}
+              isDisabled={isLocked}
+              onClick={clearValue}
+            >
+              Очистить
+            </Button>
+            <Button
+              type='button'
+              variant='primary'
+              size={6}
+              isDisabled={isLocked}
+              onClick={commitSelection}
+            >
+              ОК
+            </Button>
+          </div>
         </Popover.Overview.Popup>
       </Popover.Overview>
     </Popover>
@@ -267,33 +319,36 @@ function TimePickerColumn({
   };
 
   return (
-    <div
-      ref={listRef}
-      role='listbox'
-      aria-label={label}
-      aria-readonly={isReadOnly || undefined}
-      className={styles.column}
-      onKeyDown={onKeyDown}
-    >
-      {Array.from({ length }, (_, unit) => {
-        const isHighlighted = highlighted === unit;
+    <div className={styles.column}>
+      <span className={styles.caption}>{label}</span>
+      <div
+        ref={listRef}
+        role='listbox'
+        aria-label={label}
+        aria-readonly={isReadOnly || undefined}
+        className={styles.list}
+        onKeyDown={onKeyDown}
+      >
+        {Array.from({ length }, (_, unit) => {
+          const isHighlighted = highlighted === unit;
 
-        return (
-          <button
-            key={unit}
-            type='button'
-            role='option'
-            aria-selected={isHighlighted}
-            data-value={unit}
-            data-highlighted={isHighlighted || undefined}
-            tabIndex={optionTabIndex(unit, highlighted)}
-            className={styles.option}
-            onClick={() => onActivate(unit)}
-          >
-            {formatTimeUnit(unit)}
-          </button>
-        );
-      })}
+          return (
+            <button
+              key={unit}
+              type='button'
+              role='option'
+              aria-selected={isHighlighted}
+              data-value={unit}
+              data-highlighted={isHighlighted || undefined}
+              tabIndex={optionTabIndex(unit, highlighted)}
+              className={styles.option}
+              onClick={() => onActivate(unit)}
+            >
+              {formatTimeUnit(unit)}
+            </button>
+          );
+        })}
+      </div>
     </div>
   );
 }
