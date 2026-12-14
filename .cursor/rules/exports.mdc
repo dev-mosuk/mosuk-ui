@@ -11,14 +11,63 @@ alwaysApply: false
 Каждый публикуемый feature имеет корневой `index.ts`:
 
 ```
-{feature}/
+{Feature}/
 ├── index.ts                 ← публичный API feature
-└── .partials/…
+├── types/{Feature}.types.ts
+├── enums/
+├── components/              ← {Feature}.tsx (root) + {Feature}{Part}.tsx
+└── …
 ```
 
-Потребитель: `mosuk-ui/components/breadcrumbs`, `mosuk-ui/blocks/hero-sheet` или `mosuk-ui/layout/resizable` (без `/component`).
+Эталон дерева и `index.ts` — `src/components/TextEditor/`.
 
-## Compound component
+Потребитель (новый): `mosuk-ui/components/TextEditor`, `mosuk-ui/blocks/HeroSheet`, `mosuk-ui/layout/Resizable` (без `/component`).
+
+Legacy subpath сохраняется: `mosuk-ui/components/button`, `mosuk-ui/blocks/hero-sheet`, `mosuk-ui/layout/resizable`.
+
+## Compound component (новый canonical)
+
+Типы props для namespace — из `types/{Feature}.types.ts`, не размазанные `*.interface.ts` по parts. Полный эталон — `src/components/TextEditor/index.ts`.
+
+```ts
+import { TextEditor as Component } from '@/components/TextEditor/components/TextEditor';
+import { TextEditorContent } from '@/components/TextEditor/components/TextEditorContent';
+import { TextEditorVariant } from '@/components/TextEditor/enums/TextEditor.enums';
+import { useTextEditor } from '@/components/TextEditor/hooks/useTextEditor.hook';
+import { useTextEditorState } from '@/components/TextEditor/hooks/useTextEditorState.hook';
+import type {
+  TextEditorContentProps,
+  TextEditorProps,
+  TextEditorValueChangeDetails,
+  UseTextEditorProps,
+} from '@/components/TextEditor/types/TextEditor.types';
+
+export const TextEditor = Object.assign(Component, {
+  Content: TextEditorContent,
+  ENUMS: { Variant: TextEditorVariant },
+});
+
+export { useTextEditor, useTextEditorState };
+```
+
+```ts
+export namespace TextEditor {
+  export type Props = TextEditorProps;
+  export type ValueChangeDetails = TextEditorValueChangeDetails;
+
+  export namespace Content {
+    export type Props = TextEditorContentProps;
+  }
+}
+
+export namespace useTextEditor {
+  export type Props = UseTextEditorProps;
+}
+```
+
+Feature-local hooks re-export с того же `index.ts` (как `useTextEditor` / `useTextEditorState`); `export namespace` для каждого hook — только если нужен потребителю (у TextEditor — только `useTextEditor`).
+
+## Compound component (legacy)
 
 ```ts
 import { InputOtp as Component } from './.partials/components/component';
@@ -30,9 +79,9 @@ export const InputOtp = Object.assign(Component, {
 });
 ```
 
-- Root — default callable component
+- Root — callable component
 - Sub-parts — свойства на том же объекте
-- Deep compound: вложенный `Object.assign` (`Popover.Overview.Popup`). Файлы при этом плоские: `.partials/components/overview-popup/` — эталон `src/components/popover/index.ts`
+- Deep compound: вложенный `Object.assign` (`Popover.Overview.Popup`). Новый код: файлы `components/PopoverOverviewPopup.tsx`; legacy — `src/components/popover/index.ts`
 
 ## Namespace types
 
@@ -48,7 +97,7 @@ export namespace InputOtp {
 
 - Зеркалит структуру compound
 - Потребитель: `InputOtp.Props`, `InputOtp.Input.Props`
-- Импорт типов props **не** из `.partials/` — только через namespace или re-export в index
+- Импорт типов props **не** из внутренних путей feature — только через namespace или re-export в `index.ts`
 
 ## Skeleton
 
@@ -65,7 +114,7 @@ export namespace ToastsProvider {
 }
 ```
 
-Thin wrapper в `index.ts` допустим; реализация в `provider.tsx`.
+Thin wrapper в `index.ts` допустим; реализация в `provider.tsx` (legacy) или `{Feature}.provider.tsx`.
 
 ## Service export
 
@@ -82,7 +131,7 @@ export namespace ToastsService {
 
 `helpers/build-dist.ts` собирает `dist/package.json` из корневого `package.json` (name/version/deps/peers) и генерирует `exports` по наличию `index.js`:
 
-- Каждая папка с `index.ts` → отдельный subpath export
+- Каждая папка с `index.ts` → отдельный subpath export (**имя папки как в dist**, PascalCase или legacy kebab)
 - `./index.css` — если есть в dist
 - **Новый feature** — добавить `index.ts`; subpath появится при следующем build (агент **не** гоняет `npm run build` после каждой правки)
 
@@ -95,8 +144,8 @@ export namespace ToastsService {
 
 ## Правила
 
-1. **Не** re-export внутренних `.partials/` paths наружу
-2. **Не** export `component.tsx` напрямую — только через `index.ts`
+1. **Не** re-export внутренних путей feature наружу пакета (кроме публичного `index.ts`)
+2. **Не** export корневой component напрямую в package.json — только через `index.ts`
 3. Sub-parts export только если используются потребителем (compound API)
 4. Enum/constants — через namespace `ENUMS` или named export из index
 
@@ -107,4 +156,4 @@ export const Button = BaseButton;
 export namespace Button { export type Props = ButtonProps; }
 ```
 
-Без compound — допустимо для простых компонентов; новые предпочитают `.partials/` + sub-parts при необходимости.
+Без compound — допустимо для простых компонентов; **новые** features — PascalCase tree + sub-parts в `components/` при необходимости.

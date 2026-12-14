@@ -186,8 +186,8 @@ Feature skeleton в `src/components/` нет. Стили shimmer — `src/compon
 
 | Роль | Файл |
 | --- | --- |
-| Writer (`@utility`) | `{feature}/.partials/styles/utilities.css` (plain CSS, не `.module.css`; заглушка ок, если утилит ещё нет) |
-| Consumer (токены) | `{feature}/.partials/styles/styles.module.css` |
+| Writer (`@utility`) | legacy: `{feature}/.partials/styles/utilities.css`; canonical: `{Feature}/styles/utilities.css` (plain CSS, не `.module.css`) |
+| Consumer (токены) | legacy: `{feature}/.partials/styles/styles.module.css`; canonical: `{Feature}/styles/styles.module.css` |
 | Агрегатор components | [`src/styles/utilities/components/styles.css`](../../src/styles/utilities/components/styles.css) |
 | Агрегатор blocks | [`src/styles/utilities/blocks/styles.css`](../../src/styles/utilities/blocks/styles.css) |
 | Агрегатор layout | [`src/styles/utilities/layout/styles.css`](../../src/styles/utilities/layout/styles.css) |
@@ -196,7 +196,7 @@ Feature skeleton в `src/components/` нет. Стили shimmer — `src/compon
 - Module только consume: `var(--*-size, …)`, `&[data-variant]` + `:where(:global(.{feature}-variant-*))` в одних правилах (без дубля токенов)
 - **Обязательно:** при создании или изменении feature `utilities.css` — `@import` в нужный агрегатор (`utilities/components`, `utilities/blocks` или `utilities/layout`) **в том же PR**. Без регистрации Tailwind не увидит `@utility`
 - Size-утилита (`{feature}-size-*`) — один раз у владельца токена (`--input-size` → `input/`, не дублировать в `textarea` / `input-group`)
-- Эталон: `src/components/button/.partials/styles/utilities.css` + import в `utilities/components/styles.css`
+- Эталоны: legacy `src/components/button/.partials/styles/utilities.css`; canonical `src/components/TextEditor/styles/utilities.css` — оба с `@import` в `utilities/components/styles.css`
 
 ## Control size scale
 

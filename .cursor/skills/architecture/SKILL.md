@@ -12,14 +12,15 @@ Rule: `.cursor/rules/architecture.mdc`
 ## Checklist
 
 ```
-- [ ] Папки: . приватное, ( ) группа, [ ] dynamic — по смыслу
-- [ ] Sub-parts плоско: `{part}/`, глубокий compound — `{part}-{child}/` (эталон `popover/`)
-- [ ] Файлы: component.tsx, hook.ts — по таблице rule
+- [ ] UI features (components/blocks/layout): PascalCase папка; infra hooks/services/providers: hyphenated
+- [ ] Новый feature: types/, enums/, components/ ({Feature}.tsx + parts), styles/, constants/, contexts/, hooks/
+- [ ] Legacy kebab + .partials — не создавать для нового кода
+- [ ] Sub-parts: components/{Feature}{Part}.tsx (legacy: {part}-{child}/ под .partials)
+- [ ] Типы: types/{Feature}.types.ts; enums/enums/{Feature}.enums.ts; суффиксы .constant.ts, .context.ts, .provider.tsx, use*.hook.ts
 - [ ] Export: named через index.ts feature
-- [ ] Imports: `@/` везде в `src/`, включая `.partials/`; публичный API feature — через его `index.ts`
-- [ ] Props: component.interface.ts (не .props.ts для нового кода)
+- [ ] Imports: `@/` везде в `src/`; потребитель — mosuk-ui/components/{Feature}
 - [ ] Public booleans → `is*` / `has*` / `can*` (components rule § Props naming)
-- [ ] OwnProps order → § Props order; defaults → `.partials/constants/component.constants.ts` (§ Props defaults)
+- [ ] OwnProps order → § Props order; defaults → constants/{Feature}*.constant.ts (§ Props defaults)
 - [ ] playgrounds/** — не трогать, пока пользователь явно не попросил
 ```
 
@@ -27,22 +28,22 @@ Rule: `.cursor/rules/architecture.mdc`
 
 | Маркер | Когда |
 | ------ | ----- |
-| `.partials/` | component-local UI, styles, constants, contexts, providers, hooks |
+| `.partials/` | legacy kit UI; новый UI feature — не использовать |
 | `(autosize)/` | редкая группа в `src/`, не часть export-имени |
 | `[id]/` | dynamic/param (если появится) |
 
-Варианты product-level — hyphenated features: `input-mask/`, `slider-cell/`.
+Product-level варианты — PascalCase-соседи: `InputMask/`, `SliderCell/`.
 
 ## Куда класть
 
 | Что | Путь |
 | --- | ---- |
-| UI component | `components/{feature}/` |
-| Page block | `blocks/{feature}/` (hero-sheet, yandex-map) |
-| App-shell layout | `layout/{feature}/` (resizable) |
-| Vendor UI | `blocks/` или `components/{hyphenated}/` (yandex-map → blocks, tbank-terminal → components) |
-| App / SDK provider | `providers/{feature}/` |
-| Hook | `hooks/{feature}/` или `.partials/hooks/` |
+| UI component | `components/{Feature}/` |
+| Page block | `blocks/{Feature}/` (HeroSheet, YandexMap) |
+| App-shell layout | `layout/{Feature}/` (Resizable) |
+| Vendor UI | `blocks/` или `components/{Feature}/` |
+| App / SDK provider | `providers/{feature}/` (hyphenated) |
+| Hook | `hooks/{feature}/` или `{Feature}/hooks/` |
 | Service | `services/{feature}/` |
 | Utility | `utilities/{domain}/` |
 
@@ -63,19 +64,9 @@ Rule: `.cursor/rules/architecture.mdc`
 
 ## Эталоны
 
-- Component: `src/components/input-otp/`
+- Canonical UI tree: `src/components/TextEditor/`
+- API (legacy paths): `src/components/input-otp/`, `src/components/popover/`, `src/components/drawer/`
 - Block: `src/blocks/hero-sheet/`, `src/blocks/yandex-map/`
 - Layout: `src/layout/resizable/`
-- Accordion: `src/components/accordion/`
-- Navigation: `src/components/stepper/`, `src/components/breadcrumbs/`
-- Segment: `src/components/segment/`
-- Toggle: `src/components/toggle/`
-- Popover: `src/components/popover/`
-- Deep compound folders: `src/components/popover/` (`close/`, `overview/`, `overview-popup/`)
-- Deep portal behavior: `src/components/drawer/`
-- Vendor UI: `src/blocks/yandex-map/`, `src/components/tbank-terminal/`
-- Vendor SDK: `src/providers/yandex-map/`, `src/providers/tbank/`
 - Provider: `src/providers/toasts/`
 - Hook: `src/hooks/toasts/`, `src/hooks/storage-local/`
-- Service: `src/services/toasts/`, `src/services/storage-local/`
-- Utility: `src/utilities/phone/`

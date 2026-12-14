@@ -9,7 +9,7 @@
 
 React 19 · TypeScript · CSS Layers · @base-ui/react · classnames · lucide-react
 
-Peer: react, react-dom, recharts (optional), tailwindcss `^4` · Dev: Tailwind v4 (`@import "tailwindcss"` в `index.css`)
+Peer: react, react-dom, recharts (optional), `@tiptap/*` (optional, TextEditor), tailwindcss `^4` · Dev: Tailwind v4 (`@import "tailwindcss"` в `index.css`)
 
 ---
 
@@ -19,8 +19,8 @@ mosuk-ui — **npm UI-библиотека**, не приложение. Упр�
 
 ```
 src/
-├── blocks/             → page blocks (hero-sheet/, yandex-map/, …)
-├── components/         → плоский список features (button/, drawer/, …)
+├── blocks/             → page blocks (HeroSheet/, …; legacy: hero-sheet/)
+├── components/         → плоский список features (TextEditor/, …; legacy: button/)
 ├── providers/          → React context + SDK providers (toasts, yandex-map, tbank, …)
 ├── hooks/              → потребление providers / browser API
 ├── services/           → imperative API без React
@@ -45,14 +45,14 @@ src/
 | `common/{domain}/hooks/` | `hooks/` (cross-cutting) |
 | `shared/microservices/` | `providers/`, `services/` |
 | `shared/app/providers/` | `providers/` |
-| `app/(app)/.../.partials/` | `{feature}/.partials/` у корня feature |
+| `app/(app)/.../.partials/` | legacy `{feature}/.partials/`; новый UI — role tree в корне feature (см. architecture rule) |
 | `entities/`, CRUD hooks | **нет** — библиотека не знает API CRM |
 
 ### Правила DDD в этой библиотеке
 
-1. **Feature = папка** плоско в слое (`blocks/`, `components/`, `hooks/`, …); без category nesting. Vendor UI → `blocks/` или `components/`, SDK → `providers/` (hyphenated).
-2. **Приватная реализация** — только в `.partials/`; не импортировать извне feature.
-3. **Паттерны папок** — `.` private, `()` group (редко), `[]` dynamic (см. architecture rule). Product-варианты — hyphenated features (`input-mask/`, `storage-local/`).
+1. **Feature = папка** плоско в слое; UI (`components/`, `blocks/`, `layout/`) — **PascalCase** для нового кода; infra (`hooks/`, `services/`, `providers/`) — hyphenated. Vendor UI → `blocks/` или `components/`, SDK → `providers/`.
+2. **Приватная реализация** — не экспортировать internals; legacy хранит код в `.partials/`, новый — role-папки (`components/`, `styles/`, `constants/`, …) в корне feature.
+3. **Паттерны папок** — `.partials/` legacy; `()` group (редко); `[]` dynamic (architecture rule). Product-варианты — PascalCase-соседи (`InputMask/`) или legacy kebab.
 4. **Направление зависимостей:** `blocks` / `components` → `hooks` / `providers` / `utilities` / `services`. Не наоборот.
 5. **Публичный API** — только через `index.ts` на уровне feature (см. exports rule).
 
@@ -63,12 +63,12 @@ src/
 ### S — Single Responsibility
 
 - Один файл — одна ответственность: root, sub-part, hook.
-- Крупный UI → `{feature}/.partials/components/` + compound в `index.ts`.
+- Крупный UI → `components/{Feature}{Part}.tsx` + compound в `index.ts` (legacy: `.partials/components/`).
 
 ### O — Open/Closed
 
 - Расширение через compound (`Object.assign`) и sub-components, не через раздувание props.
-- Новый sub-part → плоская папка в `.partials/components/` (`{part}/` или `{part}-{child}/`), не `if/else` в monolith.
+- Новый sub-part → файл `components/{Feature}{Part}.tsx` (legacy: папка под `.partials/`), не `if/else` в monolith.
 
 ### L — Liskov Substitution
 
@@ -76,9 +76,9 @@ src/
 
 ### I — Interface Segregation
 
-- Props в `component.interface.ts` — только нужное sub-part'у.
-- Публичные boolean/state — `is*` / `has*` / `can*` (`isDisabled`, `isOpen`, `isSelected` …; не `disabled` / `open` / `checked`); порядок OwnProps — § Props order; defaults только из `.partials/constants/` — § Props defaults. Детали — `.cursor/rules/components.mdc`.
-- Hook: `hook.interface.ts` отдельно от `hook.ts`.
+- Типы (новый код): `types/{Feature}.types.ts` — сводный файл props/context/hooks (эталон TextEditor). Legacy: `{Feature}.interface.ts` / `component.interface.ts`.
+- Публичные boolean/state — `is*` / `has*` / `can*`; порядок OwnProps — § Props order; defaults из `constants/{Feature}*.constant.ts` (legacy: `.partials/constants/`). Детали — `.cursor/rules/components.mdc`.
+- Feature hook (canonical): типы в `types/`; legacy — `hook.interface.ts` отдельно от `hook.ts`.
 
 ### D — Dependency Inversion
 
@@ -100,7 +100,7 @@ src/
 ## Принципы при генерации кода
 
 1. **Минимальный diff** — не рефакторить соседний код без запроса.
-2. **Эталон InputOtp** — новый feature копирует дерево `src/components/input-otp/` (`index.ts` + `.partials/`). Flat `button/` — только если правка самого button.
+2. **Эталон нового UI** — PascalCase role tree `src/components/TextEditor/` (`types/`, `enums/`, `components/`, …). Legacy правки — `input-otp/`, `popover/` по месту. Flat `button/` — только если правка самого button.
 3. **Named exports** — везде; default только если требует внешний контракт.
 4. **Импорты `@/`** везде в `src/`, включая `.partials/`. Публичный API соседнего feature — через его `index.ts`.
 5. **Не over-engineer** — без лишних абстракций и преждевременных generic.
@@ -158,7 +158,8 @@ src/
 
 | Задача | Смотреть |
 | ------ | -------- |
-| Канонический компонент | `src/components/input-otp/` |
+| Канонический компонент (новый) | `src/components/TextEditor/` |
+| Legacy compound API | `src/components/input-otp/` |
 | Page block | `src/blocks/hero-sheet/`, `src/blocks/yandex-map/` |
 | Indicator sub-part | `src/components/checkbox/` |
 | Deep compound folders | `src/components/popover/` |

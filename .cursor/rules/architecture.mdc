@@ -5,41 +5,50 @@ alwaysApply: true
 
 # architecture — нейминг
 
-## Паттерны имён папок
+## Имена папок feature
 
-Три маркера структуры — **обязательная** часть архитектуры компонентов и инфраструктуры.
+| Слой | Новый greenfield | Legacy (не размножать) |
+| ---- | ---------------- | ---------------------- |
+| `components/`, `blocks/`, `layout/` | **PascalCase** (`TextEditor`, `InputOtp`, `HeroSheet`) | kebab-case (`popover/`, `hero-sheet/`) |
+| `hooks/`, `services/`, `providers/`, `utilities/` | **hyphenated** (`storage-local`, `yandex-metrika`) | то же |
+
+**Kebab → PascalCase:** `text-editor` → `TextEditor`, `input-otp` → `InputOtp`. Product-level варианты — отдельные PascalCase-соседи (`InputMask/`, `SliderCell/`), не `()` под родителем.
+
+Публичный subpath новых UI-features совпадает с именем папки: `mosuk-ui/components/TextEditor`, `mosuk-ui/blocks/HeroSheet`. Legacy subpath без переименования: `mosuk-ui/components/button`.
+
+На case-insensitive FS **не** держать kebab и PascalCase для одной и той же фичи.
+
+## Паттерны имён папок (маркеры)
 
 | Маркер | Смысл | Примеры |
 | ------ | ----- | ------- |
-| **`.`** | Приватная реализация, не часть публичного API | `.partials/`, `.cursor/` |
+| **`.`** | Приватная реализация / служебное | `.partials/` (legacy kit), `.cursor/` |
 | **`()`** | Группа/контекст, **не** сегмент export-имени | `textarea/(autosize)/` (редко) |
 | **`[]`** | Динамический/param сегмент | `hooks/[id]/` (если появится) |
 
-### `.` — private
+### `.partials/` — legacy kit
 
-- `.partials/` — component-local реализация (components, styles, constants, contexts, providers, hooks)
-- Не импортировать `.partials` извне feature-папки
+- В существующих features — component-local реализация под `.partials/`
+- **Новый** feature в `components/`, `blocks/`, `layout/` — **без** `.partials/`; role-папки в корне feature (см. Feature layout)
+- Не импортировать internals feature снаружи его папки (кроме публичного `index.ts`)
 
 ### `()` — group
 
 - В `src/` — логическая группировка без влияния на export-имя
 - Export **не** включает скобки
-- Варианты product-level features — отдельные hyphenated папки (`input-mask/`, `slider-cell/`), не `()` под родителем
 
 ### `[]` — dynamic
 
 - Зарезервировано для param-сегментов (hooks, variants)
-- В компонентах предпочитать именованные sub-папки (`input/`, `indicator/`) вместо `[id]/`
-- Глубокий compound — плоские hyphenated соседи (`overview-popup/`), не вложенное дерево папок
 
 ## Структура `src/`
 
 ```
 src/
-├── blocks/             # page blocks: hero-sheet/, yandex-map/, …
-├── components/         # плоский список features: button/, drawer/, …
-├── layout/             # app-shell layout: resizable/, …
-├── providers/          # toasts, yandex-map, yandex-metrika, tbank, …
+├── blocks/             # page blocks: HeroSheet/, YandexMap/, … (legacy: hero-sheet/)
+├── components/         # плоский список: TextEditor/, Button/, … (legacy: button/)
+├── layout/             # app-shell: Resizable/, … (legacy: resizable/)
+├── providers/          # toasts, yandex-map, … (hyphenated)
 ├── hooks/
 ├── services/
 ├── utilities/
@@ -50,7 +59,7 @@ src/
 Blocks → `.cursor/rules/blocks.mdc`
 Components → `.cursor/rules/components.mdc`
 Layout → `.cursor/rules/layout.mdc`
-Vendor (UI/SDK) → `.cursor/rules/integrations.mdc` (features в `components/` + `providers/`)
+Vendor (UI/SDK) → `.cursor/rules/integrations.mdc`
 Стили → `.cursor/rules/styling.mdc`
 Exports → `.cursor/rules/exports.mdc`
 Providers → `.cursor/rules/providers.mdc`
@@ -59,6 +68,31 @@ Services → `.cursor/rules/services.mdc`
 Utilities → `.cursor/rules/utilities.mdc`
 
 ## Имена файлов
+
+### Новый canonical (PascalCase feature)
+
+Префикс имени файла = имя фичи (`TextEditor`, `InputOtp`). Суффиксы роли обязательны.
+
+| Артефакт | Путь |
+| -------- | ---- |
+| Root component | `{Feature}/components/{Feature}.tsx` |
+| Типы (props, context, hooks) | `{Feature}/types/{Feature}.types.ts` |
+| Sub-part | `{Feature}/components/{Feature}{Part}.tsx` |
+| CSS module | `{Feature}/styles/styles.module.css` |
+| Colocated utilities | `{Feature}/styles/utilities.css` |
+| Defaults пропов | `{Feature}/constants/{Feature}*.constant.ts` — см. components § Props defaults |
+| Context | `{Feature}/contexts/{Feature}.context.ts` (типы — в `types/`) |
+| Provider | `{Feature}/providers/{Feature}.provider.tsx` (+ `.interface.ts` при need) |
+| Feature hook | `{Feature}/hooks/use{Name}.hook.ts` (типы — в `types/`) |
+| Enum | `{Feature}/enums/{Feature}.enums.ts` |
+| Utility (feature-local) | `{Feature}/utilities/*.util.ts` |
+| Публичный API | `{Feature}/index.ts` |
+
+Эталон имён и путей — `src/components/TextEditor/`.
+
+Deep compound: сегменты compound склеиваются в имя файла без дефиса (`Popover.Overview.Popup` → `PopoverOverviewPopup.tsx` в `components/`). Вложенные поддеревья допустимы по смыслу (как `row/cells/` в next-js), без legacy `overview-popup/` папок.
+
+### Legacy (kebab + `.partials/`)
 
 | Артефакт | Файл |
 | -------- | ---- |
@@ -69,11 +103,11 @@ Utilities → `.cursor/rules/utilities.mdc`
 | Provider | `provider.tsx` + `provider.interface.ts` |
 | Context | `context.ts` + `context.interface.ts` |
 | Service | `service.ts` + `service.interface.ts` |
-| Enum | `service.enums.ts` или `component.enums.ts` |
-| Constants (defaults пропов) | `component.constants.ts` в `.partials/constants/` — см. components § Props defaults |
+| Constants | `component.constants.ts` в `.partials/constants/` |
 | Utility | `util.ts` |
-| Публичный API feature | `index.ts` |
 | CSS module | `styles.module.css` в `.partials/styles/` |
+
+Инфраструктура (`hooks/`, `services/`, `providers/` на слое `src/`) — по legacy-таблице в соответствующих rules.
 
 ## Экспорты
 
@@ -89,29 +123,29 @@ Utilities → `.cursor/rules/utilities.mdc`
 
 ## Логические роли `components/`
 
-Категории — **не** папки. Feature лежит плоско: `src/components/{feature}/`. Роль влияет на z-index и форму compound (см. `components.mdc`).
+Категории — **не** папки. Feature лежит плоско: `src/components/{Feature}/`. Роль влияет на z-index и форму compound (см. `components.mdc`).
 
 | Роль | Примеры features |
 | ---- | ---------------- |
-| texts | typography, hint, counter |
-| actions | button, input-otp, checkbox, input, input-mask, slider |
-| display | image, video, file, empty, specifications |
-| containers | card, section, separator, accordion |
-| collections | chat |
-| overlays | dialog, drawer, tooltip, toast, observer |
-| navigation | stepper, breadcrumbs |
-| forms | fieldset |
-| primitives | skeleton |
+| texts | Typography, Hint, Counter |
+| actions | TextEditor, Button, InputOtp, Checkbox, Input, InputMask, Slider |
+| display | Image, Video, File, Empty, Specifications |
+| containers | Card, Section, Separator, Accordion |
+| collections | Chat |
+| overlays | Dialog, Drawer, Tooltip, Toast, Observer |
+| navigation | Stepper, Breadcrumbs |
+| forms | Fieldset |
+| primitives | Skeleton |
 
-Page blocks (hero-sheet, yandex-map, …) — слой `src/blocks/`, не роль в `components/`. См. [blocks.mdc](./blocks.mdc).
-App-shell layout (resizable, …) — слой `src/layout/`, не роль в `components/`. См. [layout.mdc](./layout.mdc).
+(В репозитории многие папки пока legacy kebab; при создании нового — PascalCase.)
 
-Vendor UI (Yandex Maps, T-Bank Terminal) — обычные features в `components/` (hyphenated). SDK-providers — в `providers/`. См. [integrations.mdc](./integrations.mdc).
+Page blocks — `src/blocks/`. App-shell layout — `src/layout/`. См. blocks.mdc / layout.mdc.
+
+Vendor UI — `components/` или `blocks/` (новый код: PascalCase). SDK — `providers/`. См. integrations.mdc.
 
 ## Импорты
 
 - **Везде в `src/`** — alias `@/…` → `src/…`; относительные `./…` и `../…` **запрещены** (ESLint `@typescript-eslint/no-restricted-imports`)
-- В т.ч. внутри feature и `.partials/` — `@/components/stepper/.partials/hooks/hook`
 - **Named export** везде
 - **Не** barrel re-export всего `src/` — только точечные `index.ts` на feature
 - Массовая миграция legacy: `npm run migrate:imports -- --dry-run` / `--apply`
@@ -121,36 +155,61 @@ Vendor UI (Yandex Maps, T-Bank Terminal) — обычные features в `compone
 | Контекст | Пример |
 | -------- | ------ |
 | tsconfig | `"paths": { "@/*": ["src/*"] }` |
-| cross-feature | `import { MultiSelectContext } from '@/components/multi-select/.partials/contexts/context'` |
-| same feature | `import { UseToastsProps } from '@/hooks/toasts/.partials/hook.interface'` |
+| cross-feature (новый) | `import { TextEditorContext } from '@/components/TextEditor/contexts/TextEditor.context'` |
+| cross-feature (legacy) | `import { MultiSelectContext } from '@/components/multi-select/.partials/contexts/context'` |
+| infra hook | `import { UseToastsProps } from '@/hooks/toasts/.partials/hook.interface'` |
+
+Потребитель пакета импортирует только `mosuk-ui/components/TextEditor`, не внутренние пути.
 
 `tsc` **не** переписывает `@/` в emit — build копирует CSS в `dist/`, затем `tsc-alias` заменяет `@/` на относительные пути (включая `*.module.css`). Без CSS до alias потребитель Next.js резолвит `@/` в свой `src/`.
 
 **npm link в CRM:** линковать `dist/` (`npm run link:dist`), не `src/`. Агент не делает `npm run build` после каждой правки — только по запросу; для итераций — `build:watch`. Подробнее — README §6, `exports.mdc`.
 
-## Feature layout (canonical)
+## Feature layout
+
+### Canonical — новый feature (`components/`, `blocks/`, `layout/`)
+
+```
+{Feature}/
+├── index.ts
+├── types/{Feature}.types.ts
+├── enums/{Feature}.enums.ts
+├── components/          # {Feature}.tsx + {Feature}{Part}.tsx
+├── styles/styles.module.css
+├── styles/utilities.css   # при необходимости
+├── constants/
+├── contexts/
+├── hooks/
+├── providers/           # при необходимости
+└── utilities/           # при необходимости
+```
+
+Эталон — `src/components/TextEditor/`.
+
+OwnProps order и defaults — `.cursor/rules/components.mdc` § Props order / § Props defaults.
+
+Feature `{Name}Skeleton` не создаём. Shimmer-примитив — `src/components/skeleton` (legacy path) / будущий `Skeleton/`.
+
+Публичный import: `mosuk-ui/components/{Feature}`, `mosuk-ui/blocks/{Feature}`, `mosuk-ui/layout/{Feature}` — **без** `/component`.
+
+### Legacy — kebab + `.partials/`
 
 ```
 {feature}/
-├── index.ts                 ← публичный API feature
+├── index.ts
 └── .partials/
-    └── components|styles|constants|…  ← реализация component
+    └── components|styles|constants|…
 ```
 
-OwnProps order и defaults — `.cursor/rules/components.mdc` § Props order / § Props defaults (не дублировать здесь).
-
-Sub-parts лежат **плоско** в `.partials/components/{part}/`. Глубина compound склеивается дефисом в имя папки (`Popover.Overview.Popup` → `overview-popup/`). Root остаётся `components/component.tsx`. Эталон — `src/components/popover/`.
-
-Feature `{Name}Skeleton` не создаём. Shimmer-примитив — `src/components/skeleton`.
-
-Публичный import: `mosuk-ui/components/{feature}`, `mosuk-ui/blocks/{feature}` или `mosuk-ui/layout/{feature}` — **без** `/component`.
-
-Тот же layout (`index.ts` + `.partials/`) — для `blocks/`, `layout/`, `hooks/`, `services/`, `providers/` (плоские hyphenated имена: `storage-local`, `yandex-metrika`).
+Sub-parts — плоские папки в `.partials/components/{part}/`; глубокий compound — `{part}-{child}/`. Эталон поведения — `src/components/popover/`; эталон API — `src/components/input-otp/`.
 
 | Паттерн | Пример | Статус |
 | ------- | ------ | ------ |
-| `.partials/` + compound | `input-otp/`, `checkbox/`, `popover/`, `blocks/yandex-map/`, `layout/resizable/` | **canonical** — новый feature |
-| Flat files у корня feature | `textarea/component.tsx` | только при правке самого textarea |
+| PascalCase + role tree | `src/components/TextEditor/` | **canonical — новый feature** |
+| kebab + `.partials/` | `popover/`, `blocks/yandex-map/`, `layout/resizable/` | legacy — править по месту |
+| Flat files у корня feature | `textarea/component.tsx` | только при правке legacy textarea |
+
+Инфраструктура (`hooks/`, `services/`, `providers/`): `index.ts` + `.partials/` и hyphenated имена — без изменения для нового кода.
 
 ## Playgrounds
 

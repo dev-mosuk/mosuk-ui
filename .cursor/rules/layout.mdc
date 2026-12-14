@@ -1,5 +1,5 @@
 ---
-description: Layout — app-shell layout features under src/layout/ (resizable, …)
+description: Layout — app-shell layout features under src/layout/ (Resizable, …)
 globs: 'src/layout/**'
 alwaysApply: false
 ---
@@ -8,11 +8,11 @@ alwaysApply: false
 
 ## Layout
 
-App-shell layout primitives (split panes и будущий shell chrome). Плоско: `src/layout/{feature}/` (`resizable/`, …). Слой на одном уровне с `components/` и `blocks/`.
+App-shell layout primitives (split panes и будущий shell chrome). Плоско: `src/layout/{Feature}/` (`Resizable/`, …). Legacy: `resizable/`. Слой на одном уровне с `components/` и `blocks/`.
 
 | Feature | Назначение |
 | ------- | ---------- |
-| resizable | 1D split: Group / Panel / Handle (`react-resizable-panels`) |
+| Resizable (legacy `resizable`) | 1D split: Group / Panel / Handle (`react-resizable-panels`) |
 
 Leaf controls, overlays, texts — в `components/`. Page blocks — в `blocks/`. Сюда — раскладка приложения (resizable regions), не атомарный UI и не page block. Layout-feature может импортировать component. Component / block layout-feature не импортируют без нужды.
 
@@ -21,25 +21,22 @@ Exports → `.cursor/rules/exports.mdc`
 
 ## Canonical structure
 
-Тот же layout, что у components / blocks:
+Role tree — [architecture.mdc](./architecture.mdc) § Feature layout (эталон `src/components/TextEditor/`):
 
 ```
-{feature}/
+{Feature}/
 ├── index.ts
-└── .partials/
-    ├── styles/styles.module.css
-    ├── components/
-    │   ├── component.tsx
-    │   ├── component.interface.ts
-    │   ├── {part}/
-    │   └── {part}-{child}/
-    ├── constants/
-    ├── contexts/
-    ├── providers/
-    └── hooks/
+├── types/
+├── enums/
+├── components/
+├── styles/
+├── constants/
+├── contexts/
+├── hooks/
+└── …
 ```
 
-Импорты везде `@/` (например `@/layout/resizable/...`). Публичный API — `{feature}/index.ts` → `mosuk-ui/layout/{feature}` (без `/component`).
+Импорты везде `@/` (например `@/layout/Resizable/Resizable`). Публичный API — `mosuk-ui/layout/{Feature}` (legacy: `mosuk-ui/layout/resizable`).
 
 ## Идиома
 
@@ -47,15 +44,15 @@ Exports → `.cursor/rules/exports.mdc`
 
 - `export function {Name}`
 - Публичные boolean/state — `is*` / `has*` / `can*` / `default*` / `on*Change`
-- OwnProps order + defaults из `.partials/constants/`
+- OwnProps order + defaults из `constants/{Feature}*.constant.ts`
 - `classNames`: `mosuk-{feature}` → `group/{feature}` → `styles.*` → `rest?.className`
 - CSS: `@layer mosuk-ui`
 - z-index 0–49
 
 ## Эталоны
 
-- Resizable split: `src/layout/resizable/`
-- Раскладка compound-папок — как у `src/components/popover/`
+- Resizable split: `src/layout/resizable/` — legacy layout; target `Resizable/`
+- Compound — как `src/components/popover/` (legacy paths)
 
 ## Playgrounds
 

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "start": {
+      "url": "https://mcp.mosuk.ru/start"
+    },
+    "next-js": {
+      "url": "https://mcp.mosuk.ru/next-js"
+    },
+    "nest-js": {
+      "url": "https://mcp.mosuk.ru/nest-js"
+    },
+    "mosuk-ui": { 
+      "url": "https://mcp.mosuk.ru/mosuk-ui"
+    }
+  }
+}

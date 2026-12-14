@@ -1,8 +1,10 @@
 ---
-description: Vendor UI и SDK — hyphenated features в components/ и providers/ (не отдельное дерево)
+description: Vendor UI и SDK — features в components/ и providers/ (не отдельное дерево)
 globs:
   - 'src/blocks/yandex-map/**'
+  - 'src/blocks/YandexMap/**'
   - 'src/components/tbank-terminal/**'
+  - 'src/components/TbankTerminal/**'
   - 'src/providers/yandex-map/**'
   - 'src/providers/yandex-metrika/**'
   - 'src/providers/tbank/**'
@@ -13,21 +15,23 @@ alwaysApply: false
 
 Architecture: [architecture.mdc](./architecture.mdc)
 
-Отдельного `src/integrations/` **нет**. Vendor UI — плоские hyphenated features в `components/` или `blocks/` (page-level); SDK — в `providers/`.
+Отдельного `src/integrations/` **нет**. Vendor UI — в `components/` или `blocks/`; SDK — в `providers/` (hyphenated).
 
 ## Куда класть
 
-| Что | Путь | Публичный path |
-| --- | ---- | -------------- |
-| Yandex Maps UI | `blocks/yandex-map/` | `mosuk-ui/blocks/yandex-map` |
-| Yandex Maps SDK | `providers/yandex-map/` | `mosuk-ui/providers/yandex-map` |
-| Yandex Metrika SDK | `providers/yandex-metrika/` | `mosuk-ui/providers/yandex-metrika` |
-| T-Bank Terminal UI | `components/tbank-terminal/` | `mosuk-ui/components/tbank-terminal` |
-| T-Bank SDK | `providers/tbank/` | `mosuk-ui/providers/tbank` |
+| Что | Путь (legacy) | Новый greenfield | Публичный path (legacy) |
+| --- | ---- | -------------- | ------------------------ |
+| Yandex Maps UI | `blocks/yandex-map/` | `blocks/YandexMap/` | `mosuk-ui/blocks/yandex-map` |
+| Yandex Maps SDK | `providers/yandex-map/` | — (hyphenated) | `mosuk-ui/providers/yandex-map` |
+| Yandex Metrika SDK | `providers/yandex-metrika/` | — | `mosuk-ui/providers/yandex-metrika` |
+| T-Bank Terminal UI | `components/tbank-terminal/` | `components/TbankTerminal/` | `mosuk-ui/components/tbank-terminal` |
+| T-Bank SDK | `providers/tbank/` | — | `mosuk-ui/providers/tbank` |
 
 ## Layout
 
-Канон как у остальных features:
+**Новый** vendor UI block/component — PascalCase + role tree (см. architecture § Feature layout, эталон `TextEditor/`): `types/`, `enums/`, `components/`, `styles/`, …
+
+**Legacy** (существующие пути):
 
 ```
 {layer}/{feature}/
@@ -35,20 +39,20 @@ Architecture: [architecture.mdc](./architecture.mdc)
 └── .partials/
 ```
 
-- Components: `.partials/components|styles|…` (как input-otp/drawer)
-- Providers: `.partials/` (provider + `contexts/`) — как `providers/toasts` (target; legacy `context/`)
+- UI: `.partials/components|styles|…`
+- Providers: `.partials/` + `contexts/` — как `providers/toasts`
 
 ## Разделение
 
 | Слой | Ответственность |
 | ---- | --------------- |
 | `providers/{vendor-…}/` | Script load, context, API keys |
-| `blocks/{vendor-…}/` / `components/{vendor-…}/` | Visual UI, markers, widgets (maps → blocks) |
+| `blocks/…` / `components/…` | Visual UI, markers, widgets (maps → blocks) |
 
 ## Props / CSS
 
-- Config на provider (`provider.interface.ts`)
-- Display на component (`component.interface.ts`)
+- Config на provider (`provider.interface.ts` или `{Feature}.provider.interface.ts`)
+- Display types — `types/{Feature}.types.ts` (canonical) или legacy `component.interface.ts`
 - `@layer mosuk-ui`; vendor classes в module
 
 ## Skeleton
@@ -57,5 +61,5 @@ Feature `{Name}Skeleton` не создаём. Shimmer — `@/components/skeleton
 
 ## Эталоны
 
-- UI + compound: `src/blocks/yandex-map/`
+- UI + compound: `src/blocks/yandex-map/` (legacy layout)
 - SDK provider: `src/providers/yandex-map/`, `src/providers/tbank/`

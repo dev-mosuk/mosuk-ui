@@ -1,0 +1,150 @@
+/* ColorField */
+@layer mosuk-ui {
+  .colorField {
+    container: color-field / inline-size;
+
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 0.25);
+
+    &[data-full-width='true'] {
+      width: 100%;
+    }
+
+    &[data-invalid],
+    &[aria-invalid='true'] {
+      :global([data-slot='description']) {
+        display: none;
+      }
+    }
+  }
+
+  .group {
+    display: inline-flex;
+    align-items: center;
+    overflow: hidden;
+
+    min-height: calc(var(--spacing) * 9);
+
+    color: var(--color-black);
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+
+    background-color: var(--color-zinc-50);
+
+    border: 1px solid var(--color-zinc-200);
+    border-radius: var(--radius-xl);
+
+    box-shadow: 0 1px 2px color-mix(in oklab, var(--color-black) 4%, transparent);
+
+    outline: none;
+
+    transition:
+      background-color 150ms ease,
+      border-color 150ms ease,
+      box-shadow 150ms ease;
+
+    &[data-full-width='true'] {
+      width: 100%;
+    }
+
+    &[data-variant='primary'] {
+      background-color: var(--color-zinc-100);
+
+      border-color: var(--color-zinc-200);
+    }
+
+    &[data-focus-within],
+    &:focus-within {
+      border-color: var(--color-zinc-400);
+
+      box-shadow: 0 0 0 2px color-mix(in oklab, var(--color-black) 8%, transparent);
+    }
+
+    &[data-invalid] {
+      border-color: var(--color-red-500);
+    }
+
+    &[data-disabled],
+    &[aria-disabled='true'] {
+      opacity: 0.5;
+
+      pointer-events: none;
+    }
+  }
+
+  .groupInput {
+    flex: 1;
+
+    min-width: 0;
+    height: 100%;
+
+    padding: calc(var(--spacing) * 0.5) calc(var(--spacing) * 0.75);
+
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+
+    background: transparent;
+
+    border: 0;
+
+    outline: none;
+
+    .group:has([data-slot='color-field-group-prefix']) & {
+      padding-inline-start: calc(var(--spacing) * 0.5);
+    }
+
+    .group:has([data-slot='color-field-group-suffix']) & {
+      padding-inline-end: calc(var(--spacing) * 0.5);
+    }
+
+    &::placeholder {
+      color: var(--color-zinc-400);
+    }
+  }
+
+  .groupPrefix,
+  .groupSuffix {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+
+    color: var(--color-zinc-500);
+    font-size: var(--text-sm);
+    line-height: var(--leading-none);
+  }
+
+  .groupPrefix {
+    margin-inline: calc(var(--spacing) * 0.75) 0;
+  }
+
+  .groupSuffix {
+    margin-inline: 0 calc(var(--spacing) * 0.75);
+  }
+}
+
+/* Variant — dark */
+@layer mosuk-ui {
+  :global([data-theme='dark']) {
+    .group {
+      color: var(--color-white);
+
+      background-color: var(--color-zinc-900);
+
+      border-color: var(--color-zinc-800);
+
+      &[data-variant='primary'] {
+        background-color: var(--color-zinc-800);
+
+        border-color: var(--color-zinc-700);
+      }
+
+      &[data-focus-within],
+      &:focus-within {
+        border-color: var(--color-zinc-600);
+
+        box-shadow: 0 0 0 2px color-mix(in oklab, var(--color-white) 10%, transparent);
+      }
+    }
+  }
+}

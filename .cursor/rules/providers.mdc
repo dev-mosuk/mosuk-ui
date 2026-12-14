@@ -36,14 +36,26 @@ Legacy: `…/providers/context/` или `…/context/` — до касания f
     └── {sub}/                   ← optional UI (ToastList)
 ```
 
-## Component-local (`.partials/` внутри UI feature)
+## Component-local (внутри UI feature)
+
+**Новый** PascalCase feature (`src/components/{Feature}/`, `blocks/`, `layout/`):
+
+```
+{Feature}/
+├── contexts/{Feature}.context.ts
+└── providers/{Feature}.provider.tsx
+```
+
+Соседи на одном уровне; не `providers/context/`.
+
+**Legacy** (`.partials/` внутри kebab feature):
 
 ```
 .partials/
 ├── contexts/
 │   ├── context.ts
 │   └── context.interface.ts
-└── providers/                   ← когда есть отдельный provider-слой
+└── providers/
     ├── provider.tsx
     └── provider.interface.ts
 ```

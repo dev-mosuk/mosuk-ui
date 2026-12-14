@@ -1,0 +1,65 @@
+/* ColorSwatch */
+@layer mosuk-ui {
+  .colorSwatch {
+    container: color-swatch / inline-size;
+
+    position: relative;
+
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    width: calc(var(--spacing) * 8);
+    height: calc(var(--spacing) * 8);
+
+    background:
+      linear-gradient(var(--color-swatch-current), var(--color-swatch-current)),
+      repeating-conic-gradient(var(--color-zinc-200) 0% 25%, var(--color-zinc-100) 0% 50%) 50% /
+        calc(var(--spacing) * 4) calc(var(--spacing) * 4);
+
+    box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-black) 10%, transparent);
+
+    &[data-shape='circle'] {
+      border-radius: var(--radius-2xl);
+    }
+
+    &[data-shape='square'] {
+      border-radius: var(--radius-md);
+    }
+
+    &[data-size='xs'] {
+      width: calc(var(--spacing) * 4);
+      height: calc(var(--spacing) * 4);
+
+      &[data-shape='circle'] {
+        border-radius: var(--radius-lg);
+      }
+    }
+
+    &[data-size='sm'] {
+      width: calc(var(--spacing) * 6);
+      height: calc(var(--spacing) * 6);
+
+      &[data-shape='circle'] {
+        border-radius: var(--radius-xl);
+      }
+    }
+
+    &[data-size='lg'] {
+      width: calc(var(--spacing) * 9);
+      height: calc(var(--spacing) * 9);
+
+      &[data-shape='circle'] {
+        border-radius: var(--radius-3xl);
+      }
+    }
+
+    &[data-size='xl'] {
+      width: calc(var(--spacing) * 10);
+      height: calc(var(--spacing) * 10);
+
+      &[data-shape='circle'] {
+        border-radius: var(--radius-3xl);
+      }
+    }
+  }
+}

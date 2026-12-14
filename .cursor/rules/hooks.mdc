@@ -2,6 +2,7 @@
 description: Hooks — React hooks потребляющие providers, browser storage, toasts
 globs:
   - 'src/hooks/**'
+  - 'src/components/**/hooks/**'
   - 'src/**/.partials/hooks/**'
 alwaysApply: false
 ---
@@ -41,7 +42,11 @@ Hook с enum / constants / util — подпапки как у components:
 
 Эталон: `src/hooks/screen-size/`, `src/hooks/container-size/`.
 
-Feature-имена — **плоские hyphenated** (`storage-local`, `storage-cookie`, `screen-size`).
+Feature-имена на слое `src/hooks/` — **плоские hyphenated** (`storage-local`, `storage-cookie`, `screen-size`).
+
+Внутри PascalCase UI feature — `{Feature}/hooks/use{Name}.hook.ts`; типы hook/context — в `types/{Feature}.types.ts` (эталон `TextEditor`). Legacy: `.partials/hooks/hook.ts` + `hook.interface.ts`.
+
+Feature-local hooks публикуем re-export с `{Feature}/index.ts` (см. `TextEditor/index.ts`, legacy — `stepper/index.ts`). Отдельного `src/hooks/{feature}` для UI compound не создаём.
 
 ## Naming
 
@@ -62,7 +67,7 @@ export function useToasts(): UseToastsProps {
 }
 ```
 
-- Import context из `.partials/contexts/` (или app-level `providers/{feature}/.partials/contexts/`), не duplicate createContext
+- Import context из `{Feature}/contexts/` (canonical) или `.partials/contexts/` (legacy / app-level `providers/{feature}/.partials/contexts/`), не duplicate createContext
 - Guard throw — обязателен
 
 ## Storage hooks
@@ -86,10 +91,11 @@ Re-export из `.partials/hook`; типы из `.partials/hook.interface.ts`.
 1. Hooks **не** содержат JSX (кроме rare render hooks — избегать)
 2. **Не** axios/SWR в mosuk-ui hooks — это CRM app concern
 3. Side effects — в provider; hook читает context/state
-4. Feature-local hooks в `{feature}/.partials/hooks/` — для compound components (stepper)
+4. Feature-local hooks в `{Feature}/hooks/` (canonical) или `{feature}/.partials/hooks/` (legacy)
 
 ## Эталоны
 
-- `src/hooks/toasts/` — context consumer
+- `src/hooks/toasts/` — context consumer (app-level)
 - `src/hooks/storage-local/` — browser API
-- `src/components/stepper/.partials/hooks/` — feature-local
+- `src/components/TextEditor/hooks/` — feature-local (canonical); public re-export — `TextEditor/index.ts`
+- `src/components/stepper/.partials/hooks/` — feature-local (legacy)

@@ -1,5 +1,5 @@
 ---
-description: Components — InputOtp canonical, flat features under src/components/, logical roles (actions, display, overlays, …)
+description: Components — PascalCase features under src/components/, logical roles (actions, display, overlays, …)
 globs: 'src/components/**'
 alwaysApply: false
 ---
@@ -8,7 +8,7 @@ alwaysApply: false
 
 ## Layout
 
-Все UI features — плоско: `src/components/{feature}/` (`input-otp/`, `drawer/`, `input-mask/`, …). Категории — **логические роли** (z-index, форма compound), не папки.
+Все UI features — плоско: `src/components/{Feature}/` (`TextEditor/`, `InputOtp/`, …). Legacy в репо — kebab (`drawer/`, `input-otp/`). Категории — **логические роли** (z-index, форма compound), не папки.
 
 | Роль | Назначение | Примеры |
 | ---- | ---------- | ------- |
@@ -30,37 +30,56 @@ Provider внутри component → `.cursor/rules/providers.mdc`
 
 ## Canonical structure
 
-Новый feature:
+### Новый feature (PascalCase + role tree)
+
+```
+{Feature}/
+├── index.ts
+├── types/
+│   └── {Feature}.types.ts        ← Props, sub-parts, context, hook types
+├── enums/
+│   └── {Feature}.enums.ts
+├── components/
+│   ├── {Feature}.tsx             ← root component (рядом с sub-parts)
+│   └── {Feature}{Part}.tsx
+├── styles/
+│   ├── styles.module.css
+│   └── utilities.css             ← @utility при need
+├── constants/                    ← {Feature}*.constant.ts (defaults пропов)
+├── contexts/
+├── hooks/
+├── providers/                    ← при need
+└── utilities/                    ← при need
+```
+
+Эталон — `src/components/TextEditor/`. Root **не** в корне feature — в `components/` рядом с parts.
+
+Sub-parts — файлы в `components/`, имя = `{Feature}` + сегменты compound без дефиса:
+
+| Compound | Файл |
+| -------- | ---- |
+| `Popover.Close` | `components/PopoverClose.tsx` |
+| `Popover.Overview` | `components/PopoverOverview.tsx` |
+| `Popover.Overview.Popup` | `components/PopoverOverviewPopup.tsx` |
+
+Публичный API (`Object.assign`, `export namespace`) остаётся вложенным; раскладка файлов плоская. `Drawer.Viewport.Popup.Handle` → `components/DrawerViewportPopupHandle.tsx`.
+
+Импорты везде `@/` до конкретного файла. `{Feature}/index.ts` — единственный public path пакета: `mosuk-ui/components/{Feature}`. Feature `{Name}Skeleton` не создаём.
+
+Product-level варианты — отдельные PascalCase-соседи (`InputMask/`, `SliderCell/`), не `()` под родителем.
+
+### Legacy (kebab + `.partials/`)
 
 ```
 {feature}/
 ├── index.ts
 └── .partials/
     ├── styles/styles.module.css
-    ├── components/
-    │   ├── component.tsx
-    │   ├── component.interface.ts
-    │   ├── {part}/
-    │   └── {part}-{child}/
-    ├── constants/               ← defaults пропов (component.constants.ts)
-    ├── contexts/                ← createContext (сосед providers, не внутри)
-    ├── providers/               ← отдельный provider-слой
-    └── hooks/
+    ├── components/{component.tsx, {part}/, {part}-{child}/}
+    └── …
 ```
 
-Sub-parts — **плоские** папки-соседи в `.partials/components/`. Глубина compound не вкладывает директории: сегменты пути склеиваются дефисом. Root остаётся `components/component.tsx`.
-
-| Compound | Папка |
-| -------- | ----- |
-| `Popover.Close` | `close/` |
-| `Popover.Overview` | `overview/` |
-| `Popover.Overview.Popup` | `overview-popup/` |
-
-Эталон раскладки — `src/components/popover/`. Публичный API (`Object.assign`, namespace) остаётся вложенным. Папки при этом плоские: `Drawer.Viewport.Popup.Handle` → `viewport-popup-handle/`.
-
-Импорты везде `@/`, включая `.partials`. `{feature}/index.ts` — единственный public path: `Object.assign` + `export namespace`. Feature `{Name}Skeleton` не создаём.
-
-Варианты product-level — отдельные hyphenated features (`input-mask`, `input-search`, `slider-cell`), не `()` под родителем.
+Не создавать новые features в этой форме. Эталон compound-папок (legacy) — `src/components/popover/`.
 
 ## Идиома
 
@@ -72,18 +91,18 @@ Sub-parts — **плоские** папки-соседи в `.partials/component
 - `classNames`: `mosuk-{feature}` → `group/{feature}` → `styles.*` → `rest?.className`
 - `group` на визуальном host. У portal-оверлея host = Portal, не headless Root. `container: {name}` — в CSS-модуле этого узла. `/ inline-size`, если ширина не от содержимого
 - CSS: `@layer mosuk-ui { .{feature} { … } }`. Размеры и цвета через `var(--spacing)`, `var(--color-*)`, `var(--text-*)`. Дерево host + nested `&[data-*]` / `.child` — styling rule (не `*With*` / плоские state-классы)
-- Host-класс модуля нового кода — `.{feature}` camelCase (`typography` → `.typography`). Legacy `.root` — только при правке feature, где он уже есть
+- Host-класс модуля — `.{feature}` camelCase от kebab-slug в utility-классах (`mosuk-text-editor`). В CSS module — как у соседней фичи той же роли. Legacy `.root` — только при правке feature, где он уже есть
 - Иконки — `lucide-react` / `mosuk-icons`. Склейка классов — пакет `classnames`
 
 ## Эталоны
 
-Поведение и API — здесь. Раскладку файлов — всегда по canonical tree.
+**Раскладка нового кода** — `src/components/TextEditor/` (§ Canonical structure). **Поведение и compound API** — legacy paths ниже (структура папок там устарела).
 
-- Shallow compound — `src/components/input-otp/`
+- Canonical tree — `src/components/TextEditor/`
+- Shallow compound — `src/components/input-otp/` (API legacy)
 - Sub-part indicator — `src/components/checkbox/`
-- Deep compound folders — `src/components/popover/`
-- Deep portal behavior — `src/components/drawer/`
-- Shared state внутри feature — `src/components/multi-select/` (`contexts/` + `providers/`); legacy — stepper, image
+- Deep compound — `src/components/popover/`, portal — `src/components/drawer/`
+- Shared state — `src/components/multi-select/`; target: `contexts/` + `providers/` в корне feature
 
 ## Общие правила
 
@@ -93,15 +112,15 @@ Sub-parts — **плоские** папки-соседи в `.partials/component
 
 ### Export
 
-- Публичный API только `{feature}/index.ts` (path без `/component`)
+- Публичный API только `{Feature}/index.ts` (path без `/component`)
 - Compound: `Object.assign` + `export namespace` — см. exports rule
-- Named export функций компонентов в `.partials/`
+- Named export функций компонентов в `components/{Feature}.tsx` и `components/{Feature}{Part}.tsx`
 - Feature `{Name}Skeleton` не экспортируем. Shimmer — `src/components/skeleton`
 
 ### Props
 
-- Новый код: `component.interface.ts`
-- Новый feature использует `component.interface.ts`
+- Новый код: `types/{Feature}.types.ts` (сводный; эталон TextEditor). Отдельный `.interface.ts` на каждый part не обязателен
+- Legacy: `component.interface.ts`
 - Spread `{ ...rest }` на корень; `rest?.className` последним в classNames
 
 #### Props naming
@@ -137,9 +156,9 @@ Callbacks: `onChange` / `onOpenChange` / `onSelectionChange` — по смысл
 
 Обёртка над `@base-ui/react` / `HTMLAttributes`:
 
-- `component.interface.ts` — own `is*` + `Omit<Primitive.Props, 'disabled' | 'checked' | 'open' | …>`
+- `types/{Feature}.types.ts` (новый) или legacy `component.interface.ts` — own `is*` + `Omit<Primitive.Props, 'disabled' | 'checked' | 'open' | …>`
 - Опционально `disabled?: never` / `open?: never` + `@deprecated Use \`isDisabled\`` — когда нужно сломать старый public name на уровне типов (эталон: `input/`, `textarea/`, `context-menu/`). Не требовать на каждом file, если `Omit` уже убрал имя
-- `component.tsx` — map на primitive (`disabled={isDisabled}`, `open={isOpen}`, …)
+- `components/{Feature}.tsx` (новый) или legacy `component.tsx` — map на primitive (`disabled={isDisabled}`, `open={isOpen}`, …)
 
 Эталоны: `src/components/button/` (`isDisabled`, `isPending`, `isLoading`), `src/components/switch/` (`isSelected`, `isDisabled`), `src/components/drawer/` / `popover/` (`isOpen`). Checkbox target — `isSelected` (сейчас `isChecked` — долг, см. ниже).
 
@@ -177,10 +196,13 @@ children
 
 #### Props defaults
 
-Все runtime-default значений пропов — **только** в `.partials/constants/component.constants.ts` (toast: `.tsx` ок, если нужен JSX).
+Все runtime-default значений пропов:
 
-- Имя: `{FEATURE}_DEFAULT_{STEM}` (`BUTTON_DEFAULT_SIZE`, `BUTTON_DEFAULT_IS_PENDING`). Sub-part: `{FEATURE}_{SUB}_DEFAULT_{STEM}` (`POPOVER_OVERVIEW_DEFAULT_SIDE_OFFSET`).
-- В `component.tsx`: `prop = FEATURE_DEFAULT_*` — без литералов `false` / `8` / `'button'` / `[]` / `''`.
+- **Новый код:** `constants/{Feature}*.constant.ts` (один или несколько файлов; JSX в `.constant.tsx` только если нужен JSX)
+- **Legacy:** `.partials/constants/component.constants.ts`
+
+- Имя константы: `{FEATURE}_DEFAULT_{STEM}` (`TEXT_EDITOR_DEFAULT_ROWS`, `BUTTON_DEFAULT_IS_PENDING`). Sub-part: `{FEATURE}_{SUB}_DEFAULT_{STEM}` (`POPOVER_OVERVIEW_DEFAULT_SIDE_OFFSET`).
+- В root component: `prop = FEATURE_DEFAULT_*` — без литералов `false` / `8` / `'button'` / `[]` / `''`.
 - Покрывает: appearance, boolean flags (в т.ч. `false`), host (`type`, `as`), uncontrolled (`defaultOpen`), numeric host (`min`/`max`/`step`), feature flags.
 - Не класть: вычисляемые локали (`locked`, `pressMode`), `useId()` без prop default.
 - Файл создавать, если есть ≥1 default. Feature-private; public export из `index.ts` не обязателен.
@@ -207,17 +229,24 @@ Target naming для нового/будущего кода: `isSelected` (не 
 
 Миграция `src/` по § Props naming / order / defaults — **закрыта** (см. [`PROPS_MIGRATION_HANDOFF.md`](../../PROPS_MIGRATION_HANDOFF.md)). Новые features сразу по канону; при касании legacy — дотянуть residual literals если остались.
 
-### `.partials`
+### Role-папки (новый код)
 
 | Подпапка | Содержимое |
 | -------- | ---------- |
-| `components/` | root + sub-parts |
-| `styles/` | CSS modules + layers |
-| `constants/` | defaults пропов (`component.constants.ts`) |
-| `contexts/` | createContext + value shape (сосед `providers/`) |
-| `providers/` | feature-local provider layer (multi-select) |
-| `hooks/` | feature-local hooks (multi-select, stepper) |
+| корень | `index.ts` |
+| `types/` | `{Feature}.types.ts` |
+| `enums/` | `{Feature}.enums.ts` |
+| `components/` | `{Feature}.tsx` (root) + sub-parts `{Feature}{Part}.tsx` |
+| `styles/` | `styles.module.css`, `utilities.css` |
+| `constants/` | `{Feature}*.constant.ts` |
+| `contexts/` | `{Feature}.context.ts` (сосед `providers/`) |
+| `providers/` | `{Feature}.provider.tsx` |
+| `hooks/` | `use{Feature}.hook.ts` |
 | `utilities/` | feature-local pure helpers |
+
+### `.partials` (legacy)
+
+Та же семантика ролей, но под `.partials/` и generic `component.tsx` — см. § Legacy.
 
 ### @base-ui
 
@@ -225,19 +254,20 @@ Overlays и часть actions строятся на `@base-ui/react`. Обор�
 
 ## actions
 
-Раскладка — canonical tree в `src/components/{feature}/`.
+Раскладка — canonical tree в `src/components/{Feature}/`.
 
 ### index.ts
 
-- `Object.assign(Component, { Sub: SubComponent })`
+- `Object.assign(Component, { Sub: SubComponent })` (+ `ENUMS` при need)
 - `export namespace {Name}` с nested namespaces для sub-parts
-- Типы только из `.partials/...interface.ts`
+- Типы namespace — из `types/{Feature}.types.ts` (эталон `TextEditor/index.ts`)
+- Feature-local hooks (`useTextEditor`, …) re-export с того же `index.ts`; legacy эталон — `stepper/index.ts`
 
-### component.tsx
+### Root component
 
-- `classNames('mosuk-{feature}', 'group/{feature}', styles.{feature}, rest?.className)`
+- `classNames('mosuk-{feature}', 'group/{feature}', styles.{feature}, rest?.className)` — kebab-slug в utility-классах
 - Props extends тип primitive или `HTMLAttributes`, где primitive нет
-- Sub-parts — плоские папки `.partials/components/{part}/`; глубокий compound — `{part}-{child}/`
+- Sub-parts — `components/{Feature}{Part}.tsx` (legacy: `.partials/components/{part}/`)
 
 ### CSS
 
@@ -252,10 +282,13 @@ Overlays и часть actions строятся на `@base-ui/react`. Обор�
 | `Checkbox` | indicator | `Checkbox.Indicator` |
 | `Segment` | button, indicator | `Segment.Button`, `Segment.Indicator` |
 | `Toggle` | button, indicator | `Toggle.Button`, `Toggle.Indicator` |
+| `TextEditor` | content area | `TextEditor.Content` |
 
-Shared state между sub-parts — `{feature}/.partials/contexts/` (+ `.partials/providers/` при отдельном слое) и `.partials/hooks/`. Эталон — multi-select. → `.cursor/rules/providers.mdc`
+Shared state между sub-parts — `contexts/` + `providers/` + `hooks/` в корне feature (legacy: под `.partials/`). Эталон поведения — multi-select. → `.cursor/rules/providers.mdc`
 
 Input-like controls оборачивают `@base-ui/react` primitives. Сохранять ref forwarding и accessibility props.
+
+**Headless Tiptap:** `TextEditor` (actions) — не Base UI; optional peers `@tiptap/*` в `package.json` (`peerDependenciesMeta`, как `recharts`). Импорт только `mosuk-ui/components/TextEditor`.
 
 ## display
 
@@ -266,7 +299,7 @@ z-index 0–49.
 - `component.interface.ts`
 - Polymorphic: `as?: ElementType`, spread rest на корень
 - `extends HTMLAttributes<HTMLElement>` для container display, если primitive нет
-- Крупный display с публичными sub-parts → `.partials/components/{part}/` + compound в `index.ts`
+- Крупный display с публичными sub-parts → `components/{Feature}{Part}.tsx` + compound в `index.ts`
 
 ## overlays
 
@@ -277,17 +310,17 @@ Floating UI: drawer, dialog, tooltip, toast. Popover — `src/components/popover
 - Popover, tooltip, context menu, chart tooltip: **50**
 - Drawer, dialog, toasts: **100**
 
-Раскладка — canonical tree: плоские hyphenated папки (`close/`, `overview/`, `overview-popup/`, `viewport-popup-handle/`). `index.ts` — вложенный `Object.assign`. Эталон папок — `src/components/popover/`.
+Раскладка — canonical tree: `components/PopoverClose.tsx`, `PopoverOverviewPopup.tsx`, … `index.ts` — вложенный `Object.assign`. Legacy папки — `src/components/popover/`.
 
 **Trigger** на корне; floating tree под **Portal**; **Close** внутри `Portal.Viewport.Popup` (рядом с Content/Handle). Popover: `Popover.Overview.Popup`.
 
 Drawer/dialog/popover — на `@base-ui/react`. Focus trap, portal и aria остаются у primitive.
 
 - `@layer mosuk-ui`
-- `styles.module.css` в `.partials/styles/`
+- `styles/styles.module.css` (canonical); legacy: `.partials/styles/styles.module.css`
 - Backdrop и popup — отдельные modules, если стили различаются
 - `group/{feature}` на **Portal** (визуальный host), не на headless Root. `container` — в модуле на `.portal`
-- `component.interface.ts` на каждом sub-part
+- типы sub-parts — в `types/{Feature}.types.ts` (canonical) или `{Feature}{Part}.interface.ts` (legacy)
 - Trigger / Close — отдельные compound parts
 
 ## texts
@@ -315,13 +348,13 @@ App shell chrome в `components/` (header, sidebar, footer, tabbar — когд�
 - Responsive behavior через CSS module + utilities
 - `@layer mosuk-ui`
 - z-index 0–49 для fixed layout chrome (ниже overlays)
-- Layout state (collapsed sidebar) — `.partials/contexts/` + `.partials/providers/` или внешний `src/providers/`
+- Layout state (collapsed sidebar) — `contexts/` + `providers/` в feature или внешний `src/providers/`
 
 ## collections
 
 Structured lists: table, tabs, data list, chat.
 
-Раскладка — canonical tree. Compound обязателен: root + item/header/panel в `.partials/components/`.
+Раскладка — canonical tree. Compound обязателен: root + item/header/panel в `components/`.
 
 - Collection root: `children` или data-driven API — по эталону существующего feature
 - Item sub-parts: минимальный interface
@@ -333,7 +366,7 @@ Structured lists: table, tabs, data list, chat.
 
 Nav trajectories: stepper, breadcrumbs.
 
-Раскладка — canonical tree. Compound: root + step/item в `.partials/components/`. Shared step state — `.partials/contexts/` + `.partials/providers/` + `.partials/hooks/` (target; эталон split — multi-select). Breadcrumbs — цепочка пути: `src/components/breadcrumbs/`.
+Раскладка — canonical tree. Compound: root + step/item в `components/`. Shared step state — `contexts/` + `providers/` + `hooks/`. Breadcrumbs — `src/components/breadcrumbs/` (legacy path).
 
 - `@layer mosuk-ui`
 - Sequence UI: orientation (horizontal/vertical) через context + `data-orientation`

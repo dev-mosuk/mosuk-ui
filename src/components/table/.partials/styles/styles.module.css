@@ -54,14 +54,8 @@
       border-end-start-radius: var(--table-radius);
     }
 
-    &:has(> :global(.mosuk-table-footer))
-      .body:not(:has(+ .contentFoot))
-      .row:last-child
-      .cell:first-child,
-    &:has(> :global(.mosuk-table-footer))
-      .body:not(:has(+ .contentFoot))
-      .row:last-child
-      .cell:last-child {
+    &:has(> :global(.mosuk-table-footer)) .body:not(:has(+ .contentFoot)) .row:last-child .cell:first-child,
+    &:has(> :global(.mosuk-table-footer)) .body:not(:has(+ .contentFoot)) .row:last-child .cell:last-child {
       border-end-end-radius: 0;
       border-end-start-radius: 0;
     }
@@ -69,7 +63,8 @@
     .footerBar {
       flex-shrink: 0;
 
-      padding-block: calc(var(--spacing) * 2.5);
+      padding-block-start: calc(var(--spacing) * 2.5);
+      padding-block-end: calc(var(--spacing) * 1);
       padding-inline: calc(var(--spacing) * 4);
 
       font-size: var(--text-sm);
@@ -80,6 +75,7 @@
     }
 
     &[data-virtualized] {
+
       .header,
       .body {
         width: 100%;
@@ -190,6 +186,7 @@
       }
 
       @media (hover: hover) {
+
         &[data-allows-sorting='true']:hover,
         &[data-allows-sorting='true'][data-hovered='true'] {
           color: var(--table-color);
@@ -224,9 +221,7 @@
       }
     }
 
-    [role='row']
-      > [role='presentation']:last-of-type:not(:only-of-type)
-      > .column::after {
+    [role='row']>[role='presentation']:last-of-type:not(:only-of-type)>.column::after {
       content: none;
     }
 
@@ -291,6 +286,7 @@
       }
 
       @media (hover: hover) {
+
         &:hover .cell,
         &[data-hovered='true'] .cell {
           --table-sticky-edge: var(--table-hover);
@@ -371,33 +367,24 @@
       }
 
       &[data-tree-column] {
-        padding-inline-start: calc(
-          var(--spacing) * 4 * var(--table-row-level, 1)
-        );
+        padding-inline-start: calc(var(--spacing) * 4 * var(--table-row-level, 1));
       }
     }
 
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      :is(.cell, .column, .footerColumn) {
+    .row:is(:focus-visible, [data-focus-visible='true']) :is(.cell, .column, .footerColumn) {
       box-shadow: none;
     }
 
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > :is(.cell, .column, .footerColumn):only-child,
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > *:only-child
-      :is(.cell, .column, .footerColumn) {
+    .row:is(:focus-visible, [data-focus-visible='true'])> :is(.cell, .column, .footerColumn):only-child,
+    .row:is(:focus-visible, [data-focus-visible='true'])>*:only-child :is(.cell, .column, .footerColumn) {
       border-radius: var(--radius-lg);
       outline: none;
 
       box-shadow: inset 0 0 0 2px var(--table-focus);
     }
 
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > :is(.cell, .column, .footerColumn):first-child:not(:only-child),
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > *:first-child:not(:only-child)
-      :is(.cell, .column, .footerColumn) {
+    .row:is(:focus-visible, [data-focus-visible='true'])> :is(.cell, .column, .footerColumn):first-child:not(:only-child),
+    .row:is(:focus-visible, [data-focus-visible='true'])>*:first-child:not(:only-child) :is(.cell, .column, .footerColumn) {
       border-start-start-radius: var(--radius-lg);
       border-end-start-radius: var(--radius-lg);
       outline: none;
@@ -408,11 +395,8 @@
         inset 0 -2px 0 0 var(--table-focus);
     }
 
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > :is(.cell, .column, .footerColumn):last-child:not(:only-child),
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > *:last-child:not(:only-child)
-      :is(.cell, .column, .footerColumn) {
+    .row:is(:focus-visible, [data-focus-visible='true'])> :is(.cell, .column, .footerColumn):last-child:not(:only-child),
+    .row:is(:focus-visible, [data-focus-visible='true'])>*:last-child:not(:only-child) :is(.cell, .column, .footerColumn) {
       border-start-end-radius: var(--radius-lg);
       border-end-end-radius: var(--radius-lg);
       outline: none;
@@ -423,13 +407,8 @@
         inset 0 -2px 0 0 var(--table-focus);
     }
 
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > :is(.cell, .column, .footerColumn):not(:first-child):not(
-        :last-child
-      ):not(:only-child),
-    .row:is(:focus-visible, [data-focus-visible='true'])
-      > *:not(:first-child):not(:last-child):not(:only-child)
-      :is(.cell, .column, .footerColumn) {
+    .row:is(:focus-visible, [data-focus-visible='true'])> :is(.cell, .column, .footerColumn):not(:first-child):not( :last-child):not(:only-child),
+    .row:is(:focus-visible, [data-focus-visible='true'])>*:not(:first-child):not(:last-child):not(:only-child) :is(.cell, .column, .footerColumn) {
       outline: none;
 
       box-shadow:
@@ -529,7 +508,7 @@
 
         text-align: center;
 
-        & > * {
+        &>* {
           margin-inline: auto;
         }
       }
@@ -555,6 +534,7 @@
 /* Variant */
 @layer mosuk-ui {
   .table {
+
     &[data-variant='primary'],
     &:where(:global(.table-variant-primary)) {
       padding-inline: calc(var(--spacing) * 1);
@@ -588,13 +568,13 @@
       }
 
       th.column:first-child,
-      [role='row'] > [role='presentation']:first-of-type > .column {
+      [role='row']>[role='presentation']:first-of-type>.column {
         border-start-start-radius: var(--table-radius);
         border-end-start-radius: var(--table-radius);
       }
 
       th.column:last-child,
-      [role='row'] > [role='presentation']:last-of-type > .column {
+      [role='row']>[role='presentation']:last-of-type>.column {
         border-start-end-radius: var(--table-radius);
         border-end-end-radius: var(--table-radius);
       }
@@ -618,24 +598,6 @@
         border-bottom: 1px solid var(--table-border);
       }
 
-      .footerRow .footerColumn:first-child {
-        border-start-start-radius: var(--table-radius);
-        border-end-start-radius: var(--table-radius);
-      }
-
-      .footerRow .footerColumn:last-child {
-        border-start-end-radius: var(--table-radius);
-        border-end-end-radius: var(--table-radius);
-      }
-
-      .footerColumn {
-        color: var(--table-header-color);
-
-        background-color: var(--table-header-bg);
-
-        border-top: 1px solid var(--table-border);
-      }
-
       .cell[data-sticky='start'],
       .cell[data-sticky='end'] {
         --table-sticky-edge: var(--table-cell-bg);
@@ -644,6 +606,7 @@
       }
 
       @media (hover: hover) {
+
         .row:hover .cell,
         .row[data-hovered='true'] .cell {
           --table-sticky-edge: var(--table-hover);

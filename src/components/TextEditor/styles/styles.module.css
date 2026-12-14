@@ -1,0 +1,326 @@
+/* TextEditor */
+@layer mosuk-ui {
+  .textEditor {
+    container: text-editor / inline-size;
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-height: calc(var(--spacing) * 9);
+
+    color: var(--input-color);
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+
+    background-color: var(--input-bg);
+
+    border: 1px solid transparent;
+    border-color: var(--input-border);
+    border-radius: var(--radius-xl);
+    outline: var(--input-outline);
+
+    box-shadow: var(--input-shadow);
+
+    transition:
+      background-color 200ms ease-in-out,
+      border-color 200ms ease-in-out;
+
+    &[data-disabled='true'] {
+      opacity: 50%;
+
+      pointer-events: none;
+    }
+  }
+
+  .loading {
+    flex: 1;
+
+    min-height: calc(var(--spacing) * 6);
+  }
+
+  .content {
+    flex: 1;
+
+    width: 100%;
+    min-width: 0;
+
+    padding-inline: calc(var(--spacing) * 0.425 * 9);
+    padding-block: calc(
+      (var(--spacing) * 9 - var(--text-sm) * var(--leading-normal)) / 2
+    );
+
+    &:global(.ProseMirror-focused) {
+      outline: none;
+    }
+
+    & :global(.tiptap) {
+      outline: none;
+
+      min-height: calc(var(--spacing) * 4);
+
+      &:focus {
+        outline: none;
+      }
+
+      & > * + * {
+        margin-block-start: calc(var(--spacing) * 1.5);
+      }
+
+      & p {
+        margin: 0;
+      }
+
+      & h1 {
+        margin: 0;
+
+        color: inherit;
+        font-size: var(--text-2xl);
+        font-weight: 600;
+        line-height: var(--leading-tight);
+      }
+
+      & h2 {
+        margin: 0;
+
+        color: inherit;
+        font-size: var(--text-xl);
+        font-weight: 600;
+        line-height: var(--leading-tight);
+      }
+
+      & h3 {
+        margin: 0;
+
+        color: inherit;
+        font-size: var(--text-lg);
+        font-weight: 600;
+        line-height: var(--leading-snug);
+      }
+
+      & ul,
+      & ol {
+        margin: 0;
+        padding-inline-start: calc(var(--spacing) * 2.5);
+      }
+
+      & blockquote {
+        margin: 0;
+        padding-inline-start: calc(var(--spacing) * 1.5);
+
+        color: var(--color-zinc-600);
+
+        border-inline-start: 2px solid var(--color-zinc-300);
+      }
+
+      & code {
+        padding-inline: calc(var(--spacing) * 0.35);
+        padding-block: calc(var(--spacing) * 0.15);
+
+        font-family: ui-monospace, monospace;
+        font-size: 0.9em;
+
+        background-color: var(--color-zinc-200);
+
+        border-radius: var(--radius-sm);
+      }
+
+      & pre {
+        margin: 0;
+        padding: calc(var(--spacing) * 1);
+
+        overflow-x: auto;
+
+        font-family: ui-monospace, monospace;
+        font-size: var(--text-sm);
+
+        background-color: var(--color-zinc-200);
+
+        border-radius: var(--radius-lg);
+      }
+
+      & pre code {
+        padding: 0;
+
+        background: transparent;
+      }
+
+      & a {
+        color: var(--color-primary-600);
+
+        text-decoration: underline;
+        text-underline-offset: 2px;
+
+        cursor: pointer;
+      }
+
+      & p.is-empty:first-child::before {
+        float: left;
+
+        height: 0;
+
+        color: var(--input-placeholder);
+
+        content: attr(data-placeholder);
+
+        pointer-events: none;
+      }
+    }
+  }
+}
+
+/* Toolbar */
+@layer mosuk-ui {
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(var(--spacing) * 0.5);
+
+    padding-inline: calc(var(--spacing) * 0.425 * 9);
+    padding-block: calc(var(--spacing) * 0.75);
+
+    border-block-end: 1px solid var(--color-zinc-200);
+  }
+
+  .toolbarGroup {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(var(--spacing) * 0.25);
+  }
+
+  .toolbarButton {
+    flex-shrink: 0;
+  }
+
+  .toolbarButtonLabel {
+    font-size: var(--text-xs);
+    line-height: var(--leading-tight);
+  }
+
+  .headingSelect {
+    min-width: calc(var(--spacing) * 22);
+  }
+
+  .headingSelectPopup {
+    width: max-content;
+    min-width: max(
+      var(--anchor-width),
+      calc(var(--spacing) * 22)
+    );
+  }
+
+  .linkPopoverContent {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 1);
+
+    padding: calc(var(--spacing) * 1);
+
+    min-width: calc(var(--spacing) * 20);
+  }
+
+  .linkPopoverActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: calc(var(--spacing) * 0.5);
+  }
+}
+
+/* Variant */
+@layer mosuk-ui {
+  .textEditor {
+    &[data-variant='primary'],
+    &:where(:global(.text-editor-variant-primary)) {
+      --input-bg: var(--color-white);
+      --input-bg-hover: var(--color-white);
+      --input-bg-focus: var(--color-white);
+      --input-color: var(--color-black);
+      --input-placeholder: var(--color-zinc-500);
+
+      --input-border: transparent;
+      --input-outline: none;
+      --input-shadow: none;
+
+      --input-border-hover: transparent;
+      --input-border-focus: transparent;
+    }
+
+    &[data-variant='secondary'],
+    &:where(:global(.text-editor-variant-secondary)) {
+      --input-bg: var(--color-zinc-50);
+      --input-bg-hover: var(--color-zinc-50);
+      --input-bg-focus: var(--color-zinc-50);
+      --input-color: var(--color-black);
+      --input-placeholder: var(--color-zinc-500);
+
+      --input-border: transparent;
+      --input-outline: none;
+      --input-shadow: none;
+
+      --input-border-hover: transparent;
+      --input-border-focus: transparent;
+    }
+  }
+}
+
+/* Dark */
+@layer mosuk-ui {
+  :global([data-theme='dark']) {
+    .textEditor {
+      &[data-variant='primary'],
+      &:where(:global(.text-editor-variant-primary)) {
+        --input-bg: var(--color-zinc-800);
+        --input-bg-hover: var(--color-zinc-700);
+        --input-bg-focus: var(--color-zinc-700);
+        --input-color: var(--color-white);
+        --input-placeholder: var(--color-zinc-400);
+
+        --input-border: transparent;
+        --input-outline: none;
+        --input-shadow: none;
+
+        --input-border-hover: transparent;
+        --input-border-focus: transparent;
+      }
+
+      &[data-variant='secondary'],
+      &:where(:global(.text-editor-variant-secondary)) {
+        --input-bg: var(--color-zinc-900);
+        --input-bg-hover: var(--color-zinc-800);
+        --input-bg-focus: var(--color-zinc-800);
+        --input-color: var(--color-white);
+        --input-placeholder: var(--color-zinc-400);
+
+        --input-border: transparent;
+        --input-outline: none;
+        --input-shadow: none;
+
+        --input-border-hover: transparent;
+        --input-border-focus: transparent;
+      }
+    }
+
+    .content {
+      & :global(.tiptap) {
+        & blockquote {
+          color: var(--color-zinc-400);
+
+          border-inline-start-color: var(--color-zinc-600);
+        }
+
+        & code,
+        & pre {
+          background-color: var(--color-zinc-800);
+        }
+
+        & a {
+          color: var(--color-primary-400);
+        }
+      }
+    }
+  }
+}

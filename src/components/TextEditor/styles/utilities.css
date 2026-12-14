@@ -1,0 +1,7 @@
+@utility text-editor-variant-primary {
+  --text-editor-variant: primary;
+}
+
+@utility text-editor-variant-secondary {
+  --text-editor-variant: secondary;
+}

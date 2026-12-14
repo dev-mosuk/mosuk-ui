@@ -1,5 +1,5 @@
 ---
-description: Blocks — page-level UI blocks under src/blocks/ (hero-sheet, yandex-map, …)
+description: Blocks — page-level UI blocks under src/blocks/ (HeroSheet, YandexMap, …)
 globs: 'src/blocks/**'
 alwaysApply: false
 ---
@@ -8,12 +8,12 @@ alwaysApply: false
 
 ## Layout
 
-Составные UI-блоки страницы — не leaf-компоненты. Плоско: `src/blocks/{feature}/` (`hero-sheet/`, `yandex-map/`, …). Слой на одном уровне с `components/`.
+Составные UI-блоки страницы — не leaf-компоненты. Плоско: `src/blocks/{Feature}/` (`HeroSheet/`, …). Legacy: `hero-sheet/`, `yandex-map/`. Слой на одном уровне с `components/`.
 
 | Feature | Назначение |
 | ------- | ---------- |
-| hero-sheet | оболочка страницы: hero + sheet |
-| yandex-map | карта Yandex Maps (UI compound; SDK — `providers/yandex-map`) |
+| HeroSheet (legacy `hero-sheet`) | оболочка страницы: hero + sheet |
+| YandexMap (legacy `yandex-map`) | карта Yandex Maps (UI compound; SDK — `providers/yandex-map`) |
 
 Leaf controls, overlays, texts, navigation (включая accordion и breadcrumbs) — в `components/`. Сюда — только блоки, которые собирают страницу, а не атомарный UI. Block может импортировать component. Component block не импортирует.
 
@@ -22,27 +22,24 @@ Exports → `.cursor/rules/exports.mdc`
 
 ## Canonical structure
 
-Тот же layout, что у components:
+Как у components — role tree в [architecture.mdc](./architecture.mdc) § Feature layout (эталон `src/components/TextEditor/`):
 
 ```
-{feature}/
+{Feature}/
 ├── index.ts
-└── .partials/
-    ├── styles/styles.module.css
-    ├── components/
-    │   ├── component.tsx
-    │   ├── component.interface.ts
-    │   ├── {part}/
-    │   └── {part}-{child}/
-    ├── constants/               ← defaults пропов, если есть
-    ├── contexts/                ← createContext (сосед providers)
-    ├── providers/               ← отдельный provider-слой
-    └── hooks/
+├── types/
+├── enums/
+├── components/          # {Feature}.tsx + {Feature}{Part}.tsx
+├── styles/
+├── constants/
+├── contexts/
+├── hooks/
+└── …
 ```
 
-Sub-parts — **плоские** папки-соседи в `.partials/components/`. Глубина compound склеивается дефисом. Root — `components/component.tsx`.
+Legacy kebab + `.partials/` — только существующие blocks; не создавать новые.
 
-Импорты везде `@/`. Публичный API — `{feature}/index.ts` → `mosuk-ui/blocks/{feature}` (без `/component`).
+Импорты везде `@/`. Публичный API — `{Feature}/index.ts` → `mosuk-ui/blocks/{Feature}` (legacy: `mosuk-ui/blocks/hero-sheet`).
 
 ## Идиома
 
@@ -51,18 +48,18 @@ Sub-parts — **плоские** папки-соседи в `.partials/component
 - `export function {Name}`
 - Props — тип part из `@base-ui/react`, если primitive есть
 - Публичные boolean/state — `is*` / `has*` / `can*` / `default*` / `on*Change` (components rule § Props naming); DOM/Base UI имена наружу не экспортировать
-- OwnProps order + defaults из `.partials/constants/` — components rule § Props order / § Props defaults
+- OwnProps order + defaults — components rule § Props order / § Props defaults (`constants/{Feature}*.constant.ts`)
 - `{...rest}` на primitive, `rest?.children`
 - `classNames`: `mosuk-{feature}` → `group/{feature}` → `styles.*` → `rest?.className`. `container: {name}` — в CSS-модуле этого узла. `/ inline-size`, если ширина не от содержимого
 - CSS: `@layer mosuk-ui { .{feature} { … } }`
-- Host-класс модуля — `.{feature}` camelCase
+- Host-класс модуля — camelCase от feature slug
 - Склейка классов — пакет `classnames`
 
 ## Эталоны
 
-- Hero sheet (оболочка страницы): `src/blocks/hero-sheet/`
-- Yandex Map (vendor UI block): `src/blocks/yandex-map/`
-- Раскладка compound-папок — как у `src/components/popover/`
+- Hero sheet (поведение): `src/blocks/hero-sheet/` — legacy layout; target `HeroSheet/`
+- Yandex Map: `src/blocks/yandex-map/`
+- Compound API — как `src/components/popover/` (legacy paths)
 
 ## Playgrounds
 

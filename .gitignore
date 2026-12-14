@@ -1,6 +1,5 @@
 /node_modules
 /dist
 
+/.playground/
 /.temp/
-/playgrounds/
-/dev/

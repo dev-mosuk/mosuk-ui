@@ -1,39 +1,43 @@
 ---
 name: components
 description: >-
-  Creates mosuk-ui UI in src/components/{feature}/: actions (InputOtp, checkbox),
-  display (image, empty), overlays (drawer, dialog), popover, texts,
-  collections, navigation (stepper), segment, toggle, forms. Use when building
-  components or deep compound on @base-ui/react. Page blocks (hero-sheet,
-  yandex-map) → blocks skill. When the API shape, public sub-parts, or
-  exemplar are not named, ask one frontier round and wait before writing files.
+  Creates mosuk-ui UI in src/components/{Feature}/: actions (TextEditor/Tiptap,
+  InputOtp, checkbox), display (image, empty), overlays (drawer, dialog),
+  popover, texts, collections, navigation (stepper), segment, toggle, forms.
+  Use when building components or deep compound on @base-ui/react. Page blocks
+  → blocks skill. When the API shape, public sub-parts, or exemplar are not
+  named, ask one frontier round and wait before writing files.
 ---
 
 # components
 
 Rule: `.cursor/rules/components.mdc`
 
-Новый feature:
+Новый feature (canonical) — эталон `src/components/TextEditor/`:
 
 ```
-{feature}/
+{Feature}/
 ├── index.ts
-└── .partials/
-    ├── styles/styles.module.css
-    ├── components/{component.tsx, component.interface.ts, {part}/, {part}-{child}/}
-    ├── constants/component.constants.ts  ← defaults пропов
-    ├── contexts/                     ← createContext (сосед providers)
-    ├── providers/                    ← отдельный provider-слой
-    └── hooks/
+├── types/{Feature}.types.ts
+├── enums/{Feature}.enums.ts
+├── components/{Feature}.tsx + {Feature}{Part}.tsx
+├── styles/styles.module.css + utilities.css
+├── constants/{Feature}*.constant.ts
+├── contexts/
+├── hooks/
+├── providers/   (при need)
+└── utilities/   (при need)
 ```
 
-Импорты `@/`. Публичный API — `{feature}/index.ts` → `mosuk-ui/components/{feature}`. Feature `{Name}Skeleton` не создаём. Идиома, z-index и карта эталонов — в правиле.
+Legacy kebab + `.partials/` — только правки существующих; не scaffold нового.
 
-Vendor UI (Yandex Maps, T-Bank) — обычные features в `components/`; SDK-providers — в `providers/`. См. [integrations/SKILL.md](../integrations/SKILL.md).
+Импорты `@/`. Публичный API — `{Feature}/index.ts` → `mosuk-ui/components/{Feature}`. Feature `{Name}Skeleton` не создаём. Идиома, z-index и карта эталонов — в правиле.
+
+Vendor UI (Yandex Maps, T-Bank) — `components/` или `blocks/`; SDK — `providers/`. См. [integrations/SKILL.md](../integrations/SKILL.md).
 
 ## 1. Факты
 
-Роль (actions / overlays / …) — из правила (логическая, не папка). Ближайший эталон — из карты эталонов в правиле. Primitive — поиск в `@base-ui/react`. Публичные boolean/state — `is*` / `default*` / `on*Change` (components rule § Props naming); OwnProps order — § Props order; defaults только из `.partials/constants/` (§ Props defaults). DOM-имена (`disabled`, `open`) наружу не экспортировать.
+Роль (actions / overlays / …) — из правила (логическая, не папка). **Раскладка нового кода** — `TextEditor/`. **Поведение compound** — legacy `popover/`, `drawer/`, `input-otp/`. Primitive — `@base-ui/react` или иной headless (Tiptap для TextEditor). Публичные boolean/state — `is*` / `default*` / `on*Change` (§ Props naming); OwnProps order — § Props order; defaults — `constants/{Feature}*.constant.ts` (§ Props defaults). DOM-имена наружу не экспортировать.
 
 Это не вопросы пользователю.
 
@@ -65,15 +69,19 @@ Vendor UI (Yandex Maps, T-Bank) — обычные features в `components/`; SD
 
 ## 3. Сборка
 
-Открыть у эталона `index.ts`, root `component.tsx`, `component.interface.ts`, css и один sub-part. Повторить их форму. Глубокий compound — плоские папки как в `src/components/popover/` (`overview/`, `overview-popup/`), не вложенное дерево. Стили — [styling/SKILL.md](../styling/SKILL.md). Export — [exports/SKILL.md](../exports/SKILL.md). Provider внутри feature — [providers/SKILL.md](../providers/SKILL.md).
+Для **нового** кода: дерево как `TextEditor/`; compound-файлы в `components/`. Для **legacy** правок: `index.ts`, `component.tsx`, css, sub-part под `.partials/`.
+
+Глубокий compound (новый): `PopoverOverviewPopup.tsx`, не `overview-popup/`. Legacy эталон папок — `src/components/popover/`.
+
+Стили — [styling/SKILL.md](../styling/SKILL.md). Export — [exports/SKILL.md](../exports/SKILL.md). Provider внутри feature — [providers/SKILL.md](../providers/SKILL.md).
 
 Готово, когда:
 
-- public API только из `{feature}/index.ts`
-- каждый part имеет `component.interface.ts`
+- public API только из `{Feature}/index.ts`
+- типы parts/context/hooks покрыты в `types/{Feature}.types.ts` (отдельный `.interface.ts` на каждый part не обязателен)
 - публичные boolean/state — `is*` / `has*` / `can*` (маппинг на Base UI внутри `.tsx`; § Props naming)
-- OwnProps order по § Props order; defaults только из `.partials/constants/` (§ Props defaults)
+- OwnProps order по § Props order; defaults из `constants/` (§ Props defaults)
 - стили в `@layer mosuk-ui`
 - импорты `@/`
-- `.partials` импортируется только из этого feature
+- internals feature не импортируются снаружи пакета
 - `playgrounds/**` не трогали (только по явному запросу)

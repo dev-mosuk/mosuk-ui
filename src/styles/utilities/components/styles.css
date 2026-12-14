@@ -62,6 +62,7 @@
 @import '../../../components/table/.partials/styles/utilities.css';
 @import '../../../components/tabs/.partials/styles/utilities.css';
 @import '../../../components/textarea/.partials/styles/utilities.css';
+@import '../../../components/TextEditor/styles/utilities.css';
 @import '../../../components/time-picker/.partials/styles/utilities.css';
 @import '../../../components/toast/.partials/styles/utilities.css';
 @import '../../../components/toggle/.partials/styles/utilities.css';

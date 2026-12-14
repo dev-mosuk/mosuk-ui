@@ -23,8 +23,8 @@ Rule: `.cursor/rules/styling.mdc` · README: [README.md](../../../README.md)
 - [ ] font-size → var(--text-*); line-height → var(--leading-*) по схеме none/tight/snug/normal/relaxed/loose (не unitless); border-radius → var(--radius-*) / pill; не calc(var(--spacing)*N)
 - [ ] TSX: classNames('mosuk-{feature}', 'group/{feature}', styles.{feature}, rest?.className) — host = camelCase имени feature, не styles.root
 - [ ] container: {name} — первая декларация хоста, затем пустая строка. / inline-size только если ширина не от содержимого (слот родителя, width 100%, блочный stretch); fit-content и inline-flex по контенту — без типа. group на визуальном DOM-корне (Portal для drawer/dialog/popover; не headless Root)
-- [ ] Feature `@utility` → `{feature}/.partials/styles/utilities.css` + обязательный `@import` в `src/styles/utilities/components/styles.css`, `…/blocks/styles.css` или `…/layout/styles.css`; не класть feature-утилиты в `styles/utilities/style.css`; module только consume
-- [ ] CSS module файл — `styles.module.css`
+- [ ] Feature `@utility` → legacy `{feature}/.partials/styles/utilities.css` или canonical `{Feature}/styles/utilities.css` + `@import` в `src/styles/utilities/components/styles.css` (или blocks/layout); module только consume
+- [ ] CSS module — legacy `.partials/styles/styles.module.css`; canonical `{Feature}/styles/styles.module.css`
 - [ ] Feature skeleton в components не добавляем; shimmer — core/skeleton, карта — yandex maps skeleton CSS
 - [ ] Без CSS `!important` и Tailwind `!util` (`!flex`, `!p-4`, …) — только по явному запросу пользователя
 ```
@@ -32,7 +32,8 @@ Rule: `.cursor/rules/styling.mdc` · README: [README.md](../../../README.md)
 ## Эталон CSS
 
 - Logical @layer groups: `src/components/button/.partials/styles/styles.module.css`, `src/components/popover/.partials/styles/styles.module.css` (см. rule § «Логические группы»)
-- Colocated utilities + агрегатор: `src/components/button/.partials/styles/utilities.css` → `src/styles/utilities/components/styles.css` (rule § «Colocated feature utilities»)
+- Colocated utilities + агрегатор: legacy `button/.partials/styles/utilities.css` или canonical `TextEditor/styles/utilities.css` → `src/styles/utilities/components/styles.css` (rule § «Colocated feature utilities»)
+- Canonical module tree: `src/components/TextEditor/styles/styles.module.css`
 - Variant hierarchy (light/dark): rule § «Variant hierarchy»; эталоны `input/`, `segment/`
 - Structure / layers: `src/components/input-otp/.partials/styles/styles.module.css`
 - Tree + property order: `src/components/chat/.partials/styles/styles.module.css` → `.composer`

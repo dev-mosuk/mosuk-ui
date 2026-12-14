@@ -1,0 +1,105 @@
+/* Tokens */
+@layer mosuk-ui {
+  :global(:root) {
+    --color-picker-popover-bg: var(--color-white);
+    --color-picker-popover-color: var(--color-black);
+    --color-picker-popover-border: var(--color-zinc-100);
+    --color-picker-popover-radius: var(--radius-xl);
+    --color-picker-popover-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 3%, transparent);
+  }
+
+  :global([data-theme='dark']) {
+    --color-picker-popover-bg: var(--color-zinc-950);
+    --color-picker-popover-color: var(--color-white);
+    --color-picker-popover-border: var(--color-zinc-900);
+    --color-picker-popover-shadow: 0 0 #0000;
+  }
+}
+
+/* ColorPicker */
+@layer mosuk-ui {
+  .colorPicker {
+    container: color-picker / inline-size;
+
+    display: inline-flex;
+  }
+
+  .trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--spacing) * 0.75);
+
+    padding: 0;
+
+    color: inherit;
+    font-size: var(--text-sm);
+    line-height: var(--leading-normal);
+
+    background: transparent;
+
+    border: 0;
+    border-radius: var(--radius-sm);
+
+    cursor: pointer;
+
+    outline: none;
+
+    transition:
+      background-color 150ms ease,
+      box-shadow 150ms ease;
+
+    &[data-focus-visible] {
+      outline: 2px solid var(--color-black);
+      outline-offset: 2px;
+    }
+
+    &[data-disabled],
+    &:disabled {
+      opacity: 0.5;
+
+      cursor: default;
+
+      pointer-events: none;
+    }
+  }
+
+  .popover {
+    z-index: 50;
+
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing) * 0.75);
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    min-width: calc(var(--spacing) * 62);
+
+    padding: calc(var(--spacing) * 0.5) calc(var(--spacing) * 0.5) calc(var(--spacing) * 0.75);
+
+    color: var(--color-picker-popover-color);
+
+    background-color: var(--color-picker-popover-bg);
+
+    border: 1px solid var(--color-picker-popover-border);
+    border-radius: var(--color-picker-popover-radius);
+
+    box-shadow: var(--color-picker-popover-shadow);
+
+    outline: none;
+
+    transform-origin: var(--trigger-anchor-point);
+
+    &[data-entering] {
+      opacity: 0;
+
+      transform: scale(0.95);
+    }
+
+    &[data-exiting] {
+      opacity: 0;
+
+      transform: scale(0.95);
+    }
+  }
+}

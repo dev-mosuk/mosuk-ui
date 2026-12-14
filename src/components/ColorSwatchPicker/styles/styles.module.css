@@ -1,0 +1,161 @@
+/* ColorSwatchPicker */
+@layer mosuk-ui {
+  .colorSwatchPicker {
+    container: color-swatch-picker / inline-size;
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: calc(var(--spacing) * 0.5);
+
+    &[data-layout='stack'] {
+      flex-direction: column;
+      flex-wrap: nowrap;
+      align-items: stretch;
+    }
+
+    &[data-size='xs'] .item {
+      width: calc(var(--spacing) * 4);
+      height: calc(var(--spacing) * 4);
+
+      border-width: 1px;
+      border-radius: var(--radius-lg);
+    }
+
+    &[data-size='sm'] .item {
+      width: calc(var(--spacing) * 6);
+      height: calc(var(--spacing) * 6);
+
+      border-radius: var(--radius-xl);
+    }
+
+    &[data-size='lg'] .item {
+      width: calc(var(--spacing) * 9);
+      height: calc(var(--spacing) * 9);
+
+      border-width: 3px;
+      border-radius: var(--radius-3xl);
+    }
+
+    &[data-size='xl'] .item {
+      width: calc(var(--spacing) * 10);
+      height: calc(var(--spacing) * 10);
+
+      border-width: 3px;
+      border-radius: var(--radius-3xl);
+    }
+
+    &[data-variant='square'] .item {
+      border-radius: var(--radius-xl);
+
+      .swatch {
+        border-radius: var(--radius-lg);
+      }
+    }
+
+    &[data-variant='square'][data-size='xs'] .item {
+      border-radius: var(--radius-md);
+
+      .swatch {
+        border-radius: var(--radius-md);
+      }
+    }
+
+    .item {
+      position: relative;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: calc(var(--spacing) * 8);
+      height: calc(var(--spacing) * 8);
+
+      border: 2px solid transparent;
+      border-radius: var(--radius-2xl);
+
+      outline: none;
+
+      cursor: pointer;
+
+      transition:
+        border-color 100ms ease-out,
+        box-shadow 100ms ease-out;
+
+      &[data-focus-visible] {
+        outline: 2px solid var(--color-black);
+        outline-offset: 2px;
+      }
+
+      &[data-disabled] {
+        opacity: 0.5;
+
+        cursor: default;
+
+        pointer-events: none;
+      }
+
+      &[data-selected] {
+        border-color: var(--color-swatch-current);
+
+        box-shadow: 0 1px 2px color-mix(in oklab, var(--color-black) 8%, transparent);
+
+        .swatch {
+          transform: scale(0.77);
+        }
+
+        .indicator :where(svg) {
+          transform: scale(1);
+        }
+      }
+    }
+
+    .swatch {
+      display: block;
+
+      width: 100%;
+      height: 100%;
+
+      border-radius: inherit;
+
+      transition: transform 100ms ease-out;
+
+      @media (hover: hover) {
+        .item:not([data-disabled]):hover & {
+          transform: scale(1.1);
+        }
+
+        .item[data-selected]:hover & {
+          transform: scale(0.77);
+        }
+      }
+    }
+
+    .indicator {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      pointer-events: none;
+
+      color: var(--color-white);
+
+      &[data-light-color='true'] {
+        color: var(--color-black);
+      }
+
+      :where(svg) {
+        width: 33%;
+        height: 33%;
+
+        transform: scale(0);
+
+        transition: transform 150ms ease-out;
+      }
+    }
+  }
+}
