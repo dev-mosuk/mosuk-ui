@@ -59,8 +59,52 @@ jobs:
 
       - name: Publish @mosuk/ui
         working-directory: packages/ui/dist
-        run: npm publish --access public --provenance
+        run: npm publish --access public --provenance --tag next
 
       - name: Publish @mosuk/ui-mcp
         working-directory: packages/ui-mcp/dist
-        run: npm publish --access public --provenance
+        run: npm publish --access public --provenance --tag next
+
+      - name: Promote next to latest
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="${GITHUB_REF_NAME#v}"
+
+          PREV_UI="$(npm view @mosuk/ui version)"
+          PREV_MCP="$(npm view @mosuk/ui-mcp version)"
+          echo "Previous latest: @mosuk/ui@$PREV_UI @mosuk/ui-mcp@$PREV_MCP"
+
+          verified=false
+          deadline=$((SECONDS + 180))
+          while [ "$SECONDS" -lt "$deadline" ]; do
+            if npm view "@mosuk/ui@${TAG}" version >/dev/null 2>&1 \
+              && npm view "@mosuk/ui-mcp@${TAG}" version >/dev/null 2>&1; then
+              verified=true
+              break
+            fi
+            sleep 5
+          done
+
+          restore_latest() {
+            echo "Restoring latest dist-tags to previous versions"
+            npm dist-tag add "@mosuk/ui@${PREV_UI}" latest
+            npm dist-tag add "@mosuk/ui-mcp@${PREV_MCP}" latest
+          }
+
+          if [ "$verified" = false ]; then
+            echo "Timed out waiting for @mosuk/ui@${TAG} and @mosuk/ui-mcp@${TAG} on npm"
+            restore_latest
+            exit 1
+          fi
+
+          if ! npm dist-tag add "@mosuk/ui@${TAG}" latest; then
+            restore_latest
+            exit 1
+          fi
+          if ! npm dist-tag add "@mosuk/ui-mcp@${TAG}" latest; then
+            restore_latest
+            exit 1
+          fi
+          echo "Promoted @mosuk/ui@${TAG} and @mosuk/ui-mcp@${TAG} to latest"

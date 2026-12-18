@@ -27,6 +27,7 @@ jobs:
             export PATH="/usr/local/lib/nodejs/node-v24.6.0/bin:/opt/fnode/bin:$HOME/bin:$PATH"
             cd "${{ secrets.DEPLOY_PATH }}"
             git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
+            PREV=$(git rev-parse HEAD)
             git fetch origin
             git checkout -B main origin/main
             git reset --hard origin/main
@@ -34,3 +35,29 @@ jobs:
             npm run build
             npm run build -w web
             pm2 startOrReload docs/ecosystem.config.cjs --only ui_mosuk_ru --update-env
+
+            set -a
+            # shellcheck disable=SC1091
+            source docs/.env.production
+            set +a
+            SERVICE_PORT="${SERVICE_PORT:-4091}"
+            SERVICE_URL="${SERVICE_URL:-https://ui.mosuk.ru}"
+
+            health_ok=false
+            for i in $(seq 1 10); do
+              if curl -fsS "http://127.0.0.1:${SERVICE_PORT}/" && curl -fsS "${SERVICE_URL}/"; then
+                health_ok=true
+                break
+              fi
+              sleep 3
+            done
+
+            if [ "$health_ok" = false ]; then
+              echo "Health check failed; rolling back to $PREV"
+              git reset --hard "$PREV"
+              npm ci
+              npm run build
+              npm run build -w web
+              pm2 startOrReload docs/ecosystem.config.cjs --only ui_mosuk_ru --update-env
+              exit 1
+            fi

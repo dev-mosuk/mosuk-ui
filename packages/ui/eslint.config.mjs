@@ -42,6 +42,7 @@ export default [
       '.next/**',
       'out/**',
       '.mosuk-ui/**',
+      'tests/**',
     ],
   },
   {

@@ -11,7 +11,10 @@
     "watch": "npm run watch -w @mosuk/ui",
     "dev": "npm run build && concurrently -k -n kit,docs -c cyan,magenta \"npm run watch -w @mosuk/ui\" \"npm run dev -w web\"",
     "docs:gaps": "npm run docs:gaps -w @mosuk/ui",
-    "lint": "npm run lint -w @mosuk/ui"
+    "lint": "npm run lint -w @mosuk/ui && npm run lint -w web",
+    "typecheck": "npm exec -w @mosuk/ui -- tsc6 --noEmit -p tsconfig.json && npm exec -w @mosuk/ui-mcp -- tsc6 --noEmit -p tsconfig.json && npm exec -w web -- tsc --noEmit -p tsconfig.json",
+    "test": "node scripts/smoke-publish.mjs",
+    "test:unit": "npm run test:unit -w @mosuk/ui && npm test -w web"
   },
   "devDependencies": {
     "concurrently": "^9.2.1"

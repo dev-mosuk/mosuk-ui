@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "dotenv -e .env.production -- sh -c 'next start --hostname 0.0.0.0 --port $SERVICE_PORT'",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
@@ -16,6 +18,8 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@internationalized/date": "^3.12.4",
     "@modelcontextprotocol/sdk": "^1.32.2",
+    "@mosuk/ui": "file:../packages/ui/dist",
+    "@mosuk/ui-mcp": "file:../packages/ui-mcp/dist",
     "@streamdown/math": "^1.0.4",
     "@tiptap/extension-highlight": "^3.35.2",
     "@tiptap/extension-link": "^3.35.2",
@@ -33,8 +37,6 @@
     "dotenv": "^16.5.0",
     "katex": "^0.19.1",
     "lucide-react": "latest",
-    "@mosuk/ui-mcp": "file:../packages/ui-mcp/dist",
-    "@mosuk/ui": "file:../packages/ui/dist",
     "next": "^16.2.4",
     "react": "^19.2.0",
     "react-aria": "^3.53.1",
@@ -68,6 +70,7 @@
     "prettier": "^3.8.0",
     "prettier-plugin-organize-imports": "^4.1.0",
     "tailwindcss": "^4",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vitest": "^3.2.7"
   }
 }
