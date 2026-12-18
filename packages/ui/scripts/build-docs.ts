@@ -131,7 +131,7 @@ function buildLlmsTxt(
     '> UI kit for Next.js + Tailwind CSS 4. Import subpaths only.',
     '',
     'MCP stdio: npx -y @mosuk/ui-mcp@latest',
-    'MCP HTTP: https://ui.mosuk.ru/api/mcp',
+    'MCP HTTP: https://ui.mosuk.ru/mcp',
     'AGENTS: ../AGENTS.md',
     'DESIGN: ../DESIGN.md',
     'COMPOSITION: ../COMPOSITION.md',

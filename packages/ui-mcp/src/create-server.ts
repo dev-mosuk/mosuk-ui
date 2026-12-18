@@ -15,7 +15,7 @@ Import only @mosuk/ui/{components|blocks|providers|hooks|services|layout}/{featu
 Use list_components / get_component / get_component_guide / get_component_docs /
 get_component_source / get_component_styles / get_theme_variables.
 stdio: npx -y @mosuk/ui-mcp@latest
-HTTP: https://ui.mosuk.ru/api/mcp (same tool catalog).
+HTTP: https://ui.mosuk.ru/mcp (same tool catalog).
 Page structure is the next-js MCP, not this server.`;
 
 export function createMosukUiMcpServer(): McpServer {

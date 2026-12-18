@@ -2,7 +2,7 @@ import PageAgentsMcpServerClient from '@/app/overview/mcp-server/page.client';
 
 export async function generateMetadata() {
   const title = `MCP Server`;
-  const description = `Streamable HTTP MCP @mosuk/ui на ui.mosuk.ru/api/mcp для агентов.`;
+  const description = `Streamable HTTP MCP @mosuk/ui на ui.mosuk.ru/mcp для агентов.`;
 
   return {
     title,

@@ -82,16 +82,6 @@ const nextConfig: NextConfig = {
 
     return [
       {
-        source: '/mcp',
-        destination: '/api/mcp',
-        permanent,
-      },
-      {
-        source: '/api/kit',
-        destination: '/api/mcp',
-        permanent,
-      },
-      {
         source: '/llms.txt',
         destination: '/overview/llms.txt',
         permanent,

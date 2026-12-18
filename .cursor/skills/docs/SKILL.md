@@ -48,7 +48,7 @@ description: >-
 - **`docs/overview.md` (kit-md)** — фиксированный порядок H2: Usage → Anatomy → Examples → Styling → API → Accessibility → Anti-patterns (см. `packages/ui/AGENTS.md`, эталон `Button/docs/overview.md`)
 - `scripts/build-docs` → `packages/ui/dist/docs` (+ вшивает `demo/*.md`, `llms-full.txt`, `guides/*.md`)
 - Docs-сайт: preview через `@mosuk/ui/...`; code — `readKitDemoFence` из kit `.md` (server `page.tsx`)
-- MCP kit: `/api/kit`; primary docs = filesystem `packages/ui/dist/docs`
+- MCP kit: `/mcp`; primary docs = filesystem `packages/ui/dist/docs`
 - Blocks эталон: `@mosuk/ui/blocks/HeroSheet` (kebab `blocks/hero-sheet` deprecated)
 
 ### Anti-patterns

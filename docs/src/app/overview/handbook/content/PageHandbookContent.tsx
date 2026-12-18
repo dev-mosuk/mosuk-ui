@@ -59,7 +59,7 @@ export default function PageHandbookContent() {
           <Typography variant='tertiary' type='p2'>
             Composition - children full-designed host. Styling - слои, токены,
             host и className. Дальше - motion, overrides, forms и типы. Агентам
-            - те же главы плюс UI for Agents и endpoint /api/mcp.
+            - те же главы плюс UI for Agents и endpoint /mcp.
           </Typography>
         </Article>
       </Section>

@@ -1,0 +1,12 @@
+---
+description: Использовать @mosuk/ui только по контракту пакета
+alwaysApply: true
+---
+
+# @mosuk/ui
+
+- Импорт только `@mosuk/ui/{components|blocks|providers|hooks|services|layout}/{Feature}` (PascalCase). Slug не выдумывать: `list_components` или `exports` установленного пакета.
+- Перед первым использованием фичи прочитать skill `.cursor/skills/mosuk-ui/SKILL.md`.
+- Не копировать исходники kit в `src/` приложения. Не импортировать `contexts/` пакета.
+- Публичные булевы — `is*` / `has*` / `can*`, не `disabled` / `open` / `checked` как API кита.
+- `className` на host — layout (`w-full`, margin). Палитру, размер иконки и типографику подписи не дублировать Tailwind-классами.

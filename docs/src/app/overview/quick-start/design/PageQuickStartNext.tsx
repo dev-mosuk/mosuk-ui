@@ -43,7 +43,7 @@ export default function PageQuickStartNext() {
               'hover:text-primary-600',
             )}
           >
-            MCP /api/mcp
+            MCP /mcp
           </Link>
         </Typography>
       </Article>

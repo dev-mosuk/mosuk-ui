@@ -19,7 +19,7 @@ export default function PageAgentsMcpServerClient() {
     {
       "mcpServers": {
         "@mosuk/ui": {
-          "url": "https://ui.mosuk.ru/api/mcp"
+          "url": "https://ui.mosuk.ru/mcp"
         }
       }
     }
@@ -39,7 +39,7 @@ export default function PageAgentsMcpServerClient() {
         {
           id: 'http',
           heading: 'HTTP transport',
-          body: 'Тот же каталог tools через Streamable HTTP. Production: https://ui.mosuk.ru/api/mcp. Local: http://localhost:4091/api/mcp. Route только оборачивает createMosukUiMcpServer из @mosuk/ui-mcp.',
+          body: 'Тот же каталог tools через Streamable HTTP. Production: https://ui.mosuk.ru/mcp. Local: http://localhost:4091/mcp. Route только оборачивает createMosukUiMcpServer из @mosuk/ui-mcp.',
           code: { language: 'json', code: mcpHttpJson },
         },
         {

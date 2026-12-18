@@ -3,7 +3,7 @@
 Контракт пакета `@mosuk/ui`: импорты, props `is*`/`on*`, providers, composition. Структура Next-приложения — MCP next-js.
 
 stdio: `npx -y @mosuk/ui-mcp@latest`  
-HTTP: `https://ui.mosuk.ru/api/mcp`
+HTTP: `https://ui.mosuk.ru/mcp`
 
 ## Маршрут работы
 
@@ -16,18 +16,23 @@ HTTP: `https://ui.mosuk.ru/api/mcp`
 
 ## Установка `.cursor`
 
-1. Проверить `.cursor/skills/@mosuk/ui/`: `SKILL.md`, `CATALOG.md`, опционально `guides/`, `rules/@mosuk/ui/`.
-2. **Контракт kit** → `get_overview` (инструкции + ссылки на `get_docs`).
-3. **Guides по фичам** → `get_component_guide` (без отдельного sync-tool на этом сервере).
-4. После `npx -y @mosuk/ui-mcp@latest` — доки идут в пакете MCP (`docs/llms.txt`, `docs/llms-full.txt`, `guides/*`).
+Из корня приложения:
 
-Полные markdown фич и handbook-стабы: `get_docs` или filesystem пакета `@mosuk/ui-mcp`.
+```bash
+mkdir -p .cursor/skills .cursor/rules
+cp -R node_modules/@mosuk/ui-mcp/cursor/skills/mosuk-ui .cursor/skills/mosuk-ui
+cp node_modules/@mosuk/ui-mcp/cursor/rules/mosuk-ui.mdc .cursor/rules/mosuk-ui.mdc
+```
+
+Пакет должен быть установлен (`npm i @mosuk/ui-mcp` или через `npx`). Повторный `cp` обновляет только skill и rule `mosuk-ui`.
+
+После установки: skill `.cursor/skills/mosuk-ui/SKILL.md`, rule `.cursor/rules/mosuk-ui.mdc`. Guides и markdown фич — через MCP `get_component_guide` / `get_docs` или filesystem пакета (`docs/`, `guides/`).
 
 ## Без MCP в чате (fallback)
 
 1. Read docs из установленного `@mosuk/ui-mcp` (`docs/llms-full.txt` или `guides/composition.md`).
 2. Работа с фичей: `get_component_guide` / `docs/components/Button.md` → не scaffold без guide.
-3. Не выдумывать subpath импорта; индекс — `skills/@mosuk/ui/CATALOG.md` или `llms-components.txt`.
+3. Не выдумывать subpath импорта; индекс — `list_components` или `docs/llms-components.txt`.
 
 ## Связанные серверы
 

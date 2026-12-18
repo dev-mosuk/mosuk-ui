@@ -65,7 +65,7 @@ stdio (рекомендуется в чужом репо):
 }
 ```
 
-HTTP (тот же сервер из пакета `@mosuk/ui-mcp`): `https://ui.mosuk.ru/api/mcp` (local: docs `/api/mcp`).
+HTTP (тот же сервер из пакета `@mosuk/ui-mcp`): `https://ui.mosuk.ru/mcp` (local: docs `/mcp`).
 
 Tools: `list_components`, `get_component`, `get_component_guide`, `get_component_docs`, `get_component_source`, `get_component_styles`, `get_theme_variables`, `get_docs`, `get_kit_rules`, `get_overview`.
 

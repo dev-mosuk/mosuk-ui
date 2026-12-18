@@ -166,6 +166,7 @@ async function main(): Promise<void> {
   await copyDir(path.join(kitDist, 'docs'), path.join(mcpDist, 'docs'));
   await copyDir(path.join(kitDist, 'guides'), path.join(mcpDist, 'guides'));
   await copyDir(path.join(kitDist, 'agent'), path.join(mcpDist, 'agent'));
+  await copyDir(path.join(mcpRoot, 'cursor'), path.join(mcpDist, 'cursor'));
 
   const overviewSrc = path.join(mcpRoot, 'src', 'content-overview.md');
   if (await exists(overviewSrc)) {
@@ -196,7 +197,7 @@ async function main(): Promise<void> {
   await stripKitAgentArtifacts();
 
   console.log(
-    'assemble-content: docs/guides/agent/catalog/styles → @mosuk/ui-mcp dist; stripped from @mosuk/ui dist',
+    'assemble-content: docs/guides/agent/catalog/cursor/styles → @mosuk/ui-mcp dist; stripped from @mosuk/ui dist',
   );
 }
 
