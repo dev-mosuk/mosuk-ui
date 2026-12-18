@@ -1,4 +1,4 @@
-import { MosukUiDocsReadUtility } from '@/mcp/lib/docs-read';
+import { MosukUiDocsReadUtility } from '@/lib/docs-read';
 
 export const kitRuleTopics = [
   'all',

@@ -6,10 +6,11 @@
     "docs"
   ],
   "scripts": {
-    "build": "npm run build -w mosuk-ui",
+    "build": "npm run build -w mosuk-ui && npm run build -w @mosuk/ui-mcp",
     "build:styles": "npm run build -w @mosuk-ui/styles",
+    "build:mcp": "npm run build -w @mosuk/ui-mcp",
     "watch": "npm run watch -w mosuk-ui",
-    "dev": "npm run build -w mosuk-ui && concurrently -k -n kit,docs -c cyan,magenta \"npm run watch -w mosuk-ui\" \"npm run dev -w web\"",
+    "dev": "npm run build && concurrently -k -n kit,docs -c cyan,magenta \"npm run watch -w mosuk-ui\" \"npm run dev -w web\"",
     "docs:gaps": "npm run docs:gaps -w mosuk-ui",
     "lint": "npm run lint -w mosuk-ui"
   },

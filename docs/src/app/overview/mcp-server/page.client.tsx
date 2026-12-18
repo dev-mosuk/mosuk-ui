@@ -9,7 +9,7 @@ export default function PageAgentsMcpServerClient() {
       "mcpServers": {
         "mosuk-ui": {
           "command": "npx",
-          "args": ["-y", "--package", "mosuk-ui", "mosuk-ui-mcp"]
+          "args": ["-y", "@mosuk/ui-mcp@latest"]
         }
       }
     }
@@ -28,18 +28,18 @@ export default function PageAgentsMcpServerClient() {
   return (
     <AgentsDocPage
       title='MCP Server'
-      description='Один сервер внутри пакета mosuk-ui: stdio bin и HTTP на docs-сайте используют один и тот же createMosukUiMcpServer.'
+      description='Отдельный пакет @mosuk/ui-mcp: stdio bin и HTTP на docs-сайте используют один и тот же createMosukUiMcpServer.'
       sections={[
         {
           id: 'stdio',
           heading: 'Install in Cursor (stdio)',
-          body: 'Рекомендуемый путь для агента в чужом репозитории. Сервер читает установленный mosuk-ui (docs, source, styles, theme) без локального docs-сайта.',
+          body: 'Рекомендуемый путь для агента в чужом репозитории. Сервер из @mosuk/ui-mcp несёт docs, source snapshots, styles и theme — без установки UI-кита в проект только ради MCP.',
           code: { language: 'json', code: mcpStdioJson },
         },
         {
           id: 'http',
           heading: 'HTTP transport',
-          body: 'Тот же каталог tools через Streamable HTTP. Production: https://ui.mosuk.ru/api/mcp. Local: http://localhost:4091/api/mcp. Route только оборачивает createMosukUiMcpServer из mosuk-ui/mcp.',
+          body: 'Тот же каталог tools через Streamable HTTP. Production: https://ui.mosuk.ru/api/mcp. Local: http://localhost:4091/api/mcp. Route только оборачивает createMosukUiMcpServer из @mosuk/ui-mcp.',
           code: { language: 'json', code: mcpHttpJson },
         },
         {

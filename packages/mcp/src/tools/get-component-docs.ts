@@ -4,11 +4,11 @@ import {
   catalogKinds,
   findCatalogEntry,
   suggestSlugs,
-} from '@/mcp/data/catalog';
-import { MosukUiDocsReadUtility } from '@/mcp/lib/docs-read';
-import { resolveDocsDir } from '@/mcp/lib/paths';
-import { mcpError, mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
+} from '@/data/catalog';
+import { MosukUiDocsReadUtility } from '@/lib/docs-read';
+import { resolveDocsDir } from '@/lib/paths';
+import { mcpError, mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 

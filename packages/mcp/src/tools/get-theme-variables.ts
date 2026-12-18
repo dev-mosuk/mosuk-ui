@@ -1,9 +1,9 @@
 import fs from 'node:fs';
 
-import { resolveThemeCssPath } from '@/mcp/lib/paths';
-import { mcpError, mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
-import { truncateText } from '@/mcp/lib/truncate';
+import { resolveThemeCssPath } from '@/lib/paths';
+import { mcpError, mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
+import { truncateText } from '@/lib/truncate';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 

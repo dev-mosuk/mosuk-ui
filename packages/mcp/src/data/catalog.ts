@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { kebabToPascal, resolvePackageRoot } from '@/mcp/lib/paths';
+import { kebabToPascal, resolvePackageRoot } from '@/lib/paths';
 
 export const catalogKinds = [
   'components',
@@ -24,19 +24,19 @@ export type CatalogEntry = {
 
 const DOCS_ORIGIN = 'https://ui.mosuk.ru';
 
-function readExports(): string[] {
+function readExportKeys(): string[] {
   try {
     const root = resolvePackageRoot();
-    const file = path.join(root, 'package.json');
-    if (!fs.existsSync(file)) {
+    const catalogFile = path.join(root, 'catalog.json');
+    if (!fs.existsSync(catalogFile)) {
       return [];
     }
 
-    const pkg = JSON.parse(fs.readFileSync(file, 'utf8')) as {
-      exports?: Record<string, unknown>;
+    const payload = JSON.parse(fs.readFileSync(catalogFile, 'utf8')) as {
+      exports?: string[];
     };
 
-    return Object.keys(pkg.exports ?? {});
+    return Array.isArray(payload.exports) ? payload.exports : [];
   } catch {
     return [];
   }
@@ -54,7 +54,7 @@ function entryFromKindSlug(kind: CatalogKind, slug: string): CatalogEntry {
 }
 
 function catalogFromExports(): CatalogEntry[] {
-  return readExports()
+  return readExportKeys()
     .map((key) => {
       const match = key.match(
         /^\.\/(components|blocks|hooks|providers|services|layout)\/([a-z0-9-]+)$/,

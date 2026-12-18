@@ -1,0 +1,35 @@
+name: Deploy docs
+
+on:
+  push:
+    branches:
+      - dev
+
+concurrency:
+  group: deploy-docs
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Deploy over SSH
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_KEY }}
+          port: ${{ secrets.SSH_PORT }}
+          script_stop: true
+          script: |
+            set -euo pipefail
+            export PATH="/usr/local/lib/nodejs/node-v24.6.0/bin:/opt/fnode/bin:$HOME/bin:$PATH"
+            cd "${{ secrets.DEPLOY_PATH }}"
+            git fetch origin
+            git checkout dev
+            git pull --ff-only origin dev
+            npm ci
+            npm run build
+            npm run build -w web
+            pm2 startOrReload docs/ecosystem.config.cjs --only ui_mosuk_ru --update-env

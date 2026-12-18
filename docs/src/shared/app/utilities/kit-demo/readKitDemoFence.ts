@@ -24,15 +24,15 @@ function toKebabSlug(name: string): string {
 }
 
 /**
- * mosuk-ui package docs/ (published dist layout).
- * Avoids shared/mcp/lib/paths — its index.css resolve breaks Turbopack SC graphs.
+ * Agent docs live in @mosuk/ui-mcp (published dist layout).
+ * Avoids shared/mcp/lib/paths — its CSS resolve breaks Turbopack SC graphs.
  */
 function resolveMosukUiDocsDir(): string | null {
   const candidates = [
-    path.resolve(process.cwd(), '..', 'packages', 'react', 'dist', 'docs'),
-    path.resolve(process.cwd(), 'packages', 'react', 'dist', 'docs'),
-    path.resolve(process.cwd(), 'node_modules', 'mosuk-ui', 'docs'),
-    path.resolve(process.cwd(), '..', 'node_modules', 'mosuk-ui', 'docs'),
+    path.resolve(process.cwd(), '..', 'packages', 'mcp', 'dist', 'docs'),
+    path.resolve(process.cwd(), 'packages', 'mcp', 'dist', 'docs'),
+    path.resolve(process.cwd(), 'node_modules', '@mosuk-ui', 'mcp', 'docs'),
+    path.resolve(process.cwd(), '..', 'node_modules', '@mosuk-ui', 'mcp', 'docs'),
   ];
 
   for (const docs of candidates) {
@@ -42,7 +42,7 @@ function resolveMosukUiDocsDir(): string | null {
   }
 
   try {
-    const pkgRoot = path.dirname(require.resolve('mosuk-ui/package.json'));
+    const pkgRoot = path.dirname(require.resolve('@mosuk/ui-mcp/package.json'));
     const docs = path.join(pkgRoot, 'docs');
     if (fs.existsSync(/*turbopackIgnore: true*/ docs)) {
       return docs;
@@ -57,7 +57,7 @@ function resolveMosukUiDocsDir(): string | null {
 /**
  * First ```tsx fence from a kit demo.
  * Prefer monorepo `packages/react/src/…` when present; otherwise
- * `## Demo: {name}` inside installed mosuk-ui `docs/{kind}/{Feature}.md`.
+ * `## Demo: {name}` inside `@mosuk/ui-mcp` `docs/{kind}/{Feature}.md`.
  * Server Components only.
  */
 export function readKitDemoFence(srcRelativePath: string): string {
@@ -93,7 +93,7 @@ export function readKitDemoFence(srcRelativePath: string): string {
   const docsDir = resolveMosukUiDocsDir();
   if (!docsDir) {
     throw new Error(
-      `Kit demo missing (no monorepo src and no mosuk-ui/docs): ${srcRelativePath}`,
+      `Kit demo missing (no monorepo src and no @mosuk/ui-mcp/docs): ${srcRelativePath}`,
     );
   }
 
@@ -115,7 +115,7 @@ export function readKitDemoFence(srcRelativePath: string): string {
 
   if (!featureDocs) {
     throw new Error(
-      `Kit feature docs missing in mosuk-ui/docs/${kind}/${feature}.md: ${srcRelativePath}`,
+      `Kit feature docs missing in @mosuk/ui-mcp/docs/${kind}/${feature}.md: ${srcRelativePath}`,
     );
   }
 
@@ -123,7 +123,7 @@ export function readKitDemoFence(srcRelativePath: string): string {
   const demoIndex = featureDocs.indexOf(demoHeader);
   if (demoIndex === -1) {
     throw new Error(
-      `Demo section "${demoHeader}" not found in mosuk-ui/docs/${kind}/${feature}.md`,
+      `Demo section "${demoHeader}" not found in @mosuk/ui-mcp/docs/${kind}/${feature}.md`,
     );
   }
 
@@ -135,7 +135,7 @@ export function readKitDemoFence(srcRelativePath: string): string {
   const fence = extractTsxFence(demoBody);
   if (!fence) {
     throw new Error(
-      `No tsx fence under "${demoHeader}" in mosuk-ui/docs/${kind}/${feature}.md`,
+      `No tsx fence under "${demoHeader}" in @mosuk/ui-mcp/docs/${kind}/${feature}.md`,
     );
   }
 

@@ -130,7 +130,7 @@ function buildLlmsTxt(
     '',
     '> UI kit for Next.js + Tailwind CSS 4. Import subpaths only.',
     '',
-    'MCP stdio: npx -y --package mosuk-ui mosuk-ui-mcp',
+    'MCP stdio: npx -y @mosuk/ui-mcp@latest',
     'MCP HTTP: https://ui.mosuk.ru/api/mcp',
     'AGENTS: ../AGENTS.md',
     'DESIGN: ../DESIGN.md',
@@ -212,7 +212,7 @@ async function publishAgentGuides(
     { src: path.join(root, 'DESIGN.md'), dest: 'design.md' },
     { src: path.join(root, 'COMPOSITION.md'), dest: 'composition.md' },
     {
-      src: path.join(root, 'src', 'mcp', 'content-overview.md'),
+      src: path.join(root, '..', 'mcp', 'src', 'content-overview.md'),
       dest: 'overview.md',
     },
   ];

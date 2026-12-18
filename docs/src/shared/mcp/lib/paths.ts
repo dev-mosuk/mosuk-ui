@@ -40,9 +40,31 @@ export function resolveMosukUiPackageRoot(): string | null {
   }
 }
 
-/** Generated agent docs folder inside the package. */
+/**
+ * Resolve @mosuk/ui-mcp package root (agent docs, guides, catalog payload).
+ */
+export function resolveMosukUiMcpPackageRoot(): string | null {
+  const candidates = [
+    path.resolve(process.cwd(), '..', 'packages', 'mcp', 'dist'),
+    path.resolve(process.cwd(), 'packages', 'mcp', 'dist'),
+  ];
+
+  for (const root of candidates) {
+    if (fs.existsSync(path.join(root, 'package.json'))) {
+      return root;
+    }
+  }
+
+  try {
+    return path.dirname(require.resolve('@mosuk/ui-mcp/package.json'));
+  } catch {
+    return null;
+  }
+}
+
+/** Generated agent docs folder inside @mosuk/ui-mcp. */
 export function resolveMosukUiDocsDir(): string | null {
-  const root = resolveMosukUiPackageRoot();
+  const root = resolveMosukUiMcpPackageRoot();
   if (!root) {
     return null;
   }

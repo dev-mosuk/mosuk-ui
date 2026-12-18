@@ -1,0 +1,39 @@
+{
+  "name": "@mosuk/ui-mcp",
+  "version": "1.0.34",
+  "author": "mosuk",
+  "license": "MIT",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "mosuk-ui-mcp": "./dist/mosuk-ui-mcp.js"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json && node --loader ts-node/esm scripts/assemble-content.ts",
+    "assemble": "node --loader ts-node/esm scripts/assemble-content.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "ts-node": "^10",
+    "tsc-alias": "^1.8.17",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  }
+}

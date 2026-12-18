@@ -2,9 +2,9 @@ import {
   getKitRules,
   kitRuleTopics,
   kitRulesMarkdown,
-} from '@/mcp/data/kit-rules';
-import { mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
+} from '@/data/kit-rules';
+import { mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 

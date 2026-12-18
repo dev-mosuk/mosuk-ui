@@ -5,11 +5,11 @@ import { fileURLToPath } from 'node:url';
 const moduleDir = path.dirname(fileURLToPath(import.meta.url));
 
 /**
- * Published package root (`dist/` when installed as mosuk-ui).
- * src/mcp/lib → ../../.. = src; dist/mcp/lib → ../../.. = dist.
+ * Published package root (`@mosuk/ui-mcp` dist layout).
+ * src/lib → .. = src; dist/lib → .. = dist.
  */
 export function resolvePackageRoot(): string {
-  return path.resolve(moduleDir, '..', '..');
+  return path.resolve(moduleDir, '..');
 }
 
 export function resolveDocsDir(): string {

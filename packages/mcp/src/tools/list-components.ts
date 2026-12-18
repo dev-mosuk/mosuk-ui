@@ -1,7 +1,7 @@
-import { catalog, catalogKinds } from '@/mcp/data/catalog';
-import { resolveGuidesDir } from '@/mcp/lib/paths';
-import { mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
+import { catalog, catalogKinds } from '@/data/catalog';
+import { resolveGuidesDir } from '@/lib/paths';
+import { mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import fs from 'node:fs';
 import path from 'node:path';

@@ -1,6 +1,6 @@
-import { MosukUiDocsReadUtility } from '@/mcp/lib/docs-read';
-import { mcpError, mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
+import { MosukUiDocsReadUtility } from '@/lib/docs-read';
+import { mcpError, mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 

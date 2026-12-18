@@ -1,4 +1,4 @@
-import { createMosukUiMcpServer } from 'mosuk-ui/mcp';
+import { createMosukUiMcpServer } from '@mosuk/ui-mcp';
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 
 export const runtime = 'nodejs';

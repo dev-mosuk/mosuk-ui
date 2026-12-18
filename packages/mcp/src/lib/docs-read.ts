@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { catalogKinds } from '@/mcp/data/catalog';
-import { resolveDocsDir, resolvePackageRoot } from '@/mcp/lib/paths';
+import { catalogKinds } from '@/data/catalog';
+import { resolveDocsDir, resolvePackageRoot } from '@/lib/paths';
 
 const EXACT = new Set([
   'llms.txt',

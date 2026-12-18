@@ -1,12 +1,9 @@
 {
   "name": "mosuk-ui",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "author": "mosuk",
   "license": "MIT",
   "type": "module",
-  "bin": {
-    "mosuk-ui-mcp": "./dist/mcp/stdio.js"
-  },
   "scripts": {
     "build": "tsc -p tsconfig.build.json && node --loader ts-node/esm scripts/build-dist.ts",
     "build:docs": "node --loader ts-node/esm scripts/build-docs.ts",
@@ -24,7 +21,6 @@
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
     "@internationalized/date": "^3.12.4",
-    "@modelcontextprotocol/sdk": "^1.32.3",
     "@mosuk-ui/styles": "*",
     "@streamdown/math": "^1.0.4",
     "classnames": "^2.5.1",
@@ -37,8 +33,7 @@
     "react-syntax-highlighter": "^16.1.2",
     "react-textarea-autosize": "^8.5.9",
     "streamdown": "^2.8.1",
-    "swiper": "^11.2.10",
-    "zod": "^4.6.7"
+    "swiper": "^11.2.10"
   },
   "peerDependencies": {
     "@tiptap/extension-highlight": "^3.0.0",

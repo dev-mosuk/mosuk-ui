@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { createMosukUiMcpServer } from '@/mcp/create-server';
+import { createMosukUiMcpServer } from '@/create-server';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 
 async function main() {

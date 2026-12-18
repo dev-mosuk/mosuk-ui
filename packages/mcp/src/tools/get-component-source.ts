@@ -5,14 +5,14 @@ import {
   catalogKinds,
   findCatalogEntry,
   suggestSlugs,
-} from '@/mcp/data/catalog';
+} from '@/data/catalog';
 import {
   resolveAgentFeatureDir,
   resolveFeatureDir,
-} from '@/mcp/lib/paths';
-import { mcpError, mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
-import { truncateText } from '@/mcp/lib/truncate';
+} from '@/lib/paths';
+import { mcpError, mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
+import { truncateText } from '@/lib/truncate';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 

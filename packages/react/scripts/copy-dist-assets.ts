@@ -40,7 +40,6 @@ const PUBLISH_PACKAGE_FIELDS = [
   'author',
   'license',
   'type',
-  'bin',
   'dependencies',
   'peerDependencies',
   'peerDependenciesMeta',
@@ -143,28 +142,7 @@ export async function updateExports(root = process.cwd()) {
     }
   }
 
-  // MCP public API + stdio bin entry (not a feature index.js walk hit).
-  const mcpIndex = path.join(distDir, 'mcp', 'index.js');
-  if (await exists(mcpIndex)) {
-    exportMap['./mcp'] = (await exists(path.join(distDir, 'mcp', 'index.d.ts')))
-      ? {
-          import: {
-            types: './mcp/index.d.ts',
-            default: './mcp/index.js',
-          },
-        }
-      : { import: { default: './mcp/index.js' } };
-  }
-
   exportMap['./package.json'] = { default: './package.json' };
-
-  if (pkg.bin && typeof pkg.bin === 'object') {
-    const bin = { ...(pkg.bin as Record<string, string>) };
-    for (const [name, target] of Object.entries(bin)) {
-      bin[name] = target.replace(/^\.\/dist\//, './');
-    }
-    pkg.bin = bin;
-  }
 
   pkg.exports = exportMap;
   await fs.writeFile(pkgDistPath, JSON.stringify(pkg, null, 2) + '\n', 'utf-8');
@@ -408,20 +386,6 @@ export async function copyDistMetadata(root = process.cwd()) {
 
   await copyPackageGuides(root);
   await copyAgentSources(root);
-
-  const overviewSrc = path.join(root, 'src', 'mcp', 'content-overview.md');
-  if (await exists(overviewSrc)) {
-    await fs.mkdir(path.join(distDir, 'docs', 'guides'), { recursive: true });
-    await fs.copyFile(
-      overviewSrc,
-      path.join(distDir, 'docs', 'guides', 'overview.md'),
-    );
-    await fs.mkdir(path.join(distDir, 'mcp'), { recursive: true });
-    await fs.copyFile(
-      overviewSrc,
-      path.join(distDir, 'mcp', 'content-overview.md'),
-    );
-  }
 }
 
 export async function assertNoAliasImports(root = process.cwd()) {

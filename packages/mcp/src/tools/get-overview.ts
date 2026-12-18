@@ -1,7 +1,7 @@
-import { MosukUiDocsReadUtility } from '@/mcp/lib/docs-read';
-import { resolveDocsDir, resolvePackageRoot } from '@/mcp/lib/paths';
-import { mcpError, mcpText } from '@/mcp/lib/result';
-import { registerMcpTool } from '@/mcp/lib/tool';
+import { MosukUiDocsReadUtility } from '@/lib/docs-read';
+import { resolveDocsDir, resolvePackageRoot } from '@/lib/paths';
+import { mcpError, mcpText } from '@/lib/result';
+import { registerMcpTool } from '@/lib/tool';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,7 +18,7 @@ export function registerGetOverview(server: McpServer): void {
     async () => {
       const candidates = [
         path.join(resolveDocsDir(), 'guides', 'overview.md'),
-        path.join(resolvePackageRoot(), 'mcp', 'content-overview.md'),
+        path.join(resolvePackageRoot(), 'content-overview.md'),
       ];
 
       for (const file of candidates) {

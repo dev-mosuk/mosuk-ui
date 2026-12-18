@@ -2,7 +2,7 @@
 
 - [ui.mosuk.ru](https://ui.mosuk.ru/) — документация и примеры
 - [UI for Agents](https://ui.mosuk.ru/overview/mcp-server) — MCP, llms.txt, AGENTS
-- MCP stdio: `npx -y --package mosuk-ui mosuk-ui-mcp`
+- MCP stdio: `npx -y @mosuk/ui-mcp@latest`
 - MCP HTTP: `https://ui.mosuk.ru/api/mcp` (local docs: `/api/mcp`)
 - [dev.mosuk.ru](https://dev.mosuk.ru/) — наш сайт, занимаемся разработкой web-приложений
 
