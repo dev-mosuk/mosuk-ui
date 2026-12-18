@@ -2,7 +2,7 @@
 
 Контракт библиотеки. Куда класть экран в Next-приложении, этот текст не описывает.
 
-MCP: `https://mcp.mosuk.ru/mosuk-ui`
+MCP: `https://ui.mosuk.ru/api/mcp`
 
 ## Стек
 

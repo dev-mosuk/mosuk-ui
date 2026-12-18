@@ -11,6 +11,8 @@ alwaysApply: true
 
 Корень репозитория - monorepo `mosuk-ui` на уровень выше этой папки (`docs/`). Сборка kit - `packages/react`, стили - `packages/styles`. Локальная разработка docs на dist: из `docs/` — `npm run dev:ui` (build dist, линковка в `node_modules`, watch кита + Next).
 
+Onboarding-страницы живут под `src/app/overview/`; сайдбар делит их на Getting Started / Handbook / UI for Agents. MCP endpoint: `/api/mcp` (redirect со старого `/mcp`). LLMs feeds: `/overview/llms.txt`.
+
 ---
 
 ## App Router

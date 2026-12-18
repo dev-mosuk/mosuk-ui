@@ -76,6 +76,81 @@ const nextConfig = {
 
     return [
       {
+        source: '/mcp',
+        destination: '/api/mcp',
+        permanent,
+      },
+      {
+        source: '/api/kit',
+        destination: '/api/mcp',
+        permanent,
+      },
+      {
+        source: '/llms.txt',
+        destination: '/overview/llms.txt',
+        permanent,
+      },
+      {
+        source: '/llms-components.txt',
+        destination: '/overview/llms-components.txt',
+        permanent,
+      },
+      {
+        source: '/agents/llms-txt',
+        destination: '/overview/llms-txt',
+        permanent,
+      },
+      {
+        source: '/agents/mcp-server',
+        destination: '/overview/mcp-server',
+        permanent,
+      },
+      {
+        source: '/agents/agent-skills',
+        destination: '/overview/agent-skills',
+        permanent,
+      },
+      {
+        source: '/agents/agents-md',
+        destination: '/overview/agents-md',
+        permanent,
+      },
+      {
+        source: '/agents/design-md',
+        destination: '/overview/design-md',
+        permanent,
+      },
+      {
+        source: '/agents/theming',
+        destination: '/overview/theming-for-agents',
+        permanent,
+      },
+      {
+        source: '/overview/handbook/shared',
+        destination: '/overview/handbook',
+        permanent,
+      },
+      {
+        source: '/overview/handbook/components',
+        destination: '/overview/handbook/composition',
+        permanent,
+      },
+      {
+        source: '/overview/handbook/pages',
+        destination: '/overview/handbook',
+        permanent,
+      },
+      {
+        source: '/overview/handbook/naming',
+        destination: '/overview/handbook',
+        permanent,
+      },
+      {
+        source: '/overview/handbook/styling-component',
+        destination: '/overview/handbook/styling',
+        permanent,
+      },
+      {
         source: '/blocks/hero-sheet',
         destination: '/blocks/HeroSheet',
         permanent,

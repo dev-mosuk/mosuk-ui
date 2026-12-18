@@ -16,8 +16,9 @@ export default function PageHandbookContent() {
     <Content toc={PageHandbookTocConstants}>
       <PageArticle title='Handbook'>
         <Typography variant='tertiary' type='p3'>
-          Как устроено приложение на Next.js и mosuk-ui. Читайте главы по
-          порядку: сначала общие слои, потом имена и стили.
+          Как пользоваться mosuk-ui: composition, глобальные и компонентные
+          стили, анимация, кастомизация, формы и TypeScript. Читайте главы по
+          порядку.
         </Typography>
       </PageArticle>
 
@@ -27,8 +28,8 @@ export default function PageHandbookContent() {
             Главы
           </Typography>
           <Typography variant='tertiary' type='p2'>
-            Каждая глава - отдельная страница в меню Handbook. Ниже - краткое
-            оглавление.
+            Kit-first гайды. Не про структуру вашего Next-приложения - про
+            пакет: props, токены, host и children.
           </Typography>
         </Article>
 
@@ -56,9 +57,9 @@ export default function PageHandbookContent() {
             Как читать
           </Typography>
           <Typography variant='tertiary' type='p2'>
-            Если вы впервые в проекте: Shared → Components → Pages объясняют,
-            куда класть код. Naming и Styling - правила имён и классов. Агентам
-            нужны те же главы и MCP Server в Getting Started.
+            Composition - children full-designed host. Styling - слои, токены,
+            host и className. Дальше - motion, overrides, forms и типы. Агентам
+            - те же главы плюс UI for Agents и endpoint /api/mcp.
           </Typography>
         </Article>
       </Section>

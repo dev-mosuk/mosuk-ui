@@ -6,8 +6,10 @@ import {
   BarChart3,
   Bell,
   BetweenHorizontalStart,
+  BookOpen,
   Bot,
   Boxes,
+  Braces,
   Calendar,
   ChartPie,
   Circle,
@@ -25,7 +27,7 @@ import {
   CreditCard,
   Droplets,
   FileText,
-  FolderTree,
+  FormInput,
   GalleryHorizontal,
   GalleryVerticalEnd,
   GripHorizontal,
@@ -34,6 +36,7 @@ import {
   HardDrive,
   Image,
   Inbox,
+  Layers,
   Link2,
   Menu,
   MonitorSmartphone,
@@ -63,6 +66,7 @@ import {
   Rows2,
   ScanEye,
   SlidersHorizontal,
+  Sparkles,
   Square,
   SquareCheck,
   SquareDashed,
@@ -81,6 +85,7 @@ import {
   User,
   Users,
   Video,
+  Wrench,
 } from 'lucide-react';
 
 export type {
@@ -93,9 +98,49 @@ export const MenuConstants: MenuConstantSection[] = [
     label: 'Getting Started',
     items: [
       {
+        label: 'Введение',
+        href: '/overview/introduction',
+        icon: BookOpen,
+      },
+      {
         label: 'Быстрый старт',
         href: '/overview/quick-start',
         icon: Rocket,
+      },
+    ],
+  },
+  {
+    label: 'Handbook',
+    items: [
+      {
+        label: 'Composition',
+        href: '/overview/handbook/composition',
+        icon: Layers,
+      },
+      {
+        label: 'Styling',
+        href: '/overview/handbook/styling',
+        icon: Palette,
+      },
+      {
+        label: 'Animation',
+        href: '/overview/handbook/animation',
+        icon: Sparkles,
+      },
+      {
+        label: 'Customization',
+        href: '/overview/handbook/customization',
+        icon: Wrench,
+      },
+      {
+        label: 'Forms',
+        href: '/overview/handbook/forms',
+        icon: FormInput,
+      },
+      {
+        label: 'TypeScript',
+        href: '/overview/handbook/typescript',
+        icon: Braces,
       },
     ],
   },
@@ -104,63 +149,33 @@ export const MenuConstants: MenuConstantSection[] = [
     items: [
       {
         label: 'LLMs.txt',
-        href: '/agents/llms-txt',
+        href: '/overview/llms-txt',
         icon: FileText,
       },
       {
         label: 'MCP Server',
-        href: '/agents/mcp-server',
+        href: '/overview/mcp-server',
         icon: Bot,
       },
       {
         label: 'Agent Skills',
-        href: '/agents/agent-skills',
+        href: '/overview/agent-skills',
         icon: MessageCircleQuestion,
       },
       {
         label: 'AGENTS.md',
-        href: '/agents/agents-md',
+        href: '/overview/agents-md',
         icon: Newspaper,
       },
       {
         label: 'DESIGN.md',
-        href: '/agents/design-md',
+        href: '/overview/design-md',
         icon: Paintbrush,
       },
       {
         label: 'Theming',
-        href: '/agents/theming',
+        href: '/overview/theming-for-agents',
         icon: Droplets,
-      },
-    ],
-  },
-  {
-    label: 'Handbook',
-    items: [
-      {
-        label: 'Shared',
-        href: '/overview/handbook/shared',
-        icon: FolderTree,
-      },
-      {
-        label: 'Components',
-        href: '/overview/handbook/components',
-        icon: Boxes,
-      },
-      {
-        label: 'Pages',
-        href: '/overview/handbook/pages',
-        icon: PanelsTopLeft,
-      },
-      {
-        label: 'Naming',
-        href: '/overview/handbook/naming',
-        icon: Type,
-      },
-      {
-        label: 'Styling',
-        href: '/overview/handbook/styling',
-        icon: Palette,
       },
     ],
   },

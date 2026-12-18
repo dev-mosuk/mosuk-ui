@@ -10,7 +10,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 const INSTRUCTIONS = `You are assembling an interface from the mosuk-ui package.
 Import only mosuk-ui/{components|blocks|providers|hooks|services}/{feature}.
 Use list_components / get_component / get_component_guide / get_component_docs.
-Kit MCP endpoint: https://ui.mosuk.ru/mcp (local: docs app /mcp).
+Kit MCP endpoint: https://ui.mosuk.ru/api/mcp (local: docs app /api/mcp).
 Page structure is the next-js MCP, not this server.`;
 
 export function createMosukUiMcpServer(): McpServer {

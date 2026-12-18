@@ -35,8 +35,8 @@ import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
 
 ## MCP
 
-- Prod: `https://ui.mosuk.ru/mcp`
-- Local docs: `http://localhost:4091/mcp`
+- Prod: `https://ui.mosuk.ru/api/mcp`
+- Local docs: `http://localhost:4091/api/mcp`
 
 Tools: `list_components`, `get_component`, `get_component_guide`, `get_component_docs`, `get_docs`, `get_kit_rules`, `get_overview`.
 

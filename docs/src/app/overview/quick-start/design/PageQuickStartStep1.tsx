@@ -11,19 +11,14 @@ export default function PageQuickStartStep1() {
         <Typography type='h4' id='step-1' className='scroll-mt-14'>Установите пакет</Typography>
 
         <Typography variant='tertiary' type='p2'>
-          Для установки пакета mosuk-ui выполните следующую команду в терминале
-          вашего проекта:
+          Peer: <code>react</code> / <code>react-dom</code> ^19,{' '}
+          <code>tailwindcss</code> ^4. Опционально Tiptap (TextEditor) и
+          Recharts (charts) - только если импортируете эти фичи. Tree-shaking:
+          в бандл попадает только то, что импортировали с subpath.
         </Typography>
       </Article>
 
       <PageQuickStartStep1Code />
-
-      <Typography variant='tertiary' type='p2'>
-        mosuk-ui поддерживает технологию tree-shaking, благодаря чему в итоговый
-        бандл вашего приложения будут включены только те компоненты, которые вы
-        фактически используете в коде. Это позволяет оптимизировать размер
-        сборки и повысить производительность вашего проекта.
-      </Typography>
     </Section>
   );
 }

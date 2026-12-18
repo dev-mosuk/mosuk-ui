@@ -47,7 +47,7 @@ description: >-
 - В demo markdown только `mosuk-ui/...` imports — **запрещены** `dist/`, relative на сборку, `@kit-src`
 - `scripts/build-docs` → `packages/react/dist/docs` (+ вшивает `demo/*.md`)
 - Docs-сайт: preview через `mosuk-ui/...`; code — `readKitDemoFence` из kit `.md` (server `page.tsx`)
-- MCP kit: `/mcp`; primary docs = filesystem `packages/react/dist/docs`
+- MCP kit: `/api/kit`; primary docs = filesystem `packages/react/dist/docs`
 - Blocks эталон: `mosuk-ui/blocks/HeroSheet` (kebab `blocks/hero-sheet` deprecated)
 
 ### Anti-patterns
