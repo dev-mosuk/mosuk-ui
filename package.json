@@ -7,7 +7,6 @@
   ],
   "scripts": {
     "build": "npm run build -w @mosuk/ui && npm run build -w @mosuk/ui-mcp",
-    "build:styles": "npm run build -w @mosuk-ui/styles",
     "build:mcp": "npm run build -w @mosuk/ui-mcp",
     "watch": "npm run watch -w @mosuk/ui",
     "dev": "npm run build && concurrently -k -n kit,docs -c cyan,magenta \"npm run watch -w @mosuk/ui\" \"npm run dev -w web\"",

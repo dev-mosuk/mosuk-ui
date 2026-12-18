@@ -7,9 +7,9 @@ alwaysApply: true
 
 Проект — **документация (веб‑сайт) для пакета [@mosuk/ui](https://www.npmjs.com/package/@mosuk/ui)**. Здесь живут маршруты, тексты, примеры кода и обёртки вокруг компонентов дизайн‑системы.
 
-Зависимость kit: локально `"@mosuk/ui": "file:../packages/react/dist"` (сейчас **1.0.32**), в CI/проде - версия с npm.
+Зависимость kit: локально `"@mosuk/ui": "file:../packages/ui/dist"` (сейчас **1.0.32**), в CI/проде - версия с npm.
 
-Корень репозитория - monorepo `@mosuk/ui` на уровень выше этой папки (`docs/`). Сборка kit - `packages/react`, стили - `packages/styles`. Локальная разработка docs на dist: из `docs/` — `npm run dev:ui` (build dist, линковка в `node_modules`, watch кита + Next).
+Корень репозитория - monorepo `@mosuk/ui` на уровень выше этой папки (`docs/`). Сборка kit - `packages/ui`, стили - `packages/ui`. Локальная разработка docs на dist: из `docs/` — `npm run dev:ui` (build dist, линковка в `node_modules`, watch кита + Next).
 
 Onboarding-страницы живут под `src/app/overview/`; сайдбар делит их на Getting Started / Handbook / UI for Agents. MCP endpoint: `/api/mcp` (redirect со старого `/mcp`). LLMs feeds: `/overview/llms.txt`.
 

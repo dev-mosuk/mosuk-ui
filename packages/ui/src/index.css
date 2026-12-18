@@ -1,0 +1,3 @@
+/* Re-export global kit CSS (source of truth: packages/ui/index.css).
+   Published dist/index.css is a full copy of that entry. */
+@import '../index.css';

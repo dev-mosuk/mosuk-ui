@@ -23,13 +23,16 @@ function loadAppEnv(): void {
 
 loadAppEnv();
 
+const mosukUiDist = path.resolve(process.cwd(), '../packages/ui/dist');
+
 const nextConfig: NextConfig = {
-  // Monorepo root (packages/react/dist). Без этого Turbopack не читает пакет вне cwd.
+  // Monorepo root (packages/ui/dist). Без этого Turbopack не читает пакет вне cwd.
   turbopack: {
     root: path.resolve(process.cwd(), '..'),
     resolveAlias: {
-      // Demos under packages/react/src must resolve the published package.
-      '@mosuk/ui': path.resolve(process.cwd(), 'node_modules/@mosuk/ui'),
+      // Workspace links @mosuk/ui → packages/ui (source). Docs need dist exports.
+      '@mosuk/ui': mosukUiDist,
+      '@mosuk/ui/*': path.join(mosukUiDist, '*'),
     },
   },
   webpack: (config: {
@@ -38,7 +41,7 @@ const nextConfig: NextConfig = {
     config.resolve = config.resolve ?? {};
     config.resolve.alias = {
       ...config.resolve.alias,
-      '@mosuk/ui': path.resolve(process.cwd(), 'node_modules/@mosuk/ui'),
+      '@mosuk/ui': mosukUiDist,
     };
     return config;
   },

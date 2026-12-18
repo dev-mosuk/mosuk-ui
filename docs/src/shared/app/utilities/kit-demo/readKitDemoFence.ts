@@ -29,10 +29,10 @@ function toKebabSlug(name: string): string {
  */
 function resolveMosukUiDocsDir(): string | null {
   const candidates = [
-    path.resolve(process.cwd(), '..', 'packages', 'mcp', 'dist', 'docs'),
-    path.resolve(process.cwd(), 'packages', 'mcp', 'dist', 'docs'),
-    path.resolve(process.cwd(), 'node_modules', '@@mosuk/ui', 'mcp', 'docs'),
-    path.resolve(process.cwd(), '..', 'node_modules', '@@mosuk/ui', 'mcp', 'docs'),
+    path.resolve(process.cwd(), '..', 'packages', 'ui-mcp', 'dist', 'docs'),
+    path.resolve(process.cwd(), 'packages', 'ui-mcp', 'dist', 'docs'),
+    path.resolve(process.cwd(), 'node_modules', '@mosuk', 'ui-mcp', 'docs'),
+    path.resolve(process.cwd(), '..', 'node_modules', '@mosuk', 'ui-mcp', 'docs'),
   ];
 
   for (const docs of candidates) {
@@ -56,7 +56,7 @@ function resolveMosukUiDocsDir(): string | null {
 
 /**
  * First ```tsx fence from a kit demo.
- * Prefer monorepo `packages/react/src/…` when present; otherwise
+ * Prefer monorepo `packages/ui/src/…` when present; otherwise
  * `## Demo: {name}` inside `@mosuk/ui-mcp` `docs/{kind}/{Feature}.md`.
  * Server Components only.
  */
@@ -65,7 +65,7 @@ export function readKitDemoFence(srcRelativePath: string): string {
     process.cwd(),
     '..',
     'packages',
-    'react',
+    'ui',
     'src',
     srcRelativePath,
   );

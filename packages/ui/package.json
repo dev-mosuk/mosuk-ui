@@ -1,0 +1,122 @@
+{
+  "name": "@mosuk/ui",
+  "version": "1.0.34",
+  "author": "mosuk",
+  "license": "MIT",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node --loader ts-node/esm scripts/build-dist.ts",
+    "build:docs": "node --loader ts-node/esm scripts/build-docs.ts",
+    "docs:gaps": "node --loader ts-node/esm scripts/list-docs-gaps.ts",
+    "docs:validate": "node --loader ts-node/esm scripts/validate-docs-overview.ts",
+    "watch": "npx --yes concurrently -k -n tsc,alias,css \"tsc -w -p tsconfig.build.json --preserveWatchOutput\" \"tsc-alias -w -p tsconfig.build.json\" \"node --loader ts-node/esm scripts/watch-dist-assets.ts\"",
+    "dev": "npm run build && npm run watch",
+    "watch:assets": "node --loader ts-node/esm scripts/watch-dist-assets.ts",
+    "lint": "eslint src",
+    "alias:check": "node --loader ts-node/esm -e \"import { assertNoAliasImports } from './scripts/copy-dist-assets.ts'; await assertNoAliasImports();\""
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.6.0",
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@internationalized/date": "^3.12.4",
+    "@streamdown/math": "^1.0.4",
+    "classnames": "^2.5.1",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.79.0",
+    "react-aria": "^3.53.1",
+    "react-aria-components": "^1.22.1",
+    "react-file-icon": "^1.6.0",
+    "react-resizable-panels": "^4.27.1",
+    "react-syntax-highlighter": "^16.1.2",
+    "react-textarea-autosize": "^8.5.9",
+    "streamdown": "^2.8.1",
+    "swiper": "^11.2.10"
+  },
+  "peerDependencies": {
+    "@tiptap/extension-highlight": "^3.0.0",
+    "@tiptap/extension-link": "^3.0.0",
+    "@tiptap/extension-subscript": "^3.0.0",
+    "@tiptap/extension-superscript": "^3.0.0",
+    "@tiptap/extension-text-align": "^3.0.0",
+    "@tiptap/extension-underline": "^3.0.0",
+    "@tiptap/extensions": "^3.0.0",
+    "@tiptap/pm": "^3.0.0",
+    "@tiptap/react": "^3.0.0",
+    "@tiptap/starter-kit": "^3.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^3.0.0",
+    "tailwindcss": "^4.0.0"
+  },
+  "devDependencies": {
+    "@tiptap/extension-highlight": "^3.35.2",
+    "@tiptap/extension-link": "^3.35.2",
+    "@tiptap/extension-subscript": "^3.35.2",
+    "@tiptap/extension-superscript": "^3.35.2",
+    "@tiptap/extension-text-align": "^3.35.2",
+    "@tiptap/extension-underline": "^3.35.2",
+    "@tiptap/extensions": "^3.35.2",
+    "@tiptap/pm": "^3.35.2",
+    "@tiptap/react": "^3.35.2",
+    "@tiptap/starter-kit": "^3.35.2",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "@typescript-eslint/eslint-plugin": "^8.59.4",
+    "@typescript-eslint/parser": "^8.59.4",
+    "@typescript/native": "npm:typescript@7.0.2",
+    "@yandex/ymaps3-types": "^1.0.17595433",
+    "eslint": "^10.4.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "@mosuk/ui": "file:dist",
+    "prettier": "^3.8.3",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "recharts": "^3.0.0",
+    "tailwindcss": "^4.0.0",
+    "ts-node": "^10",
+    "tsc-alias": "^1.8.17",
+    "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "peerDependenciesMeta": {
+    "@tiptap/extension-highlight": {
+      "optional": true
+    },
+    "@tiptap/extension-link": {
+      "optional": true
+    },
+    "@tiptap/extension-subscript": {
+      "optional": true
+    },
+    "@tiptap/extension-superscript": {
+      "optional": true
+    },
+    "@tiptap/extension-text-align": {
+      "optional": true
+    },
+    "@tiptap/extension-underline": {
+      "optional": true
+    },
+    "@tiptap/extensions": {
+      "optional": true
+    },
+    "@tiptap/pm": {
+      "optional": true
+    },
+    "@tiptap/react": {
+      "optional": true
+    },
+    "@tiptap/starter-kit": {
+      "optional": true
+    },
+    "recharts": {
+      "optional": true
+    }
+  }
+}

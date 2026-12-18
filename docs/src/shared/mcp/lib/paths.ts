@@ -12,7 +12,7 @@ export function resolveMosukUiPackageRoot(): string | null {
     process.cwd(),
     '..',
     'packages',
-    'react',
+    'ui',
     'dist',
   );
   if (fs.existsSync(path.join(sibling, 'package.json'))) {
@@ -22,7 +22,7 @@ export function resolveMosukUiPackageRoot(): string | null {
   const siblingFromWorkspace = path.resolve(
     process.cwd(),
     'packages',
-    'react',
+    'ui',
     'dist',
   );
   if (fs.existsSync(path.join(siblingFromWorkspace, 'package.json'))) {
@@ -45,8 +45,8 @@ export function resolveMosukUiPackageRoot(): string | null {
  */
 export function resolveMosukUiMcpPackageRoot(): string | null {
   const candidates = [
-    path.resolve(process.cwd(), '..', 'packages', 'mcp', 'dist'),
-    path.resolve(process.cwd(), 'packages', 'mcp', 'dist'),
+    path.resolve(process.cwd(), '..', 'packages', 'ui-mcp', 'dist'),
+    path.resolve(process.cwd(), 'packages', 'ui-mcp', 'dist'),
   ];
 
   for (const root of candidates) {

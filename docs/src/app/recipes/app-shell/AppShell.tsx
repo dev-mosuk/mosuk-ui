@@ -25,7 +25,7 @@ const NAV_ITEMS = [
 
 /**
  * Recipe preview for docs (not a public @mosuk/ui export).
- * Agent source: packages/react/src/recipes/AppShell + dist/docs/recipes/app-shell.md.
+ * Agent source: packages/ui/src/recipes/AppShell + dist/docs/recipes/app-shell.md.
  */
 export function AppShell() {
   const leftPanelRef = usePanelRef();

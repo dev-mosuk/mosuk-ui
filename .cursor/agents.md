@@ -11,8 +11,8 @@
 | Путь | Куда смотреть |
 | --- | --- |
 | `docs/**` | docs-сайт: `skills/docs/SKILL.md`, `rules/docs.mdc` |
-| `packages/react/**` | kit: `skills/components`, `skills/blocks`, … + `rules/*.mdc` |
-| `packages/styles/**` | глобальный CSS: `skills/styling` |
+| `packages/ui/**` | kit: `skills/components`, `skills/blocks`, … + `rules/*.mdc` |
+| `packages/ui/**` | глобальный CSS: `skills/styling` |
 | Новый Next / `shared/api` | `skills/next-workflow` → MCP `next-js` `get_topic` |
 | Kit props / guide | MCP `@mosuk/ui` (`get_component_guide`, `get_component_docs`) |
 

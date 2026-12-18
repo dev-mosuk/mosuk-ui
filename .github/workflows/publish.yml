@@ -34,17 +34,17 @@ jobs:
         run: |
           set -euo pipefail
           TAG="${GITHUB_REF_NAME#v}"
-          KIT_VERSION="$(node -p "require('./packages/react/package.json').version")"
-          MCP_VERSION="$(node -p "require('./packages/mcp/package.json').version")"
+          KIT_VERSION="$(node -p "require('./packages/ui/package.json').version")"
+          MCP_VERSION="$(node -p "require('./packages/ui-mcp/package.json').version")"
           echo "tag=$TAG kit=$KIT_VERSION mcp=$MCP_VERSION"
           test "$KIT_VERSION" = "$TAG"
           test "$MCP_VERSION" = "$TAG"
 
       - name: Publish @mosuk/ui
-        working-directory: packages/react/dist
+        working-directory: packages/ui/dist
         run: npm publish --access public --provenance
 
       - name: Publish @mosuk/ui-mcp
-        working-directory: packages/mcp/dist
+        working-directory: packages/ui-mcp/dist
         run: npm publish --access public --provenance
 

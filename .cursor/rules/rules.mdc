@@ -12,8 +12,8 @@ alwaysApply: true
 | Задача | Read |
 | --- | --- |
 | Docs-сайт (`docs/**`) | `skills/docs/SKILL.md` |
-| Kit (`packages/react/**`) | skill домена: components / blocks / hooks / … |
-| Стили (`packages/styles/**`) | `skills/styling/SKILL.md` |
+| Kit (`packages/ui/**`) | skill домена: components / blocks / hooks / … |
+| Стили (`packages/ui/**`) | `skills/styling/SKILL.md` |
 | Next: обзор / sync | `skills/next-overview/SKILL.md` |
 | Next: поведение | `skills/next-workflow/SKILL.md` |
 | Next: слой (pages, shared, api…) | MCP `next-js` `get_topic` |

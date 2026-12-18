@@ -11,7 +11,7 @@ export default function PageAgentsMdClient() {
         {
           id: 'where',
           heading: 'Где лежит',
-          body: 'Source: packages/react/AGENTS.md. После install: node_modules/@mosuk/ui/AGENTS.md. Не путать с .cursor/agents.md (только разработка кита).',
+          body: 'Source: packages/ui/AGENTS.md. После install: node_modules/@mosuk/ui/AGENTS.md. Не путать с .cursor/agents.md (только разработка кита).',
         },
         {
           id: 'mcp',

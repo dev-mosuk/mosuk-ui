@@ -4,13 +4,13 @@ Monorepo: UI kit + docs site (npm workspaces).
 
 | Path | Package |
 | --- | --- |
-| `packages/react` | `@mosuk/ui` — components, blocks, hooks, providers, services |
-| `packages/styles` | `@mosuk-ui/styles` — global CSS / theme / utilities |
+| `packages/ui` | `@mosuk/ui` — components, blocks, hooks, providers, services |
+| `packages/ui` | `@mosuk/ui` — global CSS / theme / utilities |
 | `docs` | Next.js documentation site (private) |
 
 ```bash
 npm install
-npm run build   # packages/react → dist/
+npm run build   # packages/ui → dist/
 npm run dev     # kit watch + docs
 ```
 

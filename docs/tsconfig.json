@@ -23,7 +23,7 @@
         "./src/*"
       ],
       "@kit-src/*": [
-        "../packages/react/src/*"
+        "../packages/ui/src/*"
       ]
     }
   },
