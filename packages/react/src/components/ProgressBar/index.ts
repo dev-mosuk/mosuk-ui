@@ -1,8 +1,8 @@
-import { ProgressBar as Component } from '@/components/ProgressBar/components/component';
-import { ProgressBarProps } from '@/components/ProgressBar/components/component.interface';
-import { ProgressBarIndicator } from '@/components/ProgressBar/components/indicator/component';
-import { ProgressBarIndicatorProps } from '@/components/ProgressBar/components/indicator/component.interface';
-import { ProgressBarVariant } from '@/components/ProgressBar/enums/component.enums';
+import { ProgressBar as Component } from '@/components/ProgressBar/components/ProgressBar';
+import { ProgressBarProps } from '@/components/ProgressBar/components/ProgressBar';
+import { ProgressBarIndicator } from '@/components/ProgressBar/components/ProgressBarIndicator';
+import { ProgressBarIndicatorProps } from '@/components/ProgressBar/components/ProgressBarIndicator';
+import { ProgressBarVariant } from '@/components/ProgressBar/enums/ProgressBar.enums';
 
 export const ProgressBar = Object.assign(Component, {
   Indicator: ProgressBarIndicator,

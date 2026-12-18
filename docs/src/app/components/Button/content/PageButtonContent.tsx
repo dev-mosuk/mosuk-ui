@@ -12,6 +12,7 @@ import PageButtonDisabled from '@/app/components/Button/design/PageButtonDisable
 import PageButtonFormat from '@/app/components/Button/design/PageButtonFormat';
 import PageButtonMain from '@/app/components/Button/design/PageButtonMain';
 import PageButtonPress from '@/app/components/Button/design/PageButtonPress';
+import PageButtonRecipes from '@/app/components/Button/design/PageButtonRecipes';
 import PageButtonSize from '@/app/components/Button/design/PageButtonSize';
 import PageButtonVariant from '@/app/components/Button/design/PageButtonVariant';
 import { Content } from '@/shared/app/components/Content';
@@ -37,6 +38,7 @@ export default function PageButtonContent(props: PageButtonContentProps) {
       <PageButtonStyling />
       <PageButtonA11y />
       <PageButtonApi />
+      <PageButtonRecipes />
     </Content>
   );
 }

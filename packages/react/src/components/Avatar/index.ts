@@ -1,14 +1,14 @@
-import { Avatar as Component } from '@/components/Avatar/components/component';
-import type { AvatarProps } from '@/components/Avatar/components/component.interface';
-import { AvatarFallback } from '@/components/Avatar/components/fallback/component';
-import type { AvatarFallbackProps } from '@/components/Avatar/components/fallback/component.interface';
-import { AvatarView } from '@/components/Avatar/components/view/component';
-import type { AvatarViewProps } from '@/components/Avatar/components/view/component.interface';
+import { Avatar as Component } from '@/components/Avatar/components/Avatar';
+import type { AvatarProps } from '@/components/Avatar/components/Avatar';
+import { AvatarFallback } from '@/components/Avatar/components/AvatarFallback';
+import type { AvatarFallbackProps } from '@/components/Avatar/components/AvatarFallback';
+import { AvatarView } from '@/components/Avatar/components/AvatarView';
+import type { AvatarViewProps } from '@/components/Avatar/components/AvatarView';
 import {
   AvatarAnimation,
   AvatarPress,
   AvatarVariant,
-} from '@/components/Avatar/enums/component.enums';
+} from '@/components/Avatar/enums/Avatar.enums';
 
 export const Avatar = Object.assign(Component, {
   View: AvatarView,

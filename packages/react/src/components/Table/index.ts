@@ -1,39 +1,39 @@
-import { TableBodyLoadMoreContent } from '@/components/Table/components/body-load-more-content/component';
-import type { TableBodyLoadMoreContentProps } from '@/components/Table/components/body-load-more-content/component.interface';
-import { TableBodyLoadMore } from '@/components/Table/components/body-load-more/component';
-import type { TableBodyLoadMoreProps } from '@/components/Table/components/body-load-more/component.interface';
-import { TableBodyRowCell } from '@/components/Table/components/body-row-cell/component';
-import type { TableBodyRowCellProps } from '@/components/Table/components/body-row-cell/component.interface';
-import { TableBodyRowCollection } from '@/components/Table/components/body-row-collection/component';
-import type { TableBodyRowCollectionProps } from '@/components/Table/components/body-row-collection/component.interface';
-import { TableBodyRow } from '@/components/Table/components/body-row/component';
-import type { TableBodyRowProps } from '@/components/Table/components/body-row/component.interface';
-import { TableBody } from '@/components/Table/components/body/component';
-import type { TableBodyProps } from '@/components/Table/components/body/component.interface';
-import { Table as Component } from '@/components/Table/components/component';
-import type { TableProps } from '@/components/Table/components/component.interface';
-import { TableContent } from '@/components/Table/components/content/component';
-import type { TableContentProps } from '@/components/Table/components/content/component.interface';
-import { TableContentFootColumn } from '@/components/Table/components/content-foot-column/component';
-import type { TableContentFootColumnProps } from '@/components/Table/components/content-foot-column/component.interface';
-import { TableContentFoot } from '@/components/Table/components/content-foot/component';
-import type { TableContentFootProps } from '@/components/Table/components/content-foot/component.interface';
-import { TableFooter } from '@/components/Table/components/footer/component';
-import type { TableFooterProps } from '@/components/Table/components/footer/component.interface';
-import { TableHeaderColumnResizer } from '@/components/Table/components/header-column-resizer/component';
-import type { TableHeaderColumnResizerProps } from '@/components/Table/components/header-column-resizer/component.interface';
-import { TableHeaderColumnSortable } from '@/components/Table/components/header-column-sortable/component';
-import type { TableHeaderColumnSortableProps } from '@/components/Table/components/header-column-sortable/component.interface';
-import { TableHeaderColumn } from '@/components/Table/components/header-column/component';
-import type { TableHeaderColumnProps } from '@/components/Table/components/header-column/component.interface';
-import { TableHeader } from '@/components/Table/components/header/component';
-import type { TableHeaderProps } from '@/components/Table/components/header/component.interface';
-import { TableScroll } from '@/components/Table/components/scroll/component';
-import type { TableScrollProps } from '@/components/Table/components/scroll/component.interface';
+import { TableBodyLoadMoreContent } from '@/components/Table/components/TableBodyLoadMoreContent';
+import type { TableBodyLoadMoreContentProps } from '@/components/Table/components/TableBodyLoadMoreContent';
+import { TableBodyLoadMore } from '@/components/Table/components/TableBodyLoadMore';
+import type { TableBodyLoadMoreProps } from '@/components/Table/components/TableBodyLoadMore';
+import { TableBodyRowCell } from '@/components/Table/components/TableBodyRowCell';
+import type { TableBodyRowCellProps } from '@/components/Table/components/TableBodyRowCell';
+import { TableBodyRowCollection } from '@/components/Table/components/TableBodyRowCollection';
+import type { TableBodyRowCollectionProps } from '@/components/Table/components/TableBodyRowCollection';
+import { TableBodyRow } from '@/components/Table/components/TableBodyRow';
+import type { TableBodyRowProps } from '@/components/Table/components/TableBodyRow';
+import { TableBody } from '@/components/Table/components/TableBody';
+import type { TableBodyProps } from '@/components/Table/components/TableBody';
+import { Table as Component } from '@/components/Table/components/Table';
+import type { TableProps } from '@/components/Table/components/Table';
+import { TableContent } from '@/components/Table/components/TableContent';
+import type { TableContentProps } from '@/components/Table/components/TableContent';
+import { TableContentFootColumn } from '@/components/Table/components/TableContentFootColumn';
+import type { TableContentFootColumnProps } from '@/components/Table/components/TableContentFootColumn';
+import { TableContentFoot } from '@/components/Table/components/TableContentFoot';
+import type { TableContentFootProps } from '@/components/Table/components/TableContentFoot';
+import { TableFooter } from '@/components/Table/components/TableFooter';
+import type { TableFooterProps } from '@/components/Table/components/TableFooter';
+import { TableHeaderColumnResizer } from '@/components/Table/components/TableHeaderColumnResizer';
+import type { TableHeaderColumnResizerProps } from '@/components/Table/components/TableHeaderColumnResizer';
+import { TableHeaderColumnSortable } from '@/components/Table/components/TableHeaderColumnSortable';
+import type { TableHeaderColumnSortableProps } from '@/components/Table/components/TableHeaderColumnSortable';
+import { TableHeaderColumn } from '@/components/Table/components/TableHeaderColumn';
+import type { TableHeaderColumnProps } from '@/components/Table/components/TableHeaderColumn';
+import { TableHeader } from '@/components/Table/components/TableHeader';
+import type { TableHeaderProps } from '@/components/Table/components/TableHeader';
+import { TableScroll } from '@/components/Table/components/TableScroll';
+import type { TableScrollProps } from '@/components/Table/components/TableScroll';
 import {
   TableStickyEdge,
   TableVariant,
-} from '@/components/Table/enums/component.enums';
+} from '@/components/Table/enums/Table.enums';
 
 export const Table = Object.assign(Component, {
   Scroll: TableScroll,

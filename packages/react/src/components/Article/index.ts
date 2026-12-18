@@ -1,6 +1,6 @@
-import { Article as Component } from '@/components/Article/components/component';
-import type { ArticleProps as ComponentProps } from '@/components/Article/components/component.interface';
-import { ArticleOrientation } from '@/components/Article/enums/component.enums';
+import { Article as Component } from '@/components/Article/components/Article';
+import type { ArticleProps as ComponentProps } from '@/components/Article/components/Article';
+import { ArticleOrientation } from '@/components/Article/enums/Article.enums';
 
 export const Article = Object.assign(Component, {
   ENUMS: {

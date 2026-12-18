@@ -1,9 +1,9 @@
-import { BreadcrumbsButton } from '@/components/Breadcrumbs/components/button/component';
-import { BreadcrumbsButtonProps } from '@/components/Breadcrumbs/components/button/component.interface';
-import { Breadcrumbs as BaseBreadcrumbs } from '@/components/Breadcrumbs/components/component';
-import type { BreadcrumbsProps } from '@/components/Breadcrumbs/components/component.interface';
-import { BreadcrumbsIcon } from '@/components/Breadcrumbs/components/icon/component';
-import { BreadcrumbsIconProps } from '@/components/Breadcrumbs/components/icon/component.interface';
+import { BreadcrumbsButton } from '@/components/Breadcrumbs/components/BreadcrumbsButton';
+import type { BreadcrumbsButtonProps } from '@/components/Breadcrumbs/components/BreadcrumbsButton';
+import { Breadcrumbs as BaseBreadcrumbs } from '@/components/Breadcrumbs/components/Breadcrumbs';
+import type { BreadcrumbsProps } from '@/components/Breadcrumbs/components/Breadcrumbs';
+import { BreadcrumbsIcon } from '@/components/Breadcrumbs/components/BreadcrumbsIcon';
+import type { BreadcrumbsIconProps } from '@/components/Breadcrumbs/components/BreadcrumbsIcon';
 
 export const Breadcrumbs = Object.assign(BaseBreadcrumbs, {
   Icon: BreadcrumbsIcon,

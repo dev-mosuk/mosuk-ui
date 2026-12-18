@@ -15,7 +15,8 @@
     "dist",
     "src/**/.partials/demo/**",
     "src/**/demo/**",
-    "src/demo/**"
+    "src/demo/**",
+    "src/recipes/**"
   ],
   "tsc-alias": {
     "resolveFullPaths": true,

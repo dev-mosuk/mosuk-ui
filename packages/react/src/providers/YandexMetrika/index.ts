@@ -1,10 +1,9 @@
-import { YandexMetrikaProvider as BaseYandexMetrikaProvider } from '@/providers/YandexMetrika/provider';
-import type { YandexMetrikaProviderProps } from '@/providers/YandexMetrika/provider.interface';
+import { YandexMetrikaProvider as BaseYandexMetrikaProvider } from '@/providers/YandexMetrika/YandexMetrika.provider';
+import type { YandexMetrikaProviderProps } from '@/providers/YandexMetrika/YandexMetrika.provider';
 import { createElement } from 'react';
 
-export const YandexMetrikaProvider = (props: YandexMetrikaProviderProps) => {
-  return createElement(BaseYandexMetrikaProvider, props);
-};
+export const YandexMetrikaProvider = (props: YandexMetrikaProviderProps) =>
+  createElement(BaseYandexMetrikaProvider, props);
 
 export namespace YandexMetrikaProvider {
   export type Props = YandexMetrikaProviderProps;

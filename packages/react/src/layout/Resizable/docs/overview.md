@@ -75,7 +75,11 @@ _Host не экспонирует kit data-* кроме Base UI._
 
 ## API
 
-Таблицы на docs-сайте (секция API). Типы — `*.interface.ts` и namespace в `index.ts`.
+Таблицы на docs-сайте (секция API). Типы — namespace в `index.ts`.
+
+## Recipes
+
+- [App shell](https://ui.mosuk.ru/recipes/app-shell) — Resizable + Button + ScrollShadow. Исходник для агентов: `docs/recipes/app-shell.md` (`get_docs`).
 
 ## Accessibility
 

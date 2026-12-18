@@ -12,7 +12,7 @@ type Palette = {
   tag: string;
 };
 
-/** Muted docs palette (HeroUI heroui-docs-*): color on keywords, strings, functions, tags. */
+/** Muted docs palette: color on keywords, strings, functions, tags. */
 function createSyntaxStyle(palette: Palette): SyntaxStyle {
   const token = (color: string): CSSProperties => ({ color });
 

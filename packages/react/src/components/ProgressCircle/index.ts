@@ -1,8 +1,8 @@
-import { ProgressCircle as Component } from '@/components/ProgressCircle/components/component';
-import { ProgressCircleProps } from '@/components/ProgressCircle/components/component.interface';
-import { ProgressCircleIndicator } from '@/components/ProgressCircle/components/indicator/component';
-import { ProgressCircleIndicatorProps } from '@/components/ProgressCircle/components/indicator/component.interface';
-import { ProgressCircleVariant } from '@/components/ProgressCircle/enums/component.enums';
+import { ProgressCircle as Component } from '@/components/ProgressCircle/components/ProgressCircle';
+import { ProgressCircleProps } from '@/components/ProgressCircle/components/ProgressCircle';
+import { ProgressCircleIndicator } from '@/components/ProgressCircle/components/ProgressCircleIndicator';
+import { ProgressCircleIndicatorProps } from '@/components/ProgressCircle/components/ProgressCircleIndicator';
+import { ProgressCircleVariant } from '@/components/ProgressCircle/enums/ProgressCircle.enums';
 
 export const ProgressCircle = Object.assign(Component, {
   Indicator: ProgressCircleIndicator,

@@ -2,17 +2,17 @@ import {
   CardAnimation,
   CardPress,
   CardVariant,
-} from '@/components/Card/enums/component.enums';
-import { EmptyButton } from '@/components/Empty/components/button/component';
-import type { EmptyButtonProps } from '@/components/Empty/components/button/component.interface';
-import { EmptyComment } from '@/components/Empty/components/comment/component';
-import type { EmptyCommentProps } from '@/components/Empty/components/comment/component.interface';
-import { Empty as BaseEmpty } from '@/components/Empty/components/component';
-import type { EmptyProps } from '@/components/Empty/components/component.interface';
-import { EmptyIcon } from '@/components/Empty/components/icon/component';
-import type { EmptyIconProps } from '@/components/Empty/components/icon/component.interface';
-import { EmptySubject } from '@/components/Empty/components/subject/component';
-import type { EmptySubjectProps } from '@/components/Empty/components/subject/component.interface';
+} from '@/components/Card/enums/Card.enums';
+import { EmptyButton } from '@/components/Empty/components/EmptyButton';
+import type { EmptyButtonProps } from '@/components/Empty/components/EmptyButton';
+import { EmptyComment } from '@/components/Empty/components/EmptyComment';
+import type { EmptyCommentProps } from '@/components/Empty/components/EmptyComment';
+import { Empty as BaseEmpty } from '@/components/Empty/components/Empty';
+import type { EmptyProps } from '@/components/Empty/components/Empty';
+import { EmptyIcon } from '@/components/Empty/components/EmptyIcon';
+import type { EmptyIconProps } from '@/components/Empty/components/EmptyIcon';
+import { EmptySubject } from '@/components/Empty/components/EmptySubject';
+import type { EmptySubjectProps } from '@/components/Empty/components/EmptySubject';
 
 export const Empty = Object.assign(BaseEmpty, {
   Icon: EmptyIcon,

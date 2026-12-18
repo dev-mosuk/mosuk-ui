@@ -1,11 +1,11 @@
-import { Checkbox as Component } from '@/components/Checkbox/components/component';
-import { CheckboxProps } from '@/components/Checkbox/components/component.interface';
-import { CheckboxIndicator } from '@/components/Checkbox/components/indicator/component';
-import { CheckboxIndicatorProps } from '@/components/Checkbox/components/indicator/component.interface';
+import { Checkbox as Component } from '@/components/Checkbox/components/Checkbox';
+import { CheckboxProps } from '@/components/Checkbox/components/Checkbox';
+import { CheckboxIndicator } from '@/components/Checkbox/components/CheckboxIndicator';
+import { CheckboxIndicatorProps } from '@/components/Checkbox/components/CheckboxIndicator';
 import {
   CheckboxAnimation,
   CheckboxVariant,
-} from '@/components/Checkbox/enums/component.enums';
+} from '@/components/Checkbox/enums/Checkbox.enums';
 
 export const Checkbox = Object.assign(Component, {
   Indicator: CheckboxIndicator,

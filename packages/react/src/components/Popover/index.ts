@@ -1,14 +1,14 @@
-import { PopoverClose } from '@/components/Popover/components/close/component';
-import { PopoverCloseProps } from '@/components/Popover/components/close/component.interface';
-import { Popover as Component } from '@/components/Popover/components/component';
-import { PopoverProps as ComponentProps } from '@/components/Popover/components/component.interface';
-import { PopoverOpen } from '@/components/Popover/components/open/component';
-import { PopoverOpenProps } from '@/components/Popover/components/open/component.interface';
-import { PopoverOverviewPopup } from '@/components/Popover/components/overview-popup/component';
-import { PopoverOverviewPopupProps } from '@/components/Popover/components/overview-popup/component.interface';
-import { PopoverOverview } from '@/components/Popover/components/overview/component';
-import { PopoverOverviewProps } from '@/components/Popover/components/overview/component.interface';
-import { PopoverVariant } from '@/components/Popover/enums/component.enums';
+import { PopoverClose } from '@/components/Popover/components/PopoverClose';
+import type { PopoverCloseProps } from '@/components/Popover/components/PopoverClose';
+import { Popover as Component } from '@/components/Popover/components/Popover';
+import type { PopoverProps as ComponentProps } from '@/components/Popover/components/Popover';
+import { PopoverOpen } from '@/components/Popover/components/PopoverOpen';
+import type { PopoverOpenProps } from '@/components/Popover/components/PopoverOpen';
+import { PopoverOverviewPopup } from '@/components/Popover/components/PopoverOverviewPopup';
+import type { PopoverOverviewPopupProps } from '@/components/Popover/components/PopoverOverviewPopup';
+import { PopoverOverview } from '@/components/Popover/components/PopoverOverview';
+import type { PopoverOverviewProps } from '@/components/Popover/components/PopoverOverview';
+import { PopoverVariant } from '@/components/Popover/enums/Popover.enums';
 
 export const Popover = Object.assign(Component, {
   Open: PopoverOpen,

@@ -130,8 +130,11 @@ function buildLlmsTxt(
     '',
     '> UI kit for Next.js + Tailwind CSS 4. Import subpaths only.',
     '',
-    'MCP: https://ui.mosuk.ru/mcp',
-    'AGENTS: ./AGENTS.md',
+    'MCP stdio: npx -y --package mosuk-ui mosuk-ui-mcp',
+    'MCP HTTP: https://ui.mosuk.ru/api/mcp',
+    'AGENTS: ../AGENTS.md',
+    'DESIGN: ../DESIGN.md',
+    'COMPOSITION: ../COMPOSITION.md',
     '',
     '## Docs',
     '',
@@ -142,6 +145,8 @@ function buildLlmsTxt(
       `- [${feature.kind}/${feature.slug}](./${feature.kind}/${feature.slug}.md): mosuk-ui/${feature.kind}/${feature.slug}`,
     );
   }
+
+  lines.push('', '## Recipes', '', '- [app-shell](./recipes/app-shell.md)');
 
   if (!features.length) {
     lines.push('- (no feature docs yet — add `.partials/docs` under features)');
@@ -192,13 +197,6 @@ function buildLlmsComponentsTxt(
   return lines.join('\n');
 }
 
-const MCP_GUIDE_FILES = [
-  'agents.md',
-  'design.md',
-  'composition.md',
-  'overview.md',
-] as const;
-
 async function publishAgentGuides(
   docsDir: string,
   root: string,
@@ -207,25 +205,85 @@ async function publishAgentGuides(
   await fs.mkdir(guidesDir, { recursive: true });
 
   let copied = 0;
-  const mcpContent = path.join(root, '..', '..', 'docs', 'src', 'shared', 'mcp', 'content');
 
-  for (const name of MCP_GUIDE_FILES) {
-    const src = path.join(mcpContent, name);
-    if (await exists(src)) {
-      await fs.copyFile(src, path.join(guidesDir, name));
+  const rootDocs: Array<{ src: string; dest: string }> = [
+    { src: path.join(root, 'AGENTS.md'), dest: 'package-agents.md' },
+    { src: path.join(root, 'AGENTS.md'), dest: 'agents.md' },
+    { src: path.join(root, 'DESIGN.md'), dest: 'design.md' },
+    { src: path.join(root, 'COMPOSITION.md'), dest: 'composition.md' },
+    {
+      src: path.join(root, 'src', 'mcp', 'content-overview.md'),
+      dest: 'overview.md',
+    },
+  ];
+
+  for (const item of rootDocs) {
+    if (await exists(item.src)) {
+      await fs.copyFile(item.src, path.join(guidesDir, item.dest));
       copied += 1;
     }
   }
 
-  const kitAgents = path.join(root, 'AGENTS.md');
-  if (await exists(kitAgents)) {
-    await fs.copyFile(kitAgents, path.join(guidesDir, 'package-agents.md'));
+  const kitTemplate = path.join(root, 'docs', 'KIT_OVERVIEW_TEMPLATE.md');
+  if (await exists(kitTemplate)) {
+    await fs.copyFile(
+      kitTemplate,
+      path.join(guidesDir, 'KIT_OVERVIEW_TEMPLATE.md'),
+    );
     copied += 1;
   }
 
-  const kitTemplate = path.join(root, 'docs', 'KIT_OVERVIEW_TEMPLATE.md');
-  if (await exists(kitTemplate)) {
-    await fs.copyFile(kitTemplate, path.join(guidesDir, 'KIT_OVERVIEW_TEMPLATE.md'));
+  return copied;
+}
+
+async function publishRecipes(
+  docsDir: string,
+  root: string,
+): Promise<number> {
+  const recipesSrc = path.join(root, 'src', 'recipes');
+  if (!(await exists(recipesSrc))) {
+    return 0;
+  }
+
+  const recipesDest = path.join(docsDir, 'recipes');
+  await fs.mkdir(recipesDest, { recursive: true });
+
+  let copied = 0;
+  const entries = await fs.readdir(recipesSrc, { withFileTypes: true });
+
+  for (const entry of entries) {
+    if (!entry.isDirectory()) {
+      continue;
+    }
+
+    const dir = path.join(recipesSrc, entry.name);
+    const files = (await fs.readdir(dir)).filter(
+      (name) => name.endsWith('.tsx') || name.endsWith('.md'),
+    );
+
+    if (!files.length) {
+      continue;
+    }
+
+    const slug = toKebabSlug(entry.name);
+    const parts: string[] = [
+      `# Recipe: ${entry.name}`,
+      '',
+      `Source: packages/react/src/recipes/${entry.name}/ (not a public mosuk-ui export).`,
+      '',
+    ];
+
+    for (const file of files.sort()) {
+      const body = await fs.readFile(path.join(dir, file), 'utf-8');
+      const lang = file.endsWith('.tsx') ? 'tsx' : 'md';
+      parts.push(`## ${file}`, '', '```' + lang, body.trim(), '```', '');
+    }
+
+    await fs.writeFile(
+      path.join(recipesDest, `${slug}.md`),
+      parts.join('\n').trim() + '\n',
+      'utf-8',
+    );
     copied += 1;
   }
 
@@ -272,9 +330,10 @@ export async function buildDocs(root = process.cwd()): Promise<void> {
   );
 
   const guideCount = await publishAgentGuides(docsDir, root);
+  const recipeCount = await publishRecipes(docsDir, root);
 
   console.log(
-    `build-docs: wrote ${features.length} feature md file(s), llms-full.txt, ${guideCount} guide file(s) → dist/docs`,
+    `build-docs: wrote ${features.length} feature md file(s), llms-full.txt, ${guideCount} guide file(s), ${recipeCount} recipe(s) → dist/docs`,
   );
 }
 

@@ -1,17 +1,17 @@
-import { BarChart as Component } from '@/components/BarChart/components/component';
-import { BarChartProps } from '@/components/BarChart/components/component.interface';
-import { BarChartBar } from '@/components/BarChart/components/bar/component';
-import { BarChartBarProps } from '@/components/BarChart/components/bar/component.interface';
-import { BarChartGrid } from '@/components/BarChart/components/grid/component';
-import { BarChartGridProps } from '@/components/BarChart/components/grid/component.interface';
-import { BarChartTooltip } from '@/components/BarChart/components/tooltip/component';
-import { BarChartTooltipProps } from '@/components/BarChart/components/tooltip/component.interface';
-import { BarChartTooltipContent } from '@/components/BarChart/components/tooltip-content/component';
-import { BarChartTooltipContentProps } from '@/components/BarChart/components/tooltip-content/component.interface';
-import { BarChartXAxis } from '@/components/BarChart/components/x-axis/component';
-import { BarChartXAxisProps } from '@/components/BarChart/components/x-axis/component.interface';
-import { BarChartYAxis } from '@/components/BarChart/components/y-axis/component';
-import { BarChartYAxisProps } from '@/components/BarChart/components/y-axis/component.interface';
+import type { BarChartProps } from '@/components/BarChart/components/BarChart';
+import { BarChart as Component } from '@/components/BarChart/components/BarChart';
+import type { BarChartBarProps } from '@/components/BarChart/components/BarChartBar';
+import { BarChartBar } from '@/components/BarChart/components/BarChartBar';
+import type { BarChartGridProps } from '@/components/BarChart/components/BarChartGrid';
+import { BarChartGrid } from '@/components/BarChart/components/BarChartGrid';
+import type { BarChartTooltipProps } from '@/components/BarChart/components/BarChartTooltip';
+import { BarChartTooltip } from '@/components/BarChart/components/BarChartTooltip';
+import type { BarChartTooltipContentProps } from '@/components/BarChart/components/BarChartTooltipContent';
+import { BarChartTooltipContent } from '@/components/BarChart/components/BarChartTooltipContent';
+import type { BarChartXAxisProps } from '@/components/BarChart/components/BarChartXAxis';
+import { BarChartXAxis } from '@/components/BarChart/components/BarChartXAxis';
+import type { BarChartYAxisProps } from '@/components/BarChart/components/BarChartYAxis';
+import { BarChartYAxis } from '@/components/BarChart/components/BarChartYAxis';
 
 export const BarChart = Object.assign(Component, {
   Bar: BarChartBar,

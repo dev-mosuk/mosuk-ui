@@ -1,21 +1,21 @@
-import { ComposedChart as Component } from '@/components/ComposedChart/components/component';
-import { ComposedChartProps } from '@/components/ComposedChart/components/component.interface';
-import { ComposedChartGrid } from '@/components/ComposedChart/components/grid/component';
-import { ComposedChartGridProps } from '@/components/ComposedChart/components/grid/component.interface';
-import { ComposedChartTooltip } from '@/components/ComposedChart/components/tooltip/component';
-import { ComposedChartTooltipProps } from '@/components/ComposedChart/components/tooltip/component.interface';
-import { ComposedChartTooltipContent } from '@/components/ComposedChart/components/tooltip-content/component';
-import { ComposedChartTooltipContentProps } from '@/components/ComposedChart/components/tooltip-content/component.interface';
-import { ComposedChartXAxis } from '@/components/ComposedChart/components/x-axis/component';
-import { ComposedChartXAxisProps } from '@/components/ComposedChart/components/x-axis/component.interface';
-import { ComposedChartYAxis } from '@/components/ComposedChart/components/y-axis/component';
-import { ComposedChartYAxisProps } from '@/components/ComposedChart/components/y-axis/component.interface';
-import { ComposedChartBar } from '@/components/ComposedChart/components/bar/component';
-import { ComposedChartBarProps } from '@/components/ComposedChart/components/bar/component.interface';
-import { ComposedChartLine } from '@/components/ComposedChart/components/line/component';
-import { ComposedChartLineProps } from '@/components/ComposedChart/components/line/component.interface';
-import { ComposedChartArea } from '@/components/ComposedChart/components/area/component';
-import { ComposedChartAreaProps } from '@/components/ComposedChart/components/area/component.interface';
+import type { ComposedChartProps } from '@/components/ComposedChart/components/ComposedChart';
+import { ComposedChart as Component } from '@/components/ComposedChart/components/ComposedChart';
+import type { ComposedChartAreaProps } from '@/components/ComposedChart/components/ComposedChartArea';
+import { ComposedChartArea } from '@/components/ComposedChart/components/ComposedChartArea';
+import type { ComposedChartBarProps } from '@/components/ComposedChart/components/ComposedChartBar';
+import { ComposedChartBar } from '@/components/ComposedChart/components/ComposedChartBar';
+import type { ComposedChartGridProps } from '@/components/ComposedChart/components/ComposedChartGrid';
+import { ComposedChartGrid } from '@/components/ComposedChart/components/ComposedChartGrid';
+import type { ComposedChartLineProps } from '@/components/ComposedChart/components/ComposedChartLine';
+import { ComposedChartLine } from '@/components/ComposedChart/components/ComposedChartLine';
+import type { ComposedChartTooltipProps } from '@/components/ComposedChart/components/ComposedChartTooltip';
+import { ComposedChartTooltip } from '@/components/ComposedChart/components/ComposedChartTooltip';
+import type { ComposedChartTooltipContentProps } from '@/components/ComposedChart/components/ComposedChartTooltipContent';
+import { ComposedChartTooltipContent } from '@/components/ComposedChart/components/ComposedChartTooltipContent';
+import type { ComposedChartXAxisProps } from '@/components/ComposedChart/components/ComposedChartXAxis';
+import { ComposedChartXAxis } from '@/components/ComposedChart/components/ComposedChartXAxis';
+import type { ComposedChartYAxisProps } from '@/components/ComposedChart/components/ComposedChartYAxis';
+import { ComposedChartYAxis } from '@/components/ComposedChart/components/ComposedChartYAxis';
 
 export const ComposedChart = Object.assign(Component, {
   Bar: ComposedChartBar,

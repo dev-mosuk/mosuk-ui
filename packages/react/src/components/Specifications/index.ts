@@ -1,13 +1,13 @@
-import { Specifications as Component } from '@/components/Specifications/components/component';
-import type { SpecificationsProps } from '@/components/Specifications/components/component.interface';
-import { SpecificationsItem } from '@/components/Specifications/components/item/component';
-import type { SpecificationsItemProps } from '@/components/Specifications/components/item/component.interface';
-import { SpecificationsItemSeparator } from '@/components/Specifications/components/item-separator/component';
-import type { SpecificationsItemSeparatorProps } from '@/components/Specifications/components/item-separator/component.interface';
-import { SpecificationsItemTerm } from '@/components/Specifications/components/item-term/component';
-import type { SpecificationsItemTermProps } from '@/components/Specifications/components/item-term/component.interface';
-import { SpecificationsItemValue } from '@/components/Specifications/components/item-value/component';
-import type { SpecificationsItemValueProps } from '@/components/Specifications/components/item-value/component.interface';
+import { Specifications as Component } from '@/components/Specifications/components/Specifications';
+import type { SpecificationsProps } from '@/components/Specifications/components/Specifications';
+import { SpecificationsItem } from '@/components/Specifications/components/SpecificationsItem';
+import type { SpecificationsItemProps } from '@/components/Specifications/components/SpecificationsItem';
+import { SpecificationsItemSeparator } from '@/components/Specifications/components/SpecificationsItemSeparator';
+import type { SpecificationsItemSeparatorProps } from '@/components/Specifications/components/SpecificationsItemSeparator';
+import { SpecificationsItemTerm } from '@/components/Specifications/components/SpecificationsItemTerm';
+import type { SpecificationsItemTermProps } from '@/components/Specifications/components/SpecificationsItemTerm';
+import { SpecificationsItemValue } from '@/components/Specifications/components/SpecificationsItemValue';
+import type { SpecificationsItemValueProps } from '@/components/Specifications/components/SpecificationsItemValue';
 
 export const Specifications = Object.assign(Component, {
   Item: Object.assign(SpecificationsItem, {

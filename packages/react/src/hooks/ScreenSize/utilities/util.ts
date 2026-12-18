@@ -3,7 +3,7 @@ import {
   SCREEN_SIZE_ORDER,
 } from '@/hooks/ScreenSize/constants/hook.constants';
 import { ScreenSize } from '@/hooks/ScreenSize/enums/hook.enums';
-import type { UseScreenSizeProps } from '@/hooks/ScreenSize/hooks/hook.interface';
+import type { UseScreenSizeProps } from '@/hooks/ScreenSize/useScreenSize.hook';
 
 export function resolveScreenSizeWidth(width: number): ScreenSize {
   let result = ScreenSize.TwoXs;

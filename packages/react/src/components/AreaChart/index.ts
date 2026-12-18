@@ -1,17 +1,17 @@
-import { AreaChart as Component } from '@/components/AreaChart/components/component';
-import { AreaChartProps } from '@/components/AreaChart/components/component.interface';
-import { AreaChartGrid } from '@/components/AreaChart/components/grid/component';
-import { AreaChartGridProps } from '@/components/AreaChart/components/grid/component.interface';
-import { AreaChartTooltip } from '@/components/AreaChart/components/tooltip/component';
-import { AreaChartTooltipProps } from '@/components/AreaChart/components/tooltip/component.interface';
-import { AreaChartTooltipContent } from '@/components/AreaChart/components/tooltip-content/component';
-import { AreaChartTooltipContentProps } from '@/components/AreaChart/components/tooltip-content/component.interface';
-import { AreaChartXAxis } from '@/components/AreaChart/components/x-axis/component';
-import { AreaChartXAxisProps } from '@/components/AreaChart/components/x-axis/component.interface';
-import { AreaChartYAxis } from '@/components/AreaChart/components/y-axis/component';
-import { AreaChartYAxisProps } from '@/components/AreaChart/components/y-axis/component.interface';
-import { AreaChartArea } from '@/components/AreaChart/components/area/component';
-import { AreaChartAreaProps } from '@/components/AreaChart/components/area/component.interface';
+import type { AreaChartProps } from '@/components/AreaChart/components/AreaChart';
+import { AreaChart as Component } from '@/components/AreaChart/components/AreaChart';
+import type { AreaChartAreaProps } from '@/components/AreaChart/components/AreaChartArea';
+import { AreaChartArea } from '@/components/AreaChart/components/AreaChartArea';
+import type { AreaChartGridProps } from '@/components/AreaChart/components/AreaChartGrid';
+import { AreaChartGrid } from '@/components/AreaChart/components/AreaChartGrid';
+import type { AreaChartTooltipProps } from '@/components/AreaChart/components/AreaChartTooltip';
+import { AreaChartTooltip } from '@/components/AreaChart/components/AreaChartTooltip';
+import type { AreaChartTooltipContentProps } from '@/components/AreaChart/components/AreaChartTooltipContent';
+import { AreaChartTooltipContent } from '@/components/AreaChart/components/AreaChartTooltipContent';
+import type { AreaChartXAxisProps } from '@/components/AreaChart/components/AreaChartXAxis';
+import { AreaChartXAxis } from '@/components/AreaChart/components/AreaChartXAxis';
+import type { AreaChartYAxisProps } from '@/components/AreaChart/components/AreaChartYAxis';
+import { AreaChartYAxis } from '@/components/AreaChart/components/AreaChartYAxis';
 
 export const AreaChart = Object.assign(Component, {
   Area: AreaChartArea,

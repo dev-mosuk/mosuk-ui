@@ -1,10 +1,10 @@
-import { Textarea as Component } from '@/components/Textarea/components/component';
-import type { TextareaProps } from '@/components/Textarea/components/component.interface';
+import { Textarea as Component } from '@/components/Textarea/components/Textarea';
+import type { TextareaProps } from '@/components/Textarea/components/Textarea';
 import {
   TextareaAnimation,
   TextareaPress,
   TextareaVariant,
-} from '@/components/Textarea/enums/component.enums';
+} from '@/components/Textarea/enums/Textarea.enums';
 
 export const Textarea = Object.assign(Component, {
   ENUMS: {

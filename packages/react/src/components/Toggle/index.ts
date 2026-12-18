@@ -1,10 +1,10 @@
-import { ToggleButton } from '@/components/Toggle/components/button/component';
-import { ToggleButtonProps } from '@/components/Toggle/components/button/component.interface';
-import { Toggle as Component } from '@/components/Toggle/components/component';
-import type { ToggleProps } from '@/components/Toggle/components/component.interface';
-import { ToggleIndicator } from '@/components/Toggle/components/indicator/component';
-import { ToggleIndicatorProps } from '@/components/Toggle/components/indicator/component.interface';
-import { ToggleVariant } from '@/components/Toggle/enums/component.enums';
+import { ToggleButton } from '@/components/Toggle/components/ToggleButton';
+import type { ToggleButtonProps } from '@/components/Toggle/components/ToggleButton';
+import { Toggle as Component } from '@/components/Toggle/components/Toggle';
+import type { ToggleProps } from '@/components/Toggle/components/Toggle';
+import { ToggleIndicator } from '@/components/Toggle/components/ToggleIndicator';
+import type { ToggleIndicatorProps } from '@/components/Toggle/components/ToggleIndicator';
+import { ToggleVariant } from '@/components/Toggle/enums/Toggle.enums';
 
 export const Toggle = Object.assign(Component, {
   Button: ToggleButton,

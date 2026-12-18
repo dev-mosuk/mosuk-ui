@@ -1,9 +1,9 @@
-import { Resizable as Component } from '@/layout/Resizable/components/component';
-import type { ResizableProps } from '@/layout/Resizable/components/component.interface';
-import { ResizableHandle } from '@/layout/Resizable/components/handle/component';
-import type { ResizableHandleProps } from '@/layout/Resizable/components/handle/component.interface';
-import { ResizablePanel } from '@/layout/Resizable/components/panel/component';
-import type { ResizablePanelProps } from '@/layout/Resizable/components/panel/component.interface';
+import { Resizable as Component } from '@/layout/Resizable/components/Resizable';
+import type { ResizableProps } from '@/layout/Resizable/components/Resizable';
+import { ResizableHandle } from '@/layout/Resizable/components/ResizableHandle';
+import type { ResizableHandleProps } from '@/layout/Resizable/components/ResizableHandle';
+import { ResizablePanel } from '@/layout/Resizable/components/ResizablePanel';
+import type { ResizablePanelProps } from '@/layout/Resizable/components/ResizablePanel';
 
 export { useGroupRef, usePanelRef } from 'react-resizable-panels';
 

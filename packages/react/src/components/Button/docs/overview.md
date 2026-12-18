@@ -140,6 +140,10 @@ export function Saving({ isSaving }: { isSaving: boolean }) {
 
 Только layout снаружи сетки: `w-full`, `ml-auto`, позиционирование. Не перекрашивайте host utility-классами вместо `variant`.
 
+## Recipes
+
+- [App shell](https://ui.mosuk.ru/recipes/app-shell) — кнопка collapse sidebar в Resizable. Исходник: `docs/recipes/app-shell.md` (`get_docs`).
+
 ## API
 
 Публичная часть: `Button` (`ButtonProps<C>`).

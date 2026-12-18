@@ -1,5 +1,5 @@
-import { StorageLocalService } from '@/services/StorageLocal/service';
-import type { StorageLocalServiceInterface } from '@/services/StorageLocal/service.interface';
+import { StorageLocalService } from '@/services/StorageLocal/StorageLocal.service';
+import type { StorageLocalServiceInterface } from '@/services/StorageLocal/StorageLocal.service';
 
 export const storageLocalService = StorageLocalService.getInstance();
 

@@ -1,6 +1,6 @@
-import { useTheme as BaseUseTheme } from '@/hooks/Theme/hook';
-import type { UseThemeProps } from '@/hooks/Theme/hook.interface';
-import { Theme } from '@/providers/Theme/provider.enums';
+import { useTheme as BaseUseTheme } from '@/hooks/Theme/useTheme.hook';
+import type { UseThemeProps } from '@/hooks/Theme/useTheme.hook';
+import { Theme } from '@/providers/Theme/enums/Theme.enums';
 
 export const useTheme = Object.assign(BaseUseTheme, {
   ENUMS: {

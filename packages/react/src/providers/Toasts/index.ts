@@ -1,5 +1,5 @@
-import { ToastsProvider as BaseToastsProvider } from '@/providers/Toasts/provider';
-import type { ToastsProviderProps } from '@/providers/Toasts/provider.interface';
+import { ToastsProvider as BaseToastsProvider } from '@/providers/Toasts/Toasts.provider';
+import type { ToastsProviderProps } from '@/providers/Toasts/Toasts.provider';
 import { createElement } from 'react';
 
 export const ToastsProvider = (props: ToastsProviderProps) => {

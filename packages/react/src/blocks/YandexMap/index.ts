@@ -1,18 +1,18 @@
-import { YandexMap as Component } from '@/blocks/YandexMap/components/component';
-import type { YandexMapProps } from '@/blocks/YandexMap/components/component.interface';
-import { YandexMapControlsZoomMinus } from '@/blocks/YandexMap/components/controls-zoom-minus/component';
-import type { YandexMapControlsZoomMinusProps } from '@/blocks/YandexMap/components/controls-zoom-minus/component.interface';
-import { YandexMapControlsZoomPlus } from '@/blocks/YandexMap/components/controls-zoom-plus/component';
-import type { YandexMapControlsZoomPlusProps } from '@/blocks/YandexMap/components/controls-zoom-plus/component.interface';
-import type { YandexMapControlsZoomProps } from '@/blocks/YandexMap/components/controls-zoom/component.interface';
-import { YandexMapDefaultFeaturesLayer } from '@/blocks/YandexMap/components/default-features-layer/component';
-import type { YandexMapDefaultFeaturesLayerProps } from '@/blocks/YandexMap/components/default-features-layer/component.interface';
-import { YandexMapDefaultSchemeLayer } from '@/blocks/YandexMap/components/default-scheme-layer/component';
-import type { YandexMapDefaultSchemeLayerProps } from '@/blocks/YandexMap/components/default-scheme-layer/component.interface';
-import { YandexMapFeature } from '@/blocks/YandexMap/components/feature/component';
-import type { YandexMapFeatureProps } from '@/blocks/YandexMap/components/feature/component.interface';
-import { YandexMapMarker } from '@/blocks/YandexMap/components/marker/component';
-import type { YandexMapMarkerProps } from '@/blocks/YandexMap/components/marker/component.interface';
+import { YandexMap as Component } from '@/blocks/YandexMap/components/YandexMap';
+import type { YandexMapProps } from '@/blocks/YandexMap/components/YandexMap';
+import { YandexMapControlsZoomMinus } from '@/blocks/YandexMap/components/YandexMapControlsZoomMinus';
+import type { YandexMapControlsZoomMinusProps } from '@/blocks/YandexMap/components/YandexMapControlsZoomMinus';
+import { YandexMapControlsZoomPlus } from '@/blocks/YandexMap/components/YandexMapControlsZoomPlus';
+import type { YandexMapControlsZoomPlusProps } from '@/blocks/YandexMap/components/YandexMapControlsZoomPlus';
+import type { YandexMapControlsZoomProps } from '@/blocks/YandexMap/components/YandexMapControlsZoom';
+import { YandexMapDefaultFeaturesLayer } from '@/blocks/YandexMap/components/YandexMapDefaultFeaturesLayer';
+import type { YandexMapDefaultFeaturesLayerProps } from '@/blocks/YandexMap/components/YandexMapDefaultFeaturesLayer';
+import { YandexMapDefaultSchemeLayer } from '@/blocks/YandexMap/components/YandexMapDefaultSchemeLayer';
+import type { YandexMapDefaultSchemeLayerProps } from '@/blocks/YandexMap/components/YandexMapDefaultSchemeLayer';
+import { YandexMapFeature } from '@/blocks/YandexMap/components/YandexMapFeature';
+import type { YandexMapFeatureProps } from '@/blocks/YandexMap/components/YandexMapFeature';
+import { YandexMapMarker } from '@/blocks/YandexMap/components/YandexMapMarker';
+import type { YandexMapMarkerProps } from '@/blocks/YandexMap/components/YandexMapMarker';
 
 export const YandexMap = Object.assign(Component, {
   Default: {

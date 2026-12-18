@@ -1,4 +1,1 @@
-export enum Theme {
-  Light = 'light',
-  Dark = 'dark',
-}
+export { Theme } from '@/providers/Theme/enums/Theme.enums';

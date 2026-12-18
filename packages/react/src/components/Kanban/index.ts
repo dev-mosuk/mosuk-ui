@@ -1,36 +1,36 @@
-import { Kanban as Component } from '@/components/Kanban/components/component';
-import type { KanbanProps } from '@/components/Kanban/components/component.interface';
-import { KanbanCardHandle } from '@/components/Kanban/components/card-handle/component';
-import type { KanbanCardHandleProps } from '@/components/Kanban/components/card-handle/component.interface';
-import { KanbanCardList } from '@/components/Kanban/components/card-list/component';
-import type { KanbanCardListProps } from '@/components/Kanban/components/card-list/component.interface';
-import { KanbanCard } from '@/components/Kanban/components/card/component';
-import type { KanbanCardProps } from '@/components/Kanban/components/card/component.interface';
-import { KanbanColumnBody } from '@/components/Kanban/components/column-body/component';
-import type { KanbanColumnBodyProps } from '@/components/Kanban/components/column-body/component.interface';
-import { KanbanColumnHeaderActions } from '@/components/Kanban/components/column-header-actions/component';
-import type { KanbanColumnHeaderActionsProps } from '@/components/Kanban/components/column-header-actions/component.interface';
-import { KanbanColumnHeaderCount } from '@/components/Kanban/components/column-header-count/component';
-import type { KanbanColumnHeaderCountProps } from '@/components/Kanban/components/column-header-count/component.interface';
-import { KanbanColumnHeader } from '@/components/Kanban/components/column-header/component';
-import type { KanbanColumnHeaderProps } from '@/components/Kanban/components/column-header/component.interface';
-import { KanbanColumn } from '@/components/Kanban/components/column/component';
-import type { KanbanColumnProps } from '@/components/Kanban/components/column/component.interface';
-import { KanbanDropIndicator } from '@/components/Kanban/components/drop-indicator/component';
-import type { KanbanDropIndicatorProps } from '@/components/Kanban/components/drop-indicator/component.interface';
-import { KanbanEmpty } from '@/components/Kanban/components/empty/component';
-import type { KanbanEmptyProps } from '@/components/Kanban/components/empty/component.interface';
-import { KanbanOverlay } from '@/components/Kanban/components/overlay/component';
-import type { KanbanOverlayProps } from '@/components/Kanban/components/overlay/component.interface';
+import { Kanban as Component } from '@/components/Kanban/components/Kanban';
+import type { KanbanProps } from '@/components/Kanban/components/Kanban';
+import { KanbanCardHandle } from '@/components/Kanban/components/KanbanCardHandle';
+import type { KanbanCardHandleProps } from '@/components/Kanban/components/KanbanCardHandle';
+import { KanbanCardList } from '@/components/Kanban/components/KanbanCardList';
+import type { KanbanCardListProps } from '@/components/Kanban/components/KanbanCardList';
+import { KanbanCard } from '@/components/Kanban/components/KanbanCard';
+import type { KanbanCardProps } from '@/components/Kanban/components/KanbanCard';
+import { KanbanColumnBody } from '@/components/Kanban/components/KanbanColumnBody';
+import type { KanbanColumnBodyProps } from '@/components/Kanban/components/KanbanColumnBody';
+import { KanbanColumnHeaderActions } from '@/components/Kanban/components/KanbanColumnHeaderActions';
+import type { KanbanColumnHeaderActionsProps } from '@/components/Kanban/components/KanbanColumnHeaderActions';
+import { KanbanColumnHeaderCount } from '@/components/Kanban/components/KanbanColumnHeaderCount';
+import type { KanbanColumnHeaderCountProps } from '@/components/Kanban/components/KanbanColumnHeaderCount';
+import { KanbanColumnHeader } from '@/components/Kanban/components/KanbanColumnHeader';
+import type { KanbanColumnHeaderProps } from '@/components/Kanban/components/KanbanColumnHeader';
+import { KanbanColumn } from '@/components/Kanban/components/KanbanColumn';
+import type { KanbanColumnProps } from '@/components/Kanban/components/KanbanColumn';
+import { KanbanDropIndicator } from '@/components/Kanban/components/KanbanDropIndicator';
+import type { KanbanDropIndicatorProps } from '@/components/Kanban/components/KanbanDropIndicator';
+import { KanbanEmpty } from '@/components/Kanban/components/KanbanEmpty';
+import type { KanbanEmptyProps } from '@/components/Kanban/components/KanbanEmpty';
+import { KanbanOverlay } from '@/components/Kanban/components/KanbanOverlay';
+import type { KanbanOverlayProps } from '@/components/Kanban/components/KanbanOverlay';
 import {
   useKanban,
   useKanbanColumn,
-} from '@/components/Kanban/hooks/hook';
+} from '@/components/Kanban/hooks/useKanban.hook';
 import type {
   UseKanbanColumnReturn,
   UseKanbanProps,
   UseKanbanReturn,
-} from '@/components/Kanban/hooks/hook.interface';
+} from '@/components/Kanban/hooks/useKanban.hook';
 
 export { useKanban, useKanbanColumn };
 export type { UseKanbanColumnReturn, UseKanbanProps, UseKanbanReturn };

@@ -1,14 +1,14 @@
-import { Fieldset as Component } from '@/components/Fieldset/components/component';
-import type { FieldsetProps } from '@/components/Fieldset/components/component.interface';
-import { FieldsetFieldInput } from '@/components/Fieldset/components/field-input/component';
-import { FieldsetFieldInputProps } from '@/components/Fieldset/components/field-input/component.interface';
-import { FieldsetFieldLabel } from '@/components/Fieldset/components/field-label/component';
-import { FieldsetFieldLabelProps } from '@/components/Fieldset/components/field-label/component.interface';
-import { FieldsetField } from '@/components/Fieldset/components/field/component';
-import { FieldsetFieldProps } from '@/components/Fieldset/components/field/component.interface';
-import { FieldsetHint } from '@/components/Fieldset/components/hint/component';
-import { FieldsetHintType } from '@/components/Fieldset/components/hint/component.enums';
-import { FieldsetHintProps } from '@/components/Fieldset/components/hint/component.interface';
+import { Fieldset as Component } from '@/components/Fieldset/components/Fieldset';
+import type { FieldsetProps } from '@/components/Fieldset/components/Fieldset';
+import { FieldsetFieldInput } from '@/components/Fieldset/components/FieldsetFieldInput';
+import { FieldsetFieldInputProps } from '@/components/Fieldset/components/FieldsetFieldInput';
+import { FieldsetFieldLabel } from '@/components/Fieldset/components/FieldsetFieldLabel';
+import { FieldsetFieldLabelProps } from '@/components/Fieldset/components/FieldsetFieldLabel';
+import { FieldsetField } from '@/components/Fieldset/components/FieldsetField';
+import { FieldsetFieldProps } from '@/components/Fieldset/components/FieldsetField';
+import { FieldsetHint } from '@/components/Fieldset/components/FieldsetHint';
+import { FieldsetHintType } from '@/components/Fieldset/enums/Fieldset.enums';
+import { FieldsetHintProps } from '@/components/Fieldset/components/FieldsetHint';
 
 export const Fieldset = Object.assign(Component, {
   Field: Object.assign(FieldsetField, {

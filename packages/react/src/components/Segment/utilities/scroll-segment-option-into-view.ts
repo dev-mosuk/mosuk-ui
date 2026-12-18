@@ -1,4 +1,4 @@
-import type { SegmentOrientation } from '@/components/Segment/components/component.interface';
+import type { SegmentOrientation } from '@/components/Segment/components/Segment';
 
 export type ScrollSegmentIntoViewBehavior = 'auto' | 'smooth';
 

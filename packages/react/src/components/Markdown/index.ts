@@ -1,5 +1,5 @@
-import { Markdown as Component } from '@/components/Markdown/components/component';
-import type { MarkdownProps } from '@/components/Markdown/components/component.interface';
+import { Markdown as Component } from '@/components/Markdown/components/Markdown';
+import type { MarkdownProps } from '@/components/Markdown/components/Markdown';
 
 export const Markdown = Component;
 

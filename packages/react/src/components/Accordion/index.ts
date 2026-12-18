@@ -1,12 +1,12 @@
-import { Accordion as BaseAccordion } from '@/components/Accordion/components/component';
-import type { AccordionProps } from '@/components/Accordion/components/component.interface';
-import { AccordionContent as BaseAccordionContent } from '@/components/Accordion/components/content/component';
-import type { AccordionContentProps } from '@/components/Accordion/components/content/component.interface';
-import { AccordionHeader as BaseAccordionHeader } from '@/components/Accordion/components/header/component';
-import type { AccordionHeaderProps } from '@/components/Accordion/components/header/component.interface';
-import { AccordionItem as BaseAccordionItem } from '@/components/Accordion/components/item/component';
-import type { AccordionItemProps } from '@/components/Accordion/components/item/component.interface';
-import { AccordionContentVariant } from '@/components/Accordion/enums/component.enums';
+import { Accordion as BaseAccordion } from '@/components/Accordion/components/Accordion';
+import type { AccordionProps } from '@/components/Accordion/components/Accordion';
+import { AccordionContent as BaseAccordionContent } from '@/components/Accordion/components/AccordionContent';
+import type { AccordionContentProps } from '@/components/Accordion/components/AccordionContent';
+import { AccordionHeader as BaseAccordionHeader } from '@/components/Accordion/components/AccordionHeader';
+import type { AccordionHeaderProps } from '@/components/Accordion/components/AccordionHeader';
+import { AccordionItem as BaseAccordionItem } from '@/components/Accordion/components/AccordionItem';
+import type { AccordionItemProps } from '@/components/Accordion/components/AccordionItem';
+import { AccordionContentVariant } from '@/components/Accordion/enums/Accordion.enums';
 
 export const Accordion = Object.assign(BaseAccordion, {
   Item: BaseAccordionItem,

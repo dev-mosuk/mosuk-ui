@@ -79,7 +79,11 @@ import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
 
 ## API
 
-Таблицы на docs-сайте (секция API). Типы — `*.interface.ts` и namespace в `index.ts`.
+Таблицы на docs-сайте (секция API). Типы — namespace в `index.ts`.
+
+## Recipes
+
+- [App shell](https://ui.mosuk.ru/recipes/app-shell) — ScrollShadow в Resizable panes. Исходник: `docs/recipes/app-shell.md` (`get_docs`).
 
 ## Accessibility
 

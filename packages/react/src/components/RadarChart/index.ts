@@ -1,17 +1,17 @@
-import { RadarChart as Component } from '@/components/RadarChart/components/component';
-import { RadarChartProps } from '@/components/RadarChart/components/component.interface';
-import { RadarChartAngleAxis } from '@/components/RadarChart/components/angle-axis/component';
-import { RadarChartAngleAxisProps } from '@/components/RadarChart/components/angle-axis/component.interface';
-import { RadarChartGrid } from '@/components/RadarChart/components/grid/component';
-import { RadarChartGridProps } from '@/components/RadarChart/components/grid/component.interface';
-import { RadarChartRadar } from '@/components/RadarChart/components/radar/component';
-import { RadarChartRadarProps } from '@/components/RadarChart/components/radar/component.interface';
-import { RadarChartRadiusAxis } from '@/components/RadarChart/components/radius-axis/component';
-import { RadarChartRadiusAxisProps } from '@/components/RadarChart/components/radius-axis/component.interface';
-import { RadarChartTooltip } from '@/components/RadarChart/components/tooltip/component';
-import { RadarChartTooltipProps } from '@/components/RadarChart/components/tooltip/component.interface';
-import { RadarChartTooltipContent } from '@/components/RadarChart/components/tooltip-content/component';
-import { RadarChartTooltipContentProps } from '@/components/RadarChart/components/tooltip-content/component.interface';
+import type { RadarChartProps } from '@/components/RadarChart/components/RadarChart';
+import { RadarChart as Component } from '@/components/RadarChart/components/RadarChart';
+import type { RadarChartAngleAxisProps } from '@/components/RadarChart/components/RadarChartAngleAxis';
+import { RadarChartAngleAxis } from '@/components/RadarChart/components/RadarChartAngleAxis';
+import type { RadarChartGridProps } from '@/components/RadarChart/components/RadarChartGrid';
+import { RadarChartGrid } from '@/components/RadarChart/components/RadarChartGrid';
+import type { RadarChartRadarProps } from '@/components/RadarChart/components/RadarChartRadar';
+import { RadarChartRadar } from '@/components/RadarChart/components/RadarChartRadar';
+import type { RadarChartRadiusAxisProps } from '@/components/RadarChart/components/RadarChartRadiusAxis';
+import { RadarChartRadiusAxis } from '@/components/RadarChart/components/RadarChartRadiusAxis';
+import type { RadarChartTooltipProps } from '@/components/RadarChart/components/RadarChartTooltip';
+import { RadarChartTooltip } from '@/components/RadarChart/components/RadarChartTooltip';
+import type { RadarChartTooltipContentProps } from '@/components/RadarChart/components/RadarChartTooltipContent';
+import { RadarChartTooltipContent } from '@/components/RadarChart/components/RadarChartTooltipContent';
 
 export const RadarChart = Object.assign(Component, {
   Radar: RadarChartRadar,

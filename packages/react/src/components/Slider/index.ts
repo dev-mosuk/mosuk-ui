@@ -1,16 +1,16 @@
-import { Slider as Component } from '@/components/Slider/components/component';
-import { SliderProps } from '@/components/Slider/components/component.interface';
-import { SliderIndicator } from '@/components/Slider/components/indicator/component';
-import { SliderIndicatorProps } from '@/components/Slider/components/indicator/component.interface';
-import { SliderSteps } from '@/components/Slider/components/steps/component';
-import { SliderStepsProps } from '@/components/Slider/components/steps/component.interface';
-import { SliderThumb } from '@/components/Slider/components/thumb/component';
-import { SliderThumbProps } from '@/components/Slider/components/thumb/component.interface';
-import { SliderTrack } from '@/components/Slider/components/track/component';
-import { SliderTrackProps } from '@/components/Slider/components/track/component.interface';
-import { SliderValue } from '@/components/Slider/components/value/component';
-import { SliderValueProps } from '@/components/Slider/components/value/component.interface';
-import { SliderVariant } from '@/components/Slider/enums/component.enums';
+import { Slider as Component } from '@/components/Slider/components/Slider';
+import type { SliderProps } from '@/components/Slider/components/Slider';
+import { SliderIndicator } from '@/components/Slider/components/SliderIndicator';
+import type { SliderIndicatorProps } from '@/components/Slider/components/SliderIndicator';
+import { SliderSteps } from '@/components/Slider/components/SliderSteps';
+import type { SliderStepsProps } from '@/components/Slider/components/SliderSteps';
+import { SliderThumb } from '@/components/Slider/components/SliderThumb';
+import type { SliderThumbProps } from '@/components/Slider/components/SliderThumb';
+import { SliderTrack } from '@/components/Slider/components/SliderTrack';
+import type { SliderTrackProps } from '@/components/Slider/components/SliderTrack';
+import { SliderValue } from '@/components/Slider/components/SliderValue';
+import type { SliderValueProps } from '@/components/Slider/components/SliderValue';
+import { SliderVariant } from '@/components/Slider/enums/Slider.enums';
 
 export const Slider = Object.assign(Component, {
   Value: SliderValue,

@@ -1,9 +1,9 @@
-import { Close } from '@/components/Toast/components/close/component';
-import { CloseProps } from '@/components/Toast/components/close/component.interface';
-import { ToastRoot } from '@/components/Toast/components/component';
-import type { ToastProps } from '@/components/Toast/components/component.interface';
-import { Item } from '@/components/Toast/components/item/component';
-import type { ToastItemProps } from '@/components/Toast/components/item/component.interface';
+import { Close } from '@/components/Toast/components/ToastClose';
+import { CloseProps } from '@/components/Toast/components/ToastClose';
+import { ToastRoot } from '@/components/Toast/components/Toast';
+import type { ToastProps } from '@/components/Toast/components/Toast';
+import { Item } from '@/components/Toast/components/ToastItem';
+import type { ToastItemProps } from '@/components/Toast/components/ToastItem';
 
 export const Toast = Object.assign(ToastRoot, {
   Close: Close,

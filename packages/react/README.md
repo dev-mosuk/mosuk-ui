@@ -2,7 +2,8 @@
 
 - [ui.mosuk.ru](https://ui.mosuk.ru/) — документация и примеры
 - [UI for Agents](https://ui.mosuk.ru/overview/mcp-server) — MCP, llms.txt, AGENTS
-- MCP: `https://ui.mosuk.ru/api/mcp` (local docs: `/api/mcp`)
+- MCP stdio: `npx -y --package mosuk-ui mosuk-ui-mcp`
+- MCP HTTP: `https://ui.mosuk.ru/api/mcp` (local docs: `/api/mcp`)
 - [dev.mosuk.ru](https://dev.mosuk.ru/) — наш сайт, занимаемся разработкой web-приложений
 
 ## Философия
@@ -50,12 +51,14 @@ Legacy kebab import (`mosuk-ui/components/button`) резолвится чере
 После install читай в корне пакета:
 
 1. `AGENTS.md` — карта + DoD
-2. `docs/llms.txt` — оглавление
-3. `docs/components/<Feature>.md` — дока фичи (+ Demo)
+2. `DESIGN.md` / `COMPOSITION.md` — токены и children-контракт
+3. `docs/llms.txt` — оглавление
+4. `docs/components/<Feature>.md` — дока фичи (+ Demo)
+5. `docs/recipes/` — связки фич (App shell)
 
 Не путать с `.cursor/` — это только для разработки кита.
 
-MCP tools: `list_components`, `get_component`, `get_component_guide`, `get_component_docs`, …
+MCP tools: `list_components`, `get_component`, `get_component_guide`, `get_component_docs`, `get_component_source`, `get_component_styles`, `get_theme_variables`, …
 
 ## Разработка
 

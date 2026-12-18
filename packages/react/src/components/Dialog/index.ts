@@ -1,22 +1,22 @@
-import { DialogClose } from '@/components/Dialog/components/close/component';
-import { DialogCloseProps } from '@/components/Dialog/components/close/component.interface';
-import { Dialog as Component } from '@/components/Dialog/components/component';
-import { DialogProps as ComponentProps } from '@/components/Dialog/components/component.interface';
-import { DialogOpen } from '@/components/Dialog/components/open/component';
-import { DialogOpenProps } from '@/components/Dialog/components/open/component.interface';
-import { DialogViewportBackdrop } from '@/components/Dialog/components/viewport-backdrop/component';
-import { DialogViewportBackdropProps } from '@/components/Dialog/components/viewport-backdrop/component.interface';
-import { DialogViewportPopupBody } from '@/components/Dialog/components/viewport-popup-body/component';
-import { DialogViewportPopupBodyProps } from '@/components/Dialog/components/viewport-popup-body/component.interface';
-import { DialogViewportPopupFooter } from '@/components/Dialog/components/viewport-popup-footer/component';
-import { DialogViewportPopupFooterProps } from '@/components/Dialog/components/viewport-popup-footer/component.interface';
-import { DialogViewportPopupHeader } from '@/components/Dialog/components/viewport-popup-header/component';
-import { DialogViewportPopupHeaderProps } from '@/components/Dialog/components/viewport-popup-header/component.interface';
-import { DialogViewportPopup } from '@/components/Dialog/components/viewport-popup/component';
-import { DialogViewportPopupProps } from '@/components/Dialog/components/viewport-popup/component.interface';
-import { DialogViewport } from '@/components/Dialog/components/viewport/component';
-import { DialogViewportProps } from '@/components/Dialog/components/viewport/component.interface';
-import { DialogVariant } from '@/components/Dialog/enums/component.enums';
+import { DialogClose } from '@/components/Dialog/components/DialogClose';
+import type { DialogCloseProps } from '@/components/Dialog/components/DialogClose';
+import { Dialog as Component } from '@/components/Dialog/components/Dialog';
+import type { DialogProps as ComponentProps } from '@/components/Dialog/components/Dialog';
+import { DialogOpen } from '@/components/Dialog/components/DialogOpen';
+import type { DialogOpenProps } from '@/components/Dialog/components/DialogOpen';
+import { DialogViewportBackdrop } from '@/components/Dialog/components/DialogViewportBackdrop';
+import type { DialogViewportBackdropProps } from '@/components/Dialog/components/DialogViewportBackdrop';
+import { DialogViewportPopupBody } from '@/components/Dialog/components/DialogViewportPopupBody';
+import type { DialogViewportPopupBodyProps } from '@/components/Dialog/components/DialogViewportPopupBody';
+import { DialogViewportPopupFooter } from '@/components/Dialog/components/DialogViewportPopupFooter';
+import type { DialogViewportPopupFooterProps } from '@/components/Dialog/components/DialogViewportPopupFooter';
+import { DialogViewportPopupHeader } from '@/components/Dialog/components/DialogViewportPopupHeader';
+import type { DialogViewportPopupHeaderProps } from '@/components/Dialog/components/DialogViewportPopupHeader';
+import { DialogViewportPopup } from '@/components/Dialog/components/DialogViewportPopup';
+import type { DialogViewportPopupProps } from '@/components/Dialog/components/DialogViewportPopup';
+import { DialogViewport } from '@/components/Dialog/components/DialogViewport';
+import type { DialogViewportProps } from '@/components/Dialog/components/DialogViewport';
+import { DialogVariant } from '@/components/Dialog/enums/Dialog.enums';
 
 export const Dialog = Object.assign(Component, {
   Open: DialogOpen,

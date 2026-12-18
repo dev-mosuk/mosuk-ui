@@ -1,21 +1,21 @@
-import { Swiper as Component } from '@/components/Swiper/components/component';
-import { SwiperProps as ComponentProps } from '@/components/Swiper/components/component.interface';
-import { SwiperHover } from '@/components/Swiper/components/hover/component';
-import { SwiperHoverProps } from '@/components/Swiper/components/hover/component.interface';
-import { SwiperNavigationDot } from '@/components/Swiper/components/navigation-dot/component';
-import { SwiperNavigationDotProps } from '@/components/Swiper/components/navigation-dot/component.interface';
-import { SwiperNavigation } from '@/components/Swiper/components/navigation/component';
-import { SwiperNavigationProps } from '@/components/Swiper/components/navigation/component.interface';
-import { SwiperNext } from '@/components/Swiper/components/next/component';
-import { SwiperNextProps } from '@/components/Swiper/components/next/component.interface';
-import { SwiperPrev } from '@/components/Swiper/components/prev/component';
-import { SwiperPrevProps } from '@/components/Swiper/components/prev/component.interface';
-import { SwiperSlide } from '@/components/Swiper/components/slide/component';
-import { SwiperSlideProps } from '@/components/Swiper/components/slide/component.interface';
+import { Swiper as Component } from '@/components/Swiper/components/Swiper';
+import type { SwiperProps as ComponentProps } from '@/components/Swiper/components/Swiper';
+import { SwiperHover } from '@/components/Swiper/components/SwiperHover';
+import type { SwiperHoverProps } from '@/components/Swiper/components/SwiperHover';
+import { SwiperNavigationDot } from '@/components/Swiper/components/SwiperNavigationDot';
+import type { SwiperNavigationDotProps } from '@/components/Swiper/components/SwiperNavigationDot';
+import { SwiperNavigation } from '@/components/Swiper/components/SwiperNavigation';
+import type { SwiperNavigationProps } from '@/components/Swiper/components/SwiperNavigation';
+import { SwiperNext } from '@/components/Swiper/components/SwiperNext';
+import type { SwiperNextProps } from '@/components/Swiper/components/SwiperNext';
+import { SwiperPrev } from '@/components/Swiper/components/SwiperPrev';
+import type { SwiperPrevProps } from '@/components/Swiper/components/SwiperPrev';
+import { SwiperSlide } from '@/components/Swiper/components/SwiperSlide';
+import type { SwiperSlideProps } from '@/components/Swiper/components/SwiperSlide';
 import {
   SwiperOrientation,
   SwiperOverflow,
-} from '@/components/Swiper/enums/component.enums';
+} from '@/components/Swiper/enums/Swiper.enums';
 
 export { useSwiper, useSwiperSlide } from 'swiper/react';
 

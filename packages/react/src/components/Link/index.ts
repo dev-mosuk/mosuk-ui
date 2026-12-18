@@ -1,11 +1,11 @@
-import { Link as Component } from '@/components/Link/components/component';
-import type { LinkProps } from '@/components/Link/components/component.interface';
-import { LinkIcon } from '@/components/Link/components/icon/component';
-import type { LinkIconProps } from '@/components/Link/components/icon/component.interface';
+import { Link as Component } from '@/components/Link/components/Link';
+import type { LinkProps } from '@/components/Link/components/Link';
+import { LinkIcon } from '@/components/Link/components/LinkIcon';
+import type { LinkIconProps } from '@/components/Link/components/LinkIcon';
 import {
   LinkUnderline,
   LinkVariant,
-} from '@/components/Link/enums/component.enums';
+} from '@/components/Link/enums/Link.enums';
 
 export const Link = Object.assign(Component, {
   Icon: LinkIcon,

@@ -1,7 +1,7 @@
-import { Upload as UploadComponent } from '@/components/Upload/components/component';
-import type { UploadProps } from '@/components/Upload/components/component.interface';
-import { UploadOpen } from '@/components/Upload/components/open/component';
-import { UploadOpenProps } from '@/components/Upload/components/open/component.interface';
+import { Upload as UploadComponent } from '@/components/Upload/components/Upload';
+import type { UploadProps } from '@/components/Upload/components/Upload';
+import { UploadOpen } from '@/components/Upload/components/UploadOpen';
+import { UploadOpenProps } from '@/components/Upload/components/UploadOpen';
 
 export const Upload = Object.assign(UploadComponent, {
   Open: UploadOpen,

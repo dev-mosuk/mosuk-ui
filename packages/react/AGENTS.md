@@ -52,14 +52,32 @@ import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
 
 ## MCP
 
-- Prod: `https://ui.mosuk.ru/api/mcp`
-- Local docs: `http://localhost:4091/api/mcp`
+stdio (рекомендуется в чужом репо):
 
-Tools: `list_components`, `get_component`, `get_component_guide`, `get_component_docs`, `get_docs`, `get_kit_rules`, `get_overview`.
+```json
+{
+  "mcpServers": {
+    "mosuk-ui": {
+      "command": "npx",
+      "args": ["-y", "--package", "mosuk-ui", "mosuk-ui-mcp"]
+    }
+  }
+}
+```
+
+HTTP (тот же сервер): `https://ui.mosuk.ru/api/mcp` (local: docs `/api/mcp`).
+
+Tools: `list_components`, `get_component`, `get_component_guide`, `get_component_docs`, `get_component_source`, `get_component_styles`, `get_theme_variables`, `get_docs`, `get_kit_rules`, `get_overview`.
+
+Контрактные файлы в корне пакета: `AGENTS.md`, `DESIGN.md`, `COMPOSITION.md`. Оглавление: `docs/llms.txt`.
+
+## Recipes
+
+Связки нескольких фич (не публичный JS-export): `docs/recipes/*.md`, страница `/recipes/app-shell`. Пилот: App shell = Resizable + Button + ScrollShadow.
 
 ## Demos
 
-Примеры для агентов — `demo/*.md` (после сборки секция Demo в `docs/<Feature>.md`). В fence только публичные импорты `mosuk-ui/...`. Составные примеры — `src/demo/*.md`.
+Примеры для агентов — `demo/*.md` (после сборки секция Demo в `docs/<Feature>.md`). В fence только публичные импорты `mosuk-ui/...`.
 
 ## Anti-patterns
 

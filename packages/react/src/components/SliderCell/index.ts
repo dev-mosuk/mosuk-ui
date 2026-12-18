@@ -1,16 +1,16 @@
-import { CellSlider as Component } from '@/components/SliderCell/components/component';
-import { CellSliderProps } from '@/components/SliderCell/components/component.interface';
-import { CellSliderIndicator } from '@/components/SliderCell/components/indicator/component';
-import { CellSliderIndicatorProps } from '@/components/SliderCell/components/indicator/component.interface';
-import { CellSliderLabel } from '@/components/SliderCell/components/label/component';
-import { CellSliderLabelProps } from '@/components/SliderCell/components/label/component.interface';
-import { CellSliderThumb } from '@/components/SliderCell/components/thumb/component';
-import { CellSliderThumbProps } from '@/components/SliderCell/components/thumb/component.interface';
-import { CellSliderTrack } from '@/components/SliderCell/components/track/component';
-import { CellSliderTrackProps } from '@/components/SliderCell/components/track/component.interface';
-import { CellSliderValue } from '@/components/SliderCell/components/value/component';
-import { CellSliderValueProps } from '@/components/SliderCell/components/value/component.interface';
-import { CellSliderVariant } from '@/components/SliderCell/enums/component.enums';
+import { CellSlider as Component } from '@/components/SliderCell/components/CellSlider';
+import type { CellSliderProps } from '@/components/SliderCell/components/CellSlider';
+import { CellSliderIndicator } from '@/components/SliderCell/components/CellSliderIndicator';
+import type { CellSliderIndicatorProps } from '@/components/SliderCell/components/CellSliderIndicator';
+import { CellSliderLabel } from '@/components/SliderCell/components/CellSliderLabel';
+import type { CellSliderLabelProps } from '@/components/SliderCell/components/CellSliderLabel';
+import { CellSliderThumb } from '@/components/SliderCell/components/CellSliderThumb';
+import type { CellSliderThumbProps } from '@/components/SliderCell/components/CellSliderThumb';
+import { CellSliderTrack } from '@/components/SliderCell/components/CellSliderTrack';
+import type { CellSliderTrackProps } from '@/components/SliderCell/components/CellSliderTrack';
+import { CellSliderValue } from '@/components/SliderCell/components/CellSliderValue';
+import type { CellSliderValueProps } from '@/components/SliderCell/components/CellSliderValue';
+import { CellSliderVariant } from '@/components/SliderCell/enums/SliderCell.enums';
 
 export const CellSlider = Object.assign(Component, {
   Label: CellSliderLabel,

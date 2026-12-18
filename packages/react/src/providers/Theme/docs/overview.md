@@ -143,7 +143,7 @@ export function CurrentThemeLabel() {
 ### Плохо: импорт контекста напрямую
 
 ```tsx
-import { ThemeContext } from '@/providers/Theme/context/context';
+import { ThemeContext } from '@/providers/Theme/contexts/Theme.context';
 ```
 
 ### Хорошо

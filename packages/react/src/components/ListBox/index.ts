@@ -1,15 +1,17 @@
-import { ListBox as Component } from '@/components/ListBox/components/component';
-import type { ListBoxProps } from '@/components/ListBox/components/component.interface';
-import { ListBoxItemIndicator } from '@/components/ListBox/components/item-indicator/component';
-import type { ListBoxItemIndicatorProps } from '@/components/ListBox/components/item-indicator/component.interface';
-import { ListBoxItem } from '@/components/ListBox/components/item/component';
-import type { ListBoxItemProps } from '@/components/ListBox/components/item/component.interface';
+import { ListBox as Component } from '@/components/ListBox/components/ListBox';
+import type { ListBoxProps } from '@/components/ListBox/components/ListBox';
+import { ListBoxItemIndicator } from '@/components/ListBox/components/ListBoxItemIndicator';
+import type { ListBoxItemIndicatorProps } from '@/components/ListBox/components/ListBoxItemIndicator';
+import { ListBoxItem } from '@/components/ListBox/components/ListBoxItem';
+import type { ListBoxItemProps } from '@/components/ListBox/components/ListBoxItem';
 import {
   ListBoxMode,
   ListBoxVariant,
-} from '@/components/ListBox/enums/component.enums';
-import { useListBox as BaseUseListBox } from '@/components/ListBox/hooks/hook';
-import type { UseListBoxProps } from '@/components/ListBox/hooks/hook.interface';
+} from '@/components/ListBox/enums/ListBox.enums';
+import {
+  useListBox as BaseUseListBox,
+} from '@/components/ListBox/hooks/useListBox.hook';
+import type { UseListBoxProps } from '@/components/ListBox/hooks/useListBox.hook';
 
 export const ListBox = Object.assign(Component, {
   Item: Object.assign(ListBoxItem, {

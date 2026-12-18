@@ -1,17 +1,17 @@
-import { LineChart as Component } from '@/components/LineChart/components/component';
-import { LineChartProps } from '@/components/LineChart/components/component.interface';
-import { LineChartGrid } from '@/components/LineChart/components/grid/component';
-import { LineChartGridProps } from '@/components/LineChart/components/grid/component.interface';
-import { LineChartTooltip } from '@/components/LineChart/components/tooltip/component';
-import { LineChartTooltipProps } from '@/components/LineChart/components/tooltip/component.interface';
-import { LineChartTooltipContent } from '@/components/LineChart/components/tooltip-content/component';
-import { LineChartTooltipContentProps } from '@/components/LineChart/components/tooltip-content/component.interface';
-import { LineChartXAxis } from '@/components/LineChart/components/x-axis/component';
-import { LineChartXAxisProps } from '@/components/LineChart/components/x-axis/component.interface';
-import { LineChartYAxis } from '@/components/LineChart/components/y-axis/component';
-import { LineChartYAxisProps } from '@/components/LineChart/components/y-axis/component.interface';
-import { LineChartLine } from '@/components/LineChart/components/line/component';
-import { LineChartLineProps } from '@/components/LineChart/components/line/component.interface';
+import type { LineChartProps } from '@/components/LineChart/components/LineChart';
+import { LineChart as Component } from '@/components/LineChart/components/LineChart';
+import type { LineChartGridProps } from '@/components/LineChart/components/LineChartGrid';
+import { LineChartGrid } from '@/components/LineChart/components/LineChartGrid';
+import type { LineChartLineProps } from '@/components/LineChart/components/LineChartLine';
+import { LineChartLine } from '@/components/LineChart/components/LineChartLine';
+import type { LineChartTooltipProps } from '@/components/LineChart/components/LineChartTooltip';
+import { LineChartTooltip } from '@/components/LineChart/components/LineChartTooltip';
+import type { LineChartTooltipContentProps } from '@/components/LineChart/components/LineChartTooltipContent';
+import { LineChartTooltipContent } from '@/components/LineChart/components/LineChartTooltipContent';
+import type { LineChartXAxisProps } from '@/components/LineChart/components/LineChartXAxis';
+import { LineChartXAxis } from '@/components/LineChart/components/LineChartXAxis';
+import type { LineChartYAxisProps } from '@/components/LineChart/components/LineChartYAxis';
+import { LineChartYAxis } from '@/components/LineChart/components/LineChartYAxis';
 
 export const LineChart = Object.assign(Component, {
   Line: LineChartLine,

@@ -1,4 +1,4 @@
-import { ToastType, ToastVariant } from '@/services/Toasts/service.enums';
+import { ToastType, ToastVariant } from '@/services/Toasts/enums/Toasts.enums';
 import type {
   ToastAction,
   ToastData,
@@ -7,8 +7,8 @@ import type {
   ToastOptions,
   ToastsApi,
   ToastsServiceProps,
-} from '@/services/Toasts/service.interface';
-import { toastsService } from '@/services/Toasts/service';
+} from '@/services/Toasts/Toasts.service';
+import { toastsService } from '@/services/Toasts/Toasts.service';
 
 export {
   toastsService,

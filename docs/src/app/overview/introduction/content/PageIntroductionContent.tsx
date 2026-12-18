@@ -24,9 +24,8 @@ export default function PageIntroductionContent() {
     <Content toc={PageIntroductionTocConstants}>
       <PageArticle title='Введение'>
         <Typography variant='tertiary' type='p3'>
-          mosuk-ui - styled UI-kit для Next.js и Tailwind CSS 4. Между headless
-          Base UI и Theme Builder HeroUI: внешность уже в пакете, кастомизация -
-          через props, CSS-переменные и host className.
+          mosuk-ui - styled UI-kit для Next.js и Tailwind CSS 4. Внешность уже
+          в пакете, кастомизация - через props, CSS-переменные и host className.
         </Typography>
       </PageArticle>
 

@@ -9,6 +9,7 @@ import PageResizableArticle from '@/app/layout/Resizable/design/PageResizableArt
 import PageResizableDisabled from '@/app/layout/Resizable/design/PageResizableDisabled';
 import PageResizableMain from '@/app/layout/Resizable/design/PageResizableMain';
 import PageResizableOrientation from '@/app/layout/Resizable/design/PageResizableOrientation';
+import PageResizableRecipes from '@/app/layout/Resizable/design/PageResizableRecipes';
 import { Content } from '@/shared/app/components/Content';
 
 type PageResizableContentProps = {
@@ -27,6 +28,7 @@ export default function PageResizableContent(props: PageResizableContentProps) {
       <PageResizableStyling />
       <PageResizableAccessibility />
       <PageResizableApi />
+      <PageResizableRecipes />
     </Content>
   );
 }

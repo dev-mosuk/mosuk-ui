@@ -1,16 +1,16 @@
-import { File as Component } from '@/components/File/components/component';
-import type { FileProps } from '@/components/File/components/component.interface';
-import { FileFallback } from '@/components/File/components/fallback/component';
-import type { FileFallbackProps } from '@/components/File/components/fallback/component.interface';
-import { FileIcon } from '@/components/File/components/icon/component';
-import type { FileIconProps } from '@/components/File/components/icon/component.interface';
-import { FileView } from '@/components/File/components/view/component';
-import type { FileViewProps } from '@/components/File/components/view/component.interface';
+import { File as Component } from '@/components/File/components/File';
+import type { FileProps } from '@/components/File/components/File';
+import { FileFallback } from '@/components/File/components/FileFallback';
+import type { FileFallbackProps } from '@/components/File/components/FileFallback';
+import { FileIcon } from '@/components/File/components/FileIcon';
+import type { FileIconProps } from '@/components/File/components/FileIcon';
+import { FileView } from '@/components/File/components/FileView';
+import type { FileViewProps } from '@/components/File/components/FileView';
 import {
   FileAnimation,
   FilePress,
   FileVariant,
-} from '@/components/File/enums/component.enums';
+} from '@/components/File/enums/File.enums';
 
 export const File = Object.assign(Component, {
   View: FileView,

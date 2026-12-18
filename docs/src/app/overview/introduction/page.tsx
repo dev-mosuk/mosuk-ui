@@ -2,7 +2,7 @@ import PageIntroductionClient from '@/app/overview/introduction/page.client';
 
 export async function generateMetadata() {
   const title = `Введение`;
-  const description = `Философия mosuk-ui: styled kit между Base UI и HeroUI, subpath imports и модель стилей.`;
+  const description = `Философия mosuk-ui: styled kit, subpath imports и модель стилей.`;
 
   return {
     title,

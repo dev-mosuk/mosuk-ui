@@ -179,7 +179,7 @@ export function Broken() {
 ### Плохо: прямой импорт контекста
 
 ```tsx
-import { ThemeContext } from '@/providers/Theme/context/context';
+import { ThemeContext } from '@/providers/Theme/contexts/Theme.context';
 ```
 
 ### Хорошо

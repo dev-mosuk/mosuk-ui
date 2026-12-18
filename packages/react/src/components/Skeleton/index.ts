@@ -1,9 +1,9 @@
-import { Skeleton as Component } from '@/components/Skeleton/components/component';
-import type { SkeletonProps as ComponentProps } from '@/components/Skeleton/components/component.interface';
+import { Skeleton as Component } from '@/components/Skeleton/components/Skeleton';
+import type { SkeletonProps } from '@/components/Skeleton/components/Skeleton';
 import {
   SkeletonAnimation,
   SkeletonVariant,
-} from '@/components/Skeleton/enums/component.enums';
+} from '@/components/Skeleton/enums/Skeleton.enums';
 
 export const Skeleton = Object.assign(Component, {
   ENUMS: {
@@ -13,5 +13,5 @@ export const Skeleton = Object.assign(Component, {
 });
 
 export namespace Skeleton {
-  export type Props<C = 'div'> = ComponentProps<C>;
+  export type Props<C = 'div'> = SkeletonProps<C>;
 }

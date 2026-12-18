@@ -1,16 +1,16 @@
-import { Select as Component } from '@/components/Select/components/component';
-import type { SelectProps } from '@/components/Select/components/component.interface';
-import { SelectInput } from '@/components/Select/components/input/component';
-import type { SelectInputProps } from '@/components/Select/components/input/component.interface';
-import { SelectOpen } from '@/components/Select/components/open/component';
-import type { SelectOpenProps } from '@/components/Select/components/open/component.interface';
-import { SelectOverviewPopup } from '@/components/Select/components/overview-popup/component';
-import type { SelectOverviewPopupProps } from '@/components/Select/components/overview-popup/component.interface';
-import { SelectOverview } from '@/components/Select/components/overview/component';
-import type { SelectOverviewProps } from '@/components/Select/components/overview/component.interface';
-import { SelectMode } from '@/components/Select/enums/component.enums';
-import { useSelect as BaseUseSelect } from '@/components/Select/hooks/hook';
-import type { UseSelectProps } from '@/components/Select/hooks/hook.interface';
+import { Select as Component } from '@/components/Select/components/Select';
+import type { SelectProps } from '@/components/Select/components/Select';
+import { SelectInput } from '@/components/Select/components/SelectInput';
+import type { SelectInputProps } from '@/components/Select/components/SelectInput';
+import { SelectOpen } from '@/components/Select/components/SelectOpen';
+import type { SelectOpenProps } from '@/components/Select/components/SelectOpen';
+import { SelectOverviewPopup } from '@/components/Select/components/SelectOverviewPopup';
+import type { SelectOverviewPopupProps } from '@/components/Select/components/SelectOverviewPopup';
+import { SelectOverview } from '@/components/Select/components/SelectOverview';
+import type { SelectOverviewProps } from '@/components/Select/components/SelectOverview';
+import { SelectMode } from '@/components/Select/enums/Select.enums';
+import { useSelect as BaseUseSelect } from '@/components/Select/hooks/useSelect.hook';
+import type { UseSelectProps } from '@/components/Select/hooks/useSelect.hook';
 
 export const Select = Object.assign(Component, {
   Open: SelectOpen,

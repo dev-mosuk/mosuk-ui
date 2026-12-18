@@ -1,23 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
-import { fileURLToPath } from 'node:url';
 
 const require = createRequire(import.meta.url);
-const moduleDir = path.dirname(fileURLToPath(import.meta.url));
-
-/** `ui.mosuk.ru/src/shared/mcp` */
-export function mcpModuleRoot(): string {
-  return path.resolve(moduleDir, '..');
-}
-
-export function mosukUiContentDir(): string {
-  return path.join(mcpModuleRoot(), 'content');
-}
-
-export function componentGuidesRoot(): string {
-  return path.join(mcpModuleRoot(), 'data', 'component-guides');
-}
 
 /**
  * Resolve installed / sibling mosuk-ui package root (the published `dist/` layout).

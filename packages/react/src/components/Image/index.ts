@@ -1,16 +1,16 @@
-import { Image as Component } from '@/components/Image/components/component';
-import { ImageProps as ComponentProps } from '@/components/Image/components/component.interface';
-import { ImageFallback } from '@/components/Image/components/fallback/component';
-import { ImageFallbackProps } from '@/components/Image/components/fallback/component.interface';
-import { ImageLoader } from '@/components/Image/components/loader/component';
-import { ImageLoaderProps } from '@/components/Image/components/loader/component.interface';
-import { ImageView } from '@/components/Image/components/view/component';
-import { ImageViewProps } from '@/components/Image/components/view/component.interface';
+import { Image as Component } from '@/components/Image/components/Image';
+import type { ImageProps as ComponentProps } from '@/components/Image/components/Image';
+import { ImageFallback } from '@/components/Image/components/ImageFallback';
+import type { ImageFallbackProps } from '@/components/Image/components/ImageFallback';
+import { ImageLoader } from '@/components/Image/components/ImageLoader';
+import type { ImageLoaderProps } from '@/components/Image/components/ImageLoader';
+import { ImageView } from '@/components/Image/components/ImageView';
+import type { ImageViewProps } from '@/components/Image/components/ImageView';
 import {
   ImageAnimation,
   ImagePress,
   ImageVariant,
-} from '@/components/Image/enums/component.enums';
+} from '@/components/Image/enums/Image.enums';
 
 export const Image = Object.assign(Component, {
   Loader: ImageLoader,

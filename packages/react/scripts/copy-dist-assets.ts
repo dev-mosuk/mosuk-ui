@@ -31,7 +31,8 @@ type JsExport = {
   };
 };
 type CssExport = { style: string; default: string };
-type PackageExport = JsExport | CssExport;
+type JsonExport = { default: string };
+type PackageExport = JsExport | CssExport | JsonExport;
 
 const PUBLISH_PACKAGE_FIELDS = [
   'name',
@@ -39,6 +40,7 @@ const PUBLISH_PACKAGE_FIELDS = [
   'author',
   'license',
   'type',
+  'bin',
   'dependencies',
   'peerDependencies',
   'peerDependenciesMeta',
@@ -139,6 +141,29 @@ export async function updateExports(root = process.cwd()) {
         ? { import: { types: typesPath, default: defaultPath } }
         : { import: { default: defaultPath } };
     }
+  }
+
+  // MCP public API + stdio bin entry (not a feature index.js walk hit).
+  const mcpIndex = path.join(distDir, 'mcp', 'index.js');
+  if (await exists(mcpIndex)) {
+    exportMap['./mcp'] = (await exists(path.join(distDir, 'mcp', 'index.d.ts')))
+      ? {
+          import: {
+            types: './mcp/index.d.ts',
+            default: './mcp/index.js',
+          },
+        }
+      : { import: { default: './mcp/index.js' } };
+  }
+
+  exportMap['./package.json'] = { default: './package.json' };
+
+  if (pkg.bin && typeof pkg.bin === 'object') {
+    const bin = { ...(pkg.bin as Record<string, string>) };
+    for (const [name, target] of Object.entries(bin)) {
+      bin[name] = target.replace(/^\.\/dist\//, './');
+    }
+    pkg.bin = bin;
   }
 
   pkg.exports = exportMap;
@@ -254,7 +279,107 @@ export async function writeDistPackage(root = process.cwd()) {
   );
 }
 
-const REQUIRED_ROOT_DOCS = ['README.md', 'AGENTS.md'] as const;
+const REQUIRED_ROOT_DOCS = [
+  'README.md',
+  'AGENTS.md',
+  'DESIGN.md',
+  'COMPOSITION.md',
+] as const;
+
+const AGENT_SOURCE_KINDS = [
+  'components',
+  'blocks',
+  'hooks',
+  'providers',
+  'services',
+  'layout',
+] as const;
+
+function toKebabSlug(name: string): string {
+  return name
+    .replace(/([a-z0-9])([A-Z])/g, '$1-$2')
+    .replace(/_/g, '-')
+    .toLowerCase();
+}
+
+async function copyTsxTree(srcDir: string, destDir: string): Promise<number> {
+  let count = 0;
+  if (!(await exists(srcDir))) {
+    return 0;
+  }
+
+  const entries = await fs.readdir(srcDir, { withFileTypes: true });
+  for (const entry of entries) {
+    const src = path.join(srcDir, entry.name);
+    const dest = path.join(destDir, entry.name);
+
+    if (entry.isDirectory()) {
+      if (
+        entry.name === 'demo' ||
+        entry.name === 'docs' ||
+        entry.name === 'styles' ||
+        entry.name === 'node_modules'
+      ) {
+        continue;
+      }
+      count += await copyTsxTree(src, dest);
+      continue;
+    }
+
+    if (!entry.isFile() || !entry.name.endsWith('.tsx')) {
+      continue;
+    }
+
+    await fs.mkdir(path.dirname(dest), { recursive: true });
+    await fs.copyFile(src, dest);
+    count += 1;
+  }
+
+  return count;
+}
+
+/** Snapshot public .tsx into dist/agent for MCP get_component_source. */
+export async function copyAgentSources(root = process.cwd()): Promise<number> {
+  const srcRoot = path.join(root, 'src');
+  const agentRoot = path.join(root, 'dist', 'agent');
+  let total = 0;
+
+  await fs.rm(agentRoot, { recursive: true, force: true });
+  await fs.mkdir(agentRoot, { recursive: true });
+
+  for (const kind of AGENT_SOURCE_KINDS) {
+    const kindDir = path.join(srcRoot, kind);
+    if (!(await exists(kindDir))) {
+      continue;
+    }
+
+    const features = await fs.readdir(kindDir, { withFileTypes: true });
+    for (const feature of features) {
+      if (!feature.isDirectory()) {
+        continue;
+      }
+
+      const slug = toKebabSlug(feature.name);
+      const dest = path.join(agentRoot, kind, slug);
+      total += await copyTsxTree(path.join(kindDir, feature.name), dest);
+    }
+  }
+
+  console.log(`copy-agent-sources: ${total} .tsx file(s) → dist/agent`);
+  return total;
+}
+
+export async function copyPackageGuides(root = process.cwd()): Promise<void> {
+  const guidesSrc = path.join(root, 'guides');
+  const guidesDest = path.join(root, 'dist', 'guides');
+
+  if (!(await exists(guidesSrc))) {
+    return;
+  }
+
+  await fs.rm(guidesDest, { recursive: true, force: true });
+  await copy(guidesSrc, guidesDest);
+}
 
 export async function copyDistMetadata(root = process.cwd()) {
   const distDir = path.join(root, 'dist');
@@ -279,6 +404,23 @@ export async function copyDistMetadata(root = process.cwd()) {
 
   if (await exists(typesSrc)) {
     await copy(typesSrc, path.join(distDir, 'types'));
+  }
+
+  await copyPackageGuides(root);
+  await copyAgentSources(root);
+
+  const overviewSrc = path.join(root, 'src', 'mcp', 'content-overview.md');
+  if (await exists(overviewSrc)) {
+    await fs.mkdir(path.join(distDir, 'docs', 'guides'), { recursive: true });
+    await fs.copyFile(
+      overviewSrc,
+      path.join(distDir, 'docs', 'guides', 'overview.md'),
+    );
+    await fs.mkdir(path.join(distDir, 'mcp'), { recursive: true });
+    await fs.copyFile(
+      overviewSrc,
+      path.join(distDir, 'mcp', 'content-overview.md'),
+    );
   }
 }
 

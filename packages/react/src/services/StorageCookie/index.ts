@@ -1,8 +1,8 @@
-import { StorageCookieService } from '@/services/StorageCookie/service';
+import { StorageCookieService } from '@/services/StorageCookie/StorageCookie.service';
 import type {
   StorageCookieServiceConfig,
   StorageCookieServiceInterface,
-} from '@/services/StorageCookie/service.interface';
+} from '@/services/StorageCookie/StorageCookie.service';
 
 export const storageCookieService = StorageCookieService.getInstance();
 

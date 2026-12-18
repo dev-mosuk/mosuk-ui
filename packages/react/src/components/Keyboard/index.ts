@@ -1,11 +1,11 @@
-import { Keyboard as Component } from '@/components/Keyboard/components/component';
-import type { KeyboardProps } from '@/components/Keyboard/components/component.interface';
-import { KeyboardKey } from '@/components/Keyboard/components/key/component';
-import type { KeyboardKeyProps } from '@/components/Keyboard/components/key/component.interface';
-import { KeyboardSymbol } from '@/components/Keyboard/components/symbol/component';
-import type { KeyboardSymbolProps } from '@/components/Keyboard/components/symbol/component.interface';
-import type { KeyboardSymbolName } from '@/components/Keyboard/constants/component.constants';
-import { KeyboardVariant } from '@/components/Keyboard/enums/component.enums';
+import { Keyboard as Component } from '@/components/Keyboard/components/Keyboard';
+import type { KeyboardProps } from '@/components/Keyboard/components/Keyboard';
+import { KeyboardKey } from '@/components/Keyboard/components/KeyboardKey';
+import type { KeyboardKeyProps } from '@/components/Keyboard/components/KeyboardKey';
+import { KeyboardSymbol } from '@/components/Keyboard/components/KeyboardSymbol';
+import type { KeyboardSymbolProps } from '@/components/Keyboard/components/KeyboardSymbol';
+import type { KeyboardSymbolName } from '@/components/Keyboard/constants/Keyboard.constant';
+import { KeyboardVariant } from '@/components/Keyboard/enums/Keyboard.enums';
 
 export const Keyboard = Object.assign(Component, {
   Symbol: KeyboardSymbol,

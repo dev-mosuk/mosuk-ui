@@ -1,4 +1,4 @@
-import type { ToggleOrientation } from '@/components/Toggle/components/component.interface';
+import type { ToggleOrientation } from '@/components/Toggle/components/Toggle';
 
 export type ScrollToggleIntoViewBehavior = 'auto' | 'smooth';
 

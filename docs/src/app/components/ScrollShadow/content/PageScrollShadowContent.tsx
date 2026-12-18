@@ -9,6 +9,7 @@ import PageScrollShadowArticle from '@/app/components/ScrollShadow/design/PageSc
 import PageScrollShadowHideScrollbar from '@/app/components/ScrollShadow/design/PageScrollShadowHideScrollbar';
 import PageScrollShadowMain from '@/app/components/ScrollShadow/design/PageScrollShadowMain';
 import PageScrollShadowOrientation from '@/app/components/ScrollShadow/design/PageScrollShadowOrientation';
+import PageScrollShadowRecipes from '@/app/components/ScrollShadow/design/PageScrollShadowRecipes';
 import PageScrollShadowSize from '@/app/components/ScrollShadow/design/PageScrollShadowSize';
 import PageScrollShadowVariant from '@/app/components/ScrollShadow/design/PageScrollShadowVariant';
 import PageScrollShadowVisibility from '@/app/components/ScrollShadow/design/PageScrollShadowVisibility';
@@ -32,6 +33,7 @@ export default function PageScrollShadowContent(props: PageScrollShadowContentPr
       <PageScrollShadowStyling />
       <PageScrollShadowAccessibility />
       <PageScrollShadowApi />
+      <PageScrollShadowRecipes />
     </Content>
   );
 }

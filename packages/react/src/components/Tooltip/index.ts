@@ -1,12 +1,12 @@
-import { TooltipArrow } from '@/components/Tooltip/components/arrow/component';
-import { TooltipArrowProps } from '@/components/Tooltip/components/arrow/component.interface';
-import { Tooltip as Component } from '@/components/Tooltip/components/component';
-import { TooltipProps } from '@/components/Tooltip/components/component.interface';
-import { TooltipContent } from '@/components/Tooltip/components/content/component';
-import { TooltipContentProps } from '@/components/Tooltip/components/content/component.interface';
-import { TooltipOpen } from '@/components/Tooltip/components/open/component';
-import { TooltipOpenProps } from '@/components/Tooltip/components/open/component.interface';
-import { TooltipVariant } from '@/components/Tooltip/enums/component.enums';
+import { TooltipArrow } from '@/components/Tooltip/components/TooltipArrow';
+import type { TooltipArrowProps } from '@/components/Tooltip/components/TooltipArrow';
+import { Tooltip as Component } from '@/components/Tooltip/components/Tooltip';
+import type { TooltipProps } from '@/components/Tooltip/components/Tooltip';
+import { TooltipContent } from '@/components/Tooltip/components/TooltipContent';
+import type { TooltipContentProps } from '@/components/Tooltip/components/TooltipContent';
+import { TooltipOpen } from '@/components/Tooltip/components/TooltipOpen';
+import type { TooltipOpenProps } from '@/components/Tooltip/components/TooltipOpen';
+import { TooltipVariant } from '@/components/Tooltip/enums/Tooltip.enums';
 
 export const Tooltip = Object.assign(Component, {
   Open: TooltipOpen,

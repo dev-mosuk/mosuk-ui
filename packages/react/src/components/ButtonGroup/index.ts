@@ -1,8 +1,8 @@
-import { ButtonGroup as Component } from '@/components/ButtonGroup/components/component';
-import type { ButtonGroupProps } from '@/components/ButtonGroup/components/component.interface';
-import { ButtonGroupSeparator } from '@/components/ButtonGroup/components/separator/component';
-import type { ButtonGroupSeparatorProps } from '@/components/ButtonGroup/components/separator/component.interface';
-import { ButtonGroupOrientation } from '@/components/ButtonGroup/enums/component.enums';
+import { ButtonGroup as Component } from '@/components/ButtonGroup/components/ButtonGroup';
+import type { ButtonGroupProps } from '@/components/ButtonGroup/components/ButtonGroup';
+import { ButtonGroupSeparator } from '@/components/ButtonGroup/components/ButtonGroupSeparator';
+import type { ButtonGroupSeparatorProps } from '@/components/ButtonGroup/components/ButtonGroupSeparator';
+import { ButtonGroupOrientation } from '@/components/ButtonGroup/enums/ButtonGroup.enums';
 
 export const ButtonGroup = Object.assign(Component, {
   Separator: ButtonGroupSeparator,

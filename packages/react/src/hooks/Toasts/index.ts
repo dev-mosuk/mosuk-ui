@@ -1,5 +1,5 @@
-import { useToasts as BaseUseToasts } from '@/hooks/Toasts/hook';
-import type { UseToastsProps } from '@/hooks/Toasts/hook.interface';
+import { useToasts as BaseUseToasts } from '@/hooks/Toasts/useToasts.hook';
+import type { UseToastsProps } from '@/hooks/Toasts/useToasts.hook';
 
 export const useToasts = BaseUseToasts;
 

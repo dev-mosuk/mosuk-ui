@@ -1,6 +1,6 @@
-import { Virtualizer as Component } from '@/components/Virtualizer/components/component';
-import type { VirtualizerProps } from '@/components/Virtualizer/components/component.interface';
-import { VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS } from '@/components/Virtualizer/constants/component.constants';
+import { Virtualizer as Component } from '@/components/Virtualizer/components/Virtualizer';
+import type { VirtualizerProps } from '@/components/Virtualizer/components/Virtualizer';
+import { VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS } from '@/components/Virtualizer/constants/Virtualizer.constant';
 import {
   GridLayout,
   ListLayout,

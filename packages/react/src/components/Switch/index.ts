@@ -1,8 +1,8 @@
-import { Switch as Component } from '@/components/Switch/components/component';
-import type { SwitchProps } from '@/components/Switch/components/component.interface';
-import { SwitchThumb } from '@/components/Switch/components/thumb/component';
-import type { SwitchThumbProps } from '@/components/Switch/components/thumb/component.interface';
-import { SwitchVariant } from '@/components/Switch/enums/component.enums';
+import { Switch as Component } from '@/components/Switch/components/Switch';
+import type { SwitchProps } from '@/components/Switch/components/Switch';
+import { SwitchThumb } from '@/components/Switch/components/SwitchThumb';
+import type { SwitchThumbProps } from '@/components/Switch/components/SwitchThumb';
+import { SwitchVariant } from '@/components/Switch/enums/Switch.enums';
 
 export const Switch = Object.assign(Component, {
   Thumb: SwitchThumb,

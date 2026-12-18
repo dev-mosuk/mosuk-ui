@@ -1,15 +1,15 @@
-import { RadialChart as Component } from '@/components/RadialChart/components/component';
-import { RadialChartProps } from '@/components/RadialChart/components/component.interface';
-import { RadialChartAngleAxis } from '@/components/RadialChart/components/angle-axis/component';
-import { RadialChartAngleAxisProps } from '@/components/RadialChart/components/angle-axis/component.interface';
-import { RadialChartBar } from '@/components/RadialChart/components/bar/component';
-import { RadialChartBarProps } from '@/components/RadialChart/components/bar/component.interface';
-import { RadialChartCell } from '@/components/RadialChart/components/cell/component';
-import { RadialChartCellProps } from '@/components/RadialChart/components/cell/component.interface';
-import { RadialChartTooltip } from '@/components/RadialChart/components/tooltip/component';
-import { RadialChartTooltipProps } from '@/components/RadialChart/components/tooltip/component.interface';
-import { RadialChartTooltipContent } from '@/components/RadialChart/components/tooltip-content/component';
-import { RadialChartTooltipContentProps } from '@/components/RadialChart/components/tooltip-content/component.interface';
+import type { RadialChartProps } from '@/components/RadialChart/components/RadialChart';
+import { RadialChart as Component } from '@/components/RadialChart/components/RadialChart';
+import type { RadialChartAngleAxisProps } from '@/components/RadialChart/components/RadialChartAngleAxis';
+import { RadialChartAngleAxis } from '@/components/RadialChart/components/RadialChartAngleAxis';
+import type { RadialChartBarProps } from '@/components/RadialChart/components/RadialChartBar';
+import { RadialChartBar } from '@/components/RadialChart/components/RadialChartBar';
+import type { RadialChartCellProps } from '@/components/RadialChart/components/RadialChartCell';
+import { RadialChartCell } from '@/components/RadialChart/components/RadialChartCell';
+import type { RadialChartTooltipProps } from '@/components/RadialChart/components/RadialChartTooltip';
+import { RadialChartTooltip } from '@/components/RadialChart/components/RadialChartTooltip';
+import type { RadialChartTooltipContentProps } from '@/components/RadialChart/components/RadialChartTooltipContent';
+import { RadialChartTooltipContent } from '@/components/RadialChart/components/RadialChartTooltipContent';
 
 export const RadialChart = Object.assign(Component, {
   Bar: RadialChartBar,

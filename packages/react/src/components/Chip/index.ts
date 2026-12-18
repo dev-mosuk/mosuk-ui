@@ -1,11 +1,11 @@
-import { Chip as Component } from '@/components/Chip/components/component';
-import type { ChipProps } from '@/components/Chip/components/component.interface';
+import { Chip as Component } from '@/components/Chip/components/Chip';
+import type { ChipProps } from '@/components/Chip/components/Chip';
 import {
   ChipAnimation,
   ChipColor,
   ChipFormat,
   ChipVariant,
-} from '@/components/Chip/enums/component.enums';
+} from '@/components/Chip/enums/Chip.enums';
 
 export const Chip = Object.assign(Component, {
   ENUMS: {

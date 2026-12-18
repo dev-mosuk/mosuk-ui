@@ -1,6 +1,6 @@
-import { Theme } from '@/providers/Theme/provider.enums';
-import { ThemeProvider as BaseThemeProvider } from '@/providers/Theme/provider';
-import type { ThemeProviderProps } from '@/providers/Theme/provider.interface';
+import { Theme } from '@/providers/Theme/enums/Theme.enums';
+import { ThemeProvider as BaseThemeProvider } from '@/providers/Theme/Theme.provider';
+import type { ThemeProviderProps } from '@/providers/Theme/Theme.provider';
 import { createElement } from 'react';
 
 export const ThemeProvider = Object.assign(

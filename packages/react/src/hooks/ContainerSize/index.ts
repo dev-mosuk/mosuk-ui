@@ -1,9 +1,9 @@
-import { useContainerSize as BaseUseContainerSize } from '@/hooks/ContainerSize/hooks/hook';
+import { useContainerSize as BaseUseContainerSize } from '@/hooks/ContainerSize/useContainerSize.hook';
 import { ContainerSize } from '@/hooks/ContainerSize/enums/hook.enums';
 import type {
   ContainerMinWidthFlags,
   UseContainerSizeProps,
-} from '@/hooks/ContainerSize/hooks/hook.interface';
+} from '@/hooks/ContainerSize/useContainerSize.hook';
 
 export const useContainerSize = Object.assign(BaseUseContainerSize, {
   ENUMS: {

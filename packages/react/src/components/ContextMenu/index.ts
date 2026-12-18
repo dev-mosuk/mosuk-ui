@@ -1,14 +1,14 @@
-import { ContextMenu as Component } from '@/components/ContextMenu/components/component';
-import { ContextMenuProps as ComponentProps } from '@/components/ContextMenu/components/component.interface';
-import { ContextMenuOpen } from '@/components/ContextMenu/components/open/component';
-import { ContextMenuOpenProps } from '@/components/ContextMenu/components/open/component.interface';
-import { ContextMenuOverviewPopup } from '@/components/ContextMenu/components/overview-popup/component';
-import { ContextMenuOverviewPopupProps } from '@/components/ContextMenu/components/overview-popup/component.interface';
-import { ContextMenuOverview } from '@/components/ContextMenu/components/overview/component';
-import { ContextMenuOverviewProps } from '@/components/ContextMenu/components/overview/component.interface';
-import { ContextMenuSeparator } from '@/components/ContextMenu/components/separator/component';
-import { ContextMenuSeparatorProps } from '@/components/ContextMenu/components/separator/component.interface';
-import { ContextMenuVariant } from '@/components/ContextMenu/enums/component.enums';
+import { ContextMenu as Component } from '@/components/ContextMenu/components/ContextMenu';
+import type { ContextMenuProps as ComponentProps } from '@/components/ContextMenu/components/ContextMenu';
+import { ContextMenuOpen } from '@/components/ContextMenu/components/ContextMenuOpen';
+import type { ContextMenuOpenProps } from '@/components/ContextMenu/components/ContextMenuOpen';
+import { ContextMenuOverviewPopup } from '@/components/ContextMenu/components/ContextMenuOverviewPopup';
+import type { ContextMenuOverviewPopupProps } from '@/components/ContextMenu/components/ContextMenuOverviewPopup';
+import { ContextMenuOverview } from '@/components/ContextMenu/components/ContextMenuOverview';
+import type { ContextMenuOverviewProps } from '@/components/ContextMenu/components/ContextMenuOverview';
+import { ContextMenuSeparator } from '@/components/ContextMenu/components/ContextMenuSeparator';
+import type { ContextMenuSeparatorProps } from '@/components/ContextMenu/components/ContextMenuSeparator';
+import { ContextMenuVariant } from '@/components/ContextMenu/enums/ContextMenu.enums';
 
 export const ContextMenu = Object.assign(Component, {
   Open: ContextMenuOpen,

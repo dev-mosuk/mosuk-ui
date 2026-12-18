@@ -1,8 +1,8 @@
-import { AvatarGroup as Component } from '@/components/AvatarGroup/components/component';
-import type { AvatarGroupProps } from '@/components/AvatarGroup/components/component.interface';
-import { AvatarGroupCount } from '@/components/AvatarGroup/components/count/component';
-import type { AvatarGroupCountProps } from '@/components/AvatarGroup/components/count/component.interface';
-import { AvatarGroupOverlap } from '@/components/AvatarGroup/enums/component.enums';
+import { AvatarGroup as Component } from '@/components/AvatarGroup/components/AvatarGroup';
+import type { AvatarGroupProps } from '@/components/AvatarGroup/components/AvatarGroup';
+import { AvatarGroupCount } from '@/components/AvatarGroup/components/AvatarGroupCount';
+import type { AvatarGroupCountProps } from '@/components/AvatarGroup/components/AvatarGroupCount';
+import { AvatarGroupOverlap } from '@/components/AvatarGroup/enums/AvatarGroup.enums';
 
 export const AvatarGroup = Object.assign(Component, {
   Count: AvatarGroupCount,

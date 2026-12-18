@@ -1,10 +1,10 @@
-import { Hint as Component } from '@/components/Hint/components/component';
-import type { HintProps } from '@/components/Hint/components/component.interface';
+import { Hint as Component } from '@/components/Hint/components/Hint';
+import type { HintProps } from '@/components/Hint/components/Hint';
 import {
   HintAnimation,
   HintPress,
   HintVariant,
-} from '@/components/Hint/enums/component.enums';
+} from '@/components/Hint/enums/Hint.enums';
 
 export const Hint = Object.assign(Component, {
   ENUMS: {

@@ -162,7 +162,7 @@
     align-items: center;
     justify-content: center;
 
-    /* Shell 1.4× / knob 1.2× & 1.0× / 0.8× → equal ~0.1 pad on all sides (HeroUI). */
+    /* Shell 1.4× / knob 1.2× & 1.0× / 0.8× → equal ~0.1 pad on all sides. */
     width: calc(var(--spacing) * var(--slider-size, var(--slider-size-prop)) * 1.4);
     height: calc(var(--spacing) * var(--slider-size, var(--slider-size-prop)));
 

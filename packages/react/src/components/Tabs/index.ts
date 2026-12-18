@@ -1,22 +1,22 @@
-import { Tabs as Component } from '@/components/Tabs/components/component';
-import type { TabsProps as ComponentProps } from '@/components/Tabs/components/component.interface';
-import { TabsContentItem } from '@/components/Tabs/components/content-item/component';
-import type { TabsContentItemProps } from '@/components/Tabs/components/content-item/component.interface';
-import { TabsContent } from '@/components/Tabs/components/content/component';
-import type { TabsContentProps } from '@/components/Tabs/components/content/component.interface';
-import { TabsHeaderIndicator } from '@/components/Tabs/components/header-indicator/component';
-import type { TabsHeaderIndicatorProps } from '@/components/Tabs/components/header-indicator/component.interface';
-import { TabsHeaderItem } from '@/components/Tabs/components/header-item/component';
-import type { TabsHeaderItemProps } from '@/components/Tabs/components/header-item/component.interface';
-import { TabsHeaderSeparator } from '@/components/Tabs/components/header-separator/component';
-import type { TabsHeaderSeparatorProps } from '@/components/Tabs/components/header-separator/component.interface';
-import { TabsHeader } from '@/components/Tabs/components/header/component';
-import type { TabsHeaderProps } from '@/components/Tabs/components/header/component.interface';
+import { Tabs as Component } from '@/components/Tabs/components/Tabs';
+import type { TabsProps as ComponentProps } from '@/components/Tabs/components/Tabs';
+import { TabsContentItem } from '@/components/Tabs/components/TabsContentItem';
+import type { TabsContentItemProps } from '@/components/Tabs/components/TabsContentItem';
+import { TabsContent } from '@/components/Tabs/components/TabsContent';
+import type { TabsContentProps } from '@/components/Tabs/components/TabsContent';
+import { TabsHeaderIndicator } from '@/components/Tabs/components/TabsHeaderIndicator';
+import type { TabsHeaderIndicatorProps } from '@/components/Tabs/components/TabsHeaderIndicator';
+import { TabsHeaderItem } from '@/components/Tabs/components/TabsHeaderItem';
+import type { TabsHeaderItemProps } from '@/components/Tabs/components/TabsHeaderItem';
+import { TabsHeaderSeparator } from '@/components/Tabs/components/TabsHeaderSeparator';
+import type { TabsHeaderSeparatorProps } from '@/components/Tabs/components/TabsHeaderSeparator';
+import { TabsHeader } from '@/components/Tabs/components/TabsHeader';
+import type { TabsHeaderProps } from '@/components/Tabs/components/TabsHeader';
 import {
   TabsContentVariant,
   TabsOrientation,
   TabsVariant,
-} from '@/components/Tabs/enums/component.enums';
+} from '@/components/Tabs/enums/Tabs.enums';
 
 export const Tabs = Object.assign(Component, {
   Header: Object.assign(TabsHeader, {

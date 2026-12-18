@@ -1,5 +1,5 @@
-import { Video as Component } from '@/components/Video/components/component';
-import type { VideoProps } from '@/components/Video/components/component.interface';
+import { Video as Component } from '@/components/Video/components/Video';
+import type { VideoProps } from '@/components/Video/components/Video';
 
 export const Video = Component;
 

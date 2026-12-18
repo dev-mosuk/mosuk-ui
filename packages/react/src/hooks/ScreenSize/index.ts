@@ -1,6 +1,6 @@
-import { useScreenSize as BaseUseScreenSize } from '@/hooks/ScreenSize/hooks/hook';
+import { useScreenSize as BaseUseScreenSize } from '@/hooks/ScreenSize/useScreenSize.hook';
 import { ScreenSize } from '@/hooks/ScreenSize/enums/hook.enums';
-import type { UseScreenSizeProps } from '@/hooks/ScreenSize/hooks/hook.interface';
+import type { UseScreenSizeProps } from '@/hooks/ScreenSize/useScreenSize.hook';
 import {
   getScreenSizeCategoryFlags,
   resolveScreenSizeWidth,

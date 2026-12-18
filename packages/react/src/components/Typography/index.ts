@@ -1,5 +1,5 @@
-import { Typography as Component } from '@/components/Typography/components/component';
-import type { TypographyProps } from '@/components/Typography/components/component.interface';
+import { Typography as Component } from '@/components/Typography/components/Typography';
+import type { TypographyProps } from '@/components/Typography/components/Typography';
 import {
   TypographyAlign,
   TypographyAnimation,
@@ -8,7 +8,7 @@ import {
   TypographyType,
   TypographyVariant,
   TypographyWeight,
-} from '@/components/Typography/enums/component.enums';
+} from '@/components/Typography/enums/Typography.enums';
 
 export const Typography = Object.assign(Component, {
   ENUMS: {

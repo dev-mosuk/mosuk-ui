@@ -3,7 +3,7 @@ import {
   CONTAINER_SIZE_ORDER,
 } from '@/hooks/ContainerSize/constants/hook.constants';
 import { ContainerSize } from '@/hooks/ContainerSize/enums/hook.enums';
-import type { ContainerMinWidthFlags } from '@/hooks/ContainerSize/hooks/hook.interface';
+import type { ContainerMinWidthFlags } from '@/hooks/ContainerSize/useContainerSize.hook';
 
 const FLAG_KEY_BY_SIZE: Record<ContainerSize, keyof ContainerMinWidthFlags> = {
   [ContainerSize.ThirteenXs]: 'is13xs',
