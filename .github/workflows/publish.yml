@@ -20,9 +20,26 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          # Trusted Publisher needs npm >= 11.5.1 (Node 22 ships npm 10 → misleading E404)
+          node-version: '24'
           registry-url: 'https://registry.npmjs.org'
           cache: npm
+
+      - name: Assert npm supports trusted publishing
+        run: |
+          set -euo pipefail
+          npm --version
+          node <<'EOF'
+          const [maj, min] = require('child_process')
+            .execSync('npm --version', { encoding: 'utf8' })
+            .trim()
+            .split('.')
+            .map(Number)
+          if (maj < 11 || (maj === 11 && min < 5)) {
+            console.error(`need npm>=11.5.1, got ${maj}.${min}`)
+            process.exit(1)
+          }
+          EOF
 
       - name: Install
         run: npm ci
@@ -47,4 +64,3 @@ jobs:
       - name: Publish @mosuk/ui-mcp
         working-directory: packages/ui-mcp/dist
         run: npm publish --access public --provenance
-
