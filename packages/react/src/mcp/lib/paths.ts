@@ -53,7 +53,10 @@ export function resolveFeatureDir(
   ];
 
   for (const candidate of candidates) {
-    if (fs.existsSync(candidate) && fs.statSync(candidate).isDirectory()) {
+    if (
+      fs.existsSync(/* turbopackIgnore: true */ candidate) &&
+      fs.statSync(/* turbopackIgnore: true */ candidate).isDirectory()
+    ) {
       return candidate;
     }
   }
@@ -66,5 +69,5 @@ export function resolveAgentFeatureDir(
   slug: string,
 ): string | null {
   const dir = path.join(resolveAgentDir(), kind, slug.toLowerCase());
-  return fs.existsSync(dir) ? dir : null;
+  return fs.existsSync(/* turbopackIgnore: true */ dir) ? dir : null;
 }

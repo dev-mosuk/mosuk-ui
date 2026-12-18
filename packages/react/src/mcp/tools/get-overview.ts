@@ -22,8 +22,11 @@ export function registerGetOverview(server: McpServer): void {
       ];
 
       for (const file of candidates) {
-        if (fs.existsSync(file)) {
-          return mcpText(fs.readFileSync(file, 'utf8'), { topic: 'overview' });
+        if (fs.existsSync(/* turbopackIgnore: true */ file)) {
+          return mcpText(
+            fs.readFileSync(/* turbopackIgnore: true */ file, 'utf8'),
+            { topic: 'overview' },
+          );
         }
       }
 

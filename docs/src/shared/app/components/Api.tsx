@@ -8,7 +8,9 @@ import type { HTMLAttributes, ReactNode } from 'react';
 
 export type ApiItem = {
   name: string;
-  type: string;
+  /** Full type shown in the expanded panel. Falls back to typeSummary. */
+  type?: string;
+  /** Compact type in the table row. Falls back to type. */
   typeSummary?: string;
   defaultValue?: string;
   description?: string;
@@ -45,7 +47,7 @@ function ApiItemContentRow({
 }
 
 function ApiItemTrigger({ item }: { item: ApiItem }) {
-  const typeSummary = item.typeSummary ?? item.type;
+  const typeSummary = item.typeSummary ?? item.type ?? '-';
   const defaultValue = item.defaultValue || '-';
 
   return (
@@ -81,7 +83,9 @@ function ApiItemContent({ item }: { item: ApiItem }) {
           ) : null}
 
           <ApiItemContentRow term='Type'>
-            <pre className={classNames(styles.typeBlock)}>{item.type}</pre>
+            <pre className={classNames(styles.typeBlock)}>
+              {item.type ?? item.typeSummary ?? '-'}
+            </pre>
           </ApiItemContentRow>
         </dl>
       </div>

@@ -1,4 +1,5 @@
 import dotenv from 'dotenv';
+import type { NextConfig } from 'next';
 import path from 'path';
 
 function repoEnvPaths(filename: string): string[] {
@@ -22,8 +23,7 @@ function loadAppEnv(): void {
 
 loadAppEnv();
 
-/** @type {import('next').NextConfig} */
-const nextConfig = {
+const nextConfig: NextConfig = {
   // Monorepo root (packages/react/dist). Без этого Turbopack не читает пакет вне cwd.
   turbopack: {
     root: path.resolve(process.cwd(), '..'),
@@ -32,7 +32,10 @@ const nextConfig = {
       'mosuk-ui': path.resolve(process.cwd(), 'node_modules/mosuk-ui'),
     },
   },
-  webpack: (config) => {
+  webpack: (config: {
+    resolve?: { alias?: Record<string, string | false | string[]> };
+  }) => {
+    config.resolve = config.resolve ?? {};
     config.resolve.alias = {
       ...config.resolve.alias,
       'mosuk-ui': path.resolve(process.cwd(), 'node_modules/mosuk-ui'),
@@ -155,9 +158,6 @@ const nextConfig = {
   },
 
 
-  experimental: {
-    viewTransition: true,
-  },
 };
 
 module.exports = nextConfig;
