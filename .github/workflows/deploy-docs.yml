@@ -3,7 +3,7 @@ name: Deploy docs
 on:
   push:
     branches:
-      - dev
+      - main
 
 concurrency:
   group: deploy-docs
@@ -28,8 +28,8 @@ jobs:
             cd "${{ secrets.DEPLOY_PATH }}"
             git config remote.origin.fetch '+refs/heads/*:refs/remotes/origin/*'
             git fetch origin
-            git checkout -B dev origin/dev
-            git reset --hard origin/dev
+            git checkout -B main origin/main
+            git reset --hard origin/main
             npm ci
             npm run build
             npm run build -w web
