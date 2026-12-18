@@ -8,5 +8,7 @@ export const PageSwitchTocConstants = [
   { id: 'description', label: 'With Description' },
   { id: 'controlled', label: 'Controlled' },
   { id: 'group', label: 'Group' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'a11y', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

@@ -9,6 +9,8 @@ import PageComposedChartBarWithArea from '@/app/components/ComposedChart/design/
 import PageComposedChartMain from '@/app/components/ComposedChart/design/PageComposedChartMain';
 import PageComposedChartMultiType from '@/app/components/ComposedChart/design/PageComposedChartMultiType';
 import PageComposedChartStackedBarWithLine from '@/app/components/ComposedChart/design/PageComposedChartStackedBarWithLine';
+import PageComposedChartStyling from '@/app/components/ComposedChart/design/PageComposedChartStyling';
+import PageComposedChartAccessibility from '@/app/components/ComposedChart/design/PageComposedChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageComposedChartContentProps = {
@@ -26,6 +28,8 @@ export default function PageComposedChartContent(props: PageComposedChartContent
       <PageComposedChartAreaWithLine />
       <PageComposedChartBarWithArea />
       <PageComposedChartMultiType />
+      <PageComposedChartStyling />
+      <PageComposedChartAccessibility />
       <PageComposedChartApi />
     </Content>
   );

@@ -2,7 +2,9 @@
 
 import { PageSortableTocConstants } from '@/app/components/Sortable/constants/PageSortableToc.constant';
 import PageSortableAnatomy from '@/app/components/Sortable/design/PageSortableAnatomy';
+import PageSortableA11y from '@/app/components/Sortable/design/PageSortableA11y';
 import PageSortableApi from '@/app/components/Sortable/design/PageSortableApi';
+import PageSortableStyling from '@/app/components/Sortable/design/PageSortableStyling';
 import PageSortableArticle from '@/app/components/Sortable/design/PageSortableArticle';
 import PageSortableHandle from '@/app/components/Sortable/design/PageSortableHandle';
 import PageSortableMain from '@/app/components/Sortable/design/PageSortableMain';
@@ -24,6 +26,8 @@ export default function PageSortableContent(props: PageSortableContentProps) {
       <PageSortableStrategy />
       <PageSortableHandle />
       <PageSortableOverlay />
+      <PageSortableStyling />
+      <PageSortableA11y />
       <PageSortableApi />
     </Content>
   );

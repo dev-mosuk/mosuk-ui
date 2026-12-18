@@ -7,5 +7,7 @@ export const PageSliderCellTocConstants = [
   { id: 'controlled', label: 'Controlled' },
   { id: 'disabled', label: 'Disabled' },
   { id: 'group', label: 'Group' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'a11y', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

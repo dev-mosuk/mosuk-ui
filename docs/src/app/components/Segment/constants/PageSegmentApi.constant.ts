@@ -72,6 +72,24 @@ export const PageSegmentApiRootConstants: ApiItem[] = [
     type: 'string | undefined',
     description: 'Классы корня. Часто w-fit и высота ряда.',
   },
+  {
+    name: 'style',
+    typeSummary: 'object',
+    type: 'CSSProperties',
+    description: 'Инлайн-стили корня Tabs.List.',
+  },
+  {
+    name: 'onClickCapture',
+    typeSummary: 'function',
+    type: 'MouseEventHandler<any>',
+    description: 'Capture-фаза клика для scroll overflow-опций.',
+  },
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'Segment.Button, Segment.Separator, Segment.Indicator.',
+  },
 ];
 
 export const PageSegmentApiButtonConstants: ApiItem[] = [
@@ -119,20 +137,35 @@ export const PageSegmentApiIndicatorConstants: ApiItem[] = [
   {
     name: 'as',
     typeSummary: 'union',
-    type: "ElementType (default 'span')",
-    defaultValue: "'span'",
-    description: 'Тег подложки активного пункта.',
-  },
-  {
-    name: 'ref',
-    typeSummary: 'ref',
-    type: 'Ref<any>',
-    description: 'Реф на DOM-элемент индикатора.',
+    type: "ElementType (default 'figure')",
+    defaultValue: "'figure'",
+    description: 'Тег подложки активного пункта (рендер через Button).',
   },
   {
     name: 'className',
     typeSummary: 'string',
     type: 'string | undefined',
-    description: 'Опциональные классы поверх токенов variant.',
+    description: 'Классы indicator.',
+  },
+  {
+    name: '...Button.Props',
+    typeSummary: 'props',
+    type: 'Button.Props<C>',
+    description: 'Indicator наследует Button.Props (default as figure).',
+  },
+];
+
+export const PageSegmentApiSeparatorConstants: ApiItem[] = [
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Опциональные классы разделителя.',
+  },
+  {
+    name: '…HTMLAttributes',
+    typeSummary: 'props',
+    type: 'HTMLAttributes<HTMLSpanElement>',
+    description: 'Атрибуты span, кроме className и children.',
   },
 ];

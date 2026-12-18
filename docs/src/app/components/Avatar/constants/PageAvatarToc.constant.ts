@@ -8,5 +8,7 @@ export const PageAvatarTocConstants = [
   { id: 'animation', label: 'Animation' },
   { id: 'disabled', label: 'Disabled' },
   { id: 'as', label: 'Полиморфность' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

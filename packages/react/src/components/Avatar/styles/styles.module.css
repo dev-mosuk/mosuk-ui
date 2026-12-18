@@ -212,7 +212,7 @@
 /* Animation */
 @layer mosuk-ui {
   .avatar {
-    &[data-animation='shimmer'],
+    &[data-animation='shimmer']::after,
     &:where(:global(.avatar-animation-shimmer))::after {
       position: absolute;
       inset: 0;

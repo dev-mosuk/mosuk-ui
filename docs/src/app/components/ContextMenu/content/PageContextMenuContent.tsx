@@ -2,6 +2,8 @@
 
 import { PageContextMenuTocConstants } from '@/app/components/ContextMenu/constants/PageContextMenuToc.constant';
 import PageContextMenuAnatomy from '@/app/components/ContextMenu/design/PageContextMenuAnatomy';
+import PageContextMenuAccessibility from '@/app/components/ContextMenu/design/PageContextMenuAccessibility';
+import PageContextMenuStyling from '@/app/components/ContextMenu/design/PageContextMenuStyling';
 import PageContextMenuApi from '@/app/components/ContextMenu/design/PageContextMenuApi';
 import PageContextMenuArticle from '@/app/components/ContextMenu/design/PageContextMenuArticle';
 import PageContextMenuControlled from '@/app/components/ContextMenu/design/PageContextMenuControlled';
@@ -26,6 +28,8 @@ export default function PageContextMenuContent(props: PageContextMenuContentProp
       <PageContextMenuSeparator />
       <PageContextMenuControlled />
       <PageContextMenuDisabled />
+      <PageContextMenuStyling />
+      <PageContextMenuAccessibility />
       <PageContextMenuApi />
     </Content>
   );

@@ -7,7 +7,9 @@ import PageHeroSheetArticle from '@/app/blocks/HeroSheet/design/PageHeroSheetArt
 import PageHeroSheetControlled from '@/app/blocks/HeroSheet/design/PageHeroSheetControlled';
 import PageHeroSheetDirection from '@/app/blocks/HeroSheet/design/PageHeroSheetDirection';
 import PageHeroSheetDisabled from '@/app/blocks/HeroSheet/design/PageHeroSheetDisabled';
+import PageHeroSheetAccessibility from '@/app/blocks/HeroSheet/design/PageHeroSheetAccessibility';
 import PageHeroSheetMain from '@/app/blocks/HeroSheet/design/PageHeroSheetMain';
+import PageHeroSheetStyling from '@/app/blocks/HeroSheet/design/PageHeroSheetStyling';
 import PageHeroSheetMode from '@/app/blocks/HeroSheet/design/PageHeroSheetMode';
 import PageHeroSheetVariant from '@/app/blocks/HeroSheet/design/PageHeroSheetVariant';
 import { Content } from '@/shared/app/components/Content';
@@ -27,6 +29,8 @@ export default function PageHeroSheetContent(props: PageHeroSheetContentProps) {
       <PageHeroSheetMode />
       <PageHeroSheetControlled />
       <PageHeroSheetDisabled />
+      <PageHeroSheetStyling />
+      <PageHeroSheetAccessibility />
       <PageHeroSheetApi />
     </Content>
   );

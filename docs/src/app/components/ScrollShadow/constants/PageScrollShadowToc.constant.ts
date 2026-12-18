@@ -6,5 +6,7 @@ export const PageScrollShadowTocConstants = [
   { id: 'variant', label: 'Variants' },
   { id: 'hide-scrollbar', label: 'Hide Scrollbar' },
   { id: 'visibility', label: 'Visibility' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

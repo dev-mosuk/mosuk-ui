@@ -9,6 +9,8 @@ import PageRadarChartDotsOnly from '@/app/components/RadarChart/design/PageRadar
 import PageRadarChartMain from '@/app/components/RadarChart/design/PageRadarChartMain';
 import PageRadarChartMultiSeries from '@/app/components/RadarChart/design/PageRadarChartMultiSeries';
 import PageRadarChartWithRadiusAxis from '@/app/components/RadarChart/design/PageRadarChartWithRadiusAxis';
+import PageRadarChartStyling from '@/app/components/RadarChart/design/PageRadarChartStyling';
+import PageRadarChartAccessibility from '@/app/components/RadarChart/design/PageRadarChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageRadarChartContentProps = {
@@ -26,6 +28,8 @@ export default function PageRadarChartContent(props: PageRadarChartContentProps)
       <PageRadarChartWithRadiusAxis />
       <PageRadarChartMultiSeries />
       <PageRadarChartComparison />
+      <PageRadarChartStyling />
+      <PageRadarChartAccessibility />
       <PageRadarChartApi />
     </Content>
   );

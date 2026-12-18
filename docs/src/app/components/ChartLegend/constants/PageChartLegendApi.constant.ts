@@ -29,6 +29,12 @@ export const PageChartLegendApiItemConstants: ApiItem[] = [
     type: 'ReactNode',
     description: 'Indicator и Label.',
   },
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Классы на строку Item.',
+  },
 ];
 
 export const PageChartLegendApiIndicatorConstants: ApiItem[] = [
@@ -38,6 +44,12 @@ export const PageChartLegendApiIndicatorConstants: ApiItem[] = [
     type: "ChartLegend.ENUMS.Tone | '1' | '2' | '3' | '4' | '5'",
     defaultValue: "'1'",
     description: 'Тон маркера из палитры chart.',
+  },
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Классы на span маркера.',
   },
 ];
 

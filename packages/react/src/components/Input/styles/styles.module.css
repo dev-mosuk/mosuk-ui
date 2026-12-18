@@ -448,7 +448,7 @@
 /* Animation */
 @layer mosuk-ui {
   .input {
-    &[data-animation='shimmer'],
+    &[data-animation='shimmer']::after,
     &:where(:global(.input-animation-shimmer))::after {
       position: absolute;
       inset: 0;

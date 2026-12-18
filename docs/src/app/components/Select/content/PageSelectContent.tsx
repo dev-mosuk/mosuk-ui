@@ -2,7 +2,9 @@
 
 import { PageSelectTocConstants } from '@/app/components/Select/constants/PageSelectToc.constant';
 import PageSelectAnatomy from '@/app/components/Select/design/PageSelectAnatomy';
+import PageSelectA11y from '@/app/components/Select/design/PageSelectA11y';
 import PageSelectApi from '@/app/components/Select/design/PageSelectApi';
+import PageSelectStyling from '@/app/components/Select/design/PageSelectStyling';
 import PageSelectArticle from '@/app/components/Select/design/PageSelectArticle';
 import PageSelectControlled from '@/app/components/Select/design/PageSelectControlled';
 import PageSelectDisabled from '@/app/components/Select/design/PageSelectDisabled';
@@ -34,6 +36,8 @@ export default function PageSelectContent(props: PageSelectContentProps) {
       <PageSelectDisabled />
       <PageSelectDisabledOptions />
       <PageSelectControlled />
+      <PageSelectStyling />
+      <PageSelectA11y />
       <PageSelectApi />
     </Content>
   );

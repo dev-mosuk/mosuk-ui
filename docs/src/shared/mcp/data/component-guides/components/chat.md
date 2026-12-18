@@ -24,9 +24,11 @@ import { Chat } from 'mosuk-ui/components/Chat';
       <Chat.Viewport.Message.File />
     </Chat.Viewport.Message>
   </Chat.Viewport>
-  <Chat.Composer>
-    <Chat.Composer.Icon />
-    <Chat.Composer.Textarea />
+  <Chat.Composer onSubmit={onSubmit}>
+    <Chat.Composer.Input />
+    <Chat.Composer.Toolbar>
+      <Chat.Composer.Submit />
+    </Chat.Composer.Toolbar>
   </Chat.Composer>
 </Chat>
 ```
@@ -35,7 +37,7 @@ import { Chat } from 'mosuk-ui/components/Chat';
 
 1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `chat` — Props и Example.
 2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+3. Styling host: `get_component_docs` и `dist/docs/.../overview.md` § Styling; `className` — только layout, без CSS vars на родителе.
 
 ## Встроенные стили / children
 
@@ -68,10 +70,12 @@ export default function Example() {
       </Chat.Viewport>
 
       <Chat.Composer onSubmit={(value) => console.log(value)}>
-        <Chat.Composer.Textarea placeholder='Сообщение' />
-        <Chat.Composer.Icon type='submit' aria-label='Отправить'>
-          <Send strokeWidth={2} />
-        </Chat.Composer.Icon>
+        <Chat.Composer.Input placeholder='Сообщение' />
+        <Chat.Composer.Toolbar>
+          <Chat.Composer.Submit aria-label='Отправить'>
+            <Send strokeWidth={2} />
+          </Chat.Composer.Submit>
+        </Chat.Composer.Toolbar>
       </Chat.Composer>
     </Chat>
   );

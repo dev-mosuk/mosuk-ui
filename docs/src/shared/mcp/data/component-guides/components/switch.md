@@ -2,88 +2,49 @@
 
 ## Назначение
 
-Кликабельный control: кнопка, переключатель, слайдер. Бери kit, не `<button className={...}>` с нуля.
+Мгновенный on/off. Дети: только `Switch.Thumb` (иконки в Thumb по дизайну). Подпись снаружи.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Switch';
+import { Switch } from 'mosuk-ui/components/Switch';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Switch } from 'mosuk-ui/components/Switch';
-
-<Switch>
+<Switch isSelected={on} onChange={setOn} variant="primary">
   <Switch.Thumb />
 </Switch>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `switch` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `switch`.
+2. `size`, `variant`, `isInvalid` на корне.
+3. Не кнопка с текстом — отдельный label.
 
-## Встроенные стили / children
+## Стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+`--switch-track-on`, `--switch-size-prop` задаёт kit. **Не** трогать `--switch-*` на wrapper.
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+## Bad
 
 ```tsx
-import classNames from 'classnames';
-import { Switch } from 'mosuk-ui/components/Switch';
-import { useState } from 'react';
+<Switch style={{ ['--switch-track-on' as string]: 'green' }}>On</Switch>
+```
 
-export default function Example() {
-  const [airplane, setAirplane] = useState(true);
-  const [wifi, setWifi] = useState(true);
+## Good
 
-  return (
-    <div className={classNames('flex flex-col gap-3', 'w-full max-w-80')}>
-      <label
-        htmlFor='airplane'
-        className={classNames(
-          'flex items-center justify-between gap-4',
-          'cursor-pointer',
-        )}
-      >
-        <span className={classNames('text-sm', 'font-light')}>Авиарежим</span>
-        <Switch id='airplane' isSelected={airplane} onChange={setAirplane}>
-          <Switch.Thumb />
-        </Switch>
-      </label>
-
-      <label
-        htmlFor='wifi'
-        className={classNames(
-          'flex items-center justify-between gap-4',
-          'cursor-pointer',
-        )}
-      >
-        <span className={classNames('text-sm', 'font-light')}>Wi-Fi</span>
-        <Switch id='wifi' isSelected={wifi} onChange={setWifi}>
-          <Switch.Thumb />
-        </Switch>
-      </label>
-    </div>
-  );
-}
+```tsx
+<label className="flex items-center gap-2">
+  <Switch id="n" isSelected={on} onChange={setOn}><Switch.Thumb /></Switch>
+  Уведомления
+</label>
 ```
 
 ## Anti-patterns
 
-- Typography внутри кнопки
-- shrink-0 на каждой иконке
-- text-zinc-* вместо variant
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
-
-## Соседи
-
-- `components/checkbox` → `mosuk-ui/components/checkbox`
+- Текстовые children вместо Thumb
+- Checkbox для мгновенных настроек
+- Parent `--switch-track-on`

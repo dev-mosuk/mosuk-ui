@@ -2,7 +2,9 @@
 
 import { PageProgressCircleTocConstants } from '@/app/components/ProgressCircle/constants/PageProgressCircleToc.constant';
 import PageProgressCircleAnatomy from '@/app/components/ProgressCircle/design/PageProgressCircleAnatomy';
+import PageProgressCircleA11y from '@/app/components/ProgressCircle/design/PageProgressCircleA11y';
 import PageProgressCircleApi from '@/app/components/ProgressCircle/design/PageProgressCircleApi';
+import PageProgressCircleStyling from '@/app/components/ProgressCircle/design/PageProgressCircleStyling';
 import PageProgressCircleArticle from '@/app/components/ProgressCircle/design/PageProgressCircleArticle';
 import PageProgressCircleLoading from '@/app/components/ProgressCircle/design/PageProgressCircleLoading';
 import PageProgressCircleMain from '@/app/components/ProgressCircle/design/PageProgressCircleMain';
@@ -27,6 +29,8 @@ export default function PageProgressCircleContent(props: PageProgressCircleConte
       <PageProgressCircleStroke />
       <PageProgressCircleLoading />
       <PageProgressCircleValue />
+      <PageProgressCircleStyling />
+      <PageProgressCircleA11y />
       <PageProgressCircleApi />
     </Content>
   );

@@ -2,6 +2,8 @@
 
 import { PageKeyboardTocConstants } from '@/app/components/Keyboard/constants/PageKeyboardToc.constant';
 import PageKeyboardAnatomy from '@/app/components/Keyboard/design/PageKeyboardAnatomy';
+import PageKeyboardA11y from '@/app/components/Keyboard/design/PageKeyboardA11y';
+import PageKeyboardStyling from '@/app/components/Keyboard/design/PageKeyboardStyling';
 import PageKeyboardApi from '@/app/components/Keyboard/design/PageKeyboardApi';
 import PageKeyboardArticle from '@/app/components/Keyboard/design/PageKeyboardArticle';
 import PageKeyboardAs from '@/app/components/Keyboard/design/PageKeyboardAs';
@@ -26,6 +28,8 @@ export default function PageKeyboardContent(props: PageKeyboardContentProps) {
       <PageKeyboardSymbol />
       <PageKeyboardKey />
       <PageKeyboardAs />
+      <PageKeyboardStyling />
+      <PageKeyboardA11y />
       <PageKeyboardApi />
     </Content>
   );

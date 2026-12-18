@@ -14,17 +14,17 @@ MCP: `https://ui.mosuk.ru/api/mcp`
 ## Установка `.cursor`
 
 1. Проверить `.cursor/skills/mosuk-ui/`: `SKILL.md`, `CATALOG.md`, опционально `guides/`, `rules/mosuk-ui/`.
-2. **Только kit (полный офлайн)** → `sync_cursor` на этом сервере — включает local guides.
-3. **Frontend целиком / monorepo** → `/start` с `profile: frontend`: slim CATALOG + контракт; guides через MCP `get_component_guide`.
-4. Нет штампа в `agents.md` или устаревший бандл → `update` и перезапись `write`.
+2. **Контракт kit** → `get_overview` (инструкции + ссылки на `get_docs`).
+3. **Guides по фичам** → `get_component_guide` (без отдельного sync-tool на этом сервере).
+4. После `npm i mosuk-ui` — `node_modules/mosuk-ui/dist/docs/` (`llms.txt`, `llms-full.txt`, `guides/*`).
 
-Исходники, live markdown с ui.mosuk.ru, theme — по-прежнему MCP.
+Полные markdown фич и handbook-стабы: `get_docs` или filesystem `dist/docs`.
 
 ## Без MCP в чате (fallback)
 
-1. Один раз выполнить `sync_cursor` (с guides) и записать все файлы из `write`.
-2. Работа с фичей: Read guide (локальный или MCP) → не scaffold без guide.
-3. Не выдумывать subpath импорта; индекс — `skills/mosuk-ui/CATALOG.md`.
+1. Read `node_modules/mosuk-ui/dist/docs/llms-full.txt` или `guides/composition.md`.
+2. Работа с фичей: `get_component_guide` / `dist/docs/components/Button.md` → не scaffold без guide.
+3. Не выдумывать subpath импорта; индекс — `skills/mosuk-ui/CATALOG.md` или `llms-components.txt`.
 
 ## Связанные серверы
 

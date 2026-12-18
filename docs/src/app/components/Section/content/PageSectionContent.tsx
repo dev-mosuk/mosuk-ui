@@ -2,6 +2,8 @@
 
 import { PageSectionTocConstants } from '@/app/components/Section/constants/PageSectionToc.constant';
 import PageSectionAnatomy from '@/app/components/Section/design/PageSectionAnatomy';
+import PageSectionAccessibility from '@/app/components/Section/design/PageSectionAccessibility';
+import PageSectionStyling from '@/app/components/Section/design/PageSectionStyling';
 import PageSectionApi from '@/app/components/Section/design/PageSectionApi';
 import PageSectionArticle from '@/app/components/Section/design/PageSectionArticle';
 import PageSectionAs from '@/app/components/Section/design/PageSectionAs';
@@ -21,6 +23,8 @@ export default function PageSectionContent(props: PageSectionContentProps) {
       <PageSectionAnatomy />
       <PageSectionAs />
       <PageSectionComposition />
+      <PageSectionStyling />
+      <PageSectionAccessibility />
       <PageSectionApi />
     </Content>
   );

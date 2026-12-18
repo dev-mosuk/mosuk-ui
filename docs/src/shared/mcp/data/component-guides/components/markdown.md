@@ -2,44 +2,46 @@
 
 ## Назначение
 
-Текст страницы: заголовки, подписи, muted copy. Не вкладывай в Button/Input как стилизатор.
+children — string MD only. `isStreaming` для потока.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Markdown';
-```
-
-## Анатомия
-
-```tsx
-// get_component_docs → ## Anatomy
+import { Markdown } from 'mosuk-ui/components/Markdown';
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `markdown` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `markdown`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Используй `type`, `variant`, `isMuted`, `isTruncate` на Typography. Не оборачивай кнопки ради отступов.
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--markdown-' as string]: '…' }}><Markdown /></div>
+```
+
+### Good
+
+```tsx
+<Markdown />
+```
 
 ## Пример
 
-Полный Example — `get_component_docs`.
-
-```tsx
-// см. get_component_docs kind `components` slug `markdown`
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- `components/typography` → `mosuk-ui/components/typography`
+См. overview и соседние display-компоненты в llms-components.

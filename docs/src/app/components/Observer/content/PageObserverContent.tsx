@@ -2,6 +2,8 @@
 
 import { PageObserverTocConstants } from '@/app/components/Observer/constants/PageObserverToc.constant';
 import PageObserverAnatomy from '@/app/components/Observer/design/PageObserverAnatomy';
+import PageObserverAccessibility from '@/app/components/Observer/design/PageObserverAccessibility';
+import PageObserverStyling from '@/app/components/Observer/design/PageObserverStyling';
 import PageObserverApi from '@/app/components/Observer/design/PageObserverApi';
 import PageObserverArticle from '@/app/components/Observer/design/PageObserverArticle';
 import PageObserverAs from '@/app/components/Observer/design/PageObserverAs';
@@ -19,6 +21,8 @@ export default function PageObserverContent(props: PageObserverContentProps) {
       <PageObserverMain code={props.mainDemoCode} />
       <PageObserverAnatomy />
       <PageObserverAs />
+      <PageObserverStyling />
+      <PageObserverAccessibility />
       <PageObserverApi />
     </Content>
   );

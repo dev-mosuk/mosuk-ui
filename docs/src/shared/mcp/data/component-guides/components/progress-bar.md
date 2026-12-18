@@ -2,62 +2,60 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Горизонтальный детерминированный или loading-прогресс. Compound: корень + `ProgressBar.Indicator`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
-
-<ProgressBar>
+<ProgressBar value={65} aria-label="Загрузка">
   <ProgressBar.Indicator />
 </ProgressBar>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `progress-bar` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `progress-bar`.
+2. Всегда рендерите `ProgressBar.Indicator` — не свой div-полоска.
+3. `value`, `min`, `max`, `isLoading` на корне; не `--progress-bar-value` на wrapper.
+4. `size`, `variant` — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+`data-size`, `data-variant`, `data-loading`. Track/fill — CSS kit.
+
+### Bad
+
+```tsx
+<div className="[--progress-bar-value:80%]">
+  <ProgressBar value={10}><ProgressBar.Indicator /></ProgressBar>
+</div>
+```
+
+### Good
+
+```tsx
+<ProgressBar value={80} aria-label="Прогресс">
+  <ProgressBar.Indicator />
+</ProgressBar>
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
-
-export default function Example() {
-  return (
-    <ProgressBar
-      value={48}
-      size={2}
-      aria-label='Загрузка'
-      className={classNames('w-64')}
-    >
-      <ProgressBar.Indicator />
-    </ProgressBar>
-  );
-}
-```
+См. `demo/main.md` в kit.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Индикатор без `ProgressBar.Indicator`
+- `role="progressbar"` на wrapper
+- Utility bg на track вместо `variant`
 
 ## Соседи
 
-- `components/progress-circle` → `mosuk-ui/components/progress-circle`
+- `progress-circle` — круговой индикатор
+- `skeleton` — неизвестная геометрия без процента

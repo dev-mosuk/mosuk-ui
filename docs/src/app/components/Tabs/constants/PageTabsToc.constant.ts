@@ -7,5 +7,7 @@ export const PageTabsTocConstants = [
   { id: 'disabled', label: 'Disabled' },
   { id: 'overflow', label: 'Overflow' },
   { id: 'shadow', label: 'Shadow' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'A11y' },
   { id: 'api', label: 'API' },
 ] as const;

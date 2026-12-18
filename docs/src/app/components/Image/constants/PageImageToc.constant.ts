@@ -8,5 +8,7 @@ export const PageImageTocConstants = [
   { id: 'press', label: 'Press' },
   { id: 'animation', label: 'Animation' },
   { id: 'as', label: 'Полиморфность' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

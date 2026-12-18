@@ -2,6 +2,8 @@
 
 import { PageArticleTocConstants } from '@/app/components/Article/constants/PageArticleToc.constant';
 import PageArticleAnatomy from '@/app/components/Article/design/PageArticleAnatomy';
+import PageArticleA11y from '@/app/components/Article/design/PageArticleA11y';
+import PageArticleStyling from '@/app/components/Article/design/PageArticleStyling';
 import PageArticleApi from '@/app/components/Article/design/PageArticleApi';
 import PageArticleArticle from '@/app/components/Article/design/PageArticleArticle';
 import PageArticleAs from '@/app/components/Article/design/PageArticleAs';
@@ -23,6 +25,8 @@ export default function PageArticleContent(props: PageArticleContentProps) {
       <PageArticleOrientation />
       <PageArticleDisabled />
       <PageArticleAs />
+      <PageArticleStyling />
+      <PageArticleA11y />
       <PageArticleApi />
     </Content>
   );

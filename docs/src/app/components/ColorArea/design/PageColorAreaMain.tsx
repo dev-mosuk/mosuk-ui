@@ -30,7 +30,7 @@ export default function PageColorAreaMain(props: PageColorAreaMainProps) {
 
 function PageColorAreaMainPreview() {
   // 0. Состояние
-  const [color, setColor] = useState(parseColor('hsl(220 85% 55%)'));
+  const [color, setColor] = useState(parseColor('hsl(220, 85%, 55%)'));
 
   // 1. Рендер
   return (

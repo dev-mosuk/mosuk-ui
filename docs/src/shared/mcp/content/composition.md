@@ -13,11 +13,11 @@
 | 3 | `typography`, `link`, `input`, `textarea`, `input-group` | другой контракт — не путать с кнопкой |
 | 4 | `checkbox`, `switch`, `avatar` | control / media, не «иконка + подпись» |
 
-Проверка CSS: `get_component_source_styles`. Эталон Example: `get_component_docs` kind `components` slug `button`.
+Проверка CSS: `get_component_docs` и `dist/docs/components/Button.md` § Styling. Эталон Example: `get_component_docs` kind `components` slug `button`.
 
 ## Button
 
-Import: `mosuk-ui/components/button`.
+Import: `mosuk-ui/components/Button`.
 
 ### Встроено на host
 

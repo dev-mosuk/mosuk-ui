@@ -9,6 +9,8 @@ import PageTextEditorDisabled from '@/app/components/TextEditor/design/PageTextE
 import PageTextEditorMain from '@/app/components/TextEditor/design/PageTextEditorMain';
 import PageTextEditorPlaceholder from '@/app/components/TextEditor/design/PageTextEditorPlaceholder';
 import PageTextEditorVariant from '@/app/components/TextEditor/design/PageTextEditorVariant';
+import PageTextEditorStyling from '@/app/components/TextEditor/design/PageTextEditorStyling';
+import PageTextEditorA11y from '@/app/components/TextEditor/design/PageTextEditorA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageTextEditorContentProps = {
@@ -26,6 +28,10 @@ export default function PageTextEditorContent(props: PageTextEditorContentProps)
       <PageTextEditorDisabled />
       <PageTextEditorPlaceholder />
       <PageTextEditorCommands />
+      <PageTextEditorStyling />
+
+      <PageTextEditorA11y />
+
       <PageTextEditorApi />
     </Content>
   );

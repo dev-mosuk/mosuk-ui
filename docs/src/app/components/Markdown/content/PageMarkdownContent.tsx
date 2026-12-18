@@ -2,6 +2,8 @@
 
 import { PageMarkdownTocConstants } from '@/app/components/Markdown/constants/PageMarkdownToc.constant';
 import PageMarkdownAnatomy from '@/app/components/Markdown/design/PageMarkdownAnatomy';
+import PageMarkdownA11y from '@/app/components/Markdown/design/PageMarkdownA11y';
+import PageMarkdownStyling from '@/app/components/Markdown/design/PageMarkdownStyling';
 import PageMarkdownApi from '@/app/components/Markdown/design/PageMarkdownApi';
 import PageMarkdownArticle from '@/app/components/Markdown/design/PageMarkdownArticle';
 import PageMarkdownMain from '@/app/components/Markdown/design/PageMarkdownMain';
@@ -20,6 +22,8 @@ export default function PageMarkdownContent(props: PageMarkdownContentProps) {
       <PageMarkdownMain code={props.mainDemoCode} />
       <PageMarkdownAnatomy />
       <PageMarkdownStreaming />
+      <PageMarkdownStyling />
+      <PageMarkdownA11y />
       <PageMarkdownApi />
     </Content>
   );

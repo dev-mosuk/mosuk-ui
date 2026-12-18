@@ -2,66 +2,46 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Обязателен `code: string`. Тема — `syntax`. Не raw `<pre>` для kit-доков.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Code';
-```
-
-## Анатомия
-
-```tsx
 import { Code } from 'mosuk-ui/components/Code';
-
-<Code />
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `code` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `code`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--code-' as string]: '…' }}><Code /></div>
+```
+
+### Good
+
+```tsx
+<Code />
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { Code } from 'mosuk-ui/components/Code';
-import { ThemeProvider } from 'mosuk-ui/providers/Theme';
-
-export default function Example() {
-  return (
-    <ThemeProvider>
-      <Code
-        language='tsx'
-        code={`import { Button } from 'mosuk-ui/components/Button';
-
-export default function Example() {
-  return (
-    <Button size={8} variant='primary'>
-      В корзину
-    </Button>
-  );
-}`}
-      />
-    </ThemeProvider>
-  );
-}
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- `components/typography` → `mosuk-ui/components/typography`
+См. overview и соседние display-компоненты в llms-components.

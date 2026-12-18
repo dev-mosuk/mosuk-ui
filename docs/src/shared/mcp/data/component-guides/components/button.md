@@ -1,14 +1,12 @@
 # Button — agent guide
 
-## Назначение
-
-Запуск действия: submit, CTA, вторичное действие. Host уже содержит типографику, gap и размер иконки — не собирать подпись через Typography.
-
 ## Import
 
 ```ts
 import { Button } from 'mosuk-ui/components/Button';
 ```
+
+Legacy (deprecated): `mosuk-ui/components/button`.
 
 ## Анатомия
 
@@ -19,50 +17,26 @@ import { Button } from 'mosuk-ui/components/Button';
 </Button>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_docs` kind `components` slug `button` — Props и Example.
-2. Задай `variant`, `size`, `format`, `press`, `isDisabled` на host, не на children.
-3. Children: lucide + строка. Один вызов onClick/onPress по контракту feature.
-4. Скелетон загрузки — `isLoading` на Button, не свой pulse-div.
+1. `get_component_docs` slug `button` — полный API и demo fences.
+2. `variant` + `size` + опционально `format`, `press`, `animation`.
+3. Children: lucide + строка, без `Typography` внутри.
 
-## Встроенные стили / children
+## Запреты
 
-См. **COMPOSITION.md** § Button и § Tiers (Tier 1). Кратко: **не** Typography внутри; **не** `shrink-0` / `size-*` на svg; цвет через `variant`, не `text-zinc-*` на host.
+- Не выдумывать props `color` / `tone` — их нет.
+- Не ставить `--button-*` на родительском `div` — палитра из `variant` в kit CSS.
+- Не `disabled` — только `isDisabled` / `isLoading`.
+- Не `text-zinc-*` / `bg-*` на host вместо `variant`.
+- Не копировать kit button в `src/` через className-only `div`.
 
-### Bad
+## Стили
 
-```tsx
-<Button variant="ghost" size={8} className="text-zinc-400">
-  <Plus strokeWidth={2} className="shrink-0" />
-  <Typography type="p4" className="truncate text-inherit">
-    Добавить «{label}»
-  </Typography>
-</Button>
-```
-
-### Good
-
-```tsx
-<Button variant="ghost" size={8} onClick={onAdd}>
-  <Plus strokeWidth={2} />
-  Добавить «{label}»
-</Button>
-```
-
-## Пример
-
-Полный Example — `get_component_docs`.
-
-## Anti-patterns
-
-- Typography как подпись кнопки
-- Utility-цвет текста поверх `variant`
-- Копия kit button в `src/` через className-only div
-- `disabled` вместо `isDisabled`
+Токены `--button-bg`, `--button-color`, … объявлены в `packages/react/.../Button/styles/styles.module.css`. Потребитель меняет вид через props, не через CSS variables снаружи.
 
 ## Соседи
 
-- `button-group` — группа кнопок
-- `chip` — тот же children-контракт, меньший default size
-- `toggle` / `segment` / `tabs` — `*.Button` рендерит Button внутри
+`ButtonGroup`, `ButtonActions`, `Action`; `Toggle.Button` / `Segment.Button` рендерят `Button` внутри.
+
+Полная документация: `packages/react/src/components/Button/docs/overview.md`.

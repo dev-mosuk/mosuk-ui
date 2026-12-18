@@ -2,6 +2,8 @@
 
 import { PageSwiperTocConstants } from '@/app/components/Swiper/constants/PageSwiperToc.constant';
 import PageSwiperAnatomy from '@/app/components/Swiper/design/PageSwiperAnatomy';
+import PageSwiperA11y from '@/app/components/Swiper/design/PageSwiperA11y';
+import PageSwiperStyling from '@/app/components/Swiper/design/PageSwiperStyling';
 import PageSwiperApi from '@/app/components/Swiper/design/PageSwiperApi';
 import PageSwiperArticle from '@/app/components/Swiper/design/PageSwiperArticle';
 import PageSwiperControls from '@/app/components/Swiper/design/PageSwiperControls';
@@ -21,6 +23,8 @@ export default function PageSwiperContent(props: PageSwiperContentProps) {
       <PageSwiperAnatomy />
       <PageSwiperControls />
       <PageSwiperOverflow />
+      <PageSwiperStyling />
+      <PageSwiperA11y />
       <PageSwiperApi />
     </Content>
   );

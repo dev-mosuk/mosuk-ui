@@ -41,10 +41,22 @@ export const PageColorSwatchPickerApiRootConstants: ApiItem[] = [
     description: 'Колбэк при выборе цвета.',
   },
   {
+    name: 'isDisabled',
+    typeSummary: 'boolean',
+    type: 'boolean | undefined',
+    description: 'Отключает всю палитру.',
+  },
+  {
     name: 'className',
     typeSummary: 'string',
     type: 'string | undefined',
     description: 'Дополнительные классы на корень.',
+  },
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'ColorSwatchPicker.Item элементы.',
   },
 ];
 
@@ -56,10 +68,31 @@ export const PageColorSwatchPickerApiItemConstants: ApiItem[] = [
     description: 'Цвет элемента.',
   },
   {
+    name: 'isDisabled',
+    typeSummary: 'boolean',
+    type: 'boolean | undefined',
+    description: 'Отключает один swatch.',
+  },
+  {
     name: 'className',
     typeSummary: 'string',
     type: 'string | undefined',
     description: 'Дополнительные классы на Item.',
+  },
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'Swatch и Indicator.',
+  },
+];
+
+export const PageColorSwatchPickerApiSwatchConstants: ApiItem[] = [
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Дополнительные классы на заливку.',
   },
 ];
 
@@ -69,5 +102,11 @@ export const PageColorSwatchPickerApiIndicatorConstants: ApiItem[] = [
     typeSummary: 'union',
     type: 'ReactNode | ((props: ColorSwatchPickerItemRenderProps) => ReactNode)',
     description: 'Иконка или разметка выбранного состояния.',
+  },
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Дополнительные классы на indicator.',
   },
 ];

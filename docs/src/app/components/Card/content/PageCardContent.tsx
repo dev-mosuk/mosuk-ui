@@ -3,6 +3,8 @@
 import { PageCardTocConstants } from '@/app/components/Card/constants/PageCardToc.constant';
 import PageCardAnatomy from '@/app/components/Card/design/PageCardAnatomy';
 import PageCardAnimation from '@/app/components/Card/design/PageCardAnimation';
+import PageCardAccessibility from '@/app/components/Card/design/PageCardAccessibility';
+import PageCardStyling from '@/app/components/Card/design/PageCardStyling';
 import PageCardApi from '@/app/components/Card/design/PageCardApi';
 import PageCardArticle from '@/app/components/Card/design/PageCardArticle';
 import PageCardAs from '@/app/components/Card/design/PageCardAs';
@@ -27,6 +29,8 @@ export default function PageCardContent(props: PageCardContentProps) {
       <PageCardAnimation />
       <PageCardDisabled />
       <PageCardAs />
+      <PageCardStyling />
+      <PageCardAccessibility />
       <PageCardApi />
     </Content>
   );

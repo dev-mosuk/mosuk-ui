@@ -2,6 +2,8 @@
 
 import { PageDialogTocConstants } from '@/app/components/Dialog/constants/PageDialogToc.constant';
 import PageDialogAnatomy from '@/app/components/Dialog/design/PageDialogAnatomy';
+import PageDialogAccessibility from '@/app/components/Dialog/design/PageDialogAccessibility';
+import PageDialogStyling from '@/app/components/Dialog/design/PageDialogStyling';
 import PageDialogApi from '@/app/components/Dialog/design/PageDialogApi';
 import PageDialogArticle from '@/app/components/Dialog/design/PageDialogArticle';
 import PageDialogClose from '@/app/components/Dialog/design/PageDialogClose';
@@ -23,6 +25,8 @@ export default function PageDialogContent(props: PageDialogContentProps) {
       <PageDialogVariant />
       <PageDialogClose />
       <PageDialogControlled />
+      <PageDialogStyling />
+      <PageDialogAccessibility />
       <PageDialogApi />
     </Content>
   );

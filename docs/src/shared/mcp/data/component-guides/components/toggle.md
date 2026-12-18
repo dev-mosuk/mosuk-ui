@@ -1,79 +1,42 @@
 # Toggle — agent guide
 
-## Назначение
-
-Шаги, табы, сегменты — переключение контекста; active state через props kit.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Toggle';
+import { Toggle } from 'mosuk-ui/components/Toggle';
 ```
+
+Legacy (deprecated): `mosuk-ui/components/toggle`.
 
 ## Анатомия
 
 ```tsx
-import { Toggle } from 'mosuk-ui/components/Toggle';
-
-<Toggle>
-  <Toggle.Button />
+<Toggle value={v} onChange={setV}>
+  <Toggle.Button value="grid">Сетка</Toggle.Button>
   <Toggle.Indicator />
 </Toggle>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `toggle` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `toggle`.
+2. `Toggle.Button` + обязательный `value`; в конце `Toggle.Indicator`.
+3. `variant` / `size` на корне, не на wrapper с CSS vars.
 
-## Встроенные стили / children
+## Запреты
 
-См. **COMPOSITION.md** (Tier 1–2). Host задаёт font-size и svg; не Typography внутри action-host.
+- Не `--toggle-*` на родителе страницы.
+- Не сырой `<button>` внутри вместо `Toggle.Button`.
+- Не Typography внутри кнопок.
+- Не путать с `Segment` (залитый трек).
+- Не выдумывать слоты кроме `Button` / `Indicator`.
 
-## Пример
+## CSS variables
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { LayoutGrid, List, Table2 } from 'lucide-react';
-import { Toggle } from 'mosuk-ui/components/Toggle';
-import { useState } from 'react';
-
-export default function Example() {
-  const views = [
-    { value: 'grid', icon: LayoutGrid, name: 'Сетка' },
-    { value: 'list', icon: List, name: 'Список' },
-    { value: 'table', icon: Table2, name: 'Таблица' },
-  ];
-
-  const [view, setView] = useState('grid');
-
-  return (
-    <Toggle value={view} onChange={setView} variant="primary">
-      {views.map((item, index) => {
-        const Icon = item.icon;
-
-        return (
-          <Toggle.Button key={index} value={item.value}>
-            <Icon strokeWidth={1.5} />
-            {item.name}
-          </Toggle.Button>
-        );
-      })}
-
-      <Toggle.Indicator />
-    </Toggle>
-  );
-}
-```
-
-## Anti-patterns
-
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+`--toggle-indicator-*`, `--toggle-color` — в module CSS. `--active-tab-*` пишет `Toggle.Indicator` на себя.
 
 ## Соседи
 
-- `components/segment` → `mosuk-ui/components/segment`
+`Segment` (трек), `Tabs` (панели), `Button` внутри `Toggle.Button`.
+
+Полная документация: `packages/react/src/components/Toggle/docs/overview.md`.

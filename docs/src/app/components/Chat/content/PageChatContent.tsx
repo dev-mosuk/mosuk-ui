@@ -6,7 +6,9 @@ import PageChatApi from '@/app/components/Chat/design/PageChatApi';
 import PageChatArticle from '@/app/components/Chat/design/PageChatArticle';
 import PageChatComposer from '@/app/components/Chat/design/PageChatComposer';
 import PageChatLoadMore from '@/app/components/Chat/design/PageChatLoadMore';
+import PageChatAccessibility from '@/app/components/Chat/design/PageChatAccessibility';
 import PageChatMain from '@/app/components/Chat/design/PageChatMain';
+import PageChatStyling from '@/app/components/Chat/design/PageChatStyling';
 import PageChatMedia from '@/app/components/Chat/design/PageChatMedia';
 import PageChatSeparator from '@/app/components/Chat/design/PageChatSeparator';
 import PageChatSide from '@/app/components/Chat/design/PageChatSide';
@@ -30,6 +32,8 @@ export default function PageChatContent(props: PageChatContentProps) {
       <PageChatSeparator />
       <PageChatComposer />
       <PageChatLoadMore />
+      <PageChatStyling />
+      <PageChatAccessibility />
       <PageChatApi />
     </Content>
   );

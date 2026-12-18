@@ -2,7 +2,9 @@
 
 import { PageVirtualizerTocConstants } from '@/app/components/Virtualizer/constants/PageVirtualizerToc.constant';
 import PageVirtualizerAnatomy from '@/app/components/Virtualizer/design/PageVirtualizerAnatomy';
+import PageVirtualizerA11y from '@/app/components/Virtualizer/design/PageVirtualizerA11y';
 import PageVirtualizerApi from '@/app/components/Virtualizer/design/PageVirtualizerApi';
+import PageVirtualizerStyling from '@/app/components/Virtualizer/design/PageVirtualizerStyling';
 import PageVirtualizerArticle from '@/app/components/Virtualizer/design/PageVirtualizerArticle';
 import PageVirtualizerLayouts from '@/app/components/Virtualizer/design/PageVirtualizerLayouts';
 import PageVirtualizerMain from '@/app/components/Virtualizer/design/PageVirtualizerMain';
@@ -22,6 +24,8 @@ export default function PageVirtualizerContent(props: PageVirtualizerContentProp
       <PageVirtualizerAnatomy />
       <PageVirtualizerLayouts />
       <PageVirtualizerTable />
+      <PageVirtualizerStyling />
+      <PageVirtualizerA11y />
       <PageVirtualizerApi />
     </Content>
   );

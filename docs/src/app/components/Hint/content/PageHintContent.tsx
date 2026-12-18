@@ -9,6 +9,8 @@ import PageHintAs from '@/app/components/Hint/design/PageHintAs';
 import PageHintColor from '@/app/components/Hint/design/PageHintColor';
 import PageHintMain from '@/app/components/Hint/design/PageHintMain';
 import PageHintPress from '@/app/components/Hint/design/PageHintPress';
+import PageHintStyling from '@/app/components/Hint/design/PageHintStyling';
+import PageHintA11y from '@/app/components/Hint/design/PageHintA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageHintContentProps = {
@@ -26,6 +28,10 @@ export default function PageHintContent(props: PageHintContentProps) {
       <PageHintAnimation />
       <PageHintPress />
       <PageHintAs />
+      <PageHintStyling />
+
+      <PageHintA11y />
+
       <PageHintApi />
     </Content>
   );

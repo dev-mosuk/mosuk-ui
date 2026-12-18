@@ -9,5 +9,7 @@ export const PageStepperTocConstants = [
   { id: 'display-only', label: 'Display Only' },
   { id: 'custom-icon', label: 'Custom Icon' },
   { id: 'progress', label: 'Progress' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'A11y' },
   { id: 'api', label: 'API' },
 ] as const;

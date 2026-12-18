@@ -1,12 +1,9 @@
 # {{Title}}
 
-Import: `mosuk-ui/{{kind}}/{{Feature}}`
+Кратко: зачем фича.
 
-```tsx
-import { {{Export}} } from 'mosuk-ui/{{kind}}/{{Feature}}';
-```
-
-Legacy (deprecated): `mosuk-ui/{{kind}}/{{kebab}}` — same API, prefer PascalCase path.
+Импорт: `import { {{Export}} } from 'mosuk-ui/{{kind}}/{{Feature}}';`  
+Legacy (deprecated): `mosuk-ui/{{kind}}/{{kebab}}`.
 
 ## Usage
 
@@ -14,8 +11,64 @@ Legacy (deprecated): `mosuk-ui/{{kind}}/{{kebab}}` — same API, prefer PascalCa
 {{usageFence}}
 ```
 
-## Props (public)
+## Anatomy
 
-| Prop | Notes |
+```tsx
+{{anatomyFence}}
+```
+
+## Examples
+
+### Сценарий
+
+```tsx
+{{exampleFence}}
+```
+
+## Styling
+
+### Props
+
+Описание variant/size/host props — не дублировать палитру Tailwind на host.
+
+### data-*
+
+| Атрибут | Источник | Назначение |
+| --- | --- | --- |
+| `data-*` | prop | … |
+
+### CSS variables
+
+| Переменная | Кто задаёт |
 | --- | --- |
-| `className` | last |
+| `--feature-*` | kit CSS по props |
+
+### className
+
+Только layout (`w-full`, margin). Не перекрашивать host.
+
+## API
+
+### {{Export}}
+
+| Prop | Тип | Default |
+| --- | --- | --- |
+| … | … | … |
+
+## Accessibility
+
+- Семантика и `aria-*`
+- Клавиатура / фокус
+- `prefers-reduced-motion` при анимациях
+
+## Anti-patterns
+
+### Bad
+
+```tsx
+```
+
+### Good
+
+```tsx
+```

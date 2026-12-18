@@ -6,5 +6,7 @@ export const PageDrawerTocConstants = [
   { id: 'handle', label: 'Handle' },
   { id: 'scrollable', label: 'Scrollable Content' },
   { id: 'controlled', label: 'Controlled' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

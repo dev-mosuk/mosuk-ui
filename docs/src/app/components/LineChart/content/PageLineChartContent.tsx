@@ -13,6 +13,8 @@ import PageLineChartMultiColors from '@/app/components/LineChart/design/PageLine
 import PageLineChartSparkline from '@/app/components/LineChart/design/PageLineChartSparkline';
 import PageLineChartStats from '@/app/components/LineChart/design/PageLineChartStats';
 import PageLineChartWithDots from '@/app/components/LineChart/design/PageLineChartWithDots';
+import PageLineChartStyling from '@/app/components/LineChart/design/PageLineChartStyling';
+import PageLineChartAccessibility from '@/app/components/LineChart/design/PageLineChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageLineChartContentProps = {
@@ -34,6 +36,8 @@ export default function PageLineChartContent(props: PageLineChartContentProps) {
       <PageLineChartKpi />
       <PageLineChartStats />
       <PageLineChartCustomTooltip />
+      <PageLineChartStyling />
+      <PageLineChartAccessibility />
       <PageLineChartApi />
     </Content>
   );

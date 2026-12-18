@@ -9,6 +9,12 @@ export const PageFieldsetApiRootConstants: ApiItem[] = [
     description: 'Тег группы полей.',
   },
   {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент, который задаёт as.',
+  },
+  {
     name: 'isDisabled',
     typeSummary: 'boolean',
     type: 'boolean',
@@ -37,6 +43,12 @@ export const PageFieldsetApiFieldConstants: ApiItem[] = [
     description: 'Тег строки поля.',
   },
   {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент Field.',
+  },
+  {
     name: 'className',
     typeSummary: 'string',
     type: 'string | undefined',
@@ -59,6 +71,12 @@ export const PageFieldsetApiLabelConstants: ApiItem[] = [
     description: 'Тег подписи.',
   },
   {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент Label.',
+  },
+  {
     name: 'htmlFor',
     typeSummary: 'string',
     type: 'string | undefined',
@@ -79,6 +97,12 @@ export const PageFieldsetApiInputConstants: ApiItem[] = [
     type: "ElementType (default 'input')",
     defaultValue: "'input'",
     description: 'Контрол поля. as подменяет нативный input.',
+  },
+  {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент контрола.',
   },
   {
     name: 'id',
@@ -113,6 +137,12 @@ export const PageFieldsetApiHintConstants: ApiItem[] = [
     type: "ElementType (default 'p')",
     defaultValue: "'p'",
     description: 'Тег подсказки.',
+  },
+  {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент Hint.',
   },
   {
     name: 'type',

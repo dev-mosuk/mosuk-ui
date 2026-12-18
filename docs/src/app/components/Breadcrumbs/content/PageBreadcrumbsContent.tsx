@@ -2,6 +2,8 @@
 
 import { PageBreadcrumbsTocConstants } from '@/app/components/Breadcrumbs/constants/PageBreadcrumbsToc.constant';
 import PageBreadcrumbsAnatomy from '@/app/components/Breadcrumbs/design/PageBreadcrumbsAnatomy';
+import PageBreadcrumbsAccessibility from '@/app/components/Breadcrumbs/design/PageBreadcrumbsAccessibility';
+import PageBreadcrumbsStyling from '@/app/components/Breadcrumbs/design/PageBreadcrumbsStyling';
 import PageBreadcrumbsApi from '@/app/components/Breadcrumbs/design/PageBreadcrumbsApi';
 import PageBreadcrumbsArticle from '@/app/components/Breadcrumbs/design/PageBreadcrumbsArticle';
 import PageBreadcrumbsAs from '@/app/components/Breadcrumbs/design/PageBreadcrumbsAs';
@@ -27,6 +29,8 @@ export default function PageBreadcrumbsContent(props: PageBreadcrumbsContentProp
       <PageBreadcrumbsSeparator />
       <PageBreadcrumbsDisabled />
       <PageBreadcrumbsAs />
+      <PageBreadcrumbsStyling />
+      <PageBreadcrumbsAccessibility />
       <PageBreadcrumbsApi />
     </Content>
   );

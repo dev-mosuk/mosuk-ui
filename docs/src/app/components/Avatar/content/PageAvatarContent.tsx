@@ -3,6 +3,8 @@
 import { PageAvatarTocConstants } from '@/app/components/Avatar/constants/PageAvatarToc.constant';
 import PageAvatarAnatomy from '@/app/components/Avatar/design/PageAvatarAnatomy';
 import PageAvatarAnimation from '@/app/components/Avatar/design/PageAvatarAnimation';
+import PageAvatarA11y from '@/app/components/Avatar/design/PageAvatarA11y';
+import PageAvatarStyling from '@/app/components/Avatar/design/PageAvatarStyling';
 import PageAvatarApi from '@/app/components/Avatar/design/PageAvatarApi';
 import PageAvatarArticle from '@/app/components/Avatar/design/PageAvatarArticle';
 import PageAvatarAs from '@/app/components/Avatar/design/PageAvatarAs';
@@ -31,6 +33,8 @@ export default function PageAvatarContent(props: PageAvatarContentProps) {
       <PageAvatarAnimation />
       <PageAvatarDisabled />
       <PageAvatarAs />
+      <PageAvatarStyling />
+      <PageAvatarA11y />
       <PageAvatarApi />
     </Content>
   );

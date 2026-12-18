@@ -2,58 +2,43 @@
 
 ## Назначение
 
-Графики recharts. Peer `recharts` обязателен; данные и оси — снаружи kit.
+Тренды линиями без заливки. Слот серии: `LineChart.Line`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/LineChart';
+import { LineChart } from 'mosuk-ui/components/LineChart';
 ```
 
 ## Анатомия
 
 ```tsx
-import { LineChart } from 'mosuk-ui/components/LineChart';
-
-<LineChart>
-  <LineChart.Grid />
-  <LineChart.XAxis />
-  <LineChart.YAxis />
-  <LineChart.Line />
+<LineChart data={points} className="h-64 w-full">
+  <LineChart.Line dataKey="p95" stroke="var(--color-chart-1)" strokeWidth={2} dot={false} />
   <LineChart.Tooltip content={<LineChart.TooltipContent />} />
 </LineChart>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `line-chart` — Props и Example.
-2. Подключи `recharts` peer в проекте.
-3. Данные и форматтеры — в приложении; kit — оболочка и тема.
-
-## Встроенные стили / children
-
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { LineChart } from 'mosuk-ui/components/LineChart';
-
-<LineChart data={MONTHS_VALUE} className='h-64 w-full'>
-  <LineChart.Line type='monotone' dataKey='value' stroke='var(--color-chart-2)' strokeWidth={2} dot={false} />
-  <LineChart.Tooltip content={<LineChart.TooltipContent />} />
-</LineChart>
-```
+1. Docs slug `line-chart`.
+2. Несколько серий — разные `stroke` / `strokeDasharray`.
+3. Sparkline: `XAxis`/`YAxis` `isHidden`, малый `h-12`.
+4. Active dot: `--line-chart-dot-stroke`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `YAxis hide` → `isHidden`
+- Серии только по цвету без штриха/легенды
+
+## Форматтер
+
+Передайте `valueFormatter` на `LineChart.TooltipContent` для единиц (ms, %).
+
+## Docs route
+
+Сайт: `/components/LineChart` (PascalCase route).
 
 ## Соседи
 
-- `components/chart-legend` → `mosuk-ui/components/chart-legend`
-- `components/chart-tooltip` → `mosuk-ui/components/chart-tooltip`
+`area-chart`, `composed-chart`, `chart-legend`

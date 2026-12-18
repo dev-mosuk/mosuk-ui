@@ -2,7 +2,9 @@
 
 import { PageProgressBarTocConstants } from '@/app/components/ProgressBar/constants/PageProgressBarToc.constant';
 import PageProgressBarAnatomy from '@/app/components/ProgressBar/design/PageProgressBarAnatomy';
+import PageProgressBarA11y from '@/app/components/ProgressBar/design/PageProgressBarA11y';
 import PageProgressBarApi from '@/app/components/ProgressBar/design/PageProgressBarApi';
+import PageProgressBarStyling from '@/app/components/ProgressBar/design/PageProgressBarStyling';
 import PageProgressBarArticle from '@/app/components/ProgressBar/design/PageProgressBarArticle';
 import PageProgressBarLoading from '@/app/components/ProgressBar/design/PageProgressBarLoading';
 import PageProgressBarMain from '@/app/components/ProgressBar/design/PageProgressBarMain';
@@ -25,6 +27,8 @@ export default function PageProgressBarContent(props: PageProgressBarContentProp
       <PageProgressBarSize />
       <PageProgressBarLoading />
       <PageProgressBarValue />
+      <PageProgressBarStyling />
+      <PageProgressBarA11y />
       <PageProgressBarApi />
     </Content>
   );

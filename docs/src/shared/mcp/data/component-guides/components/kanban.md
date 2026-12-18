@@ -2,44 +2,51 @@
 
 ## Назначение
 
-Списки, чат, таблицы — составные деревья; слоты не упрощай до одного div.
+Доска задач: `useKanban` + `Kanban` compound (Column, CardList, Card, Overlay).
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Kanban';
+import { Kanban, useKanban } from 'mosuk-ui/components/Kanban';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+const kanban = useKanban({ getItemValue, getColumnId, setColumnId, defaultValue: [] });
+
+<Kanban kanban={kanban}>
+  <Kanban.Column>
+    <Kanban.Column.Header />
+    <Kanban.Column.Body>
+      <Kanban.CardList columnId="todo" items={ids}>
+        <Kanban.Card value="id" />
+      </Kanban.CardList>
+    </Kanban.Column.Body>
+  </Kanban.Column>
+  <Kanban.Overlay />
+</Kanban>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `kanban` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `kanban`.
+2. Без `kanban` prop корень не работает — всегда `useKanban`.
+3. `CardList` требует `columnId` + `items` (ids).
 
-## Встроенные стили / children
-
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Полный Example — `get_component_docs`.
+### Bad
 
 ```tsx
-// см. get_component_docs kind `components` slug `kanban`
+<Kanban><div className="column" /></Kanban>
 ```
 
-## Anti-patterns
+### Good
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+```tsx
+<Kanban kanban={kanban}>…</Kanban>
+```
 
 ## Соседи
 
-- `components/sortable` → `mosuk-ui/components/sortable`
+- `sortable` — один список
+- `empty` — маркетинговое пустое состояние страницы

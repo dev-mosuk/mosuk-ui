@@ -12,6 +12,8 @@ import PageInputPress from '@/app/components/Input/design/PageInputPress';
 import PageInputSize from '@/app/components/Input/design/PageInputSize';
 import PageInputType from '@/app/components/Input/design/PageInputType';
 import PageInputVariant from '@/app/components/Input/design/PageInputVariant';
+import PageInputStyling from '@/app/components/Input/design/PageInputStyling';
+import PageInputA11y from '@/app/components/Input/design/PageInputA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageInputContentProps = {
@@ -31,6 +33,10 @@ export default function PageInputContent(props: PageInputContentProps) {
       <PageInputAnimation />
       <PageInputDisabled />
       <PageInputAs />
+      <PageInputStyling />
+
+      <PageInputA11y />
+
       <PageInputApi />
     </Content>
   );

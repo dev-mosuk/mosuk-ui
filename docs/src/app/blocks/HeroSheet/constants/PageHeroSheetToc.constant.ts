@@ -6,5 +6,7 @@ export const PageHeroSheetTocConstants = [
   { id: 'mode', label: 'Mode' },
   { id: 'controlled', label: 'Controlled' },
   { id: 'disabled', label: 'Disabled' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'accessibility', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

@@ -11,6 +11,8 @@ import PagePieChartDonutWithLabel from '@/app/components/PieChart/design/PagePie
 import PagePieChartMain from '@/app/components/PieChart/design/PagePieChartMain';
 import PagePieChartNested from '@/app/components/PieChart/design/PagePieChartNested';
 import PagePieChartWithBreakdown from '@/app/components/PieChart/design/PagePieChartWithBreakdown';
+import PagePieChartStyling from '@/app/components/PieChart/design/PagePieChartStyling';
+import PagePieChartAccessibility from '@/app/components/PieChart/design/PagePieChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PagePieChartContentProps = {
@@ -30,6 +32,8 @@ export default function PagePieChartContent(props: PagePieChartContentProps) {
       <PagePieChartNested />
       <PagePieChartWithBreakdown />
       <PagePieChartCustomTooltip />
+      <PagePieChartStyling />
+      <PagePieChartAccessibility />
       <PagePieChartApi />
     </Content>
   );

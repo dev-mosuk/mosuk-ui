@@ -83,3 +83,33 @@ export const PageColorFieldApiInputConstants: ApiItem[] = [
     description: 'Дополнительные классы на input.',
   },
 ];
+
+export const PageColorFieldApiPrefixConstants: ApiItem[] = [
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'Обычно ColorSwatch или иконка.',
+  },
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Дополнительные классы на prefix.',
+  },
+];
+
+export const PageColorFieldApiSuffixConstants: ApiItem[] = [
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'Суффикс (единицы, символ).',
+  },
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Дополнительные классы на suffix.',
+  },
+];

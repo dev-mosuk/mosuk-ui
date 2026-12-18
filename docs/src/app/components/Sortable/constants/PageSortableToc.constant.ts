@@ -4,5 +4,7 @@ export const PageSortableTocConstants = [
   { id: 'strategy', label: 'Strategy' },
   { id: 'handle', label: 'Handle' },
   { id: 'overlay', label: 'Overlay' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'A11y' },
   { id: 'api', label: 'API' },
 ] as const;

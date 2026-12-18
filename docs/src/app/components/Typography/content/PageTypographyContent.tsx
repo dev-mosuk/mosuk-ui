@@ -3,6 +3,8 @@
 import { PageTypographyTocConstants } from '@/app/components/Typography/constants/PageTypographyToc.constant';
 import PageTypographyAnatomy from '@/app/components/Typography/design/PageTypographyAnatomy';
 import PageTypographyAnimation from '@/app/components/Typography/design/PageTypographyAnimation';
+import PageTypographyA11y from '@/app/components/Typography/design/PageTypographyA11y';
+import PageTypographyStyling from '@/app/components/Typography/design/PageTypographyStyling';
 import PageTypographyApi from '@/app/components/Typography/design/PageTypographyApi';
 import PageTypographyArticle from '@/app/components/Typography/design/PageTypographyArticle';
 import PageTypographyAs from '@/app/components/Typography/design/PageTypographyAs';
@@ -31,6 +33,8 @@ export default function PageTypographyContent(props: PageTypographyContentProps)
       <PageTypographyPress />
       <PageTypographyTruncate />
       <PageTypographyAs />
+      <PageTypographyStyling />
+      <PageTypographyA11y />
       <PageTypographyApi />
     </Content>
   );

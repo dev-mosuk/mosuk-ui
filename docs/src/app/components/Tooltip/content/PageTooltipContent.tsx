@@ -2,6 +2,8 @@
 
 import { PageTooltipTocConstants } from '@/app/components/Tooltip/constants/PageTooltipToc.constant';
 import PageTooltipAnatomy from '@/app/components/Tooltip/design/PageTooltipAnatomy';
+import PageTooltipAccessibility from '@/app/components/Tooltip/design/PageTooltipAccessibility';
+import PageTooltipStyling from '@/app/components/Tooltip/design/PageTooltipStyling';
 import PageTooltipApi from '@/app/components/Tooltip/design/PageTooltipApi';
 import PageTooltipArrow from '@/app/components/Tooltip/design/PageTooltipArrow';
 import PageTooltipArticle from '@/app/components/Tooltip/design/PageTooltipArticle';
@@ -27,6 +29,8 @@ export default function PageTooltipContent(props: PageTooltipContentProps) {
       <PageTooltipPlacement />
       <PageTooltipArrow />
       <PageTooltipDelay />
+      <PageTooltipStyling />
+      <PageTooltipAccessibility />
       <PageTooltipApi />
     </Content>
   );

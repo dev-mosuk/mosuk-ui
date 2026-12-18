@@ -2,69 +2,54 @@
 
 ## Назначение
 
-Секция, карточка, разделитель — layout и поверхность без бизнес-логики.
+Раскрывающиеся секции (FAQ, характеристики). Compound: Item → Header + Content.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Accordion';
+import { Accordion } from 'mosuk-ui/components/Accordion';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Accordion } from 'mosuk-ui/components/Accordion';
-
 <Accordion>
-  <Accordion.Item>
+  <Accordion.Item value="id">
     <Accordion.Header />
     <Accordion.Content />
   </Accordion.Item>
 </Accordion>
 ```
 
-## Как собрать (агент)
+## Стилизация (критично)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `accordion` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Фон панели: `Accordion.Content` prop `variant` (`primary` | `secondary` | `tertiary`).
+- Fade при скролле панели: `isShadow` на `Accordion.Content`.
+- Все `--accordion-*` — **kit-owned** (`styles.module.css`, utilities). Не задавать на родителе через `style`.
+- Нет публичных `--accordion-item-*` — не изобретать.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+1. `get_component_docs` slug `accordion` — полный API.
+2. Иконка в Header — `aria-hidden`.
+3. `className` — только layout; цвет панели — `variant`.
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
 ```tsx
-import classNames from 'classnames';
-import { ChevronRight } from 'lucide-react';
-import { Accordion } from 'mosuk-ui/components/Accordion';
-
-export default function Example() {
-  return (
-    <Accordion defaultValue={['description']}>
-      <Accordion.Item value='description' className={classNames('py-4')}>
-        <Accordion.Header>
-          <span>Подробнее о товаре</span>
-          <ChevronRight aria-hidden strokeWidth={2} className={classNames('size-4')} />
-        </Accordion.Header>
-        <Accordion.Content isShadow className={classNames('pt-1')}>
-          <p>Каркас из массива, обивка съёмная.</p>
-        </Accordion.Content>
-      </Accordion.Item>
-    </Accordion>
-  );
-}
+<Accordion.Content variant="secondary" isShadow>
+  {children}
+</Accordion.Content>
 ```
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `style={{ ['--accordion-content-bg']: '…' }}` на обёртке
+- Выдуманные `--accordion-item-*`
+- `disabled` вместо `isDisabled`
+- Один div вместо Item/Header/Content
 
 ## Соседи
 
-- `components/section` → `mosuk-ui/components/section`
+- `components/section` — статическая секция без collapse
+- `components/tabs` — взаимоисключающие панели

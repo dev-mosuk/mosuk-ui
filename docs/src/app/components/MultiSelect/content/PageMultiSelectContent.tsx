@@ -2,7 +2,9 @@
 
 import { PageMultiSelectTocConstants } from '@/app/components/MultiSelect/constants/PageMultiSelectToc.constant';
 import PageMultiSelectAnatomy from '@/app/components/MultiSelect/design/PageMultiSelectAnatomy';
+import PageMultiSelectA11y from '@/app/components/MultiSelect/design/PageMultiSelectA11y';
 import PageMultiSelectApi from '@/app/components/MultiSelect/design/PageMultiSelectApi';
+import PageMultiSelectStyling from '@/app/components/MultiSelect/design/PageMultiSelectStyling';
 import PageMultiSelectArticle from '@/app/components/MultiSelect/design/PageMultiSelectArticle';
 import PageMultiSelectChips from '@/app/components/MultiSelect/design/PageMultiSelectChips';
 import PageMultiSelectControlled from '@/app/components/MultiSelect/design/PageMultiSelectControlled';
@@ -30,6 +32,8 @@ export default function PageMultiSelectContent(props: PageMultiSelectContentProp
       <PageMultiSelectDisabled />
       <PageMultiSelectDisabledOptions />
       <PageMultiSelectControlled />
+      <PageMultiSelectStyling />
+      <PageMultiSelectA11y />
       <PageMultiSelectApi />
     </Content>
   );

@@ -22,6 +22,25 @@ export const PageTypographyApiRootConstants: ApiItem[] = [
     description: 'Цветовой вариант текста.',
   },
   {
+    name: 'align',
+    typeSummary: 'union',
+    type: "'start' | 'center' | 'end' | 'justify'",
+    defaultValue: "'start'",
+    description: 'Выравнивание текста.',
+  },
+  {
+    name: 'weight',
+    typeSummary: 'union',
+    type: "'light' | 'normal' | 'medium' | 'semibold' | 'bold'",
+    description: 'Начертание шрифта.',
+  },
+  {
+    name: 'lineHeight',
+    typeSummary: 'union',
+    type: "'none' | 'tight' | 'snug' | 'normal' | 'relaxed' | 'loose'",
+    description: 'Межстрочный интервал (data-leading).',
+  },
+  {
     name: 'animation',
     typeSummary: 'union',
     type: "'none' | 'shimmer'",

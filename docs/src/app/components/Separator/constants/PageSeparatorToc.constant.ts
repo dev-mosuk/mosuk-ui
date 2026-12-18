@@ -5,5 +5,7 @@ export const PageSeparatorTocConstants = [
   { id: 'vertical', label: 'Vertical' },
   { id: 'content', label: 'With Content' },
   { id: 'as', label: 'Полиморфность' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

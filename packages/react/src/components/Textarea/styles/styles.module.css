@@ -485,7 +485,7 @@
 /* Animation */
 @layer mosuk-ui {
   .textarea {
-    &[data-animation='shimmer'],
+    &[data-animation='shimmer']::after,
     &:where(:global(.textarea-animation-shimmer))::after {
       position: absolute;
       inset: 0;

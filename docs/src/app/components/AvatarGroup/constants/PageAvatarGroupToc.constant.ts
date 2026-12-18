@@ -6,5 +6,7 @@ export const PageAvatarGroupTocConstants = [
   { id: 'size', label: 'Sizes' },
   { id: 'grid', label: 'Grid' },
   { id: 'overlap', label: 'Overlap' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

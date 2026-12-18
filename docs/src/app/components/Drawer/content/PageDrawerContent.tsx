@@ -2,6 +2,8 @@
 
 import { PageDrawerTocConstants } from '@/app/components/Drawer/constants/PageDrawerToc.constant';
 import PageDrawerAnatomy from '@/app/components/Drawer/design/PageDrawerAnatomy';
+import PageDrawerAccessibility from '@/app/components/Drawer/design/PageDrawerAccessibility';
+import PageDrawerStyling from '@/app/components/Drawer/design/PageDrawerStyling';
 import PageDrawerApi from '@/app/components/Drawer/design/PageDrawerApi';
 import PageDrawerArticle from '@/app/components/Drawer/design/PageDrawerArticle';
 import PageDrawerControlled from '@/app/components/Drawer/design/PageDrawerControlled';
@@ -27,6 +29,8 @@ export default function PageDrawerContent(props: PageDrawerContentProps) {
       <PageDrawerHandle />
       <PageDrawerScrollable />
       <PageDrawerControlled />
+      <PageDrawerStyling />
+      <PageDrawerAccessibility />
       <PageDrawerApi />
     </Content>
   );

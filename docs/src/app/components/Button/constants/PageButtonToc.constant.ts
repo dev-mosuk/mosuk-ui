@@ -8,5 +8,7 @@ export const PageButtonTocConstants = [
   { id: 'animation', label: 'Animation' },
   { id: 'disabled', label: 'Disabled' },
   { id: 'as', label: 'As' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'a11y', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

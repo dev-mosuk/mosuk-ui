@@ -2,7 +2,9 @@
 
 import { PageSliderTocConstants } from '@/app/components/Slider/constants/PageSliderToc.constant';
 import PageSliderAnatomy from '@/app/components/Slider/design/PageSliderAnatomy';
+import PageSliderA11y from '@/app/components/Slider/design/PageSliderA11y';
 import PageSliderApi from '@/app/components/Slider/design/PageSliderApi';
+import PageSliderStyling from '@/app/components/Slider/design/PageSliderStyling';
 import PageSliderArticle from '@/app/components/Slider/design/PageSliderArticle';
 import PageSliderControlled from '@/app/components/Slider/design/PageSliderControlled';
 import PageSliderDisabled from '@/app/components/Slider/design/PageSliderDisabled';
@@ -31,6 +33,8 @@ export default function PageSliderContent(props: PageSliderContentProps) {
       <PageSliderRange />
       <PageSliderControlled />
       <PageSliderDisabled />
+      <PageSliderStyling />
+      <PageSliderA11y />
       <PageSliderApi />
     </Content>
   );

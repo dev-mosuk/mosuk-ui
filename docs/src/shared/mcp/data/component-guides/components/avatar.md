@@ -2,59 +2,46 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Avatar.View + Avatar.Fallback. size/variant на host.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Avatar';
-```
-
-## Анатомия
-
-```tsx
 import { Avatar } from 'mosuk-ui/components/Avatar';
-
-<Avatar>
-  <Avatar.View />
-  <Avatar.Fallback />
-</Avatar>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `avatar` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `avatar`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--avatar-' as string]: '…' }}><Avatar /></div>
+```
+
+### Good
+
+```tsx
+<Avatar />
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import avatar from '@/app/(docs)/components/avatar/.partials/images/avatar.jpg';
-import { Avatar } from 'mosuk-ui/components/Avatar';
-
-export default function Example() {
-  return (
-    <Avatar size={12}>
-      <Avatar.View src={avatar.src} alt='User' />
-      <Avatar.Fallback>МК</Avatar.Fallback>
-    </Avatar>
-  );
-}
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- `components/avatar-group` → `mosuk-ui/components/avatar-group`
+См. overview и соседние display-компоненты в llms-components.

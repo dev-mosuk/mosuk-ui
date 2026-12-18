@@ -2,59 +2,46 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Нативные video attrs. Не дублировать стили border kit.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Video';
-```
-
-## Анатомия
-
-```tsx
 import { Video } from 'mosuk-ui/components/Video';
-
-<Video />
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `video` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `video`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--video-' as string]: '…' }}><Video /></div>
+```
+
+### Good
+
+```tsx
+<Video />
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Video } from 'mosuk-ui/components/Video';
-
-export default function Example() {
-  return (
-      <Video className={classNames('w-full max-w-md', 'rounded-2xl', 'overflow-hidden')}>
-        <Video.Video
-          controls
-          poster='/static/logo/icon-512x512.png'
-          className={classNames('w-full')}
-        />
-      </Video>
-  );
-};
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- `components/image` → `mosuk-ui/components/image`
+См. overview и соседние display-компоненты в llms-components.

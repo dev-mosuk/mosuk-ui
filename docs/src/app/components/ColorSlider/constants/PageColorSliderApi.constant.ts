@@ -58,6 +58,13 @@ export const PageColorSliderApiTrackConstants: ApiItem[] = [
     type: 'string | undefined',
     description: 'Дополнительные классы на track.',
   },
+  {
+    name: 'style',
+    typeSummary: 'union',
+    type: 'CSSProperties | function',
+    description:
+      'Мержится после --track-start-color и --track-end-color, которые задаёт kit.',
+  },
 ];
 
 export const PageColorSliderApiThumbConstants: ApiItem[] = [

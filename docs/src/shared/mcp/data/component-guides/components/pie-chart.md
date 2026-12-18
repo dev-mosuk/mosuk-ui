@@ -2,60 +2,40 @@
 
 ## Назначение
 
-Графики recharts. Peer `recharts` обязателен; данные и оси — снаружи kit.
+Доли от целого. **data на `PieChart.Pie`**, не на корень. Цвета — `PieChart.Cell`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/PieChart';
+import { PieChart } from 'mosuk-ui/components/PieChart';
 ```
 
 ## Анатомия
 
 ```tsx
-import { PieChart } from 'mosuk-ui/components/PieChart';
-
-<PieChart>
-  <PieChart.Pie dataKey='value' nameKey='name'>
-    <PieChart.Cell />
+<PieChart className="h-72 max-w-sm">
+  <PieChart.Pie data={segments} dataKey="value" nameKey="name" outerRadius="80%">
+    <PieChart.Cell fill="var(--color-chart-1)" />
   </PieChart.Pie>
   <PieChart.Tooltip content={<PieChart.TooltipContent />} />
 </PieChart>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `pie-chart` — Props и Example.
-2. Подключи `recharts` peer в проекте.
-3. Данные и форматтеры — в приложении; kit — оболочка и тема.
+1. Docs slug `pie-chart`.
+2. Donut: `innerRadius` + `PieChart.Label position="center"`.
+3. Легенда `ChartLegend` для a11y.
 
-## Встроенные стили / children
+## Токены
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { PieChart } from 'mosuk-ui/components/PieChart';
-
-<PieChart className='h-72 w-full'>
-  <PieChart.Pie data={PIE_SHARE} dataKey='value' nameKey='name'>
-    {PIE_SHARE.map((entry, index) => (
-      <PieChart.Cell key={index} fill={entry.fill} />
-    ))}
-  </PieChart.Pie>
-</PieChart>
-```
+`--pie-chart-label`, `--pie-chart-label-line`, `--pie-chart-center`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `data` на корневой PieChart
+- Много сегментов без «Other»
 
 ## Соседи
 
-- `components/chart-legend` → `mosuk-ui/components/chart-legend`
-- `components/chart-tooltip` → `mosuk-ui/components/chart-tooltip`
+`radial-chart`, `chart-legend`, `chart-tooltip`

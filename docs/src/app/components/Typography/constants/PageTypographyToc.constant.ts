@@ -8,5 +8,7 @@ export const PageTypographyTocConstants = [
   { id: 'press', label: 'Press' },
   { id: 'truncate', label: 'Truncate' },
   { id: 'as', label: 'Полиморфность' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

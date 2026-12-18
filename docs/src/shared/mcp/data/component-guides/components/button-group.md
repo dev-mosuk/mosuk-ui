@@ -1,78 +1,43 @@
 # ButtonGroup — agent guide
 
-## Назначение
-
-Кликабельный control: кнопка, переключатель, слайдер. Бери kit, не `<button className={...}>` с нуля.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ButtonGroup';
+import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
 ```
+
+Legacy (deprecated): `mosuk-ui/components/button-group`.
 
 ## Анатомия
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
-
-<ButtonGroup>
-  <Button />
+<ButtonGroup variant="primary" size={8}>
+  <Button>Left</Button>
   <ButtonGroup.Separator />
-  <Button />
+  <Button>Right</Button>
 </ButtonGroup>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `button-group` — Props и Example.
-2. Children как у Button — внутри рендер `Button` (COMPOSITION.md § Button family).
-3. Не дублируй стили на `Toggle.Button` / `Segment.Button` / `Tabs.Header.Item`.
+1. `get_component_docs` slug `button-group`.
+2. Дети — только `Button` и `ButtonGroup.Separator`.
+3. `isDetached` для капсулы, иначе слитая полоса.
 
-## Встроенные стили / children
+## Запреты
 
-См. **COMPOSITION.md** (Tier 1–2). Host задаёт font-size и svg; не Typography внутри action-host.
+- Не `--button-group-*` на родителе.
+- Не Toggle/Segment кнопки внутри группы.
+- Не Typography внутри Button.
+- Не выдуманные compound-слоты.
+- Не `disabled` на Button — `isDisabled`.
 
-## Пример
+## CSS variables
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { AlignLeft, AlignCenter, AlignRight } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
-
-export default function Example() {
-  return (
-    <ButtonGroup variant='primary' size={8}>
-      <Button>
-        <AlignLeft strokeWidth={2} />
-        Слева
-      </Button>
-      <ButtonGroup.Separator />
-      <Button>
-        <AlignCenter strokeWidth={2} />
-        Центр
-      </Button>
-      <ButtonGroup.Separator />
-      <Button>
-        <AlignRight strokeWidth={2} />
-        Справа
-      </Button>
-    </ButtonGroup>
-  );
-}
-```
-
-## Anti-patterns
-
-- Typography внутри кнопки
-- shrink-0 на каждой иконке
-- text-zinc-* вместо variant
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+`--button-group-bg`, `--button-group-size` — kit; detached + variant задают фон капсулы.
 
 ## Соседи
 
-- `components/button` → `mosuk-ui/components/button`
+`Button` children; не `Toggle` selection.
+
+Полная документация: `packages/react/src/components/ButtonGroup/docs/overview.md`.

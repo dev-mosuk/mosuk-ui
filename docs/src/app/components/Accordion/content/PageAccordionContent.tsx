@@ -4,8 +4,10 @@ import { PageAccordionTocConstants } from '@/app/components/Accordion/constants/
 import PageAccordionAnatomy from '@/app/components/Accordion/design/PageAccordionAnatomy';
 import PageAccordionApi from '@/app/components/Accordion/design/PageAccordionApi';
 import PageAccordionArticle from '@/app/components/Accordion/design/PageAccordionArticle';
+import PageAccordionAccessibility from '@/app/components/Accordion/design/PageAccordionAccessibility';
 import PageAccordionControlled from '@/app/components/Accordion/design/PageAccordionControlled';
 import PageAccordionDisabled from '@/app/components/Accordion/design/PageAccordionDisabled';
+import PageAccordionStyling from '@/app/components/Accordion/design/PageAccordionStyling';
 import PageAccordionMain from '@/app/components/Accordion/design/PageAccordionMain';
 import PageAccordionMultiple from '@/app/components/Accordion/design/PageAccordionMultiple';
 import { Content } from '@/shared/app/components/Content';
@@ -24,6 +26,8 @@ export default function PageAccordionContent(props: PageAccordionContentProps) {
       <PageAccordionMultiple />
       <PageAccordionDisabled />
       <PageAccordionControlled />
+      <PageAccordionStyling />
+      <PageAccordionAccessibility />
       <PageAccordionApi />
     </Content>
   );

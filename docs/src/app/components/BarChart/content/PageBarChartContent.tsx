@@ -12,6 +12,8 @@ import PageBarChartHorizontalStacked from '@/app/components/BarChart/design/Page
 import PageBarChartKpi from '@/app/components/BarChart/design/PageBarChartKpi';
 import PageBarChartMain from '@/app/components/BarChart/design/PageBarChartMain';
 import PageBarChartStacked from '@/app/components/BarChart/design/PageBarChartStacked';
+import PageBarChartStyling from '@/app/components/BarChart/design/PageBarChartStyling';
+import PageBarChartAccessibility from '@/app/components/BarChart/design/PageBarChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageBarChartContentProps = {
@@ -32,6 +34,8 @@ export default function PageBarChartContent(props: PageBarChartContentProps) {
       <PageBarChartComparison />
       <PageBarChartKpi />
       <PageBarChartCustomTooltip />
+      <PageBarChartStyling />
+      <PageBarChartAccessibility />
       <PageBarChartApi />
     </Content>
   );

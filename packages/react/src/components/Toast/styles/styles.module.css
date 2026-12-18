@@ -4,9 +4,11 @@
     --toast-bg: var(--color-white);
     --toast-color: var(--color-black);
 
-    --toast-border: var(--color-zinc-100);
+    --toast-border: transparent;
     --toast-radius: var(--radius-3xl);
-    --toast-shadow: 0 0 #0000;
+    --toast-shadow:
+      0 0 15px color-mix(in oklab, var(--color-black) 3%, transparent),
+      0 0 6px color-mix(in oklab, var(--color-black) 3%, transparent);
 
     --toast-gap: calc(var(--spacing) * 3);
   }
@@ -15,7 +17,7 @@
     --toast-bg: var(--color-zinc-900);
     --toast-color: var(--color-white);
 
-    --toast-border: var(--color-zinc-800);
+    --toast-border: transparent;
     --toast-radius: var(--radius-3xl);
     --toast-shadow: 0 0 #0000;
   }
@@ -281,26 +283,28 @@
 @layer mosuk-ui {
   .toast {
     &[data-variant='primary'],
-      &:where(:global(.toast-variant-primary)) {
+    &:where(:global(.toast-variant-primary)) {
       --toast-bg: var(--color-white);
       --toast-color: var(--color-black);
-      --toast-border: var(--color-zinc-100);
-      --toast-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 2%, transparent);
+      --toast-border: transparent;
+      --toast-shadow:
+        0 0 15px color-mix(in oklab, var(--color-black) 3%, transparent),
+        0 0 6px color-mix(in oklab, var(--color-black) 3%, transparent);
     }
 
     &[data-variant='secondary'],
-      &:where(:global(.toast-variant-secondary)) {
-      --toast-bg: var(--color-gray-50);
+    &:where(:global(.toast-variant-secondary)) {
+      --toast-bg: var(--color-zinc-50);
       --toast-color: var(--color-black);
-      --toast-border: var(--color-zinc-100);
+      --toast-border: transparent;
       --toast-shadow: 0 0 #0000;
     }
 
     &[data-variant='tertiary'],
-      &:where(:global(.toast-variant-tertiary)) {
-      --toast-bg: var(--color-gray-100);
+    &:where(:global(.toast-variant-tertiary)) {
+      --toast-bg: var(--color-zinc-100);
       --toast-color: var(--color-black);
-      --toast-border: var(--color-zinc-200);
+      --toast-border: transparent;
       --toast-shadow: 0 0 #0000;
     }
   }
@@ -309,25 +313,25 @@
     .toast {
       &[data-variant='primary'],
       &:where(:global(.toast-variant-primary)) {
-        --toast-bg: var(--color-zinc-950);
+        --toast-bg: var(--color-zinc-900);
         --toast-color: var(--color-white);
-        --toast-border: var(--color-zinc-900);
+        --toast-border: transparent;
         --toast-shadow: 0 0 #0000;
       }
 
       &[data-variant='secondary'],
       &:where(:global(.toast-variant-secondary)) {
-        --toast-bg: var(--color-zinc-900);
+        --toast-bg: var(--color-zinc-800);
         --toast-color: var(--color-white);
-        --toast-border: var(--color-zinc-800);
+        --toast-border: transparent;
         --toast-shadow: 0 0 #0000;
       }
 
       &[data-variant='tertiary'],
       &:where(:global(.toast-variant-tertiary)) {
-        --toast-bg: var(--color-zinc-800);
+        --toast-bg: var(--color-zinc-700);
         --toast-color: var(--color-white);
-        --toast-border: var(--color-zinc-700);
+        --toast-border: transparent;
         --toast-shadow: 0 0 #0000;
       }
     }

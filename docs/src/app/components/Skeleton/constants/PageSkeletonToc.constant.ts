@@ -7,5 +7,7 @@ export const PageSkeletonTocConstants = [
   { id: 'list', label: 'List Items' },
   { id: 'grid', label: 'Grid' },
   { id: 'as', label: 'Полиморфность' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'A11y' },
   { id: 'api', label: 'API' },
 ] as const;

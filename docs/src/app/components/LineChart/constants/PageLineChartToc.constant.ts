@@ -9,5 +9,7 @@ export const PageLineChartTocConstants = [
   { id: 'kpi', label: 'KPI' },
   { id: 'stats', label: 'Stats' },
   { id: 'custom-tooltip', label: 'Custom tooltip' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

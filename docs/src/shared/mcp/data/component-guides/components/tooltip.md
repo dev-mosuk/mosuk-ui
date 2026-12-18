@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Поверх контента: модалка, drawer, popover. Собирай только compound-слоты из Anatomy.
+Краткая подсказка по hover/focus без модального слоя.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Tooltip';
+import { Tooltip } from 'mosuk-ui/components/Tooltip';
 ```
 
 ## Анатомия
@@ -23,48 +23,26 @@ import { Tooltip } from 'mosuk-ui/components/Tooltip';
 </Tooltip>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `tooltip` — Props и Example.
-2. Скопируй дерево из § Анатомия без пропуска Portal/Viewport/Backdrop.
-3. Open/Close — kit-триггеры, не свой state-div.
-4. `className` на layout шапки/тела, не замена variant popup.
+- Публичный API: `variant` на `Tooltip.Content`.
+- Kit-owned CSS: --tooltip-bg, --tooltip-color, --tooltip-border, --tooltip-radius, --tooltip-shadow, --tooltip-variant.
+- **Не** задавать `--tooltip-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Popup/Backdrop стилизует variant feature. Контент Body — Typography снаружи примитивов kit внутри overlay.
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
-
-export default function Example() {
-  return (
-    <Tooltip>
-      <Tooltip.Open as={Button} variant='secondary' size={8}>
-        Наведите
-      </Tooltip.Open>
-      <Tooltip.Content className={classNames('px-2 py-1', 'text-sm')}>
-        Короткая подсказка
-      </Tooltip.Content>
-    </Tooltip>
-  );
-}
-```
+1. `get_component_docs` kind `components` slug `tooltip`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Один div вместо Drawer.Viewport.Popup
-- Свой portal без kit
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/popover` → `mosuk-ui/components/popover`
+- overlay/layout из того же набора kit
+

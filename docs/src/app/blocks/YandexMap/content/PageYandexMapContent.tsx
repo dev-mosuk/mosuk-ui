@@ -6,7 +6,9 @@ import PageYandexMapArticle from '@/app/blocks/YandexMap/design/PageYandexMapArt
 import PageYandexMapFeature from '@/app/blocks/YandexMap/design/PageYandexMapFeature';
 import PageYandexMapMain from '@/app/blocks/YandexMap/design/PageYandexMapMain';
 import PageYandexMapMarker from '@/app/blocks/YandexMap/design/PageYandexMapMarker';
+import PageYandexMapAccessibility from '@/app/blocks/YandexMap/design/PageYandexMapAccessibility';
 import PageYandexMapSetup from '@/app/blocks/YandexMap/design/PageYandexMapSetup';
+import PageYandexMapStyling from '@/app/blocks/YandexMap/design/PageYandexMapStyling';
 import { Content } from '@/shared/app/components/Content';
 
 type PageYandexMapContentProps = {
@@ -21,6 +23,8 @@ export default function PageYandexMapContent(props: PageYandexMapContentProps) {
       <PageYandexMapMarker />
       <PageYandexMapFeature />
       <PageYandexMapSetup />
+      <PageYandexMapStyling />
+      <PageYandexMapAccessibility />
       <PageYandexMapApi />
     </Content>
   );

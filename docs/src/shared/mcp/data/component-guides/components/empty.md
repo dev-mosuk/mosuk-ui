@@ -2,68 +2,48 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Пустое состояние: Icon, Subject, Comment, Button на базе Card.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Empty';
+import { Empty } from 'mosuk-ui/components/Empty';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Empty } from 'mosuk-ui/components/Empty';
-
 <Empty>
-  <Empty.Icon />
-  <Empty.Subject />
-  <Empty.Comment />
-  <Empty.Button />
+  <Empty.Icon><Inbox strokeWidth={1.5} /></Empty.Icon>
+  <Empty.Subject>Нет данных</Empty.Subject>
+  <Empty.Comment type="p3" variant="tertiary">…</Empty.Comment>
+  <Empty.Button variant="primary" size={8}>Создать</Empty.Button>
 </Empty>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `empty` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `empty`.
+2. Текст только через `Empty.Subject` / `Empty.Comment`, не голый Typography.
+3. Действия — `Empty.Button` (Button API).
 
-## Встроенные стили / children
-
-См. **COMPOSITION.md** (Tier 1–2). Host задаёт font-size и svg; не Typography внутри action-host.
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+### Bad
 
 ```tsx
-import classNames from 'classnames';
-import { Inbox } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
+<Empty><Typography type="h4">Title</Typography></Empty>
+```
 
-export default function Example() {
-  return (
-    <Empty className={classNames('w-full max-w-xl', 'h-64')}>
-      <Empty.Icon>
-        <Inbox strokeWidth={2} />
-      </Empty.Icon>
-      <Empty.Subject>Пока пусто</Empty.Subject>
-      <Empty.Comment>
-        Добавьте первый элемент, чтобы увидеть его здесь.
-      </Empty.Comment>
-      <Empty.Button>Добавить</Empty.Button>
-    </Empty>
-  );
-}
+### Good
+
+```tsx
+<Empty><Empty.Subject type="h4">Title</Empty.Subject></Empty>
 ```
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `--empty-icon` на wrapper
+- Свой button вместо Empty.Button
 
 ## Соседи
 
-- `components/button` → `mosuk-ui/components/button`
+- `kanban` → `Kanban.Empty` для колонки

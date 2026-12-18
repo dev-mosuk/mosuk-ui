@@ -6,5 +6,7 @@ export const PageTooltipTocConstants = [
   { id: 'placement', label: 'Placement' },
   { id: 'arrow', label: 'With Arrow' },
   { id: 'delay', label: 'Delay' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

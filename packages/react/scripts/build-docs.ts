@@ -2,7 +2,14 @@ import { promises as fs } from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
 
-const KINDS = ['components', 'blocks', 'hooks', 'providers', 'services'] as const;
+const KINDS = [
+  'components',
+  'blocks',
+  'hooks',
+  'providers',
+  'services',
+  'layout',
+] as const;
 
 /** PascalCase / camelCase folder → kebab docs slug for URL/MCP compat. */
 function toKebabSlug(name: string): string {
@@ -144,6 +151,28 @@ function buildLlmsTxt(
   return lines.join('\n');
 }
 
+function buildLlmsFull(
+  features: Array<{ kind: string; slug: string; body: string }>,
+): string {
+  const lines = [
+    '# mosuk-ui — full feature docs',
+    '',
+    '> Concatenated kit-md from src/**/docs and demo/*.md (build-docs).',
+    '',
+    'Index: ./llms.txt',
+    'Guides: ./guides/',
+    '',
+  ];
+
+  for (const feature of features) {
+    lines.push(`---\n\n# ${feature.kind}/${feature.slug}\n\n`);
+    lines.push(feature.body.trim());
+    lines.push('\n');
+  }
+
+  return lines.join('\n').trim() + '\n';
+}
+
 function buildLlmsComponentsTxt(
   features: Array<{ kind: string; slug: string }>,
 ): string {
@@ -161,6 +190,46 @@ function buildLlmsComponentsTxt(
 
   lines.push('');
   return lines.join('\n');
+}
+
+const MCP_GUIDE_FILES = [
+  'agents.md',
+  'design.md',
+  'composition.md',
+  'overview.md',
+] as const;
+
+async function publishAgentGuides(
+  docsDir: string,
+  root: string,
+): Promise<number> {
+  const guidesDir = path.join(docsDir, 'guides');
+  await fs.mkdir(guidesDir, { recursive: true });
+
+  let copied = 0;
+  const mcpContent = path.join(root, '..', '..', 'docs', 'src', 'shared', 'mcp', 'content');
+
+  for (const name of MCP_GUIDE_FILES) {
+    const src = path.join(mcpContent, name);
+    if (await exists(src)) {
+      await fs.copyFile(src, path.join(guidesDir, name));
+      copied += 1;
+    }
+  }
+
+  const kitAgents = path.join(root, 'AGENTS.md');
+  if (await exists(kitAgents)) {
+    await fs.copyFile(kitAgents, path.join(guidesDir, 'package-agents.md'));
+    copied += 1;
+  }
+
+  const kitTemplate = path.join(root, 'docs', 'KIT_OVERVIEW_TEMPLATE.md');
+  if (await exists(kitTemplate)) {
+    await fs.copyFile(kitTemplate, path.join(guidesDir, 'KIT_OVERVIEW_TEMPLATE.md'));
+    copied += 1;
+  }
+
+  return copied;
 }
 
 export async function buildDocs(root = process.cwd()): Promise<void> {
@@ -196,9 +265,16 @@ export async function buildDocs(root = process.cwd()): Promise<void> {
     buildLlmsComponentsTxt(features),
     'utf-8',
   );
+  await fs.writeFile(
+    path.join(docsDir, 'llms-full.txt'),
+    buildLlmsFull(features),
+    'utf-8',
+  );
+
+  const guideCount = await publishAgentGuides(docsDir, root);
 
   console.log(
-    `build-docs: wrote ${features.length} feature md file(s) → dist/docs`,
+    `build-docs: wrote ${features.length} feature md file(s), llms-full.txt, ${guideCount} guide file(s) → dist/docs`,
   );
 }
 

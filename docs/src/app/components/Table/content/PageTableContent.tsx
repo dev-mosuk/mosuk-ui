@@ -2,7 +2,9 @@
 
 import { PageTableTocConstants } from '@/app/components/Table/constants/PageTableToc.constant';
 import PageTableAnatomy from '@/app/components/Table/design/PageTableAnatomy';
+import PageTableA11y from '@/app/components/Table/design/PageTableA11y';
 import PageTableApi from '@/app/components/Table/design/PageTableApi';
+import PageTableStyling from '@/app/components/Table/design/PageTableStyling';
 import PageTableArticle from '@/app/components/Table/design/PageTableArticle';
 import PageTableCollection from '@/app/components/Table/design/PageTableCollection';
 import PageTableEmpty from '@/app/components/Table/design/PageTableEmpty';
@@ -38,6 +40,8 @@ export default function PageTableContent(props: PageTableContentProps) {
       <PageTableVirtualization />
       <PageTableFooter />
       <PageTableEmpty />
+      <PageTableStyling />
+      <PageTableA11y />
       <PageTableApi />
     </Content>
   );

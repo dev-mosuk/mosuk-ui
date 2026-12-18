@@ -2,21 +2,20 @@
 
 ## Назначение
 
-Ввод значения: поле, select, upload. Связку label/hint — через fieldset/hint/typography снаружи поля.
+Список опций, keyboard, single/multiple. В Select/MultiSelect popup или standalone.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ListBox';
+import { ListBox } from 'mosuk-ui/components/ListBox';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ListBox } from 'mosuk-ui/components/ListBox';
-
-<ListBox>
-  <ListBox.Item>
+<ListBox selected={sel} onSelectChange={setSel} mode="single">
+  <ListBox.Item id="a" textValue="Alpha">
+    Alpha
     <ListBox.Item.Indicator />
   </ListBox.Item>
 </ListBox>
@@ -24,51 +23,28 @@ import { ListBox } from 'mosuk-ui/components/ListBox';
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `list-box` — Props и Example.
-2. Значение через props feature; validation — снаружи или fieldset.
-3. Не Typography внутри input/textarea.
-4. `size`, `variant`, `isDisabled` на host поля.
+1. `get_component_docs` slug `list-box`.
+2. Каждый Item: обязательный `id`, `textValue` для a11y.
+3. `variant` на ListBox, `size` на Item.
 
-## Встроенные стили / children
+## Стили
 
-Host поля задаёт высоту, placeholder, focus. Без Typography внутри value.
+`--list-box-item-bg*`, `--list-box-item-size-prop` — модуль. Не parent overrides.
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+## Bad
 
 ```tsx
-import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
+<ListBox.Item onClick={...}>No id</ListBox.Item>
+```
 
-export default function Example() {
-  return (
-    <ListBox defaultSelected={['published']} className={classNames('w-64')}>
-      <ListBox.Item id='draft' textValue='Черновик'>
-        Черновик
-        <ListBox.Item.Indicator />
-      </ListBox.Item>
-      <ListBox.Item id='published' textValue='Опубликован'>
-        Опубликован
-        <ListBox.Item.Indicator />
-      </ListBox.Item>
-      <ListBox.Item id='archived' textValue='В архиве'>
-        В архиве
-        <ListBox.Item.Indicator />
-      </ListBox.Item>
-    </ListBox>
-  );
-}
+## Good
+
+```tsx
+<ListBox.Item id="x" textValue="X">X <ListBox.Item.Indicator /></ListBox.Item>
 ```
 
 ## Anti-patterns
 
-- Typography внутри input
-- Дублирование height через size-* utilities
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
-
-## Соседи
-
-- `components/select` → `mosuk-ui/components/select`
+- Пункты без `id`
+- `--list-box-item-bg-selected` на wrapper
+- div-список вместо ListBox в Select popup

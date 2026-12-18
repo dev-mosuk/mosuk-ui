@@ -2,55 +2,44 @@
 
 ## Назначение
 
-Графики recharts. Peer `recharts` обязателен; данные и оси — снаружи kit.
+Кольца и gauge (RadialBar). Радиусы и углы на **корне**: `innerRadius`, `outerRadius`, `startAngle`, `endAngle`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from 'mosuk-ui/components/RadialChart';
 ```
 
 ## Анатомия
 
 ```tsx
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
-
-<RadialChart>
-  <RadialChart.Bar dataKey='value'>
-    <RadialChart.Cell />
-  </RadialChart.Bar>
-  <RadialChart.Tooltip content={<RadialChart.TooltipContent />} />
+<RadialChart data={[{ value: 72 }]} innerRadius="70%" outerRadius="100%" startAngle={90} endAngle={-270} className="h-48 w-48">
+  <RadialChart.Bar dataKey="value" background cornerRadius={8} fill="var(--color-chart-2)" />
 </RadialChart>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `radial-chart` — Props и Example.
-2. Подключи `recharts` peer в проекте.
-3. Данные и форматтеры — в приложении; kit — оболочка и тема.
-
-## Встроенные стили / children
-
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
-
-<RadialChart data={RADIAL_RINGS} className='h-72 w-full'>
-  <RadialChart.Bar dataKey='value' background />
-</RadialChart>
-```
+1. Docs slug `radial-chart`.
+2. Квадратный host для круглого кольца.
+3. Gauge: `startAngle={180}` `endAngle={0}` + `AngleAxis domain={[0,100]}`.
+4. Дорожка: `--radial-chart-track` через `background` на Bar.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Нет height/width
+- Путать с PieChart
+
+## Gauge angles
+
+`startAngle={180}` `endAngle={0}` — полудуга сверху.
+
+Полное кольцо: `startAngle={90}` `endAngle={-270}`.
+
+## Docs route
+
+Сайт: `/components/RadialChart`.
 
 ## Соседи
 
-- `components/chart-tooltip` → `mosuk-ui/components/chart-tooltip`
+`pie-chart`, `chart-legend`

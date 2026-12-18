@@ -1,65 +1,46 @@
 # File — agent guide
 
-## Назначение
-
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/File';
-```
-
-## Анатомия
-
-```tsx
 import { File } from 'mosuk-ui/components/File';
-
-<File>
-  <File.View />
-  <File.Fallback>
-    <File.Icon />
-  </File.Fallback>
-</File>
 ```
 
-## Как собрать (агент)
+Legacy (deprecated): `mosuk-ui/components/file` — prefer PascalCase path.
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `file` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+## Назначение
 
-## Встроенные стили / children
+См. `packages/react/src/components/File/docs/overview.md` (раздел «Когда использовать»).
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+## Workflow
 
-## Пример
+1. `get_component_docs` kind `components` slug `file`.
+2. Props и CSS — только из overview; родитель **не** задаёт внутренние `--*`.
+3. Demo fences: только `mosuk-ui/...` imports.
 
-Фрагмент из docs; полный код — `get_component_docs`.
+## Стилизация
 
-```tsx
-const previewUrl = '/static/logo/icon-512x512.png';
-
-import { File } from 'mosuk-ui/components/File';
-
-export default function Example() {
-  return (
-    <File size={12} name='report.pdf' extension='pdf'>
-      <File.View src={previewUrl} alt='report' />
-      <File.Fallback>
-        <File.Icon />
-      </File.Fallback>
-    </File>
-  );
-}
-```
+- `variant`, `size`, `isDanger`, `isDisabled` вместо самодельных классов.
+- `className` layout-only.
+- Запрещено: `--input-bg`, `--file-bg`, `--input-otp-size` на wrapper.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `Typography` внутри Input/Textarea value.
+- Выдуманные compound-слоты не из index.ts.
+- `disabled` вместо `isDisabled` где есть `is*`.
 
-## Соседи
+## Пример
 
-- `components/upload` → `mosuk-ui/components/upload`
+Фрагмент из `demo/main.md`; полный код — get_component_docs.
+
+## Документация в репозитории
+
+- Overview: `packages/react/src/components/<Feature>/docs/overview.md` (русский, CSS variables, API).
+- Demo: `demo/main.md` и `demo/*.md` — один tsx fence, импорты `mosuk-ui/components/<Feature>`.
+
+## Проверка перед PR
+
+- Нет `Typography` внутри Input/Textarea как value.
+- Нет parent-level `--input-*` / `--file-*` / `--input-otp-*`.
+- Boolean flags — `isDisabled`, не `disabled`.

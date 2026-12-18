@@ -2,7 +2,9 @@
 
 import { PageCalendarTocConstants } from '@/app/components/Calendar/constants/PageCalendarToc.constant';
 import PageCalendarAnatomy from '@/app/components/Calendar/design/PageCalendarAnatomy';
+import PageCalendarA11y from '@/app/components/Calendar/design/PageCalendarA11y';
 import PageCalendarApi from '@/app/components/Calendar/design/PageCalendarApi';
+import PageCalendarStyling from '@/app/components/Calendar/design/PageCalendarStyling';
 import PageCalendarArticle from '@/app/components/Calendar/design/PageCalendarArticle';
 import PageCalendarBounds from '@/app/components/Calendar/design/PageCalendarBounds';
 import PageCalendarCellIndicator from '@/app/components/Calendar/design/PageCalendarCellIndicator';
@@ -34,6 +36,8 @@ export default function PageCalendarContent(props: PageCalendarContentProps) {
       <PageCalendarDisabled />
       <PageCalendarSelectionMode />
       <PageCalendarCellIndicator />
+      <PageCalendarStyling />
+      <PageCalendarA11y />
       <PageCalendarApi />
     </Content>
   );

@@ -11,6 +11,8 @@ import PageChartTooltipInactive from '@/app/components/ChartTooltip/design/PageC
 import PageChartTooltipLineIndicator from '@/app/components/ChartTooltip/design/PageChartTooltipLineIndicator';
 import PageChartTooltipMain from '@/app/components/ChartTooltip/design/PageChartTooltipMain';
 import PageChartTooltipNoHeader from '@/app/components/ChartTooltip/design/PageChartTooltipNoHeader';
+import PageChartTooltipStyling from '@/app/components/ChartTooltip/design/PageChartTooltipStyling';
+import PageChartTooltipAccessibility from '@/app/components/ChartTooltip/design/PageChartTooltipAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageChartTooltipContentProps = {
@@ -30,6 +32,8 @@ export default function PageChartTooltipContent(props: PageChartTooltipContentPr
       <PageChartTooltipChartColors />
       <PageChartTooltipInactive />
       <PageChartTooltipCustomFormatters />
+      <PageChartTooltipStyling />
+      <PageChartTooltipAccessibility />
       <PageChartTooltipApi />
     </Content>
   );

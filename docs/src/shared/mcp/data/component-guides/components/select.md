@@ -2,86 +2,55 @@
 
 ## Назначение
 
-Ввод значения: поле, select, upload. Связку label/hint — через fieldset/hint/typography снаружи поля.
+Выпадающий выбор с полем. Опции в `ListBox` внутри popup.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Select';
+import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from 'mosuk-ui/components/ListBox';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
-
-<Select>
-  <Select.Open>
+<Select defaultSelected={['id']} placeholder="…" keepMounted>
+  <Select.Open className="w-64">
     <Select.Input />
   </Select.Open>
-  <Select.Popover>
-    <ListBox>
-      <ListBox.Item />
-    </ListBox>
-  </Select.Popover>
+  <Select.Overview>
+    <Select.Overview.Popup>
+      <ListBox>
+        <ListBox.Item id="id" textValue="Label">Label</ListBox.Item>
+      </ListBox>
+    </Select.Overview.Popup>
+  </Select.Overview>
 </Select>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `select` — Props и Example.
-2. Значение через props feature; validation — снаружи или fieldset.
-3. Не Typography внутри input/textarea.
-4. `size`, `variant`, `isDisabled` на host поля.
+1. `get_component_docs` slug `select`.
+2. `selected` всегда `string[]`.
+3. Search: `mode="search"`, `query`, `onQueryChange`, `matches` на ListBox.
+4. `variant`/`size` на `Select.Open`.
 
-## Встроенные стили / children
+## Стили
 
-Host поля задаёт высоту, placeholder, focus. Без Typography внутри value.
+Нет `--select-*`. Список — `ListBox` variant. Popup: `--anchor-width` (Popover).
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+## Bad
 
 ```tsx
-import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
-
-const cities = [
-  { id: 'msk', label: 'Москва' },
-  { id: 'spb', label: 'Санкт-Петербург' },
-  { id: 'kzn', label: 'Казань' },
-];
-
-export default function Example() {
-  return (
-    <Select defaultSelected={['msk']} placeholder='Город' keepMounted>
-      <Select.Open className={classNames('w-64')}>
-        <Select.Input />
-      </Select.Open>
-      <Select.Popover contentClassName={classNames('p-2')}>
-        <ListBox>
-          {cities.map((item, index) => (
-            <ListBox.Item key={index} id={item.id}>
-              {item.label}
-            </ListBox.Item>
-          ))}
-        </ListBox>
-      </Select.Popover>
-    </Select>
-  );
-}
+<Select><button>Open</button></Select>
 ```
+
+## Good
+
+Полная анатомия Open → Input, Overview → Popup → ListBox.Item с `id`.
 
 ## Anti-patterns
 
-- Typography внутри input
-- Дублирование height через size-* utilities
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
-
-## Соседи
-
-- `components/multi-select` → `mosuk-ui/components/multi-select`
+- `selected` как string
+- Items без `id`
+- Выдуманные CSS variables select

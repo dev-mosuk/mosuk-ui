@@ -2,47 +2,48 @@
 
 ## Назначение
 
-Кликабельный control: кнопка, переключатель, слайдер. Бери kit, не `<button className={...}>` с нуля.
+Компактный action-host: фильтры, pill-кнопки. Children: иконка + строка.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Chip';
+import { Chip } from 'mosuk-ui/components/Chip';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+<Chip size={6} variant="primary"><Icon strokeWidth={2} />Метка</Chip>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `chip` — Props и Example.
-2. Children: иконка + текст без Typography (см. COMPOSITION.md § Button).
-3. `variant`, `size`, `format`, `press` вместо utility на children.
+1. `get_component_docs` slug `chip`.
+2. `variant`, `color`, `size`, `format`, `isActive` на host.
+3. **Без** Typography внутри (как Button).
 
-## Встроенные стили / children
+## Встроенные стили
 
-См. **COMPOSITION.md** (Tier 1–2). Host задаёт font-size и svg; не Typography внутри action-host.
+Не `--chip-fill` на родителе. Не `text-zinc-*` вместо `color`/`variant`.
 
-## Пример
-
-Полный Example — `get_component_docs`.
+### Bad
 
 ```tsx
-// см. get_component_docs kind `components` slug `chip`
+<Chip className="text-zinc-500"><Typography type="p5">X</Typography></Chip>
+```
+
+### Good
+
+```tsx
+<Chip variant="secondary" color="success">Успех</Chip>
 ```
 
 ## Anti-patterns
 
-- Typography внутри кнопки
+- Typography в children
 - shrink-0 на каждой иконке
-- text-zinc-* вместо variant
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- disabled вместо isDisabled
 
 ## Соседи
 
-- `components/button` → `mosuk-ui/components/button`
+- `button`, `badge`, `segment`

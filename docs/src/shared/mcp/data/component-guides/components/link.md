@@ -2,44 +2,48 @@
 
 ## Назначение
 
-Текст страницы: заголовки, подписи, muted copy. Не вкладывай в Button/Input как стилизатор.
+Текстовая ссылка; иконка — только `Link.Icon`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Link';
+import { Link } from 'mosuk-ui/components/Link';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+<Link href="/path">Текст<Link.Icon /></Link>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `link` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `variant`, `underline`, `isDisabled` на host.
+2. Next.js: `as={NextLink}` + `href`.
+3. Не вставляй lucide напрямую вместо `Link.Icon`.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Используй `type`, `variant`, `isMuted`, `isTruncate` на Typography. Не оборачивай кнопки ради отступов.
+Не `--link-color` на родителе.
 
-## Пример
-
-Полный Example — `get_component_docs`.
+### Bad
 
 ```tsx
-// см. get_component_docs kind `components` slug `link`
+<Link href="#"><ArrowRight />Далее</Link>
+```
+
+### Good
+
+```tsx
+<Link href="#">Далее<Link.Icon /></Link>
 ```
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Сырой svg вместо Link.Icon
+- utility-цвет на host
+- Typography только ради размера
 
 ## Соседи
 
-- `components/typography` → `mosuk-ui/components/typography`
+- `button`, `breadcrumbs`

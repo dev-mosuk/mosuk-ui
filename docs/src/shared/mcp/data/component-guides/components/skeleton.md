@@ -22,11 +22,25 @@ import { Skeleton } from 'mosuk-ui/components/Skeleton';
 
 1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `skeleton` — Props и Example.
 2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+3. Styling host: `get_component_docs` и `dist/docs/.../overview.md` § Styling; `className` — только layout, без CSS vars на родителе.
 
 ## Встроенные стили / children
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+`animation`, `variant` → `data-*`. `--skeleton-bg` / `--skeleton-shimmer` только на host Skeleton, не на wrapper.
+
+### Bad
+
+```tsx
+<div style={{ ['--skeleton-bg' as string]: '#eee' }}>
+  <Skeleton className="h-4 w-full" />
+</div>
+```
+
+### Good
+
+```tsx
+<Skeleton variant="secondary" className="h-4 w-full rounded-full" />
+```
 
 ## Пример
 

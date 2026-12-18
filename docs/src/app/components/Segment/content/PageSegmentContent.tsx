@@ -9,7 +9,9 @@ import PageSegmentMain from '@/app/components/Segment/design/PageSegmentMain';
 import PageSegmentOrientation from '@/app/components/Segment/design/PageSegmentOrientation';
 import PageSegmentScroll from '@/app/components/Segment/design/PageSegmentScroll';
 import PageSegmentSize from '@/app/components/Segment/design/PageSegmentSize';
+import PageSegmentA11y from '@/app/components/Segment/design/PageSegmentA11y';
 import PageSegmentSkeleton from '@/app/components/Segment/design/PageSegmentSkeleton';
+import PageSegmentStyling from '@/app/components/Segment/design/PageSegmentStyling';
 import PageSegmentVariant from '@/app/components/Segment/design/PageSegmentVariant';
 import { Content } from '@/shared/app/components/Content';
 
@@ -29,6 +31,8 @@ export default function PageSegmentContent(props: PageSegmentContentProps) {
       <PageSegmentDisabled />
       <PageSegmentScroll />
       <PageSegmentSkeleton />
+      <PageSegmentStyling />
+      <PageSegmentA11y />
       <PageSegmentApi />
     </Content>
   );

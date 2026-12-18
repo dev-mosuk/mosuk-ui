@@ -7,5 +7,7 @@ export const PagePieChartTocConstants = [
   { id: 'nested', label: 'Nested' },
   { id: 'with-breakdown', label: 'With breakdown' },
   { id: 'custom-tooltip', label: 'Custom tooltip' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

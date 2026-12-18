@@ -1,71 +1,46 @@
 # InputOtp — agent guide
 
-## Назначение
-
-Ввод значения: поле, select, upload. Связку label/hint — через fieldset/hint/typography снаружи поля.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/InputOtp';
-```
-
-## Анатомия
-
-```tsx
 import { InputOtp } from 'mosuk-ui/components/InputOtp';
-
-<InputOtp>
-  <InputOtp.Input />
-</InputOtp>
 ```
 
-## Как собрать (агент)
+Legacy (deprecated): `mosuk-ui/components/input-otp` — prefer PascalCase path.
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `input-otp` — Props и Example.
-2. Значение через props feature; validation — снаружи или fieldset.
-3. Не Typography внутри input/textarea.
-4. `size`, `variant`, `isDisabled` на host поля.
+## Назначение
 
-## Встроенные стили / children
+См. `packages/react/src/components/InputOtp/docs/overview.md` (раздел «Когда использовать»).
 
-Host поля задаёт высоту, placeholder, focus. Без Typography внутри value.
+## Workflow
 
-## Пример
+1. `get_component_docs` kind `components` slug `input-otp`.
+2. Props и CSS — только из overview; родитель **не** задаёт внутренние `--*`.
+3. Demo fences: только `mosuk-ui/...` imports.
 
-Фрагмент из docs; полный код — `get_component_docs`.
+## Стилизация
 
-```tsx
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
-import { useState } from 'react';
-
-export default function Example() {
-  const [value, setValue] = useState('');
-
-  return (
-    <InputOtp
-      length={4}
-      size={9}
-      variant='outline'
-      value={value}
-      onValueChange={(next) => setValue(next)}
-    >
-      {Array.from({ length: 4 }, (_, index) => (
-        <InputOtp.Input key={index} />
-      ))}
-    </InputOtp>
-  );
-}
-```
+- `variant`, `size`, `isDanger`, `isDisabled` вместо самодельных классов.
+- `className` layout-only.
+- Запрещено: `--input-bg`, `--file-bg`, `--input-otp-size` на wrapper.
 
 ## Anti-patterns
 
-- Typography внутри input
-- Дублирование height через size-* utilities
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `Typography` внутри Input/Textarea value.
+- Выдуманные compound-слоты не из index.ts.
+- `disabled` вместо `isDisabled` где есть `is*`.
 
-## Соседи
+## Пример
 
-- `components/input` → `mosuk-ui/components/input`
+Фрагмент из `demo/main.md`; полный код — get_component_docs.
+
+## Документация в репозитории
+
+- Overview: `packages/react/src/components/<Feature>/docs/overview.md` (русский, CSS variables, API).
+- Demo: `demo/main.md` и `demo/*.md` — один tsx fence, импорты `mosuk-ui/components/<Feature>`.
+
+## Проверка перед PR
+
+- Нет `Typography` внутри Input/Textarea как value.
+- Нет parent-level `--input-*` / `--file-*` / `--input-otp-*`.
+- Boolean flags — `isDisabled`, не `disabled`.

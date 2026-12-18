@@ -9,6 +9,12 @@ export const PageButtonActionsApiRootConstants: ApiItem[] = [
     description: 'Тег или компонент панели.',
   },
   {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент, который задаёт as.',
+  },
+  {
     name: 'orientation',
     typeSummary: 'enum',
     type: '\'horizontal\' | \'vertical\'',
@@ -28,6 +34,12 @@ export const PageButtonActionsApiRootConstants: ApiItem[] = [
     type: 'boolean',
     defaultValue: 'false',
     description: 'Помечает панель недоступной.',
+  },
+  {
+    name: 'style',
+    typeSummary: 'object',
+    type: 'CSSProperties',
+    description: 'Инлайн-стили корня.',
   },
   {
     name: 'className',

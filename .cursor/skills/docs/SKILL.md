@@ -42,10 +42,11 @@ description: >-
 
 ## Agent-ready demos
 
-- Canonical: `packages/react/src/{components,blocks}/<Feature>/demo/*.md` + `docs/overview.md`
+- Canonical: `packages/react/src/{components,blocks,layout}/<Feature>/demo/*.md` + `docs/overview.md`
 - Legacy: `.partials/demo/*.md` + `.partials/docs/`
 - В demo markdown только `mosuk-ui/...` imports — **запрещены** `dist/`, relative на сборку, `@kit-src`
-- `scripts/build-docs` → `packages/react/dist/docs` (+ вшивает `demo/*.md`)
+- **`docs/overview.md` (kit-md)** — фиксированный порядок H2: Usage → Anatomy → Examples → Styling → API → Accessibility → Anti-patterns (см. `packages/react/AGENTS.md`, эталон `Button/docs/overview.md`)
+- `scripts/build-docs` → `packages/react/dist/docs` (+ вшивает `demo/*.md`, `llms-full.txt`, `guides/*.md`)
 - Docs-сайт: preview через `mosuk-ui/...`; code — `readKitDemoFence` из kit `.md` (server `page.tsx`)
 - MCP kit: `/api/kit`; primary docs = filesystem `packages/react/dist/docs`
 - Blocks эталон: `mosuk-ui/blocks/HeroSheet` (kebab `blocks/hero-sheet` deprecated)

@@ -5,5 +5,7 @@ export const PageRadarChartTocConstants = [
   { id: 'with-radius-axis', label: 'With radius axis' },
   { id: 'multi-series', label: 'Multi series' },
   { id: 'comparison', label: 'Comparison' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

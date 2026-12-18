@@ -2,63 +2,52 @@
 
 ## Назначение
 
-Текст страницы: заголовки, подписи, muted copy. Не вкладывай в Button/Input как стилизатор.
+Текст страницы: заголовки, параграфы, muted. Не вкладывать в Button/Chip/Link.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Typography';
+import { Typography } from 'mosuk-ui/components/Typography';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Typography } from 'mosuk-ui/components/Typography';
-
-<Typography />
+<Typography type="p2" variant="secondary">…</Typography>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `typography` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `typography` — полный overview.
+2. Задай `type`, `variant`, `isMuted`, `isTruncate` на host.
+3. Семантика: `type` или `as`; press — только если нужен эффект, не для кнопок.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Используй `type`, `variant`, `isMuted`, `isTruncate` на Typography. Не оборачивай кнопки ради отступов.
+См. **COMPOSITION.md** § Typography. **Не** Typography внутри action-host. **Не** `--typography-*` на родителе.
+
+### Bad
+
+```tsx
+<Button><Typography type="p4">Подпись</Typography></Button>
+```
+
+### Good
+
+```tsx
+<Typography type="h3" variant="primary">Заголовок</Typography>
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Typography } from 'mosuk-ui/components/Typography';
-
-export default function Example() {
-  return (
-    <div className={classNames('flex flex-col', 'w-full max-w-xl', 'gap-3')}>
-      <Typography type='h3' color='primary'>
-        Заголовок
-      </Typography>
-      <Typography type='p2'>
-        Основной текст страницы. По умолчанию type=p2 и color=secondary.
-      </Typography>
-      >
-        Подпись и вспомогательный текст
-      </Typography>
-    </div>
-  );
-}
-```
+`get_component_docs` → Examples.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `color` prop (нет) — только `variant`
+- Обёртка с CSS variables родителя
+- Копия kit в `src/`
 
 ## Соседи
 
-- `components/hint` → `mosuk-ui/components/hint`
+- `hint`, `section`, `article`

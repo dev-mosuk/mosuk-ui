@@ -7,5 +7,7 @@ export const PageChartTooltipTocConstants = [
   { id: 'chart-colors', label: 'Chart colors' },
   { id: 'inactive', label: 'Inactive' },
   { id: 'custom-formatters', label: 'Custom formatters' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

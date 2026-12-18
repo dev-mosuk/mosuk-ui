@@ -2,6 +2,8 @@
 
 import { PageCodeTocConstants } from '@/app/components/Code/constants/PageCodeToc.constant';
 import PageCodeAnatomy from '@/app/components/Code/design/PageCodeAnatomy';
+import PageCodeA11y from '@/app/components/Code/design/PageCodeA11y';
+import PageCodeStyling from '@/app/components/Code/design/PageCodeStyling';
 import PageCodeApi from '@/app/components/Code/design/PageCodeApi';
 import PageCodeArticle from '@/app/components/Code/design/PageCodeArticle';
 import PageCodeLanguage from '@/app/components/Code/design/PageCodeLanguage';
@@ -23,6 +25,8 @@ export default function PageCodeContent(props: PageCodeContentProps) {
       <PageCodeLanguage />
       <PageCodeLineNumbers />
       <PageCodeWrap />
+      <PageCodeStyling />
+      <PageCodeA11y />
       <PageCodeApi />
     </Content>
   );

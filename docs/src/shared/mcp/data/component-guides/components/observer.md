@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Sticky/aside колонка (TOC).
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Observer';
+import { Observer } from 'mosuk-ui/components/Observer';
 ```
 
 ## Анатомия
@@ -15,74 +15,29 @@ import { /* см. Anatomy */ } from 'mosuk-ui/components/Observer';
 ```tsx
 import { Observer } from 'mosuk-ui/components/Observer';
 
-<Observer />
+<Observer as="aside">…</Observer>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `observer` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Публичный API: props на Observer (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: нет публичных --* для override.
+- **Не** задавать `--observer-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Observer } from 'mosuk-ui/components/Observer';
-import { useEffect, useRef, useState } from 'react';
-
-export default function Example() {
-  const rootRef = useRef<HTMLDivElement | null>(null);
-  const observerRef = useRef<HTMLElement | null>(null);
-  const [hits, setHits] = useState(0);
-
-  useEffect(() => {
-    const root = rootRef.current;
-    const target = observerRef.current;
-
-    if (!root || !target) {
-      return;
-    }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) {
-          return;
-        }
-
-        setHits((value) => value + 1);
-      },
-      { root, threshold: 0 },
-    );
-
-    observer.observe(target);
-
-    return () => observer.disconnect();
-  }, []);
-
-  return (
-    <div ref={rootRef} className={classNames('overflow-y-auto', 'h-64')}>
-      <div className={classNames('relative', 'min-h-[200%]')}>
-        <span>Пересечений: {hits}</span>
-        <Observer ref={observerRef} />
-      </div>
-    </div>
-  );
-}
-```
+1. `get_component_docs` kind `components` slug `observer`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- —
+- overlay/layout из того же набора kit
+

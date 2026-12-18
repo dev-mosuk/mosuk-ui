@@ -7,5 +7,7 @@ export const PageChatTocConstants = [
   { id: 'separator', label: 'Separator' },
   { id: 'composer', label: 'Composer' },
   { id: 'load-more', label: 'Load more' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'accessibility', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

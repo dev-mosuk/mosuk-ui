@@ -239,7 +239,7 @@
 /* Animation */
 @layer mosuk-ui {
   .file {
-    &[data-animation='shimmer'],
+    &[data-animation='shimmer']::after,
     &:where(:global(.file-animation-shimmer))::after {
       position: absolute;
       inset: 0;

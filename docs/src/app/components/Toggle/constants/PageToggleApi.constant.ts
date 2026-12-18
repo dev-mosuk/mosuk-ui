@@ -15,6 +15,13 @@ export const PageToggleApiRootConstants: ApiItem[] = [
     description: 'Реф на DOM-элемент, который задаёт as.',
   },
   {
+    name: 'size',
+    typeSummary: 'number',
+    type: 'number',
+    description:
+      'Размер кнопок в шагах spacing. Попадает в Toggle context и data-size.',
+  },
+  {
     name: 'variant',
     typeSummary: 'union',
     type: "'primary' | 'secondary' | 'tertiary' | 'outline'",
@@ -63,6 +70,25 @@ export const PageToggleApiRootConstants: ApiItem[] = [
     typeSummary: 'string',
     type: 'string | undefined',
     description: 'Классы корня. Часто w-fit и высота ряда.',
+  },
+  {
+    name: 'style',
+    typeSummary: 'object',
+    type: 'CSSProperties',
+    description: 'Инлайн-стили корня Tabs.List.',
+  },
+  {
+    name: 'onClickCapture',
+    typeSummary: 'function',
+    type: 'MouseEventHandler<any>',
+    description:
+      'Capture-фаза клика. После kit-скролла overflow-опций при необходимости.',
+  },
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'Toggle.Button и Toggle.Indicator.',
   },
 ];
 
@@ -126,5 +152,12 @@ export const PageToggleApiIndicatorConstants: ApiItem[] = [
     typeSummary: 'string',
     type: 'string | undefined',
     description: 'Опциональные классы поверх токенов variant.',
+  },
+  {
+    name: 'style',
+    typeSummary: 'object',
+    type: 'CSSProperties',
+    description:
+      'Мержится с --active-tab-* координатами, которые kit пишет для indicator.',
   },
 ];

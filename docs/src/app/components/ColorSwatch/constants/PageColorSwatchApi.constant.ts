@@ -27,4 +27,11 @@ export const PageColorSwatchApiConstants: ApiItem[] = [
     type: 'string | undefined',
     description: 'Дополнительные классы.',
   },
+  {
+    name: 'style',
+    typeSummary: 'union',
+    type: 'CSSProperties | function',
+    description:
+      'Мержится после --color-swatch-current, которую задаёт kit из color.',
+  },
 ];

@@ -1,48 +1,42 @@
 # ButtonActions — agent guide
 
-## Назначение
-
-Кликабельный control: кнопка, переключатель, слайдер. Бери kit, не `<button className={...}>` с нуля.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ButtonActions';
+import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
 ```
+
+Legacy (deprecated): `mosuk-ui/components/button-actions`.
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+<ButtonActions orientation="horizontal" align="end">
+  <Button variant="ghost">Отмена</Button>
+  <Button variant="primary">Сохранить</Button>
+</ButtonActions>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `button-actions` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `button-actions`.
+2. Дети — `Button` напрямую, без лишнего flex-wrapper.
+3. `orientation` / `align` вместо дублирования `justify-*` на host.
 
-## Встроенные стили / children
+## Запреты
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+- Не `--button-actions-gap` на родителе — gap из kit или `className` на `ButtonActions`.
+- Не оборачивать кнопки во внутренний `div.flex`.
+- Не путать с `ButtonGroup` (слитые кнопки).
+- Не `disabled` на панели — `isDisabled`.
+- Не выдумывать compound-слоты кроме public API.
 
-## Пример
+## CSS variables
 
-Полный Example — `get_component_docs`.
-
-```tsx
-// см. get_component_docs kind `components` slug `button-actions`
-```
-
-## Anti-patterns
-
-- Typography внутри кнопки
-- shrink-0 на каждой иконке
-- text-zinc-* вместо variant
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+`--button-actions-gap` задаёт kit в `styles.module.css`. Выравнивание — props `align` / `orientation`.
 
 ## Соседи
 
-- `components/button` → `mosuk-ui/components/button`
+`Button` как children; для слитых кнопок — `ButtonGroup`.
+
+Полная документация: `packages/react/src/components/ButtonActions/docs/overview.md`.

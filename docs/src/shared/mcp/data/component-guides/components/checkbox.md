@@ -2,7 +2,7 @@
 
 ## Назначение
 
-Кликабельный control: кнопка, переключатель, слайдер. Бери kit, не `<button className={...}>` с нуля.
+Булев выбор одного пункта, indeterminate, формы. Подпись снаружи (`label` + `htmlFor`), не Typography внутри контрола.
 
 ## Import
 
@@ -24,7 +24,7 @@ import { Checkbox } from 'mosuk-ui/components/Checkbox';
 
 1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `checkbox` — Props и Example.
 2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+3. Styling host: `get_component_docs` и `dist/docs/.../overview.md` § Styling; `className` — только layout, без CSS vars на родителе.
 
 ## Встроенные стили / children
 
@@ -73,7 +73,8 @@ export default function Example() {
 
 ## Anti-patterns
 
-- Typography внутри кнопки
+- Typography / подпись внутри Checkbox
+- Parent overrides `--checkbox-*`
 - shrink-0 на каждой иконке
 - text-zinc-* вместо variant
 - Копия исходников mosuk-ui в `src/`

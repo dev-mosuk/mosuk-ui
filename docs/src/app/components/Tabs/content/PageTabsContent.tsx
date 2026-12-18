@@ -2,7 +2,9 @@
 
 import { PageTabsTocConstants } from '@/app/components/Tabs/constants/PageTabsToc.constant';
 import PageTabsAnatomy from '@/app/components/Tabs/design/PageTabsAnatomy';
+import PageTabsA11y from '@/app/components/Tabs/design/PageTabsA11y';
 import PageTabsApi from '@/app/components/Tabs/design/PageTabsApi';
+import PageTabsStyling from '@/app/components/Tabs/design/PageTabsStyling';
 import PageTabsArticle from '@/app/components/Tabs/design/PageTabsArticle';
 import PageTabsDisabled from '@/app/components/Tabs/design/PageTabsDisabled';
 import PageTabsMain from '@/app/components/Tabs/design/PageTabsMain';
@@ -30,6 +32,8 @@ export default function PageTabsContent(props: PageTabsContentProps) {
       <PageTabsDisabled />
       <PageTabsOverflow />
       <PageTabsShadow />
+      <PageTabsStyling />
+      <PageTabsA11y />
       <PageTabsApi />
     </Content>
   );

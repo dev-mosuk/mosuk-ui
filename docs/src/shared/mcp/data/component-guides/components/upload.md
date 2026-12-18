@@ -1,98 +1,46 @@
 # Upload — agent guide
 
-## Назначение
-
-Ввод значения: поле, select, upload. Связку label/hint — через fieldset/hint/typography снаружи поля.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Upload';
-```
-
-## Анатомия
-
-```tsx
 import { Upload } from 'mosuk-ui/components/Upload';
-
-<Upload>
-  <Upload.Open />
-</Upload>
 ```
 
-## Как собрать (агент)
+Legacy (deprecated): `mosuk-ui/components/upload` — prefer PascalCase path.
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `upload` — Props и Example.
-2. Значение через props feature; validation — снаружи или fieldset.
-3. Не Typography внутри input/textarea.
-4. `size`, `variant`, `isDisabled` на host поля.
+## Назначение
 
-## Встроенные стили / children
+См. `packages/react/src/components/Upload/docs/overview.md` (раздел «Когда использовать»).
 
-Host поля задаёт высоту, placeholder, focus. Без Typography внутри value.
+## Workflow
 
-## Пример
+1. `get_component_docs` kind `components` slug `upload`.
+2. Props и CSS — только из overview; родитель **не** задаёт внутренние `--*`.
+3. Demo fences: только `mosuk-ui/...` imports.
 
-Фрагмент из docs; полный код — `get_component_docs`.
+## Стилизация
 
-```tsx
-import classNames from 'classnames';
-import { Paperclip } from 'lucide-react';
-import { Upload } from 'mosuk-ui/components/Upload';
-import { useState } from 'react';
-
-export default function Example() {
-  const [fileName, setFileName] = useState('');
-
-  const handleChange = (files: File[]) => {
-    const file = files?.[0];
-
-    if (!file) {
-      return;
-    }
-
-    setFileName(file.name);
-  };
-
-  return (
-    <>
-      <Upload onChange={handleChange} accept='*/*'>
-        <Upload.Open
-          className={classNames(
-            'group/button',
-            'button-8',
-            'action-fill-white',
-            'cursor-pointer',
-            'hover:action-fill-primary-100',
-          )}
-        >
-          <Paperclip
-            strokeWidth={2}
-            className={classNames(
-              'text-gray-500',
-              'group-hover/button:text-primary-500',
-            )}
-          />
-          <span className={classNames('text-sm', 'font-light')}>
-            Прикрепить
-          </span>
-        </Upload.Open>
-      </Upload>
-
-      {fileName ? <span>{fileName}</span> : null}
-    </>
-  );
-}
-```
+- `variant`, `size`, `isDanger`, `isDisabled` вместо самодельных классов.
+- `className` layout-only.
+- Запрещено: `--input-bg`, `--file-bg`, `--input-otp-size` на wrapper.
 
 ## Anti-patterns
 
-- Typography внутри input
-- Дублирование height через size-* utilities
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `Typography` внутри Input/Textarea value.
+- Выдуманные compound-слоты не из index.ts.
+- `disabled` вместо `isDisabled` где есть `is*`.
 
-## Соседи
+## Пример
 
-- `components/file` → `mosuk-ui/components/file`
+Фрагмент из `demo/main.md`; полный код — get_component_docs.
+
+## Документация в репозитории
+
+- Overview: `packages/react/src/components/<Feature>/docs/overview.md` (русский, CSS variables, API).
+- Demo: `demo/main.md` и `demo/*.md` — один tsx fence, импорты `mosuk-ui/components/<Feature>`.
+
+## Проверка перед PR
+
+- Нет `Typography` внутри Input/Textarea как value.
+- Нет parent-level `--input-*` / `--file-*` / `--input-otp-*`.
+- Boolean flags — `isDisabled`, не `disabled`.

@@ -2,6 +2,8 @@
 
 import { PagePopoverTocConstants } from '@/app/components/Popover/constants/PagePopoverToc.constant';
 import PagePopoverAnatomy from '@/app/components/Popover/design/PagePopoverAnatomy';
+import PagePopoverAccessibility from '@/app/components/Popover/design/PagePopoverAccessibility';
+import PagePopoverStyling from '@/app/components/Popover/design/PagePopoverStyling';
 import PagePopoverApi from '@/app/components/Popover/design/PagePopoverApi';
 import PagePopoverArticle from '@/app/components/Popover/design/PagePopoverArticle';
 import PagePopoverAs from '@/app/components/Popover/design/PagePopoverAs';
@@ -29,6 +31,8 @@ export default function PagePopoverContent(props: PagePopoverContentProps) {
       <PagePopoverPlacement />
       <PagePopoverClose />
       <PagePopoverControlled />
+      <PagePopoverStyling />
+      <PagePopoverAccessibility />
       <PagePopoverApi />
     </Content>
   );

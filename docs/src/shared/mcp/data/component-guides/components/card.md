@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Секция, карточка, разделитель — layout и поверхность без бизнес-логики.
+Плитка с тенью, кликом, shimmer.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Card';
+import { Card } from 'mosuk-ui/components/Card';
 ```
 
 ## Анатомия
@@ -15,53 +15,29 @@ import { /* см. Anatomy */ } from 'mosuk-ui/components/Card';
 ```tsx
 import { Card } from 'mosuk-ui/components/Card';
 
-<Card />
+<Card variant="primary" press="scale">{children}</Card>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `card` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Публичный API: props на Card (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: --card-bg, --card-color, --card-border, --card-radius, --card-shadow, --card-press, --card-muted, --card-variant, --card-animation, --card-press.
+- **Не** задавать `--card-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Card } from 'mosuk-ui/components/Card';
-import { Typography } from 'mosuk-ui/components/Typography';
-
-export default function Example() {
-  return (
-    <Card className={classNames('w-80')}>
-      <Typography type="p1">Заказ оформлен</Typography>
-
-      <Typography type="p3">
-        Card - оболочка для любого контента. Внутрь кладите Typography,
-        кнопки и свою разметку.
-      </Typography>
-
-      <Button size={8} tone='primary' color='primary' variant='solid'>
-        Подробнее
-      </Button>
-    </Card>
-  );
-}
-```
+1. `get_component_docs` kind `components` slug `card`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/section` → `mosuk-ui/components/section`
+- overlay/layout из того же набора kit
+

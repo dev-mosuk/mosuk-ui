@@ -109,4 +109,4 @@ type ButtonProps = {
 3. **`get_component_guide`** kind/slug — prose: назначение, анатомия, шаги, anti-patterns (`list_components` → `hasAgentGuide`).
 4. Props и Example: `get_component_docs`. Слоты compound не выдумывать.
 5. Для action-host — `COMPOSITION.md`; остальное — из guide-карточки feature.
-6. Токены: `get_theme_variables` и `DESIGN.md` этого сервера.
+6. Токены и палитра: `get_docs` → `DESIGN.md`; CSS vars фичи — `dist/docs/{kind}/{Feature}.md` § Styling или `get_component_docs`.

@@ -11,6 +11,8 @@ import PageInputGroupPostfix from '@/app/components/InputGroup/design/PageInputG
 import PageInputGroupPrefix from '@/app/components/InputGroup/design/PageInputGroupPrefix';
 import PageInputGroupSize from '@/app/components/InputGroup/design/PageInputGroupSize';
 import PageInputGroupVariant from '@/app/components/InputGroup/design/PageInputGroupVariant';
+import PageInputGroupStyling from '@/app/components/InputGroup/design/PageInputGroupStyling';
+import PageInputGroupA11y from '@/app/components/InputGroup/design/PageInputGroupA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageInputGroupContentProps = {
@@ -29,6 +31,10 @@ export default function PageInputGroupContent(props: PageInputGroupContentProps)
       <PageInputGroupPostfix />
       <PageInputGroupDisabled />
       <PageInputGroupAs />
+      <PageInputGroupStyling />
+
+      <PageInputGroupA11y />
+
       <PageInputGroupApi />
     </Content>
   );

@@ -9,6 +9,8 @@ import PageRadialChartGaugeGrid from '@/app/components/RadialChart/design/PageRa
 import PageRadialChartMain from '@/app/components/RadialChart/design/PageRadialChartMain';
 import PageRadialChartProgressRing from '@/app/components/RadialChart/design/PageRadialChartProgressRing';
 import PageRadialChartWithLegend from '@/app/components/RadialChart/design/PageRadialChartWithLegend';
+import PageRadialChartStyling from '@/app/components/RadialChart/design/PageRadialChartStyling';
+import PageRadialChartAccessibility from '@/app/components/RadialChart/design/PageRadialChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageRadialChartContentProps = {
@@ -26,6 +28,8 @@ export default function PageRadialChartContent(props: PageRadialChartContentProp
       <PageRadialChartProgressRing />
       <PageRadialChartGaugeGrid />
       <PageRadialChartWithLegend />
+      <PageRadialChartStyling />
+      <PageRadialChartAccessibility />
       <PageRadialChartApi />
     </Content>
   );

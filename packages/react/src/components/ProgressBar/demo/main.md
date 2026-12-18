@@ -4,6 +4,10 @@
 import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
 
 export default function Example() {
-  return <ProgressBar />;
+  return (
+    <ProgressBar value={65} aria-label='Загрузка'>
+      <ProgressBar.Indicator />
+    </ProgressBar>
+  );
 }
 ```

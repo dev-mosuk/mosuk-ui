@@ -5,7 +5,7 @@ import React from 'react';
 const ToastType = ToastsService.ENUMS.Type;
 const ToastVariant = ToastsService.ENUMS.Variant;
 
-export const TOAST_DEFAULT_VARIANT = ToastVariant.Secondary;
+export const TOAST_DEFAULT_VARIANT = ToastVariant.Primary;
 export const TOAST_ROOT_DEFAULT_IS_OPEN = false;
 export const TOAST_ROOT_DEFAULT_IS_DISABLED = false;
 

@@ -3,6 +3,8 @@
 import { PageImageTocConstants } from '@/app/components/Image/constants/PageImageToc.constant';
 import PageImageAnatomy from '@/app/components/Image/design/PageImageAnatomy';
 import PageImageAnimation from '@/app/components/Image/design/PageImageAnimation';
+import PageImageA11y from '@/app/components/Image/design/PageImageA11y';
+import PageImageStyling from '@/app/components/Image/design/PageImageStyling';
 import PageImageApi from '@/app/components/Image/design/PageImageApi';
 import PageImageArticle from '@/app/components/Image/design/PageImageArticle';
 import PageImageAs from '@/app/components/Image/design/PageImageAs';
@@ -31,6 +33,8 @@ export default function PageImageContent(props: PageImageContentProps) {
       <PageImagePress />
       <PageImageAnimation />
       <PageImageAs />
+      <PageImageStyling />
+      <PageImageA11y />
       <PageImageApi />
     </Content>
   );

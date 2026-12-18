@@ -8,7 +8,9 @@ import PageButtonGroupDisabled from '@/app/components/ButtonGroup/design/PageBut
 import PageButtonGroupGroup from '@/app/components/ButtonGroup/design/PageButtonGroupGroup';
 import PageButtonGroupMain from '@/app/components/ButtonGroup/design/PageButtonGroupMain';
 import PageButtonGroupOrientation from '@/app/components/ButtonGroup/design/PageButtonGroupOrientation';
+import PageButtonGroupA11y from '@/app/components/ButtonGroup/design/PageButtonGroupA11y';
 import PageButtonGroupSeparator from '@/app/components/ButtonGroup/design/PageButtonGroupSeparator';
+import PageButtonGroupStyling from '@/app/components/ButtonGroup/design/PageButtonGroupStyling';
 import PageButtonGroupSize from '@/app/components/ButtonGroup/design/PageButtonGroupSize';
 import PageButtonGroupVariant from '@/app/components/ButtonGroup/design/PageButtonGroupVariant';
 import { Content } from '@/shared/app/components/Content';
@@ -29,6 +31,8 @@ export default function PageButtonGroupContent(props: PageButtonGroupContentProp
       <PageButtonGroupGroup />
       <PageButtonGroupDisabled />
       <PageButtonGroupSeparator />
+      <PageButtonGroupStyling />
+      <PageButtonGroupA11y />
       <PageButtonGroupApi />
     </Content>
   );

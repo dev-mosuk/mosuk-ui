@@ -2,7 +2,9 @@
 
 import { PageStepperTocConstants } from '@/app/components/Stepper/constants/PageStepperToc.constant';
 import PageStepperAnatomy from '@/app/components/Stepper/design/PageStepperAnatomy';
+import PageStepperA11y from '@/app/components/Stepper/design/PageStepperA11y';
 import PageStepperApi from '@/app/components/Stepper/design/PageStepperApi';
+import PageStepperStyling from '@/app/components/Stepper/design/PageStepperStyling';
 import PageStepperArticle from '@/app/components/Stepper/design/PageStepperArticle';
 import PageStepperControlled from '@/app/components/Stepper/design/PageStepperControlled';
 import PageStepperCustomIcon from '@/app/components/Stepper/design/PageStepperCustomIcon';
@@ -33,6 +35,8 @@ export default function PageStepperContent(props: PageStepperContentProps) {
       <PageStepperDisplayOnly />
       <PageStepperCustomIcon />
       <PageStepperProgress />
+      <PageStepperStyling />
+      <PageStepperA11y />
       <PageStepperApi />
     </Content>
   );

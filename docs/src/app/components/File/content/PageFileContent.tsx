@@ -13,6 +13,8 @@ import PageFileMain from '@/app/components/File/design/PageFileMain';
 import PageFilePress from '@/app/components/File/design/PageFilePress';
 import PageFileSize from '@/app/components/File/design/PageFileSize';
 import PageFileVariant from '@/app/components/File/design/PageFileVariant';
+import PageFileStyling from '@/app/components/File/design/PageFileStyling';
+import PageFileA11y from '@/app/components/File/design/PageFileA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageFileContentProps = {
@@ -33,6 +35,10 @@ export default function PageFileContent(props: PageFileContentProps) {
       <PageFileAnimation />
       <PageFileDisabled />
       <PageFileAs />
+      <PageFileStyling />
+
+      <PageFileA11y />
+
       <PageFileApi />
     </Content>
   );

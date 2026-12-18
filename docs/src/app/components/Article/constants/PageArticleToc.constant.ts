@@ -4,5 +4,7 @@ export const PageArticleTocConstants = [
   { id: 'orientation', label: 'Orientation' },
   { id: 'disabled', label: 'Disabled' },
   { id: 'as', label: 'As' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

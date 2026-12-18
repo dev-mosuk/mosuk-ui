@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Секция, карточка, разделитель — layout и поверхность без бизнес-логики.
+Разделитель контента.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Separator';
+import { Separator } from 'mosuk-ui/components/Separator';
 ```
 
 ## Анатомия
@@ -15,49 +15,29 @@ import { /* см. Anatomy */ } from 'mosuk-ui/components/Separator';
 ```tsx
 import { Separator } from 'mosuk-ui/components/Separator';
 
-<Separator />
+<Separator orientation="horizontal" variant="primary" />
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `separator` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Публичный API: props на Separator (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: --separator-color, --separator-orientation, --separator-variant.
+- **Не** задавать `--separator-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-
-export default function Example() {
-  return (
-    <div className={classNames('flex flex-col', 'w-full max-w-md', 'gap-3')}>
-      <span className={classNames('text-sm', 'font-medium')}>
-        Раздел настроек
-      </span>
-      <Separator />
-      <span className={classNames('text-sm', 'text-gray-500', 'font-light')}>
-        Separator делит блоки контента по горизонтали. По умолчанию
-        orientation=horizontal и variant=primary.
-      </span>
-    </div>
-  );
-}
-```
+1. `get_component_docs` kind `components` slug `separator`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/section` → `mosuk-ui/components/section`
+- overlay/layout из того же набора kit
+

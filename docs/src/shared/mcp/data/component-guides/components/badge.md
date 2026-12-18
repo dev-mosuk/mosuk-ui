@@ -2,44 +2,47 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Обёртка trigger + индикатор `Badge.Dot` (точка или число).
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Badge';
+import { Badge } from 'mosuk-ui/components/Badge';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+<Badge><Button …/><Badge.Dot>3</Badge.Dot></Badge>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `badge` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. Badge — layout (`relative`).
+2. Стили точки: `Badge.Dot` props `variant`, `size`, `placement`.
+3. aria-label на реальной кнопке для счётчика.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не `--badge-dot-bg` на родителе.
 
-## Пример
-
-Полный Example — `get_component_docs`.
+### Bad
 
 ```tsx
-// см. get_component_docs kind `components` slug `badge`
+<Badge.Dot className="bg-red-500" />
+```
+
+### Good
+
+```tsx
+<Badge.Dot variant="primary">3</Badge.Dot>
 ```
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Badge как кнопка без focusable child
+- Кастомный absolute div вместо Dot
 
 ## Соседи
 
-- `components/chip` → `mosuk-ui/components/chip`
+- `button`, `chip`

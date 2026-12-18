@@ -9,5 +9,7 @@ export const PageChipTocConstants = [
   { id: 'active', label: 'Active' },
   { id: 'disabled', label: 'Disabled' },
   { id: 'as', label: 'As' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'Доступность' },
   { id: 'api', label: 'API' },
 ] as const;

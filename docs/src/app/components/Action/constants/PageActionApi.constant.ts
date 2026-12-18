@@ -9,6 +9,12 @@ export const PageActionApiRootConstants: ApiItem[] = [
     description: 'Тег или компонент корня.',
   },
   {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент, который задаёт as.',
+  },
+  {
     name: 'animation',
     typeSummary: 'enum',
     type: '\'none\' | \'shimmer\'',
@@ -28,6 +34,12 @@ export const PageActionApiRootConstants: ApiItem[] = [
     type: 'boolean',
     defaultValue: 'false',
     description: 'Блокирует взаимодействие. На button ставит disabled, иначе aria-disabled.',
+  },
+  {
+    name: 'style',
+    typeSummary: 'object',
+    type: 'CSSProperties',
+    description: 'Инлайн-стили корня.',
   },
   {
     name: 'onPointerDown',

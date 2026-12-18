@@ -2,55 +2,42 @@
 
 ## Назначение
 
-Графики recharts. Peer `recharts` обязателен; данные и оси — снаружи kit.
+Паутинка: несколько метрик по осям. Слоты: Grid, AngleAxis, RadiusAxis?, Radar.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from 'mosuk-ui/components/RadarChart';
 ```
 
 ## Анатомия
 
 ```tsx
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
-
-<RadarChart>
-  <RadarChart.Grid />
-  <RadarChart.AngleAxis />
-  <RadarChart.Radar />
-  <RadarChart.Tooltip content={<RadarChart.TooltipContent />} />
+<RadarChart data={rows} className="h-80 max-w-md">
+  <RadarChart.AngleAxis dataKey="skill" />
+  <RadarChart.Radar name="A" dataKey="a" stroke="var(--color-chart-1)" fill="var(--color-chart-1)" fillOpacity={0.2} />
 </RadarChart>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `radar-chart` — Props и Example.
-2. Подключи `recharts` peer в проекте.
-3. Данные и форматтеры — в приложении; kit — оболочка и тема.
+1. Docs slug `radar-chart`.
+2. `RadiusAxis domain={[0, 100]}` для сравнимой шкалы.
+3. Низкий `fillOpacity` при нескольких Radar.
 
-## Встроенные стили / children
+## Токены
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
-
-<RadarChart data={RADAR_SKILLS} className='h-72 w-full'>
-  <RadarChart.Radar dataKey='a' fillOpacity={0.3} />
-</RadarChart>
-```
+`--radar-chart-tick`, `--radar-chart-grid`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Нет AngleAxis `dataKey`
+- Таблица не дублирует значения (a11y)
+
+## Host size
+
+`className="h-80 max-w-md"` — квадратный контейнер для polar.
 
 ## Соседи
 
-- `components/chart-tooltip` → `mosuk-ui/components/chart-tooltip`
+`chart-legend`, `chart-tooltip`

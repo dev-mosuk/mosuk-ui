@@ -9,5 +9,7 @@ export const PageCalendarTocConstants = [
   { id: 'disabled', label: 'Disabled' },
   { id: 'selection-mode', label: 'SelectionMode' },
   { id: 'cell-indicator', label: 'CellIndicator' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'a11y', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

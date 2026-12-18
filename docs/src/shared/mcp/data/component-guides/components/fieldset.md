@@ -1,49 +1,46 @@
 # Fieldset — agent guide
 
-## Назначение
-
-Ввод значения: поле, select, upload. Связку label/hint — через fieldset/hint/typography снаружи поля.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from 'mosuk-ui/components/Fieldset';
 ```
 
-## Анатомия
+Legacy (deprecated): `mosuk-ui/components/fieldset` — prefer PascalCase path.
 
-```tsx
-// get_component_docs → ## Anatomy
-```
+## Назначение
 
-## Как собрать (агент)
+См. `packages/react/src/components/Fieldset/docs/overview.md` (раздел «Когда использовать»).
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `fieldset` — Props и Example.
-2. Значение через props feature; validation — снаружи или fieldset.
-3. Не Typography внутри input/textarea.
-4. `size`, `variant`, `isDisabled` на host поля.
+## Workflow
 
-## Встроенные стили / children
+1. `get_component_docs` kind `components` slug `fieldset`.
+2. Props и CSS — только из overview; родитель **не** задаёт внутренние `--*`.
+3. Demo fences: только `mosuk-ui/...` imports.
 
-Host поля задаёт высоту, placeholder, focus. Без Typography внутри value.
+## Стилизация
 
-## Пример
-
-Полный Example — `get_component_docs`.
-
-```tsx
-// см. get_component_docs kind `components` slug `fieldset`
-```
+- `variant`, `size`, `isDanger`, `isDisabled` вместо самодельных классов.
+- `className` layout-only.
+- Запрещено: `--input-bg`, `--file-bg`, `--input-otp-size` на wrapper.
 
 ## Anti-patterns
 
-- Typography внутри input
-- Дублирование height через size-* utilities
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- `Typography` внутри Input/Textarea value.
+- Выдуманные compound-слоты не из index.ts.
+- `disabled` вместо `isDisabled` где есть `is*`.
 
-## Соседи
+## Пример
 
-- `components/input` → `mosuk-ui/components/input`
-- `components/hint` → `mosuk-ui/components/hint`
+Фрагмент из `demo/main.md`; полный код — get_component_docs.
+
+## Документация в репозитории
+
+- Overview: `packages/react/src/components/<Feature>/docs/overview.md` (русский, CSS variables, API).
+- Demo: `demo/main.md` и `demo/*.md` — один tsx fence, импорты `mosuk-ui/components/<Feature>`.
+
+## Проверка перед PR
+
+- Нет `Typography` внутри Input/Textarea как value.
+- Нет parent-level `--input-*` / `--file-*` / `--input-otp-*`.
+- Boolean flags — `isDisabled`, не `disabled`.

@@ -3,7 +3,9 @@
 import { PageSkeletonTocConstants } from '@/app/components/Skeleton/constants/PageSkeletonToc.constant';
 import PageSkeletonAnatomy from '@/app/components/Skeleton/design/PageSkeletonAnatomy';
 import PageSkeletonAnimation from '@/app/components/Skeleton/design/PageSkeletonAnimation';
+import PageSkeletonA11y from '@/app/components/Skeleton/design/PageSkeletonA11y';
 import PageSkeletonApi from '@/app/components/Skeleton/design/PageSkeletonApi';
+import PageSkeletonStyling from '@/app/components/Skeleton/design/PageSkeletonStyling';
 import PageSkeletonArticle from '@/app/components/Skeleton/design/PageSkeletonArticle';
 import PageSkeletonAs from '@/app/components/Skeleton/design/PageSkeletonAs';
 import PageSkeletonGrid from '@/app/components/Skeleton/design/PageSkeletonGrid';
@@ -29,6 +31,8 @@ export default function PageSkeletonContent(props: PageSkeletonContentProps) {
       <PageSkeletonList />
       <PageSkeletonGrid />
       <PageSkeletonAs />
+      <PageSkeletonStyling />
+      <PageSkeletonA11y />
       <PageSkeletonApi />
     </Content>
   );

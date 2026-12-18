@@ -2,86 +2,60 @@
 
 ## Назначение
 
-Шаги, табы, сегменты — переключение контекста; active state через props kit.
+Локальные вкладки: `Tabs.Header` + `Tabs.Content`, индикатор `Tabs.Header.Indicator`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Tabs';
+import { Tabs } from 'mosuk-ui/components/Tabs';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Tabs } from 'mosuk-ui/components/Tabs';
-
-<Tabs>
+<Tabs defaultValue="a">
   <Tabs.Header>
     <Tabs.Header.Indicator />
-    <Tabs.Header.Item />
+    <Tabs.Header.Item value="a">Label</Tabs.Header.Item>
   </Tabs.Header>
   <Tabs.Content>
-    <Tabs.Content.Item />
+    <Tabs.Content.Item value="a">Panel</Tabs.Content.Item>
   </Tabs.Content>
 </Tabs>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `tabs` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `tabs` — полное дерево compound.
+2. `value` на Item совпадает с `Content.Item`.
+3. Подпись вкладки — текст/иконка в Item (как Button), без Typography внутри Item.
+4. `variant`, `orientation`, `size` на `Tabs`; не `--tabs-header-bg` на wrapper.
 
-## Встроенные стили / children
+## Встроенные стили
 
-См. **COMPOSITION.md** (Tier 1–2). Host задаёт font-size и svg; не Typography внутри action-host.
+Props `variant`, `orientation`, `Tabs.Content` `isShadow` / `variant`.
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+### Bad
 
 ```tsx
-import { Tabs } from 'mosuk-ui/components/Tabs';
-import { Typography } from 'mosuk-ui/components/Typography';
+<div className="[--tabs-header-bg:white]">
+  <Tabs>...</Tabs>
+</div>
+```
 
-export default function Example() {
-  return (
-    <Tabs defaultValue='overview'>
-      <Tabs.Header>
-        <Tabs.Header.Indicator />
-        <Tabs.Header.Item value='overview'>Обзор</Tabs.Header.Item>
-        <Tabs.Header.Item value='api'>API</Tabs.Header.Item>
-        <Tabs.Header.Item value='settings'>Настройки</Tabs.Header.Item>
-      </Tabs.Header>
+### Good
 
-      <Tabs.Content isShadow>
-        <Tabs.Content.Item value='overview'>
-          <Typography color='tertiary' type='p3'>
-            Краткое описание компонента.
-          </Typography>
-        </Tabs.Content.Item>
-        <Tabs.Content.Item value='api'>
-          <Typography color='tertiary' type='p3'>
-            Таблица пропсов и слотов.
-          </Typography>
-        </Tabs.Content.Item>
-        <Tabs.Content.Item value='settings'>
-          <Typography color='tertiary' type='p3'>
-            Параметры отображения.
-          </Typography>
-        </Tabs.Content.Item>
-      </Tabs.Content>
-    </Tabs>
-  );
-}
+```tsx
+<Tabs variant="secondary">...</Tabs>
 ```
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Typography внутри `Tabs.Header.Item`
+- Панель без `Tabs.Content.Item`
+- Свой tablist div вместо Header
 
 ## Соседи
 
-- `components/segment` → `mosuk-ui/components/segment`
+- `stepper` — упорядоченные шаги
+- `segment` — переключатель без панелей

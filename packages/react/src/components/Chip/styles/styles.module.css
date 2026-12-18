@@ -95,6 +95,7 @@
 /* Variant */
 @layer mosuk-ui {
   .chip {
+
     &[data-variant='primary'],
     &:where(:global(.chip-variant-primary)) {
       --chip-bg: var(--chip-fill);
@@ -175,6 +176,7 @@
   }
 
   :global([data-theme='dark']) .chip {
+
     &[data-color='accent'],
     &:where(:global(.chip-color-accent)) {
       --chip-fill: var(--color-primary-500);
@@ -246,7 +248,7 @@
   .chip {
 
     &[data-loading]::after,
-    &[data-animation='shimmer'],
+    &[data-animation='shimmer']::after,
     &:where(:global(.chip-animation-shimmer))::after {
       position: absolute;
       inset: 0;
@@ -273,7 +275,7 @@
     .chip {
 
       &[data-loading]::after,
-      &[data-animation='shimmer'],
+      &[data-animation='shimmer']::after,
       &:where(:global(.chip-animation-shimmer))::after {
         animation: none;
 

@@ -2,6 +2,7 @@ import {
   PageSegmentApiButtonConstants,
   PageSegmentApiIndicatorConstants,
   PageSegmentApiRootConstants,
+  PageSegmentApiSeparatorConstants,
 } from '@/app/components/Segment/constants/PageSegmentApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
@@ -27,6 +28,11 @@ export default function PageSegmentApi() {
       <div className={classNames('flex flex-col gap-3')}>
         <Typography type='h4'>Segment.Indicator</Typography>
         <Api items={PageSegmentApiIndicatorConstants} />
+      </div>
+
+      <div className={classNames('flex flex-col gap-3')}>
+        <Typography type='h4'>Segment.Separator</Typography>
+        <Api items={PageSegmentApiSeparatorConstants} />
       </div>
     </Section>
   );

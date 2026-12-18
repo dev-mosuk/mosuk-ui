@@ -20,7 +20,7 @@ import { /* см. Anatomy */ } from 'mosuk-ui/blocks/HeroSheet';
 
 1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `blocks` slug `hero-sheet` — Props и Example.
 2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+3. Styling host: `get_component_docs` и `dist/docs/.../overview.md` § Styling; `className` — только layout, без CSS vars на родителе.
 
 ## Встроенные стили / children
 

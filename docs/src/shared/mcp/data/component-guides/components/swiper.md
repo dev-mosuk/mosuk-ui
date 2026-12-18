@@ -2,92 +2,46 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Swiper.Slide + Prev/Next/Navigation. modules из swiper.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Swiper';
-```
-
-## Анатомия
-
-```tsx
 import { Swiper } from 'mosuk-ui/components/Swiper';
-
-<Swiper>
-  <Swiper.Slide />
-  <Swiper.Hover />
-  <Swiper.Navigation />
-  <Swiper.Prev />
-  <Swiper.Next />
-</Swiper>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `swiper` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `swiper`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--swiper-' as string]: '…' }}><Swiper /></div>
+```
+
+### Good
+
+```tsx
+<Swiper />
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Swiper } from 'mosuk-ui/components/Swiper';
-import { Keyboard, Mousewheel } from 'swiper/modules';
-
-const slides = [
-  { label: '1', tone: 'bg-zinc-200' },
-  { label: '2', tone: 'bg-zinc-300' },
-  { label: '3', tone: 'bg-zinc-400' },
-] as const;
-
-export default function Example() {
-  return (
-    <Swiper
-      modules={[Mousewheel, Keyboard]}
-      spaceBetween={4}
-      className={classNames(
-        'overflow-hidden',
-        'aspect-3/4',
-        'w-full max-w-sm',
-        'rounded-xl',
-      )}
-    >
-      {slides.map((slide, index) => (
-        <Swiper.Slide key={index}>
-          <div
-            className={classNames(
-              'flex items-center justify-center',
-              'w-full h-full',
-              'min-h-80',
-              slide.tone,
-            )}
-          >
-            {slide.label}
-          </div>
-        </Swiper.Slide>
-      ))}
-      <Swiper.Hover />
-      <Swiper.Navigation />
-    </Swiper>
-  );
-}
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- —
+См. overview и соседние display-компоненты в llms-components.

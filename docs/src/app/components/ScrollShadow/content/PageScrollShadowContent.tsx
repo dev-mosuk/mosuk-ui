@@ -2,6 +2,8 @@
 
 import { PageScrollShadowTocConstants } from '@/app/components/ScrollShadow/constants/PageScrollShadowToc.constant';
 import PageScrollShadowAnatomy from '@/app/components/ScrollShadow/design/PageScrollShadowAnatomy';
+import PageScrollShadowAccessibility from '@/app/components/ScrollShadow/design/PageScrollShadowAccessibility';
+import PageScrollShadowStyling from '@/app/components/ScrollShadow/design/PageScrollShadowStyling';
 import PageScrollShadowApi from '@/app/components/ScrollShadow/design/PageScrollShadowApi';
 import PageScrollShadowArticle from '@/app/components/ScrollShadow/design/PageScrollShadowArticle';
 import PageScrollShadowHideScrollbar from '@/app/components/ScrollShadow/design/PageScrollShadowHideScrollbar';
@@ -27,6 +29,8 @@ export default function PageScrollShadowContent(props: PageScrollShadowContentPr
       <PageScrollShadowVariant />
       <PageScrollShadowHideScrollbar />
       <PageScrollShadowVisibility />
+      <PageScrollShadowStyling />
+      <PageScrollShadowAccessibility />
       <PageScrollShadowApi />
     </Content>
   );

@@ -3,7 +3,9 @@
 import { PageEmptyTocConstants } from '@/app/components/Empty/constants/PageEmptyToc.constant';
 import PageEmptyAnatomy from '@/app/components/Empty/design/PageEmptyAnatomy';
 import PageEmptyAnimation from '@/app/components/Empty/design/PageEmptyAnimation';
+import PageEmptyA11y from '@/app/components/Empty/design/PageEmptyA11y';
 import PageEmptyApi from '@/app/components/Empty/design/PageEmptyApi';
+import PageEmptyStyling from '@/app/components/Empty/design/PageEmptyStyling';
 import PageEmptyArticle from '@/app/components/Empty/design/PageEmptyArticle';
 import PageEmptyAs from '@/app/components/Empty/design/PageEmptyAs';
 import PageEmptyButtons from '@/app/components/Empty/design/PageEmptyButtons';
@@ -29,6 +31,8 @@ export default function PageEmptyContent(props: PageEmptyContentProps) {
       <PageEmptyAnimation />
       <PageEmptyDisabled />
       <PageEmptyAs />
+      <PageEmptyStyling />
+      <PageEmptyA11y />
       <PageEmptyApi />
     </Content>
   );

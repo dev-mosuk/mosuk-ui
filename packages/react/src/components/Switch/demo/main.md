@@ -4,6 +4,10 @@
 import { Switch } from 'mosuk-ui/components/Switch';
 
 export default function Example() {
-  return <Switch />;
+  return (
+    <Switch defaultSelected>
+      <Switch.Thumb />
+    </Switch>
+  );
 }
 ```

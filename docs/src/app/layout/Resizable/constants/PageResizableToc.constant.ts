@@ -3,5 +3,7 @@ export const PageResizableTocConstants = [
   { id: 'anatomy', label: 'Anatomy' },
   { id: 'orientation', label: 'Orientation' },
   { id: 'disabled', label: 'Disabled' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'accessibility', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

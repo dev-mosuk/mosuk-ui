@@ -7,6 +7,8 @@ import PageChartLegendArticle from '@/app/components/ChartLegend/design/PageChar
 import PageChartLegendIndicator from '@/app/components/ChartLegend/design/PageChartLegendIndicator';
 import PageChartLegendMain from '@/app/components/ChartLegend/design/PageChartLegendMain';
 import PageChartLegendTone from '@/app/components/ChartLegend/design/PageChartLegendTone';
+import PageChartLegendStyling from '@/app/components/ChartLegend/design/PageChartLegendStyling';
+import PageChartLegendAccessibility from '@/app/components/ChartLegend/design/PageChartLegendAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageChartLegendContentProps = {
@@ -22,6 +24,8 @@ export default function PageChartLegendContent(props: PageChartLegendContentProp
       <PageChartLegendAnatomy />
       <PageChartLegendIndicator />
       <PageChartLegendTone />
+      <PageChartLegendStyling />
+      <PageChartLegendAccessibility />
       <PageChartLegendApi />
     </Content>
   );

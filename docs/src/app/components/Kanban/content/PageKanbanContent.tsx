@@ -2,7 +2,9 @@
 
 import { PageKanbanTocConstants } from '@/app/components/Kanban/constants/PageKanbanToc.constant';
 import PageKanbanAnatomy from '@/app/components/Kanban/design/PageKanbanAnatomy';
+import PageKanbanA11y from '@/app/components/Kanban/design/PageKanbanA11y';
 import PageKanbanApi from '@/app/components/Kanban/design/PageKanbanApi';
+import PageKanbanStyling from '@/app/components/Kanban/design/PageKanbanStyling';
 import PageKanbanArticle from '@/app/components/Kanban/design/PageKanbanArticle';
 import PageKanbanColumn from '@/app/components/Kanban/design/PageKanbanColumn';
 import PageKanbanEmpty from '@/app/components/Kanban/design/PageKanbanEmpty';
@@ -26,6 +28,8 @@ export default function PageKanbanContent(props: PageKanbanContentProps) {
       <PageKanbanHandle />
       <PageKanbanEmpty />
       <PageKanbanOverlay />
+      <PageKanbanStyling />
+      <PageKanbanA11y />
       <PageKanbanApi />
     </Content>
   );

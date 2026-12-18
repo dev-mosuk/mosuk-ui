@@ -150,4 +150,16 @@ export const PageInputApiConstants: ApiItem[] = [
     description:
       'Обработчик pointerdown. Для ripple вызывается после записи координат нажатия.',
   },
+  {
+    name: 'onFocus',
+    typeSummary: 'function',
+    type: 'FocusEventHandler<any>',
+    description: 'Обработчик focus; kit снимает iOS zoom lock после touch-focus.',
+  },
+  {
+    name: 'onBlur',
+    typeSummary: 'function',
+    type: 'FocusEventHandler<any>',
+    description: 'Обработчик blur; сбрасывает iOS zoom lock.',
+  },
 ];

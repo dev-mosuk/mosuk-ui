@@ -1,7 +1,9 @@
 import {
   PageColorFieldApiGroupConstants,
   PageColorFieldApiInputConstants,
+  PageColorFieldApiPrefixConstants,
   PageColorFieldApiRootConstants,
+  PageColorFieldApiSuffixConstants,
 } from '@/app/components/ColorField/constants/PageColorFieldApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
@@ -29,6 +31,16 @@ export default function PageColorFieldApi() {
       <div className={classNames('flex flex-col gap-3')}>
         <Typography type='h4'>ColorField.Input</Typography>
         <Api items={PageColorFieldApiInputConstants} />
+      </div>
+
+      <div className={classNames('flex flex-col gap-3')}>
+        <Typography type='h4'>ColorField.Prefix</Typography>
+        <Api items={PageColorFieldApiPrefixConstants} />
+      </div>
+
+      <div className={classNames('flex flex-col gap-3')}>
+        <Typography type='h4'>ColorField.Suffix</Typography>
+        <Api items={PageColorFieldApiSuffixConstants} />
       </div>
     </Section>
   );

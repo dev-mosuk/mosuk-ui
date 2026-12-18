@@ -9,6 +9,12 @@ export const PageUploadApiRootConstants: ApiItem[] = [
     description: 'Тег корня Upload.',
   },
   {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент корня.',
+  },
+  {
     name: 'accept',
     typeSummary: 'string',
     type: 'string | undefined',
@@ -25,6 +31,12 @@ export const PageUploadApiRootConstants: ApiItem[] = [
     typeSummary: 'string',
     type: 'string | undefined',
     description: 'Нативный capture (камера / микрофон).',
+  },
+  {
+    name: 'form',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Атрибут form скрытого input (id формы в документе).',
   },
   {
     name: 'id',
@@ -83,6 +95,18 @@ export const PageUploadApiOpenConstants: ApiItem[] = [
     type: 'ElementType',
     defaultValue: "'label'",
     description: 'Тег триггера. Клик открывает выбор файла.',
+  },
+  {
+    name: 'ref',
+    typeSummary: 'ref',
+    type: 'Ref<any>',
+    description: 'Реф на DOM-элемент Open.',
+  },
+  {
+    name: 'htmlFor',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Связь с id file input. По умолчанию — id из UploadProvider.',
   },
   {
     name: 'className',

@@ -54,4 +54,11 @@ export const PageColorAreaApiThumbConstants: ApiItem[] = [
     type: 'string | undefined',
     description: 'Дополнительные классы на thumb.',
   },
+  {
+    name: 'style',
+    typeSummary: 'union',
+    type: 'CSSProperties | function',
+    description:
+      'Мержится после --color-area-thumb-color, которую задаёт kit из RAC.',
+  },
 ];

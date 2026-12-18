@@ -2,6 +2,8 @@
 
 import { PageResizableTocConstants } from '@/app/layout/Resizable/constants/PageResizableToc.constant';
 import PageResizableAnatomy from '@/app/layout/Resizable/design/PageResizableAnatomy';
+import PageResizableAccessibility from '@/app/layout/Resizable/design/PageResizableAccessibility';
+import PageResizableStyling from '@/app/layout/Resizable/design/PageResizableStyling';
 import PageResizableApi from '@/app/layout/Resizable/design/PageResizableApi';
 import PageResizableArticle from '@/app/layout/Resizable/design/PageResizableArticle';
 import PageResizableDisabled from '@/app/layout/Resizable/design/PageResizableDisabled';
@@ -22,6 +24,8 @@ export default function PageResizableContent(props: PageResizableContentProps) {
       <PageResizableAnatomy />
       <PageResizableOrientation />
       <PageResizableDisabled />
+      <PageResizableStyling />
+      <PageResizableAccessibility />
       <PageResizableApi />
     </Content>
   );

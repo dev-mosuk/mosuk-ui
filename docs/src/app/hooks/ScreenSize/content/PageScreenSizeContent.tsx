@@ -5,6 +5,7 @@ import PageScreenSizeApi from '@/app/hooks/ScreenSize/design/PageScreenSizeApi';
 import PageScreenSizeArticle from '@/app/hooks/ScreenSize/design/PageScreenSizeArticle';
 import PageScreenSizeBreakpoints from '@/app/hooks/ScreenSize/design/PageScreenSizeBreakpoints';
 import PageScreenSizeMain from '@/app/hooks/ScreenSize/design/PageScreenSizeMain';
+import PageScreenSizeSetup from '@/app/hooks/ScreenSize/design/PageScreenSizeSetup';
 import { Content } from '@/shared/app/components/Content';
 
 type PageScreenSizeContentProps = {
@@ -16,6 +17,7 @@ export default function PageScreenSizeContent(props: PageScreenSizeContentProps)
     <Content toc={PageScreenSizeTocConstants}>
       <PageScreenSizeArticle />
       <PageScreenSizeMain code={props.mainDemoCode} />
+      <PageScreenSizeSetup />
       <PageScreenSizeBreakpoints />
       <PageScreenSizeApi />
     </Content>

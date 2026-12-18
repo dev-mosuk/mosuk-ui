@@ -7,5 +7,7 @@ export const PageSegmentTocConstants = [
   { id: 'disabled', label: 'Disabled' },
   { id: 'scroll', label: 'Скролл' },
   { id: 'skeleton', label: 'Skeleton' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'a11y', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

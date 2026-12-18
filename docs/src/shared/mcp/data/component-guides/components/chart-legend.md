@@ -2,58 +2,40 @@
 
 ## Назначение
 
-Графики recharts. Peer `recharts` обязателен; данные и оси — снаружи kit.
+Подписи серий графика: Item + Indicator + Label. Корень задаёт `indicator` dot|line; `tone` 1–5 → chart palette.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ChartLegend';
+import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
-
-<ChartLegend>
+<ChartLegend indicator="dot">
   <ChartLegend.Item>
-    <ChartLegend.Indicator />
-    <ChartLegend.Label />
+    <ChartLegend.Indicator tone="2" />
+    <ChartLegend.Label>Revenue</ChartLegend.Label>
   </ChartLegend.Item>
 </ChartLegend>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `chart-legend` — Props и Example.
-2. Подключи `recharts` peer в проекте.
-3. Данные и форматтеры — в приложении; kit — оболочка и тема.
+1. Docs slug `chart-legend`.
+2. `ChartLegend.ENUMS.Tone` / `ENUMS.Indicator` для типов.
+3. `data-indicator` на корне, `data-tone` на Indicator.
 
-## Встроенные стили / children
+## Токены
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
-
-<ChartLegend className='justify-center'>
-  <ChartLegend.Item>
-    <ChartLegend.Indicator tone={ChartLegend.ENUMS.Tone.Chart1} />
-    <ChartLegend.Label>High</ChartLegend.Label>
-  </ChartLegend.Item>
-</ChartLegend>
-```
+`--chart-legend-muted`, `--chart-legend-swatch` (per tone).
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Случайный markup вместо Item/Label
+- inline background вместо `tone`
 
 ## Соседи
 
-- `components/line-chart` → `mosuk-ui/components/line-chart`
+Все `*-chart` компоненты, `chart-tooltip`

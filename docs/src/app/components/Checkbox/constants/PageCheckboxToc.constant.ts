@@ -7,5 +7,7 @@ export const PageCheckboxTocConstants = [
   { id: 'disabled', label: 'Disabled' },
   { id: 'indeterminate', label: 'Indeterminate' },
   { id: 'controlled', label: 'Controlled' },
+  { id: 'styling', label: 'Styling' },
+  { id: 'a11y', label: 'Accessibility' },
   { id: 'api', label: 'API' },
 ] as const;

@@ -5,8 +5,10 @@ import PageCheckboxAnatomy from '@/app/components/Checkbox/design/PageCheckboxAn
 import PageCheckboxAnimation from '@/app/components/Checkbox/design/PageCheckboxAnimation';
 import PageCheckboxApi from '@/app/components/Checkbox/design/PageCheckboxApi';
 import PageCheckboxArticle from '@/app/components/Checkbox/design/PageCheckboxArticle';
+import PageCheckboxA11y from '@/app/components/Checkbox/design/PageCheckboxA11y';
 import PageCheckboxControlled from '@/app/components/Checkbox/design/PageCheckboxControlled';
 import PageCheckboxDisabled from '@/app/components/Checkbox/design/PageCheckboxDisabled';
+import PageCheckboxStyling from '@/app/components/Checkbox/design/PageCheckboxStyling';
 import PageCheckboxIndeterminate from '@/app/components/Checkbox/design/PageCheckboxIndeterminate';
 import PageCheckboxMain from '@/app/components/Checkbox/design/PageCheckboxMain';
 import PageCheckboxSize from '@/app/components/Checkbox/design/PageCheckboxSize';
@@ -29,6 +31,8 @@ export default function PageCheckboxContent(props: PageCheckboxContentProps) {
       <PageCheckboxDisabled />
       <PageCheckboxIndeterminate />
       <PageCheckboxControlled />
+      <PageCheckboxStyling />
+      <PageCheckboxA11y />
       <PageCheckboxApi />
     </Content>
   );

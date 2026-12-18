@@ -4,6 +4,11 @@
 import { Keyboard } from 'mosuk-ui/components/Keyboard';
 
 export default function Example() {
-  return <Keyboard />;
+  return (
+    <Keyboard>
+      <Keyboard.Symbol name="command" />
+      <Keyboard.Key>K</Keyboard.Key>
+    </Keyboard>
+  );
 }
 ```

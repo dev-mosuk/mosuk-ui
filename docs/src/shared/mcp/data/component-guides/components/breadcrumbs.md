@@ -2,44 +2,45 @@
 
 ## Назначение
 
-Шаги, табы, сегменты — переключение контекста; active state через props kit.
+Цепочка навигации; size/variant как у Button.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Breadcrumbs';
+import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
+
+<Breadcrumbs>
+  <Breadcrumbs.Button />
+  <Breadcrumbs.Icon />
+</Breadcrumbs>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `breadcrumbs` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Публичный API: props на Breadcrumbs (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: нет публичных --* для override.
+- **Не** задавать `--breadcrumbs-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Полный Example — `get_component_docs`.
-
-```tsx
-// см. get_component_docs kind `components` slug `breadcrumbs`
-```
+1. `get_component_docs` kind `components` slug `breadcrumbs`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/typography` → `mosuk-ui/components/typography`
+- overlay/layout из того же набора kit
+

@@ -2,65 +2,56 @@
 
 ## Назначение
 
-Шаги, табы, сегменты — переключение контекста; active state через props kit.
+Нумерованные шаги процесса; опционально `Stepper.Progress` между шагами.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Stepper';
+import { Stepper, useStepperStep } from 'mosuk-ui/components/Stepper';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Stepper } from 'mosuk-ui/components/Stepper';
-
-<Stepper>
-  <Stepper.Step />
+<Stepper step={1} onStepChange={setStep}>
+  <Stepper.Step>1</Stepper.Step>
   <Stepper.Progress />
-  <Stepper.Step />
+  <Stepper.Step>2</Stepper.Step>
 </Stepper>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `stepper` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `stepper`.
+2. Controlled: `step` + `onStepChange` или `defaultStep`.
+3. `useStepperStep` только внутри `Stepper.Step`.
+4. `--stepper-primary-color` не на layout-wrapper.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+`size`, `stroke`, `variant`, `orientation` на `Stepper`.
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+### Bad
 
 ```tsx
-import { Stepper } from 'mosuk-ui/components/Stepper';
-import { useState } from 'react';
+<div onClick={setStep}>
+  <Stepper><span>1</span></Stepper>
+</div>
+```
 
-export default function Example() {
-  const [step, setStep] = useState(1);
+### Good
 
-  return (
-    <Stepper step={step} onStepChange={setStep}>
-      <Stepper.Step />
-      <Stepper.Progress />
-      <Stepper.Step />
-      <Stepper.Progress />
-      <Stepper.Step />
-    </Stepper>
-  );
-}
+```tsx
+<Stepper step={n} onStepChange={setStep} aria-label="Шаги">
+  <Stepper.Step />
+</Stepper>
 ```
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Кликабельные div вместо `Stepper.Step`
+- CSS vars stepper на родителе
 
 ## Соседи
 
-- `components/tabs` → `mosuk-ui/components/tabs`
+- `tabs` — панели без порядка

@@ -1,12 +1,12 @@
 import type { ApiItem } from '@/shared/app/components/Api';
 
-export const PageButtonGroupApiConstants: ApiItem[] = [
+export const PageButtonGroupApiRootConstants: ApiItem[] = [
   {
     name: 'variant',
     typeSummary: 'union',
     type: "'primary' | 'secondary' | 'tertiary' | 'outline' | 'ghost'",
     description:
-      'Variant для всех дочерних Button. Можно переопределить на отдельной кнопке.',
+      'Variant для дочерних Button. Можно переопределить на отдельной кнопке.',
   },
   {
     name: 'size',
@@ -14,7 +14,15 @@ export const PageButtonGroupApiConstants: ApiItem[] = [
     type: 'number',
     defaultValue: '8',
     description:
-      'Размер группы. Дочерним Button клонируется size - 1 (например size=8 → кнопки size=7).',
+      'Размер группы в шагах spacing. Клонируется детям, если у Button нет своего size.',
+  },
+  {
+    name: 'isDetached',
+    typeSummary: 'boolean',
+    type: 'boolean',
+    defaultValue: 'false',
+    description:
+      'Detached-капсула с padding и отдельным radius у кнопок; иначе слитая полоса.',
   },
   {
     name: 'orientation',
@@ -24,26 +32,11 @@ export const PageButtonGroupApiConstants: ApiItem[] = [
     description: 'Направление группы: в ряд или колонкой.',
   },
   {
-    name: 'isDetached',
-    typeSummary: 'boolean',
-    type: 'boolean | undefined',
-    defaultValue: 'false',
-    description:
-      'Если true - кнопки с собственным radius внутри оболочки; иначе слитая полоса.',
-  },
-  {
     name: 'isDisabled',
     typeSummary: 'boolean',
     type: 'boolean | undefined',
     description:
-      'Отключает все дочерние Button. Можно переопределить на отдельной кнопке.',
-  },
-  {
-    name: 'ButtonGroup.Separator',
-    typeSummary: 'compound',
-    type: 'span',
-    description:
-      'Разделитель между кнопками. Ставьте соседом между Button, не внутрь кнопки.',
+      'Клонирует isDisabled всем дочерним Button без своего isDisabled.',
   },
   {
     name: 'className',
@@ -56,5 +49,20 @@ export const PageButtonGroupApiConstants: ApiItem[] = [
     typeSummary: 'node',
     type: 'ReactNode',
     description: 'Button и опционально ButtonGroup.Separator между ними.',
+  },
+];
+
+export const PageButtonGroupApiSeparatorConstants: ApiItem[] = [
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Опциональные классы разделителя.',
+  },
+  {
+    name: '…HTMLAttributes',
+    typeSummary: 'props',
+    type: 'HTMLAttributes<HTMLSpanElement>',
+    description: 'Атрибуты span, кроме className и children.',
   },
 ];

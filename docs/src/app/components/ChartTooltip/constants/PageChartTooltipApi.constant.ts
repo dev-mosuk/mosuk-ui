@@ -82,6 +82,24 @@ export const PageChartTooltipApiValueConstants: ApiItem[] = [
 
 export const PageChartTooltipApiContentConstants: ApiItem[] = [
   {
+    name: 'active',
+    typeSummary: 'boolean',
+    type: 'boolean | undefined',
+    description: 'Как в Recharts: показывать tooltip.',
+  },
+  {
+    name: 'payload',
+    typeSummary: 'array',
+    type: 'Recharts Payload[] | undefined',
+    description: 'Серии для авто-разметки.',
+  },
+  {
+    name: 'label',
+    typeSummary: 'union',
+    type: 'string | number | undefined',
+    description: 'Заголовок (ось / категория).',
+  },
+  {
     name: 'indicator',
     typeSummary: 'union',
     type: "'dot' | 'line'",

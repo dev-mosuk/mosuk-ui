@@ -2,7 +2,7 @@
 
 ## Назначение
 
-Списки, чат, таблицы — составные деревья; слоты не упрощай до одного div.
+Данные в react-aria Table: Header/Body/Row/Cell, Scroll, sort, resize, virtualize.
 
 ## Import
 
@@ -10,37 +10,53 @@
 import { Table } from 'mosuk-ui/components/Table';
 ```
 
-Большие списки в памяти (тысячи строк): `Virtualizer`, `TableLayout` и обёртка вокруг `Table` с `data-virtualized`. Пагинация с сервером и `Table.Body.LoadMore` — без virtualizer.
-
-## Анатомия (как HeroUI)
-
-`Table.Footer` — **layout-полоса под scroll** (summary, пагинация), **не** `<tfoot>`. Семантический `<tfoot>` внутри таблицы — `Table.Content.Foot` + `Table.Content.Foot.Column`.
+## Анатомия
 
 ```tsx
 <Table>
   <Table.Scroll>
-    <Table.Content aria-label='…'>
-      <Table.Header />
-      <Table.Body />
-      <Table.Content.Foot>{/* редко: строка внутри table */}</Table.Content.Foot>
+    <Table.Content aria-label="Таблица">
+      <Table.Header>
+        <Table.Header.Column isRowHeader id="name">Name</Table.Header.Column>
+      </Table.Header>
+      <Table.Body items={rows}>{(row) => (
+        <Table.Body.Row id={row.id}>
+          <Table.Body.Row.Cell>{row.name}</Table.Body.Row.Cell>
+        </Table.Body.Row>
+      )}</Table.Body>
     </Table.Content>
   </Table.Scroll>
-  <Table.Footer>{/* 1–N из M, кнопки страниц */}</Table.Footer>
 </Table>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_docs` slug `table` — Props и Example.
-2. Footer pagination/summary — только `Table.Footer` **после** `Table.Scroll`.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `table` — полное дерево.
+2. Всегда `Table.Scroll` → `Table.Content` с `aria-label`.
+3. Виртуализация: `Virtualizer` + `data-virtualized` на `Table`.
+4. Sortable: `Table.Header.Column.Sortable` внутри Column.
+
+## Встроенные стили
+
+`variant` на `Table`; sticky через prop `sticky` на Column/Cell.
+
+### Bad
+
+```tsx
+<table><tbody>...</tbody></table>
+```
+
+### Good
+
+```tsx
+<Table><Table.Scroll><Table.Content aria-label="…">…</Table.Content></Table.Scroll></Table>
+```
 
 ## Anti-patterns
 
-- `Table.Footer` внутри `Table.Content` (старое RAC-поведение удалено)
-- `Table.Footer.Column` — use `Table.Content.Foot.Column` для tfoot
-- Выдуманные compound-слоты
+- Нативная `<table>` вместо compound
+- CSS vars table на внешнем div
 
 ## Соседи
 
-- `components/typography` → summary в footer
+- `virtualizer` — длинные списки в Table

@@ -10,6 +10,8 @@ import PageAreaChartMain from '@/app/components/AreaChart/design/PageAreaChartMa
 import PageAreaChartMultiArea from '@/app/components/AreaChart/design/PageAreaChartMultiArea';
 import PageAreaChartSparkline from '@/app/components/AreaChart/design/PageAreaChartSparkline';
 import PageAreaChartStacked from '@/app/components/AreaChart/design/PageAreaChartStacked';
+import PageAreaChartStyling from '@/app/components/AreaChart/design/PageAreaChartStyling';
+import PageAreaChartAccessibility from '@/app/components/AreaChart/design/PageAreaChartAccessibility';
 import { Content } from '@/shared/app/components/Content';
 
 type PageAreaChartContentProps = {
@@ -28,6 +30,8 @@ export default function PageAreaChartContent(props: PageAreaChartContentProps) {
       <PageAreaChartSparkline />
       <PageAreaChartKpi />
       <PageAreaChartCustomTooltip />
+      <PageAreaChartStyling />
+      <PageAreaChartAccessibility />
       <PageAreaChartApi />
     </Content>
   );

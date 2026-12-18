@@ -2,6 +2,8 @@
 
 import { PageAvatarGroupTocConstants } from '@/app/components/AvatarGroup/constants/PageAvatarGroupToc.constant';
 import PageAvatarGroupAnatomy from '@/app/components/AvatarGroup/design/PageAvatarGroupAnatomy';
+import PageAvatarGroupA11y from '@/app/components/AvatarGroup/design/PageAvatarGroupA11y';
+import PageAvatarGroupStyling from '@/app/components/AvatarGroup/design/PageAvatarGroupStyling';
 import PageAvatarGroupApi from '@/app/components/AvatarGroup/design/PageAvatarGroupApi';
 import PageAvatarGroupArticle from '@/app/components/AvatarGroup/design/PageAvatarGroupArticle';
 import PageAvatarGroupCount from '@/app/components/AvatarGroup/design/PageAvatarGroupCount';
@@ -27,6 +29,8 @@ export default function PageAvatarGroupContent(props: PageAvatarGroupContentProp
       <PageAvatarGroupSize />
       <PageAvatarGroupGrid />
       <PageAvatarGroupOverlap />
+      <PageAvatarGroupStyling />
+      <PageAvatarGroupA11y />
       <PageAvatarGroupApi />
     </Content>
   );

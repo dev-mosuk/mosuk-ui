@@ -2,6 +2,8 @@
 
 import { PageBadgeTocConstants } from '@/app/components/Badge/constants/PageBadgeToc.constant';
 import PageBadgeAnatomy from '@/app/components/Badge/design/PageBadgeAnatomy';
+import PageBadgeA11y from '@/app/components/Badge/design/PageBadgeA11y';
+import PageBadgeStyling from '@/app/components/Badge/design/PageBadgeStyling';
 import PageBadgeApi from '@/app/components/Badge/design/PageBadgeApi';
 import PageBadgeArticle from '@/app/components/Badge/design/PageBadgeArticle';
 import PageBadgeMain from '@/app/components/Badge/design/PageBadgeMain';
@@ -23,6 +25,8 @@ export default function PageBadgeContent(props: PageBadgeContentProps) {
       <PageBadgeVariant />
       <PageBadgePress />
       <PageBadgePlacement />
+      <PageBadgeStyling />
+      <PageBadgeA11y />
       <PageBadgeApi />
     </Content>
   );

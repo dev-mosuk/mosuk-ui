@@ -1,80 +1,43 @@
 # Segment — agent guide
 
-## Назначение
-
-Шаги, табы, сегменты — переключение контекста; active state через props kit.
-
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Segment';
+import { Segment } from 'mosuk-ui/components/Segment';
 ```
+
+Legacy (deprecated): `mosuk-ui/components/segment`.
 
 ## Анатомия
 
 ```tsx
-import { Segment } from 'mosuk-ui/components/Segment';
-
-<Segment>
-  <Segment.Button />
+<Segment value={v} onChange={setV}>
+  <Segment.Button value="a">A</Segment.Button>
+  <Segment.Separator />
   <Segment.Indicator />
 </Segment>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `segment` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `segment`.
+2. Controlled `value` / `onChange` или `defaultValue`.
+3. `Segment.Indicator` обязателен для скользящей подложки.
 
-## Встроенные стили / children
+## Запреты
 
-См. **COMPOSITION.md** (Tier 1–2). Host задаёт font-size и svg; не Typography внутри action-host.
+- Не `--segment-*` на layout-wrapper.
+- Не children у `Segment.Separator`.
+- Не Toggle.Button внутри Segment.
+- Не variant через className вместо prop.
+- Не пустой `<Segment />` без Button.
 
-## Пример
+## CSS variables
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { Phone, Store, Truck } from 'lucide-react';
-import { Segment } from 'mosuk-ui/components/Segment';
-import { useState } from 'react';
-
-export default function Example() {
-  const methods = [
-    { value: 'pickup', icon: Store, name: 'Самовывоз' },
-    { value: 'delivery', icon: Truck, name: 'Доставка' },
-    { value: 'phone', icon: Phone, name: 'Обсудить по телефону' },
-  ];
-
-  const [method, setMethod] = useState('pickup');
-
-  return (
-    <Segment value={method} onChange={setMethod} variant="secondary">
-      {methods.map((item, index) => {
-        const Icon = item.icon;
-
-        return (
-      <Segment.Button key={index} value={item.value}>
-              <Icon strokeWidth={1.5} />
-              {item.name}
-            </Segment.Button>
-          );
-        })}
-
-      <Segment.Indicator />
-      </Segment>
-  );
-}
-```
-
-## Anti-patterns
-
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+`--segment-bg`, `--segment-indicator-*` — kit по `variant`. Не на wrapper.
 
 ## Соседи
 
-- `components/toggle` → `mosuk-ui/components/toggle`
-- `components/tabs` → `mosuk-ui/components/tabs`
+`Toggle` (плоский), `Button` в `Segment.Button`.
+
+Полная документация: `packages/react/src/components/Segment/docs/overview.md`.

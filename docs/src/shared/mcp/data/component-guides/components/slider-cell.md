@@ -1,22 +1,20 @@
-# SliderCell — agent guide
+# SliderCell (CellSlider) — agent guide
 
 ## Назначение
 
-Кликабельный control: кнопка, переключатель, слайдер. Бери kit, не `<button className={...}>` с нуля.
+Слайдер в ячейке: Label, Value, Track. Экспорт **`CellSlider`** из `mosuk-ui/components/SliderCell`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from 'mosuk-ui/components/SliderCell';
 ```
 
 ## Анатомия
 
 ```tsx
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
-
-<CellSlider>
-  <CellSlider.Label />
+<CellSlider defaultValue={55} className="w-72">
+  <CellSlider.Label>Яркость</CellSlider.Label>
   <CellSlider.Value />
   <CellSlider.Track>
     <CellSlider.Indicator />
@@ -27,45 +25,28 @@ import { CellSlider } from 'mosuk-ui/components/SliderCell';
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `slider-cell` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `slider-cell`.
+2. `variant`, `size`, `isDisabled` на корне.
+3. Не импортировать несуществующий `SliderCell` symbol.
 
-## Встроенные стили / children
+## Стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+`--cell-slider-bg`, `--cell-slider-fill`, … — только модуль. Parent overrides запрещены.
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+## Bad
 
 ```tsx
-import classNames from 'classnames';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { SliderCell } from 'mosuk-ui/components/SliderCell';
+```
 
-export default function Example() {
-  return (
-    <CellSlider defaultValue={55} className={classNames('w-72')}>
-      <CellSlider.Label>Яркость</CellSlider.Label>
-      <CellSlider.Value />
-      <CellSlider.Track>
-          <CellSlider.Indicator />
-          <CellSlider.Thumb />
-        </CellSlider.Track>
-    </CellSlider>
-  );
-}
+## Good
+
+```tsx
+<CellSlider variant="secondary" size={9}>...</CellSlider>
 ```
 
 ## Anti-patterns
 
-- Typography внутри кнопки
-- shrink-0 на каждой иконке
-- text-zinc-* вместо variant
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
-
-## Соседи
-
-- `components/slider` → `mosuk-ui/components/slider`
+- Имя `SliderCell` в import
+- `--cell-slider-fill` на div-обёртке
+- Обычный Slider без Label/Value когда нужна ячейка

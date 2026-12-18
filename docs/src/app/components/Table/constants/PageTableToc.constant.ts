@@ -11,5 +11,7 @@ export const PageTableTocConstants = [
   { id: 'virtualization', label: 'Virtualization' },
   { id: 'footer', label: 'Footer' },
   { id: 'empty', label: 'Empty' },
+  { id: 'styling', label: 'Стилизация' },
+  { id: 'a11y', label: 'A11y' },
   { id: 'api', label: 'API' },
 ] as const;

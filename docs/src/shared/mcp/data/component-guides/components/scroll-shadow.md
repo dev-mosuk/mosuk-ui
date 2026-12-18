@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Секция, карточка, разделитель — layout и поверхность без бизнес-логики.
+Скролл с fade по краям.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
 ```
 
 ## Анатомия
@@ -15,50 +15,29 @@ import { /* см. Anatomy */ } from 'mosuk-ui/components/ScrollShadow';
 ```tsx
 import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
 
-<ScrollShadow />
+<ScrollShadow orientation="vertical" size={40}>{children}</ScrollShadow>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `scroll-shadow` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Публичный API: props на ScrollShadow (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: --scroll-shadow-color, --scroll-shadow-size, --scroll-shadow-size-prop, --scroll-shadow-orientation, --scroll-shadow-variant, --scroll-shadow-start-fade, --scroll-shadow-end-fade, --scroll-shadow-offset, --scroll-shadow-scrollbar.
+- **Не** задавать `--scroll-shadow-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
-
-const lines = Array.from({ length: 12 }, (_, index) => `Строка ${index + 1}`);
-
-export default function Example() {
-  return (
-    <ScrollShadow className={classNames('w-64', 'h-40')}>
-      <ul className={classNames('flex flex-col gap-2', 'p-3')}>
-        {lines.map((line, index) => (
-          <li key={index} className={classNames('text-sm', 'font-light')}>
-            {line}
-          </li>
-        ))}
-      </ul>
-    </ScrollShadow>
-  );
-}
-```
+1. `get_component_docs` kind `components` slug `scroll-shadow`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/section` → `mosuk-ui/components/section`
+- overlay/layout из того же набора kit
+

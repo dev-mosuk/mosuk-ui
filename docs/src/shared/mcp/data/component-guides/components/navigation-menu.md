@@ -2,44 +2,50 @@
 
 ## Назначение
 
-Шаги, табы, сегменты — переключение контекста; active state через props kit.
+Хедер сайта с mega-menu viewport.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+
+<NavigationMenu>
+  <NavigationMenu.List>
+    <NavigationMenu.Item>
+      <NavigationMenu.Open />
+      <NavigationMenu.Content />
+    </NavigationMenu.Item>
+  </NavigationMenu.List>
+  <NavigationMenu.Viewport />
+</NavigationMenu>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `navigation-menu` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+- Публичный API: props на NavigationMenu.Overview.Popup (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: --navigation-menu-bg, --navigation-menu-color, --navigation-menu-border, --navigation-menu-radius, --navigation-menu-shadow, --navigation-menu-variant.
+- **Не** задавать `--navigation-menu-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Полный Example — `get_component_docs`.
-
-```tsx
-// см. get_component_docs kind `components` slug `navigation-menu`
-```
+1. `get_component_docs` kind `components` slug `navigation-menu`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/popover` → `mosuk-ui/components/popover`
+- overlay/layout из того же набора kit
+

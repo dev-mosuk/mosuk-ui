@@ -2,62 +2,43 @@
 
 ## Назначение
 
-Графики recharts. Peer `recharts` обязателен; данные и оси — снаружи kit.
+UI tooltip для charts: compound Header/Item/Indicator/Label/Value + авто `Content` для Recharts payload.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
-
-<ChartTooltip>
-  <ChartTooltip.Header />
+<ChartTooltip variant="primary" indicator="dot">
+  <ChartTooltip.Header>Q1</ChartTooltip.Header>
   <ChartTooltip.Item>
-    <ChartTooltip.Indicator />
-    <ChartTooltip.Label />
-    <ChartTooltip.Value />
+    <ChartTooltip.Indicator color="var(--color-chart-2)" />
+    <ChartTooltip.Label>Revenue</ChartTooltip.Label>
+    <ChartTooltip.Value>12k</ChartTooltip.Value>
   </ChartTooltip.Item>
 </ChartTooltip>
 ```
 
-## Как собрать (агент)
+## Как собрать
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `chart-tooltip` — Props и Example.
-2. Подключи `recharts` peer в проекте.
-3. Данные и форматтеры — в приложении; kit — оболочка и тема.
+1. Docs slug `chart-tooltip`.
+2. `isActive={false}` — null (для inactive demo).
+3. В charts: `*.TooltipContent` проксирует `ChartTooltip.Content`.
+4. `variant` → `data-variant` → `--tooltip-*`.
 
-## Встроенные стили / children
+## Токены
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
-
-<ChartTooltip variant='primary'>
-  <ChartTooltip.Header>Jan</ChartTooltip.Header>
-  <ChartTooltip.Item>
-    <ChartTooltip.Indicator color='var(--color-chart-1)' />
-    <ChartTooltip.Label>Online</ChartTooltip.Label>
-    <ChartTooltip.Value>$4.2k</ChartTooltip.Value>
-  </ChartTooltip.Item>
-</ChartTooltip>
-```
+`--tooltip-bg`, `--chart-tooltip-muted`, `--chart-tooltip-indicator` (override `color` на Indicator).
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Tailwind bg на host поверх variant
+- Единственный источник числа только в hover tooltip
 
 ## Соседи
 
-- `components/line-chart` → `mosuk-ui/components/line-chart`
+Все chart `TooltipContent`, kit `Tooltip`

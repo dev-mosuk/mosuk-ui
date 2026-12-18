@@ -11,6 +11,8 @@ import PageInputOtpMain from '@/app/components/InputOtp/design/PageInputOtpMain'
 import PageInputOtpSize from '@/app/components/InputOtp/design/PageInputOtpSize';
 import PageInputOtpValidationType from '@/app/components/InputOtp/design/PageInputOtpValidationType';
 import PageInputOtpVariant from '@/app/components/InputOtp/design/PageInputOtpVariant';
+import PageInputOtpStyling from '@/app/components/InputOtp/design/PageInputOtpStyling';
+import PageInputOtpA11y from '@/app/components/InputOtp/design/PageInputOtpA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageInputOtpContentProps = {
@@ -30,6 +32,10 @@ export default function PageInputOtpContent(props: PageInputOtpContentProps) {
       <PageInputOtpValidationType />
       <PageInputOtpDanger />
       <PageInputOtpDisabled />
+      <PageInputOtpStyling />
+
+      <PageInputOtpA11y />
+
       <PageInputOtpApi />
     </Content>
   );

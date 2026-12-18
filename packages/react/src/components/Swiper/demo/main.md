@@ -4,6 +4,11 @@
 import { Swiper } from 'mosuk-ui/components/Swiper';
 
 export default function Example() {
-  return <Swiper />;
+  return (
+    <Swiper slidesPerView={1} className="w-full max-w-sm">
+      <Swiper.Slide>1</Swiper.Slide>
+      <Swiper.Slide>2</Swiper.Slide>
+    </Swiper>
+  );
 }
 ```

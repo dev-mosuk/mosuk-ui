@@ -2,94 +2,54 @@
 
 ## Назначение
 
-Ввод значения: поле, select, upload. Связку label/hint — через fieldset/hint/typography снаружи поля.
+Сетка дат (RAC), year picker, range/single. Значения `@internationalized/date`.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Calendar';
+import { Calendar } from 'mosuk-ui/components/Calendar';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Calendar } from 'mosuk-ui/components/Calendar';
-
-<Calendar>
+<Calendar variant="outline" value={date} onChange={setDate}>
   <Calendar.Header>
-    <Calendar.NavButton />
+    <Calendar.NavButton slot="previous" />
     <Calendar.Heading />
-    <Calendar.NavButton />
+    <Calendar.NavButton slot="next" />
   </Calendar.Header>
   <Calendar.Grid>
-    <Calendar.GridHeader>
-      <Calendar.HeaderCell />
-    </Calendar.GridHeader>
-    <Calendar.GridBody>
-      <Calendar.Cell>
-        <Calendar.CellIndicator />
-      </Calendar.Cell>
-    </Calendar.GridBody>
+    <Calendar.GridHeader />
+    <Calendar.GridBody />
   </Calendar.Grid>
-  <Calendar.YearPickerTrigger>
-    <Calendar.YearPickerTriggerHeading />
-    <Calendar.YearPickerTriggerIndicator />
-  </Calendar.YearPickerTrigger>
-  <Calendar.YearPickerGrid>
-    <Calendar.YearPickerGridBody>
-      <Calendar.YearPickerCell />
-    </Calendar.YearPickerGridBody>
-  </Calendar.YearPickerGrid>
 </Calendar>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `calendar` — Props и Example.
-2. Значение через props feature; validation — снаружи или fieldset.
-3. Не Typography внутри input/textarea.
-4. `size`, `variant`, `isDisabled` на host поля.
+1. `get_component_docs` slug `calendar`.
+2. Ячейки только `Calendar.Cell`, не `<button>`.
+3. `variant`, year picker props на корне.
 
-## Встроенные стили / children
+## Стили
 
-Host поля задаёт высоту, placeholder, focus. Без Typography внутри value.
+`--calendar-selected-bg`, `--calendar-variant` — модуль/утилита. Не parent `--calendar-*`.
 
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
+## Bad
 
 ```tsx
-import { Calendar } from 'mosuk-ui/components/Calendar';
+<Calendar.GridBody>{(d) => <button>{d.day}</button>}</Calendar.GridBody>
+```
 
-export default function Example() {
-  return (
-    <Calendar aria-label='Дата' variant='outline'>
-      <Calendar.Header>
-        <Calendar.NavButton slot='previous' />
-        <Calendar.Heading />
-        <Calendar.NavButton slot='next' />
-      </Calendar.Header>
-      <Calendar.Grid>
-        <Calendar.GridHeader>
-          {(day) => <Calendar.HeaderCell>{day}</Calendar.HeaderCell>}
-        </Calendar.GridHeader>
-        <Calendar.GridBody>
-          {(date) => <Calendar.Cell date={date} />}
-        </Calendar.GridBody>
-      </Calendar.Grid>
-    </Calendar>
-  );
-}
+## Good
+
+```tsx
+<Calendar.GridBody>{(date) => <Calendar.Cell date={date}><Calendar.CellIndicator /></Calendar.Cell>}</Calendar.GridBody>
 ```
 
 ## Anti-patterns
 
-- Typography внутри input
-- Дублирование height через size-* utilities
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
-
-## Соседи
-
-- `components/input` → `mosuk-ui/components/input`
+- Native Date без DateValue в API
+- Кастомные ячейки
+- Переопределение `--calendar-selected-bg` на parent

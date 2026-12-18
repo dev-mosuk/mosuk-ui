@@ -42,9 +42,9 @@ const rulesByTopic: Record<Exclude<KitRuleTopic, 'all'>, string[]> = {
     'Tier 2: Toggle.Button, Segment.Button, Tabs.Header.Item, Empty.Button — внутри Button; children как у Button.',
     'Не на svg в action-host: shrink-0, size-*, w-*, h-*. Цвет через variant, не text-zinc-* на host.',
     'Typography — текст страницы снаружи actions. Link.Icon для иконки в ссылке. Input без Typography внутри.',
-    'Перед Tailwind на kit: get_component_source_styles; Example: get_component_docs.',
+    'Перед Tailwind на kit: get_component_docs + overview § Styling; Example: get_component_docs.',
     'Анатомия compound: get_component_docs. Слоты не заменять плоскими div.',
-    'Токены: get_theme_variables и DESIGN.md.',
+    'Токены: get_docs DESIGN.md; CSS vars фичи — dist/docs overview § Styling.',
   ],
 };
 

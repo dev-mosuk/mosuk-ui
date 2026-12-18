@@ -2,60 +2,46 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Image.Loader/View/Fallback. size, variant на host.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Image';
-```
-
-## Анатомия
-
-```tsx
 import { Image } from 'mosuk-ui/components/Image';
-
-<Image>
-  <Image.View />
-  <Image.Fallback />
-  <Image.Dots />
-</Image>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `image` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `image`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--image-' as string]: '…' }}><Image /></div>
+```
+
+### Good
+
+```tsx
+<Image />
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { Image } from 'mosuk-ui/components/Image';
-
-export default function Example() {
-  return (
-    <Image size={32}>
-      <Image.View src='/static/logo/icon-512x512.png' alt='Логотип' />
-      <Image.Fallback>IMG</Image.Fallback>
-      <Image.Dots />
-    </Image>
-  );
-}
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- `components/video` → `mosuk-ui/components/video`
+См. overview и соседние display-компоненты в llms-components.

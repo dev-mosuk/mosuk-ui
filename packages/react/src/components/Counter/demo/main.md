@@ -4,6 +4,6 @@
 import { Counter } from 'mosuk-ui/components/Counter';
 
 export default function Example() {
-  return <Counter />;
+  return <Counter value={128} animation="count" />;
 }
 ```

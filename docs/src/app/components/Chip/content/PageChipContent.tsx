@@ -4,6 +4,8 @@ import { PageChipTocConstants } from '@/app/components/Chip/constants/PageChipTo
 import PageChipActive from '@/app/components/Chip/design/PageChipActive';
 import PageChipAnatomy from '@/app/components/Chip/design/PageChipAnatomy';
 import PageChipAnimation from '@/app/components/Chip/design/PageChipAnimation';
+import PageChipA11y from '@/app/components/Chip/design/PageChipA11y';
+import PageChipStyling from '@/app/components/Chip/design/PageChipStyling';
 import PageChipApi from '@/app/components/Chip/design/PageChipApi';
 import PageChipArticle from '@/app/components/Chip/design/PageChipArticle';
 import PageChipAs from '@/app/components/Chip/design/PageChipAs';
@@ -34,6 +36,8 @@ export default function PageChipContent(props: PageChipContentProps) {
       <PageChipActive />
       <PageChipDisabled />
       <PageChipAs />
+      <PageChipStyling />
+      <PageChipA11y />
       <PageChipApi />
     </Content>
   );

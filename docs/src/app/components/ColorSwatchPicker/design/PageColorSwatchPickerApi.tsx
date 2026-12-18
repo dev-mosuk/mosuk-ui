@@ -2,6 +2,7 @@ import {
   PageColorSwatchPickerApiIndicatorConstants,
   PageColorSwatchPickerApiItemConstants,
   PageColorSwatchPickerApiRootConstants,
+  PageColorSwatchPickerApiSwatchConstants,
 } from '@/app/components/ColorSwatchPicker/constants/PageColorSwatchPickerApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
@@ -24,6 +25,11 @@ export default function PageColorSwatchPickerApi() {
       <div className={classNames('flex flex-col gap-3')}>
         <Typography type='h4'>ColorSwatchPicker.Item</Typography>
         <Api items={PageColorSwatchPickerApiItemConstants} />
+      </div>
+
+      <div className={classNames('flex flex-col gap-3')}>
+        <Typography type='h4'>ColorSwatchPicker.Swatch</Typography>
+        <Api items={PageColorSwatchPickerApiSwatchConstants} />
       </div>
 
       <div className={classNames('flex flex-col gap-3')}>

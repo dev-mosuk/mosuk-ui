@@ -17,12 +17,29 @@ import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
 ## Definition of Done (фича)
 
 1. Папка `src/{kind}/{Feature}/` без `.partials`, PascalCase.
-2. `docs/overview.md` — import, usage, props (и compound при слотах).
-3. `demo/main.md` — один `tsx` fence, только `mosuk-ui/...` (без `dist/`).
+2. `docs/overview.md` — глубокая kit-md (см. ниже); эталон `src/components/Button/docs/overview.md`.
+3. `demo/main.md` — один `tsx` fence, только `mosuk-ui/...` (без `dist/`); сценарии — доп. `demo/*.md`.
 4. Legacy kebab: hyphenated file shim `src/{kind}/{kebab}.ts` **или** dual entry в `dist/package.json` exports (для `button`/`Button` без src-shim — case-insensitive FS).
 5. Docs-сайт: route `/{kind}/{Feature}`, `readKitDemoFence`, preview через пакет; redirect со старого kebab.
 
-Трекер пробелов: `npm run docs:gaps` (`scripts/list-docs-gaps.ts`).
+Трекер пробелов: `npm run docs:gaps` (`scripts/list-docs-gaps.ts`).  
+Проверка глубины (пилот и `--all`): `npm run docs:validate`.
+
+## Шаблон `docs/overview.md` (kit-md)
+
+Порядок **H2** для каждой фичи (допускается вводный блок до первого H2):
+
+| H2 | Содержание |
+| --- | --- |
+| `## Usage` | import `mosuk-ui/{kind}/{Feature}` (PascalCase), минимальный рабочий пример |
+| `## Anatomy` | compound-слоты из `index.ts`, дерево JSX |
+| `## Examples` | несколько `###` сценариев, каждый — `tsx` fence |
+| `## Styling` | props вместо самодельных классов; таблицы `data-*`; `--feature-*` CSS vars (kit vs consumer); `className` только layout |
+| `## API` | таблица props **по каждой публичной части** compound |
+| `## Accessibility` | семантика, `aria-*`, клавиатура, reduced motion |
+| `## Anti-patterns` | Bad/Good fences |
+
+Шаблон для новых фич: `scripts/templates/docs-overview.md`. Сборка в npm: `npm run build:docs` → `dist/docs/{kind}/{Feature}.md` (+ Demo из `demo/*.md`).
 
 ## Куда читать дальше
 

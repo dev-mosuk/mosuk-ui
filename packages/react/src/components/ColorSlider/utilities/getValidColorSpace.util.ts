@@ -22,22 +22,29 @@ export function getValidColorSpace(
 ): ColorSpace | undefined {
   const requiredSpace = CHANNEL_TO_REQUIRED_COLORSPACE[channel];
 
-  if (requiredSpace && colorSpace && colorSpace !== requiredSpace) {
-    warnInDev(
-      `[mosuk-ui ColorSlider] Invalid combination: channel="${channel}" requires colorSpace="${requiredSpace}", ` +
-        `but received colorSpace="${colorSpace}". Auto-correcting to "${requiredSpace}".`,
-    );
+  if (requiredSpace) {
+    if (colorSpace && colorSpace !== requiredSpace) {
+      warnInDev(
+        `[mosuk-ui ColorSlider] Invalid combination: channel="${channel}" requires colorSpace="${requiredSpace}", ` +
+          `but received colorSpace="${colorSpace}". Auto-correcting to "${requiredSpace}".`,
+      );
+    }
 
     return requiredSpace;
   }
 
-  if (HSL_HSB_ONLY_CHANNELS.has(channel) && colorSpace === 'rgb') {
-    warnInDev(
-      `[mosuk-ui ColorSlider] Invalid combination: channel="${channel}" is not available in RGB color space. ` +
-        `Use colorSpace="hsl" or colorSpace="hsb" instead. Auto-correcting to "hsl".`,
-    );
+  if (HSL_HSB_ONLY_CHANNELS.has(channel)) {
+    if (colorSpace === 'rgb') {
+      warnInDev(
+        `[mosuk-ui ColorSlider] Invalid combination: channel="${channel}" is not available in RGB color space. ` +
+          `Use colorSpace="hsl" or colorSpace="hsb" instead. Auto-correcting to "hsl".`,
+      );
 
-    return 'hsl';
+      return 'hsl';
+    }
+
+    // Hex/RGB values from ColorPicker have no hue channel until we pick a space.
+    return colorSpace === 'hsb' ? 'hsb' : 'hsl';
   }
 
   return colorSpace;

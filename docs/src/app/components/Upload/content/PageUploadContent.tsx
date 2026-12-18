@@ -8,6 +8,8 @@ import PageUploadArticle from '@/app/components/Upload/design/PageUploadArticle'
 import PageUploadDisabled from '@/app/components/Upload/design/PageUploadDisabled';
 import PageUploadMain from '@/app/components/Upload/design/PageUploadMain';
 import PageUploadMultiple from '@/app/components/Upload/design/PageUploadMultiple';
+import PageUploadStyling from '@/app/components/Upload/design/PageUploadStyling';
+import PageUploadA11y from '@/app/components/Upload/design/PageUploadA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageUploadContentProps = {
@@ -23,6 +25,10 @@ export default function PageUploadContent(props: PageUploadContentProps) {
       <PageUploadMultiple />
       <PageUploadAccept />
       <PageUploadDisabled />
+      <PageUploadStyling />
+
+      <PageUploadA11y />
+
       <PageUploadApi />
     </Content>
   );

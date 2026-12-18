@@ -8,6 +8,7 @@
     "build": "tsc -p tsconfig.build.json && node --loader ts-node/esm scripts/build-dist.ts",
     "build:docs": "node --loader ts-node/esm scripts/build-docs.ts",
     "docs:gaps": "node --loader ts-node/esm scripts/list-docs-gaps.ts",
+    "docs:validate": "node --loader ts-node/esm scripts/validate-docs-overview.ts",
     "watch": "npx --yes concurrently -k -n tsc,alias,css \"tsc -w -p tsconfig.build.json --preserveWatchOutput\" \"tsc-alias -w -p tsconfig.build.json\" \"node --loader ts-node/esm scripts/watch-dist-assets.ts\"",
     "dev": "npm run build && npm run watch",
     "watch:assets": "node --loader ts-node/esm scripts/watch-dist-assets.ts",

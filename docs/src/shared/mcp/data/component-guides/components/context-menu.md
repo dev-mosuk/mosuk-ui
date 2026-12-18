@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Поверх контента: модалка, drawer, popover. Собирай только compound-слоты из Anatomy.
+Меню по правому клику / long press.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
 ```
 
 ## Анатомия
@@ -18,62 +18,32 @@ import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
 <ContextMenu>
   <ContextMenu.Open />
   <ContextMenu.Overview>
-    <ContextMenu.Overview.Popup>
-      <ContextMenu.Separator />
-    </ContextMenu.Overview.Popup>
+    <ContextMenu.Overview.Popup />
   </ContextMenu.Overview>
+  <ContextMenu.Separator />
 </ContextMenu>
 ```
 
-## Как собрать (агент)
+## Стилизация
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `context-menu` — Props и Example.
-2. Скопируй дерево из § Анатомия без пропуска Portal/Viewport/Backdrop.
-3. Open/Close — kit-триггеры, не свой state-div.
-4. `className` на layout шапки/тела, не замена variant popup.
+- Публичный API: props на ContextMenu.Overview.Popup (`variant`, `orientation`, `size`…).
+- Kit-owned CSS: --context-menu-bg, --context-menu-color, --context-menu-border, --context-menu-radius, --context-menu-shadow, --context-menu-separator, --context-menu-variant.
+- **Не** задавать `--context-menu-*` на родителе через `style`.
 
-## Встроенные стили / children
+## Как собрать
 
-Popup/Backdrop стилизует variant feature. Контент Body — Typography снаружи примитивов kit внутри overlay.
-
-## Пример
-
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
-
-export default function Example() {
-  return (
-    <ContextMenu>
-      <ContextMenu.Open className='inline-flex h-24 w-full max-w-xs items-center justify-center rounded-lg border border-dashed border-current/30 text-sm'>
-        Right-click here
-      </ContextMenu.Open>
-      <ContextMenu.Overview>
-        <ContextMenu.Overview.Popup>
-          <div className='px-3 py-1.5 text-sm'>Add to Library</div>
-          <div className='px-3 py-1.5 text-sm'>Add to Playlist</div>
-          <ContextMenu.Separator />
-          <div className='px-3 py-1.5 text-sm'>Play Next</div>
-          <div className='px-3 py-1.5 text-sm'>Play Last</div>
-          <ContextMenu.Separator />
-          <div className='px-3 py-1.5 text-sm'>Favorite</div>
-          <div className='px-3 py-1.5 text-sm opacity-50'>Share</div>
-        </ContextMenu.Overview.Popup>
-      </ContextMenu.Overview>
-    </ContextMenu>
-  );
-}
-```
+1. `get_component_docs` kind `components` slug `context-menu`.
+2. Дерево из Anatomy без пропуска Viewport/Popup.
+3. `className` — layout; палитра — props.
 
 ## Anti-patterns
 
-- Один div вместо Drawer.Viewport.Popup
-- Свой portal без kit
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- CSS variables override на обёртке
+- Свой portal / один div вместо compound
+- `disabled` вместо `isDisabled`
+- `action-fill-*` на Open вместо Button
 
 ## Соседи
 
-- `components/popover` → `mosuk-ui/components/popover`
+- overlay/layout из того же набора kit
+

@@ -5,7 +5,9 @@ import PageActionAnatomy from '@/app/components/Action/design/PageActionAnatomy'
 import PageActionAnimation from '@/app/components/Action/design/PageActionAnimation';
 import PageActionApi from '@/app/components/Action/design/PageActionApi';
 import PageActionArticle from '@/app/components/Action/design/PageActionArticle';
+import PageActionA11y from '@/app/components/Action/design/PageActionA11y';
 import PageActionAs from '@/app/components/Action/design/PageActionAs';
+import PageActionStyling from '@/app/components/Action/design/PageActionStyling';
 import PageActionDisabled from '@/app/components/Action/design/PageActionDisabled';
 import PageActionMain from '@/app/components/Action/design/PageActionMain';
 import PageActionPress from '@/app/components/Action/design/PageActionPress';
@@ -25,6 +27,8 @@ export default function PageActionContent(props: PageActionContentProps) {
       <PageActionPress />
       <PageActionDisabled />
       <PageActionAs />
+      <PageActionStyling />
+      <PageActionA11y />
       <PageActionApi />
     </Content>
   );

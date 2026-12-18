@@ -13,6 +13,8 @@ import PageTextareaPress from '@/app/components/Textarea/design/PageTextareaPres
 import PageTextareaRows from '@/app/components/Textarea/design/PageTextareaRows';
 import PageTextareaSize from '@/app/components/Textarea/design/PageTextareaSize';
 import PageTextareaVariant from '@/app/components/Textarea/design/PageTextareaVariant';
+import PageTextareaStyling from '@/app/components/Textarea/design/PageTextareaStyling';
+import PageTextareaA11y from '@/app/components/Textarea/design/PageTextareaA11y';
 import { Content } from '@/shared/app/components/Content';
 
 type PageTextareaContentProps = {
@@ -34,6 +36,10 @@ export default function PageTextareaContent(props: PageTextareaContentProps) {
       <PageTextareaAnimation />
       <PageTextareaDisabled />
       <PageTextareaAs />
+      <PageTextareaStyling />
+
+      <PageTextareaA11y />
+
       <PageTextareaApi />
     </Content>
   );

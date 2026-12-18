@@ -2,75 +2,46 @@
 
 ## Назначение
 
-Медиа, empty, skeleton, прогресс — показ состояния, не форма ввода.
+Specifications.Item.Term + Separator + Value. Не table для тех же данных.
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Specifications';
-```
-
-## Анатомия
-
-```tsx
 import { Specifications } from 'mosuk-ui/components/Specifications';
-
-<Specifications>
-  <Specifications.Item>
-    <Specifications.Item.Term />
-    <Specifications.Item.Separator />
-    <Specifications.Item.Value />
-  </Specifications.Item>
-</Specifications>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `specifications` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` kind `components` slug `specifications`.
+2. Слоты — строго из Anatomy в overview.
+3. className — layout; цвет/размер — props.
 
-## Встроенные стили / children
+## Встроенные стили
 
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
+Не задавать внутренние `--*` фичи на родительской обёртке. См. overview → Styling.
+
+### Bad
+
+```tsx
+<div style={{ ['--specifications-' as string]: '…' }}><Specifications /></div>
+```
+
+### Good
+
+```tsx
+<Specifications />
+```
 
 ## Пример
 
-Фрагмент из docs; полный код — `get_component_docs`.
-
-```tsx
-import classNames from 'classnames';
-import { Specifications } from 'mosuk-ui/components/Specifications';
-
-export default function Example() {
-  return (
-    <Specifications className={classNames('w-full max-w-xl')}>
-      <Specifications.Item>
-        <Specifications.Item.Term>Артикул</Specifications.Item.Term>
-        <Specifications.Item.Separator />
-        <Specifications.Item.Value>MSK-1042</Specifications.Item.Value>
-      </Specifications.Item>
-      <Specifications.Item>
-        <Specifications.Item.Term>Материал</Specifications.Item.Term>
-        <Specifications.Item.Separator />
-        <Specifications.Item.Value>Массив дуба</Specifications.Item.Value>
-      </Specifications.Item>
-      <Specifications.Item>
-        <Specifications.Item.Term>Гарантия</Specifications.Item.Term>
-        <Specifications.Item.Separator />
-        <Specifications.Item.Value>12 месяцев</Specifications.Item.Value>
-      </Specifications.Item>
-    </Specifications>
-  );
-}
-```
+Полный код — `get_component_docs` и `demo/main.md`.
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+- Выдуманные props/slots
+- Копия исходников kit в приложении
+- DOM `disabled` вместо `isDisabled` где есть is*
 
 ## Соседи
 
-- `components/typography` → `mosuk-ui/components/typography`
+См. overview и соседние display-компоненты в llms-components.

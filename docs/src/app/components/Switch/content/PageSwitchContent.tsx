@@ -2,7 +2,9 @@
 
 import { PageSwitchTocConstants } from '@/app/components/Switch/constants/PageSwitchToc.constant';
 import PageSwitchAnatomy from '@/app/components/Switch/design/PageSwitchAnatomy';
+import PageSwitchA11y from '@/app/components/Switch/design/PageSwitchA11y';
 import PageSwitchApi from '@/app/components/Switch/design/PageSwitchApi';
+import PageSwitchStyling from '@/app/components/Switch/design/PageSwitchStyling';
 import PageSwitchArticle from '@/app/components/Switch/design/PageSwitchArticle';
 import PageSwitchControlled from '@/app/components/Switch/design/PageSwitchControlled';
 import PageSwitchDescription from '@/app/components/Switch/design/PageSwitchDescription';
@@ -31,6 +33,8 @@ export default function PageSwitchContent(props: PageSwitchContentProps) {
       <PageSwitchDescription />
       <PageSwitchControlled />
       <PageSwitchGroup />
+      <PageSwitchStyling />
+      <PageSwitchA11y />
       <PageSwitchApi />
     </Content>
   );

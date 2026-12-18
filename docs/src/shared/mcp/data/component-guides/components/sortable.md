@@ -2,44 +2,43 @@
 
 ## Назначение
 
-Списки, чат, таблицы — составные деревья; слоты не упрощай до одного div.
+Reorder списка через dnd-kit: `Sortable` + `Sortable.Item` (+ Handle, Overlay).
 
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Sortable';
+import { Sortable } from 'mosuk-ui/components/Sortable';
 ```
 
 ## Анатомия
 
 ```tsx
-// get_component_docs → ## Anatomy
+<Sortable value={items} getItemValue={(i) => i.id} onValueChange={setItems}>
+  {items.map((item) => (
+    <Sortable.Item key={item.id} value={item.id}>{item.label}</Sortable.Item>
+  ))}
+  <Sortable.Overlay />
+</Sortable>
 ```
 
 ## Как собрать (агент)
 
-1. `get_component_guide` / этот файл — workflow; `get_component_docs` kind `components` slug `sortable` — Props и Example.
-2. Слоты и compound — строго из Anatomy.
-3. `get_component_source_styles` при кастомном `className` на host.
+1. `get_component_docs` slug `sortable`.
+2. `onValueChange` обязателен; `getItemValue` стабильные string id.
+3. Стили карточек — `className` на Item, не vars на wrapper.
 
-## Встроенные стили / children
-
-Сначала props и variant kit; Tailwind на host — только layout (`w-full`, margin).
-
-## Пример
-
-Полный Example — `get_component_docs`.
+### Bad
 
 ```tsx
-// см. get_component_docs kind `components` slug `sortable`
+<ul draggable>{items.map(...)}</ul>
 ```
 
-## Anti-patterns
+### Good
 
-- Копия исходников mosuk-ui в `src/`
-- Выдуманные compound-слоты
-- Публичные DOM-props (`disabled`) вместо `is*`
+```tsx
+<Sortable.Item value={id}>…</Sortable.Item>
+```
 
 ## Соседи
 
-- `components/kanban` → `mosuk-ui/components/kanban`
+- `kanban` — колонки + между колонками
