@@ -1,0 +1,29 @@
+import type { LinkIconProps } from '@/components/Link/components/icon/component.interface';
+import { LINK_ICON_DEFAULT_AS } from '@/components/Link/constants/component.constants';
+import styles from '@/components/Link/styles/styles.module.css';
+import classNames from 'classnames';
+import { SquareArrowOutUpRight } from 'lucide-react';
+import React, { type ElementType } from 'react';
+
+export function LinkIcon<C = 'span'>({
+  as,
+  ref,
+  style,
+  className,
+  children,
+  ...rest
+}: LinkIconProps<C>) {
+  const Component = (as ?? LINK_ICON_DEFAULT_AS) as ElementType;
+
+  return (
+    <Component
+      {...rest}
+      ref={ref}
+      aria-hidden='true'
+      style={style}
+      className={classNames('mosuk-link-icon', styles.icon, className)}
+    >
+      {children ?? <SquareArrowOutUpRight />}
+    </Component>
+  );
+}

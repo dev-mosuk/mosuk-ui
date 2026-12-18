@@ -1,0 +1,217 @@
+import { promises as fs } from 'fs';
+import * as path from 'path';
+import { fileURLToPath } from 'url';
+
+const KINDS = ['components', 'blocks', 'hooks', 'providers', 'services'] as const;
+
+/** PascalCase / camelCase folder → kebab docs slug for URL/MCP compat. */
+function toKebabSlug(name: string): string {
+  return name
+    .replace(/([a-z0-9])([A-Z])/g, '$1-$2')
+    .replace(/_/g, '-')
+    .toLowerCase();
+}
+
+async function exists(filePath: string): Promise<boolean> {
+  try {
+    await fs.access(filePath);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+async function readDirSafe(dir: string): Promise<string[]> {
+  if (!(await exists(dir))) {
+    return [];
+  }
+
+  return fs.readdir(dir);
+}
+
+async function collectFeatureDocs(
+  root: string,
+): Promise<Array<{ kind: string; slug: string; body: string }>> {
+  const out: Array<{ kind: string; slug: string; body: string }> = [];
+
+  for (const kind of KINDS) {
+    const kindDir = path.join(root, 'src', kind);
+    const slugs = await readDirSafe(kindDir);
+
+    for (const slug of slugs) {
+      const featureDir = path.join(kindDir, slug);
+      const stat = await fs.stat(featureDir).catch(() => null);
+      if (!stat?.isDirectory()) {
+        continue;
+      }
+
+      const docsDirs = [
+        path.join(featureDir, 'docs'),
+        path.join(featureDir, '.partials', 'docs'),
+      ];
+
+      let docsDir: string | null = null;
+      for (const candidate of docsDirs) {
+        if (await exists(candidate)) {
+          docsDir = candidate;
+          break;
+        }
+      }
+
+      if (!docsDir) {
+        continue;
+      }
+
+      const files = (await fs.readdir(docsDir))
+        .filter((name) => name.endsWith('.md'))
+        .sort();
+
+      if (!files.length) {
+        continue;
+      }
+
+      const parts: string[] = [];
+      for (const file of files) {
+        const text = await fs.readFile(path.join(docsDir, file), 'utf-8');
+        parts.push(text.trim());
+      }
+
+      const demoDirs = [
+        path.join(featureDir, 'demo'),
+        path.join(featureDir, '.partials', 'demo'),
+      ];
+
+      const demoParts: string[] = [];
+      for (const demoDir of demoDirs) {
+        if (!(await exists(demoDir))) {
+          continue;
+        }
+
+        const demoFiles = (await fs.readdir(demoDir))
+          .filter((name) => name.endsWith('.md'))
+          .sort();
+
+        for (const file of demoFiles) {
+          const text = await fs.readFile(path.join(demoDir, file), 'utf-8');
+          const title = file.replace(/\.md$/, '');
+          demoParts.push(`## Demo: ${title}\n\n${text.trim()}`);
+        }
+      }
+
+      if (demoParts.length) {
+        parts.push(demoParts.join('\n\n'));
+      }
+
+      out.push({
+        kind,
+        slug,
+        body: parts.join('\n\n---\n\n') + '\n',
+      });
+    }
+  }
+
+  return out.sort((a, b) =>
+    `${a.kind}/${a.slug}`.localeCompare(`${b.kind}/${b.slug}`),
+  );
+}
+
+function buildLlmsTxt(
+  features: Array<{ kind: string; slug: string }>,
+): string {
+  const lines = [
+    '# mosuk-ui',
+    '',
+    '> UI kit for Next.js + Tailwind CSS 4. Import subpaths only.',
+    '',
+    'MCP: https://ui.mosuk.ru/mcp',
+    'AGENTS: ./AGENTS.md',
+    '',
+    '## Docs',
+    '',
+  ];
+
+  for (const feature of features) {
+    lines.push(
+      `- [${feature.kind}/${feature.slug}](./${feature.kind}/${feature.slug}.md): mosuk-ui/${feature.kind}/${feature.slug}`,
+    );
+  }
+
+  if (!features.length) {
+    lines.push('- (no feature docs yet — add `.partials/docs` under features)');
+  }
+
+  lines.push('');
+  return lines.join('\n');
+}
+
+function buildLlmsComponentsTxt(
+  features: Array<{ kind: string; slug: string }>,
+): string {
+  const lines = ['# mosuk-ui components', ''];
+
+  for (const feature of features.filter((f) => f.kind === 'components')) {
+    lines.push(
+      `- ${feature.slug}: mosuk-ui/components/${feature.slug} → components/${feature.slug}.md`,
+    );
+  }
+
+  if (lines.length === 2) {
+    lines.push('- (empty)');
+  }
+
+  lines.push('');
+  return lines.join('\n');
+}
+
+export async function buildDocs(root = process.cwd()): Promise<void> {
+  const distDir = path.join(root, 'dist');
+  const docsDir = path.join(distDir, 'docs');
+
+  await fs.mkdir(docsDir, { recursive: true });
+
+  const features = await collectFeatureDocs(root);
+
+  for (const feature of features) {
+    const kindDir = path.join(docsDir, feature.kind);
+    await fs.mkdir(kindDir, { recursive: true });
+    await fs.writeFile(
+      path.join(kindDir, `${feature.slug}.md`),
+      feature.body,
+      'utf-8',
+    );
+
+    const kebab = toKebabSlug(feature.slug);
+    if (kebab !== feature.slug) {
+      await fs.writeFile(path.join(kindDir, `${kebab}.md`), feature.body, 'utf-8');
+    }
+  }
+
+  await fs.writeFile(
+    path.join(docsDir, 'llms.txt'),
+    buildLlmsTxt(features),
+    'utf-8',
+  );
+  await fs.writeFile(
+    path.join(docsDir, 'llms-components.txt'),
+    buildLlmsComponentsTxt(features),
+    'utf-8',
+  );
+
+  console.log(
+    `build-docs: wrote ${features.length} feature md file(s) → dist/docs`,
+  );
+}
+
+async function main() {
+  await buildDocs(process.cwd());
+}
+
+const thisFile = fileURLToPath(import.meta.url);
+const invoked = process.argv[1] ? path.resolve(process.argv[1]) : '';
+
+if (invoked === thisFile) {
+  main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });
+}

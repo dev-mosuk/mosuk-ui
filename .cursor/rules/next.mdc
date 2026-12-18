@@ -1,0 +1,12 @@
+---
+description: Формирование Next-приложений - overview/workflow + MCP next-js
+alwaysApply: false
+---
+
+# Next.js
+
+Локально: `skills/next-overview/SKILL.md`, `skills/next-workflow/SKILL.md`.
+
+Слои (`pages`, `shared`, `api-client`, `design`…) - MCP `https://mcp.mosuk.ru/next-js` → `get_topic`. Не разворачивать полный next-бандл в этот workspace без запроса.
+
+Kit в приложении - MCP `mosuk-ui`, не копировать `mosuk-ui/src`.

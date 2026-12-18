@@ -1,0 +1,17 @@
+---
+description: Docs-сайт ui.mosuk.ru - Content, PageArticle, Demo, kit Typography
+globs: "ui.mosuk.ru/**/*.{ts,tsx}"
+alwaysApply: false
+---
+
+# Docs
+
+Перед JSX - Read `skills/docs/SKILL.md`. Эталон: `ui.mosuk.ru/src/app/components/button/`.
+
+Инварианты:
+
+- Оболочка: `Content`, `PageArticle`; секции - kit `Section`; текст - kit `Typography`
+- Preview/код - `Demo` / `Code`; не самодельный `pre`
+- Документируемый UI - импорт `mosuk-ui/…`, не копировать kit в `src/`
+- `key={index}`; блоки `// 0.` на русском в runtime-файлах
+- В UI-тексте короткое `-`, не длинное тире

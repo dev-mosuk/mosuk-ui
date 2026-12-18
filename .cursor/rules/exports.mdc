@@ -129,7 +129,7 @@ export namespace ToastsService {
 
 ## package.json exports (build)
 
-`helpers/build-dist.ts` собирает `dist/package.json` из корневого `package.json` (name/version/deps/peers) и генерирует `exports` по наличию `index.js`:
+`scripts/build-dist.ts` собирает `dist/package.json` из корневого `package.json` (name/version/deps/peers) и генерирует `exports` по наличию `index.js`:
 
 - Каждая папка с `index.ts` → отдельный subpath export (**имя папки как в dist**, PascalCase или legacy kebab)
 - `./index.css` — если есть в dist

@@ -1,0 +1,8 @@
+/* === Layers === */
+
+@layer properties, theme, base, mosuk-ui, components, utilities;
+
+/* === Imports === */
+
+@import "tailwindcss";
+@import './styles/style.css';

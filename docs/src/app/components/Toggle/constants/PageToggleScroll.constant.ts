@@ -1,0 +1,17 @@
+export const PageToggleScrollConstants = [
+  { value: 'home', name: 'Главная' },
+  { value: 'catalog', name: 'Каталог' },
+  { value: 'new', name: 'Новинки' },
+  { value: 'sale', name: 'Акции' },
+  { value: 'brands', name: 'Бренды' },
+  { value: 'interiors', name: 'Интерьеры' },
+  { value: 'delivery', name: 'Доставка' },
+  { value: 'payment', name: 'Оплата' },
+  { value: 'contacts', name: 'Контакты' },
+  { value: 'blog', name: 'Блог' },
+  { value: 'reviews', name: 'Отзывы' },
+  { value: 'jobs', name: 'Вакансии' },
+  { value: 'about', name: 'О компании' },
+  { value: 'help', name: 'Помощь' },
+  { value: 'stores', name: 'Магазины' },
+];

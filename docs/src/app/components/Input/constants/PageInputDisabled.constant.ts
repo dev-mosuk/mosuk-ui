@@ -1,0 +1,38 @@
+export const PageInputDisabledConstants = [
+  {
+    name: 'Disabled',
+    prop: 'isDisabled' as const,
+    placeholder: 'Disabled',
+    isDisabled: true,
+    isReadOnly: false,
+    isDanger: false,
+    isRequired: false,
+  },
+  {
+    name: 'Read only',
+    prop: 'isReadOnly' as const,
+    placeholder: 'Read only',
+    isDisabled: false,
+    isReadOnly: true,
+    isDanger: false,
+    isRequired: false,
+  },
+  {
+    name: 'Danger',
+    prop: 'isDanger' as const,
+    placeholder: 'Danger',
+    isDisabled: false,
+    isReadOnly: false,
+    isDanger: true,
+    isRequired: false,
+  },
+  {
+    name: 'Required',
+    prop: 'isRequired' as const,
+    placeholder: 'Required',
+    isDisabled: false,
+    isReadOnly: false,
+    isDanger: false,
+    isRequired: true,
+  },
+];

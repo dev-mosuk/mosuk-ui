@@ -1,0 +1,1487 @@
+/* components/Accordion */
+@utility accordion-content-variant-primary {
+  --accordion-content-variant: primary;
+}
+
+@utility accordion-content-variant-secondary {
+  --accordion-content-variant: secondary;
+}
+
+@utility accordion-content-variant-tertiary {
+  --accordion-content-variant: tertiary;
+}
+
+/* components/Action */
+/* ACTION ANIMATION */
+
+@utility action-animation-none {
+  --action-animation: none;
+}
+
+@utility action-animation-shimmer {
+  --action-animation: shimmer;
+}
+
+/* ACTION PRESS */
+
+:root {
+  --action-press-scale-inset: 3px;
+}
+
+@utility action-press-none {
+  --action-press-mode: none;
+}
+
+@utility action-press-scale {
+  --action-press-mode: scale;
+}
+
+@utility action-press-highlight {
+  --action-press-mode: highlight;
+}
+
+@utility action-press-ripple {
+  --action-press-mode: ripple;
+}
+
+/* components/AreaChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Article */
+@utility article-orientation-horizontal {
+  --article-orientation: horizontal;
+}
+
+@utility article-orientation-vertical {
+  --article-orientation: vertical;
+}
+
+/* components/Avatar */
+/* AVATAR SIZE */
+
+@utility avatar-size-* {
+  --avatar-size: --value(integer, [integer]);
+}
+
+@utility avatar-variant-primary {
+  --avatar-variant: primary;
+}
+
+@utility avatar-variant-secondary {
+  --avatar-variant: secondary;
+}
+
+@utility avatar-variant-tertiary {
+  --avatar-variant: tertiary;
+}
+
+@utility avatar-variant-outline {
+  --avatar-variant: outline;
+}
+
+@utility avatar-variant-ghost {
+  --avatar-variant: ghost;
+}
+
+@utility avatar-animation-none {
+  --avatar-animation: none;
+}
+
+@utility avatar-animation-shimmer {
+  --avatar-animation: shimmer;
+}
+
+@utility avatar-press-none {
+  --avatar-press: none;
+}
+
+@utility avatar-press-scale {
+  --avatar-press: scale;
+}
+
+@utility avatar-press-highlight {
+  --avatar-press: highlight;
+}
+
+@utility avatar-press-ripple {
+  --avatar-press: ripple;
+}
+
+/* components/AvatarGroup */
+/* AVATAR GROUP OVERLAP */
+
+@utility avatar-group-overlap-clip {
+  --avatar-group-overlap-mode: clip;
+}
+
+@utility avatar-group-overlap-ring {
+  --avatar-group-overlap-mode: ring;
+}
+
+/* components/Badge */
+/* BADGE SIZE */
+
+@utility badge-size-* {
+  --badge-dot-size: --value(integer, [integer]);
+}
+
+/* BADGE VARIANT */
+
+@utility badge-variant-primary {
+  --badge-variant: primary;
+}
+
+@utility badge-variant-secondary {
+  --badge-variant: secondary;
+}
+
+@utility badge-variant-outline {
+  --badge-variant: outline;
+}
+
+@utility badge-variant-ghost {
+  --badge-variant: ghost;
+}
+
+/* BADGE PLACEMENT */
+
+@utility badge-placement-top-right {
+  --badge-placement: top-right;
+}
+
+@utility badge-placement-top-left {
+  --badge-placement: top-left;
+}
+
+@utility badge-placement-bottom-right {
+  --badge-placement: bottom-right;
+}
+
+@utility badge-placement-bottom-left {
+  --badge-placement: bottom-left;
+}
+
+/* BADGE PRESS */
+
+@utility badge-press-none {
+  --badge-press: none;
+}
+
+@utility badge-press-scale {
+  --badge-press: scale;
+}
+
+/* components/BarChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Breadcrumbs */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Button */
+/* BUTTON SIZE */
+
+@utility button-size-* {
+  --button-size: --value(integer, [integer]);
+}
+
+@utility button-variant-primary {
+  --button-variant: primary;
+}
+
+@utility button-variant-secondary {
+  --button-variant: secondary;
+}
+
+@utility button-variant-tertiary {
+  --button-variant: tertiary;
+}
+
+@utility button-variant-outline {
+  --button-variant: outline;
+}
+
+@utility button-variant-ghost {
+  --button-variant: ghost;
+}
+
+@utility button-format-button {
+  --button-format: button;
+}
+
+@utility button-format-icon {
+  --button-format: icon;
+}
+
+@utility button-animation-none {
+  --button-animation: none;
+}
+
+@utility button-animation-shimmer {
+  --button-animation: shimmer;
+}
+
+@utility button-press-none {
+  --button-press: none;
+}
+
+@utility button-press-scale {
+  --button-press: scale;
+}
+
+@utility button-press-highlight {
+  --button-press: highlight;
+}
+
+@utility button-press-ripple {
+  --button-press: ripple;
+}
+
+/* components/ButtonActions */
+@utility button-actions-orientation-horizontal {
+  --button-actions-orientation: horizontal;
+}
+
+@utility button-actions-orientation-vertical {
+  --button-actions-orientation: vertical;
+}
+
+@utility button-actions-align-start {
+  --button-actions-align: start;
+}
+
+@utility button-actions-align-center {
+  --button-actions-align: center;
+}
+
+@utility button-actions-align-end {
+  --button-actions-align: end;
+}
+
+@utility button-actions-align-justify {
+  --button-actions-align: justify;
+}
+
+/* components/ButtonGroup */
+@utility button-group-size-* {
+  --button-group-size: --value(integer, [integer]);
+}
+
+@utility button-group-orientation-horizontal {
+  --button-group-orientation: horizontal;
+}
+
+@utility button-group-orientation-vertical {
+  --button-group-orientation: vertical;
+}
+
+/* components/Calendar */
+@utility calendar-variant-primary {
+  --calendar-variant: primary;
+}
+
+@utility calendar-variant-secondary {
+  --calendar-variant: secondary;
+}
+
+@utility calendar-variant-outline {
+  --calendar-variant: outline;
+}
+
+@utility calendar-variant-ghost {
+  --calendar-variant: ghost;
+}
+
+/* components/Card */
+@utility card-variant-primary {
+  --card-variant: primary;
+}
+
+@utility card-variant-secondary {
+  --card-variant: secondary;
+}
+
+@utility card-variant-tertiary {
+  --card-variant: tertiary;
+}
+
+@utility card-variant-outline {
+  --card-variant: outline;
+}
+
+@utility card-variant-ghost {
+  --card-variant: ghost;
+}
+
+@utility card-animation-none {
+  --card-animation: none;
+}
+
+@utility card-animation-shimmer {
+  --card-animation: shimmer;
+}
+
+@utility card-press-none {
+  --card-press: none;
+}
+
+@utility card-press-scale {
+  --card-press: scale;
+}
+
+@utility card-press-highlight {
+  --card-press: highlight;
+}
+
+@utility card-press-ripple {
+  --card-press: ripple;
+}
+
+/* components/ChartLegend */
+/* CHART LEGEND INDICATOR */
+
+@utility chart-legend-indicator-dot {
+  --chart-legend-indicator: dot;
+}
+
+@utility chart-legend-indicator-line {
+  --chart-legend-indicator: line;
+}
+
+/* CHART LEGEND TONE */
+
+@utility chart-legend-tone-1 {
+  --chart-legend-tone: 1;
+}
+
+@utility chart-legend-tone-2 {
+  --chart-legend-tone: 2;
+}
+
+@utility chart-legend-tone-3 {
+  --chart-legend-tone: 3;
+}
+
+@utility chart-legend-tone-4 {
+  --chart-legend-tone: 4;
+}
+
+@utility chart-legend-tone-5 {
+  --chart-legend-tone: 5;
+}
+
+/* components/ChartTooltip */
+/* CHART TOOLTIP VARIANT */
+
+@utility chart-tooltip-variant-primary {
+  --chart-tooltip-variant: primary;
+}
+
+@utility chart-tooltip-variant-secondary {
+  --chart-tooltip-variant: secondary;
+}
+
+@utility chart-tooltip-variant-tertiary {
+  --chart-tooltip-variant: tertiary;
+}
+
+/* components/Chat */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Checkbox */
+/* CHECKBOX SIZE */
+
+@utility checkbox-size-* {
+  --checkbox-size: --value(integer, [integer]);
+}
+
+@utility checkbox-variant-primary {
+  --checkbox-variant: primary;
+}
+
+@utility checkbox-variant-secondary {
+  --checkbox-variant: secondary;
+}
+
+@utility checkbox-variant-outline {
+  --checkbox-variant: outline;
+}
+
+@utility checkbox-animation-opacity {
+  --checkbox-animation: opacity;
+}
+
+@utility checkbox-animation-scale {
+  --checkbox-animation: scale;
+}
+
+/* components/Chip */
+/* CHIP SIZE */
+
+@utility chip-size-* {
+  --chip-size: --value(integer, [integer]);
+}
+
+@utility chip-format-button {
+  --chip-format: button;
+}
+
+@utility chip-format-icon {
+  --chip-format: icon;
+}
+
+@utility chip-variant-primary {
+  --chip-variant: primary;
+}
+
+@utility chip-variant-secondary {
+  --chip-variant: secondary;
+}
+
+@utility chip-variant-tertiary {
+  --chip-variant: tertiary;
+}
+
+@utility chip-variant-ghost {
+  --chip-variant: ghost;
+}
+
+@utility chip-color-accent {
+  --chip-color: accent;
+}
+
+@utility chip-color-default {
+  --chip-color: default;
+}
+
+@utility chip-color-success {
+  --chip-color: success;
+}
+
+@utility chip-color-warning {
+  --chip-color: warning;
+}
+
+@utility chip-color-danger {
+  --chip-color: danger;
+}
+
+@utility chip-animation-none {
+  --chip-animation: none;
+}
+
+@utility chip-animation-shimmer {
+  --chip-animation: shimmer;
+}
+
+/* components/Code */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/ComposedChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/ContextMenu */
+@utility context-menu-variant-primary {
+  --context-menu-variant: primary;
+}
+
+@utility context-menu-variant-secondary {
+  --context-menu-variant: secondary;
+}
+
+@utility context-menu-variant-tertiary {
+  --context-menu-variant: tertiary;
+}
+
+/* components/Counter */
+/* COUNTER ANIMATION */
+
+@utility counter-animation-count {
+  --counter-animation: count;
+}
+
+@utility counter-animation-flip {
+  --counter-animation: flip;
+}
+
+/* components/Dialog */
+@utility dialog-variant-primary {
+  --dialog-variant: primary;
+}
+
+@utility dialog-variant-secondary {
+  --dialog-variant: secondary;
+}
+
+@utility dialog-variant-tertiary {
+  --dialog-variant: tertiary;
+}
+
+/* components/Drawer */
+@utility drawer-direction-top {
+  --drawer-direction: top;
+}
+
+@utility drawer-direction-left {
+  --drawer-direction: left;
+}
+
+@utility drawer-direction-right {
+  --drawer-direction: right;
+}
+
+@utility drawer-direction-bottom {
+  --drawer-direction: bottom;
+}
+
+@utility drawer-direction-center {
+  --drawer-direction: center;
+}
+
+@utility drawer-variant-primary {
+  --drawer-variant: primary;
+}
+
+@utility drawer-variant-secondary {
+  --drawer-variant: secondary;
+}
+
+@utility drawer-variant-tertiary {
+  --drawer-variant: tertiary;
+}
+
+/* components/Empty */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Fieldset */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/File */
+/* FILE SIZE */
+
+@utility file-size-* {
+  --file-size: --value(integer, [integer]);
+}
+
+@utility file-variant-primary {
+  --file-variant: primary;
+}
+
+@utility file-variant-secondary {
+  --file-variant: secondary;
+}
+
+@utility file-variant-tertiary {
+  --file-variant: tertiary;
+}
+
+@utility file-variant-outline {
+  --file-variant: outline;
+}
+
+@utility file-variant-ghost {
+  --file-variant: ghost;
+}
+
+@utility file-animation-none {
+  --file-animation: none;
+}
+
+@utility file-animation-shimmer {
+  --file-animation: shimmer;
+}
+
+@utility file-press-none {
+  --file-press: none;
+}
+
+@utility file-press-scale {
+  --file-press: scale;
+}
+
+@utility file-press-highlight {
+  --file-press: highlight;
+}
+
+@utility file-press-ripple {
+  --file-press: ripple;
+}
+
+/* components/Hint */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Image */
+/* IMAGE SIZE */
+
+@utility image-size-* {
+  --image-size: --value(integer, [integer]);
+}
+
+/* IMAGE VARIANT */
+
+@utility image-variant-primary {
+  --image-variant: primary;
+}
+
+@utility image-variant-secondary {
+  --image-variant: secondary;
+}
+
+@utility image-variant-tertiary {
+  --image-variant: tertiary;
+}
+
+@utility image-variant-outline {
+  --image-variant: outline;
+}
+
+@utility image-variant-transparent {
+  --image-variant: transparent;
+}
+
+/* IMAGE ANIMATION */
+
+@utility image-animation-none {
+  --image-animation: none;
+}
+
+@utility image-animation-shimmer {
+  --image-animation: shimmer;
+}
+
+/* IMAGE PRESS */
+
+@utility image-press-none {
+  --image-press-mode: none;
+}
+
+@utility image-press-scale {
+  --image-press-mode: scale;
+}
+
+@utility image-press-highlight {
+  --image-press-mode: highlight;
+}
+
+@utility image-press-ripple {
+  --image-press-mode: ripple;
+}
+
+/* components/Input */
+/* INPUT SIZE */
+
+@utility input-size-* {
+  --input-size: --value(integer, [integer]);
+}
+
+@utility input-variant-primary {
+  --input-variant: primary;
+}
+
+@utility input-variant-secondary {
+  --input-variant: secondary;
+}
+
+@utility input-variant-outline {
+  --input-variant: outline;
+}
+
+@utility input-variant-ghost {
+  --input-variant: ghost;
+}
+
+@utility input-animation-none {
+  --input-animation: none;
+}
+
+@utility input-animation-shimmer {
+  --input-animation: shimmer;
+}
+
+@utility input-press-none {
+  --input-press: none;
+}
+
+@utility input-press-scale {
+  --input-press: scale;
+}
+
+@utility input-press-highlight {
+  --input-press: highlight;
+}
+
+@utility input-press-ripple {
+  --input-press: ripple;
+}
+
+/* components/InputGroup */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/InputOtp */
+@utility input-otp-size-* {
+  --input-otp-size: --value(integer, [integer]);
+}
+
+/* components/Kanban */
+/* KANBAN SIZE */
+
+@utility kanban-size-* {
+  --kanban-size: --value(integer, [integer]);
+}
+
+/* components/Keyboard */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/LineChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Link */
+@utility link-variant-primary {
+  --link-variant: primary;
+}
+
+@utility link-variant-secondary {
+  --link-variant: secondary;
+}
+
+@utility link-variant-tertiary {
+  --link-variant: tertiary;
+}
+
+@utility link-variant-red {
+  --link-variant: red;
+}
+
+@utility link-variant-green {
+  --link-variant: green;
+}
+
+@utility link-variant-blue {
+  --link-variant: blue;
+}
+
+@utility link-variant-orange {
+  --link-variant: orange;
+}
+
+@utility link-variant-yellow {
+  --link-variant: yellow;
+}
+
+@utility link-underline-none {
+  --link-underline: none;
+}
+
+@utility link-underline-hover {
+  --link-underline: hover;
+}
+
+@utility link-underline-always {
+  --link-underline: always;
+}
+
+/* components/ListBox */
+@utility list-box-variant-primary {
+  --list-box-variant: primary;
+}
+
+@utility list-box-variant-secondary {
+  --list-box-variant: secondary;
+}
+
+@utility list-box-variant-tertiary {
+  --list-box-variant: tertiary;
+}
+
+@utility list-box-variant-outline {
+  --list-box-variant: outline;
+}
+
+@utility list-box-variant-ghost {
+  --list-box-variant: ghost;
+}
+
+@utility list-box-item-size-* {
+  --list-box-item-size: --value(integer, [integer]);
+}
+
+/* components/Markdown */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/MultiSelect */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/NavigationMenu */
+@utility navigation-menu-variant-primary {
+  --navigation-menu-variant: primary;
+}
+
+@utility navigation-menu-variant-secondary {
+  --navigation-menu-variant: secondary;
+}
+
+@utility navigation-menu-variant-tertiary {
+  --navigation-menu-variant: tertiary;
+}
+
+/* components/Observer */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/PieChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Popover */
+@utility popover-variant-primary {
+  --popover-variant: primary;
+}
+
+@utility popover-variant-secondary {
+  --popover-variant: secondary;
+}
+
+@utility popover-variant-tertiary {
+  --popover-variant: tertiary;
+}
+
+/* components/ProgressBar */
+/* PROGRESS BAR SIZE */
+
+@utility progress-bar-size-* {
+  --progress-bar-size: --value(integer, [integer]);
+}
+
+/* PROGRESS BAR VARIANT */
+
+@utility progress-bar-variant-primary {
+  --progress-bar-variant: primary;
+}
+
+@utility progress-bar-variant-secondary {
+  --progress-bar-variant: secondary;
+}
+
+@utility progress-bar-variant-tertiary {
+  --progress-bar-variant: tertiary;
+}
+
+@utility progress-bar-variant-outline {
+  --progress-bar-variant: outline;
+}
+
+/* components/ProgressCircle */
+/* PROGRESS CIRCLE SIZE */
+
+@utility progress-circle-size-* {
+  --progress-circle-size: --value(integer, [integer]);
+}
+
+/* PROGRESS CIRCLE STROKE */
+
+@utility progress-circle-stroke-* {
+  --progress-circle-stroke: --value(integer, [integer]);
+}
+
+/* PROGRESS CIRCLE VARIANT */
+
+@utility progress-circle-variant-primary {
+  --progress-circle-variant: primary;
+}
+
+@utility progress-circle-variant-secondary {
+  --progress-circle-variant: secondary;
+}
+
+@utility progress-circle-variant-tertiary {
+  --progress-circle-variant: tertiary;
+}
+
+@utility progress-circle-variant-outline {
+  --progress-circle-variant: outline;
+}
+
+/* components/RadarChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/RadialChart */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/ScrollShadow */
+/* SCROLL SHADOW SIZE */
+
+@utility scroll-shadow-size-* {
+  --scroll-shadow-size: calc(--value(integer, [integer]) * 1px);
+}
+
+/* SCROLL SHADOW ORIENTATION */
+
+@utility scroll-shadow-orientation-vertical {
+  --scroll-shadow-orientation: vertical;
+}
+
+@utility scroll-shadow-orientation-horizontal {
+  --scroll-shadow-orientation: horizontal;
+}
+
+/* SCROLL SHADOW VARIANT */
+
+@utility scroll-shadow-variant-primary {
+  --scroll-shadow-variant: primary;
+}
+
+@utility scroll-shadow-variant-secondary {
+  --scroll-shadow-variant: secondary;
+}
+
+@utility scroll-shadow-variant-tertiary {
+  --scroll-shadow-variant: tertiary;
+}
+
+/* components/Section */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Segment */
+@utility segment-orientation-horizontal {
+  --segment-orientation: horizontal;
+}
+
+@utility segment-orientation-vertical {
+  --segment-orientation: vertical;
+}
+
+@utility segment-variant-primary {
+  --segment-variant: primary;
+}
+
+@utility segment-variant-secondary {
+  --segment-variant: secondary;
+}
+
+@utility segment-variant-outline {
+  --segment-variant: outline;
+}
+
+@utility segment-variant-ghost {
+  --segment-variant: ghost;
+}
+
+/* components/Select */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Separator */
+@utility separator-orientation-horizontal {
+  --separator-orientation: horizontal;
+}
+
+@utility separator-orientation-vertical {
+  --separator-orientation: vertical;
+}
+
+@utility separator-variant-primary {
+  --separator-variant: primary;
+}
+
+@utility separator-variant-secondary {
+  --separator-variant: secondary;
+}
+
+/* components/Skeleton */
+/* SKELETON VARIANT */
+
+@utility skeleton-variant-primary {
+  --skeleton-variant: primary;
+}
+
+@utility skeleton-variant-secondary {
+  --skeleton-variant: secondary;
+}
+
+/* SKELETON ANIMATION */
+
+@utility skeleton-animation-shimmer {
+  --skeleton-animation: shimmer;
+}
+
+@utility skeleton-animation-pulse {
+  --skeleton-animation: pulse;
+}
+
+/* components/Slider */
+/* SLIDER SIZE */
+
+@utility slider-size-* {
+  --slider-size: --value(integer, [integer]);
+}
+
+@utility slider-variant-primary {
+  --slider-variant: primary;
+}
+
+@utility slider-variant-secondary {
+  --slider-variant: secondary;
+}
+
+@utility slider-variant-tertiary {
+  --slider-variant: tertiary;
+}
+
+@utility slider-variant-outline {
+  --slider-variant: outline;
+}
+
+@utility slider-orientation-horizontal {
+  --slider-orientation: horizontal;
+}
+
+@utility slider-orientation-vertical {
+  --slider-orientation: vertical;
+}
+
+/* components/SliderCell */
+/* SLIDER CELL SIZE */
+
+@utility slider-cell-size-* {
+  --cell-slider-size: --value(integer, [integer]);
+}
+
+/* SLIDER CELL VARIANT */
+
+@utility slider-cell-variant-primary {
+  --cell-slider-variant: primary;
+}
+
+@utility slider-cell-variant-secondary {
+  --cell-slider-variant: secondary;
+}
+
+@utility slider-cell-variant-outline {
+  --cell-slider-variant: outline;
+}
+
+/* components/Sortable */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Specifications */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Stepper */
+/* STEPPER SIZE */
+
+@utility stepper-size-* {
+  --stepper-size: --value(integer, [integer]);
+}
+
+@utility stepper-stroke-* {
+  --stepper-stroke: --value(integer, [integer]);
+}
+
+@utility stepper-variant-fill {
+  --stepper-variant: fill;
+}
+
+@utility stepper-variant-outline {
+  --stepper-variant: outline;
+}
+
+@utility stepper-orientation-horizontal {
+  --stepper-orientation: horizontal;
+}
+
+@utility stepper-orientation-vertical {
+  --stepper-orientation: vertical;
+}
+
+/* components/Swiper */
+/* SWIPER OVERFLOW */
+
+@utility swiper-overflow-hidden {
+  --swiper-overflow: hidden;
+}
+
+@utility swiper-overflow-visible {
+  --swiper-overflow: visible;
+}
+
+/* SWIPER NAVIGATION ORIENTATION */
+
+@utility swiper-navigation-orientation-horizontal {
+  --swiper-navigation-orientation: horizontal;
+}
+
+@utility swiper-navigation-orientation-vertical {
+  --swiper-navigation-orientation: vertical;
+}
+
+/* components/Switch */
+/* SWITCH SIZE */
+
+@utility switch-size-* {
+  --switch-size: --value(integer, [integer]);
+}
+
+@utility switch-variant-primary {
+  --switch-variant: primary;
+}
+
+@utility switch-variant-secondary {
+  --switch-variant: secondary;
+}
+
+@utility switch-variant-tertiary {
+  --switch-variant: tertiary;
+}
+
+@utility switch-variant-outline {
+  --switch-variant: outline;
+}
+
+/* components/Table */
+@utility table-variant-primary {
+  --table-variant: primary;
+}
+
+@utility table-variant-secondary {
+  --table-variant: secondary;
+}
+
+/* components/Tabs */
+@utility tabs-orientation-horizontal {
+  --tabs-orientation: horizontal;
+}
+
+@utility tabs-orientation-vertical {
+  --tabs-orientation: vertical;
+}
+
+@utility tabs-variant-primary {
+  --tabs-variant: primary;
+}
+
+@utility tabs-variant-secondary {
+  --tabs-variant: secondary;
+}
+
+@utility tabs-variant-tertiary {
+  --tabs-variant: tertiary;
+}
+
+@utility tabs-content-variant-primary {
+  --tabs-content-variant: primary;
+}
+
+@utility tabs-content-variant-secondary {
+  --tabs-content-variant: secondary;
+}
+
+@utility tabs-content-variant-tertiary {
+  --tabs-content-variant: tertiary;
+}
+
+/* components/Textarea */
+/* TEXTAREA — size uses input-size-* (owner: input/) */
+
+@utility textarea-variant-primary {
+  --textarea-variant: primary;
+}
+
+@utility textarea-variant-secondary {
+  --textarea-variant: secondary;
+}
+
+@utility textarea-variant-outline {
+  --textarea-variant: outline;
+}
+
+@utility textarea-variant-ghost {
+  --textarea-variant: ghost;
+}
+
+@utility textarea-animation-none {
+  --textarea-animation: none;
+}
+
+@utility textarea-animation-shimmer {
+  --textarea-animation: shimmer;
+}
+
+@utility textarea-press-none {
+  --textarea-press: none;
+}
+
+@utility textarea-press-scale {
+  --textarea-press: scale;
+}
+
+@utility textarea-press-highlight {
+  --textarea-press: highlight;
+}
+
+@utility textarea-press-ripple {
+  --textarea-press: ripple;
+}
+
+/* components/TextEditor */
+@utility text-editor-variant-primary {
+  --text-editor-variant: primary;
+}
+
+@utility text-editor-variant-secondary {
+  --text-editor-variant: secondary;
+}
+
+/* components/TimePicker */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Toast */
+@utility toast-type-default {
+  --toast-type: default;
+}
+
+@utility toast-type-primary {
+  --toast-type: primary;
+}
+
+@utility toast-type-success {
+  --toast-type: success;
+}
+
+@utility toast-type-warning {
+  --toast-type: warning;
+}
+
+@utility toast-type-danger {
+  --toast-type: danger;
+}
+
+@utility toast-variant-primary {
+  --toast-variant: primary;
+}
+
+@utility toast-variant-secondary {
+  --toast-variant: secondary;
+}
+
+@utility toast-variant-tertiary {
+  --toast-variant: tertiary;
+}
+
+/* components/Toggle */
+@utility toggle-orientation-horizontal {
+  --toggle-orientation: horizontal;
+}
+
+@utility toggle-orientation-vertical {
+  --toggle-orientation: vertical;
+}
+
+@utility toggle-variant-primary {
+  --toggle-variant: primary;
+}
+
+@utility toggle-variant-secondary {
+  --toggle-variant: secondary;
+}
+
+@utility toggle-variant-tertiary {
+  --toggle-variant: tertiary;
+}
+
+@utility toggle-variant-outline {
+  --toggle-variant: outline;
+}
+
+/* components/Tooltip */
+@utility tooltip-variant-primary {
+  --tooltip-variant: primary;
+}
+
+@utility tooltip-variant-secondary {
+  --tooltip-variant: secondary;
+}
+
+@utility tooltip-variant-tertiary {
+  --tooltip-variant: tertiary;
+}
+
+/* components/Typography */
+/* TYPOGRAPHY TYPE */
+
+@utility typography-type-h1 {
+  --typography-type: h1;
+}
+
+@utility typography-type-h2 {
+  --typography-type: h2;
+}
+
+@utility typography-type-h3 {
+  --typography-type: h3;
+}
+
+@utility typography-type-h4 {
+  --typography-type: h4;
+}
+
+@utility typography-type-h5 {
+  --typography-type: h5;
+}
+
+@utility typography-type-h6 {
+  --typography-type: h6;
+}
+
+@utility typography-type-p1 {
+  --typography-type: p1;
+}
+
+@utility typography-type-p2 {
+  --typography-type: p2;
+}
+
+@utility typography-type-p3 {
+  --typography-type: p3;
+}
+
+@utility typography-type-p4 {
+  --typography-type: p4;
+}
+
+@utility typography-type-p5 {
+  --typography-type: p5;
+}
+
+@utility typography-type-p6 {
+  --typography-type: p6;
+}
+
+/* TYPOGRAPHY ALIGN */
+
+@utility typography-align-start {
+  --typography-align: start;
+}
+
+@utility typography-align-center {
+  --typography-align: center;
+}
+
+@utility typography-align-end {
+  --typography-align: end;
+}
+
+@utility typography-align-justify {
+  --typography-align: justify;
+}
+
+/* TYPOGRAPHY WEIGHT */
+
+@utility typography-weight-light {
+  --typography-weight: light;
+}
+
+@utility typography-weight-normal {
+  --typography-weight: normal;
+}
+
+@utility typography-weight-medium {
+  --typography-weight: medium;
+}
+
+@utility typography-weight-semibold {
+  --typography-weight: semibold;
+}
+
+@utility typography-weight-bold {
+  --typography-weight: bold;
+}
+
+/* TYPOGRAPHY LEADING */
+
+@utility typography-leading-none {
+  --typography-leading: none;
+}
+
+@utility typography-leading-tight {
+  --typography-leading: tight;
+}
+
+@utility typography-leading-snug {
+  --typography-leading: snug;
+}
+
+@utility typography-leading-normal {
+  --typography-leading: normal;
+}
+
+@utility typography-leading-relaxed {
+  --typography-leading: relaxed;
+}
+
+@utility typography-leading-loose {
+  --typography-leading: loose;
+}
+
+/* TYPOGRAPHY VARIANT */
+
+@utility typography-variant-primary {
+  --typography-variant: primary;
+}
+
+@utility typography-variant-secondary {
+  --typography-variant: secondary;
+}
+
+@utility typography-variant-tertiary {
+  --typography-variant: tertiary;
+}
+
+@utility typography-variant-red {
+  --typography-variant: red;
+}
+
+@utility typography-variant-green {
+  --typography-variant: green;
+}
+
+@utility typography-variant-blue {
+  --typography-variant: blue;
+}
+
+@utility typography-variant-orange {
+  --typography-variant: orange;
+}
+
+@utility typography-variant-yellow {
+  --typography-variant: yellow;
+}
+
+/* TYPOGRAPHY ANIMATION */
+
+@utility typography-animation-none {
+  --typography-animation: none;
+}
+
+@utility typography-animation-shimmer {
+  --typography-animation: shimmer;
+}
+
+/* TYPOGRAPHY PRESS */
+
+@utility typography-press-none {
+  --typography-press: none;
+}
+
+@utility typography-press-scale {
+  --typography-press: scale;
+}
+
+@utility typography-press-highlight {
+  --typography-press: highlight;
+}
+
+@utility typography-press-ripple {
+  --typography-press: ripple;
+}
+
+/* components/Upload */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */
+
+/* components/Video */
+/* Public @utility for this feature — register in src/styles/utilities/{components|blocks}/styles.css */

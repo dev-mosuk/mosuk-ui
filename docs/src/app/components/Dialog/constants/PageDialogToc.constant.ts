@@ -1,0 +1,8 @@
+export const PageDialogTocConstants = [
+  { id: 'main', label: 'Dialog' },
+  { id: 'anatomy', label: 'Anatomy' },
+  { id: 'variant', label: 'Variants' },
+  { id: 'close', label: 'Close' },
+  { id: 'controlled', label: 'Controlled' },
+  { id: 'api', label: 'API' },
+] as const;

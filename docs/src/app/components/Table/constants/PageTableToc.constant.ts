@@ -1,0 +1,15 @@
+export const PageTableTocConstants = [
+  { id: 'table', label: 'Table' },
+  { id: 'anatomy', label: 'Anatomy' },
+  { id: 'variant', label: 'Variant' },
+  { id: 'sortable', label: 'Sortable' },
+  { id: 'selection', label: 'Selection' },
+  { id: 'resizable', label: 'Resizable' },
+  { id: 'sticky', label: 'Sticky' },
+  { id: 'collection', label: 'Collection' },
+  { id: 'load-more', label: 'Load more' },
+  { id: 'virtualization', label: 'Virtualization' },
+  { id: 'footer', label: 'Footer' },
+  { id: 'empty', label: 'Empty' },
+  { id: 'api', label: 'API' },
+] as const;

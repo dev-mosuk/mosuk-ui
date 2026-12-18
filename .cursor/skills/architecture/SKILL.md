@@ -66,7 +66,7 @@ Product-level варианты — PascalCase-соседи: `InputMask/`, `Slide
 
 - Canonical UI tree: `src/components/TextEditor/`
 - API (legacy paths): `src/components/input-otp/`, `src/components/popover/`, `src/components/drawer/`
-- Block: `src/blocks/hero-sheet/`, `src/blocks/yandex-map/`
+- Block: `src/blocks/HeroSheet/`, `src/blocks/yandex-map/` (legacy)
 - Layout: `src/layout/resizable/`
 - Provider: `src/providers/toasts/`
 - Hook: `src/hooks/toasts/`, `src/hooks/storage-local/`

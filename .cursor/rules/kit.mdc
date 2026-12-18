@@ -1,0 +1,15 @@
+---
+description: Исходники kit в packages/react — skills и rules из корневого .cursor
+globs: "packages/react/**,packages/styles/**"
+alwaysApply: false
+---
+
+# Kit
+
+Работа в `packages/react/**` и `packages/styles/**`:
+
+1. Read `.cursor/agents.md`
+2. Rule/skill домена из `.cursor/rules/` и `.cursor/skills/`
+3. Props/guide фичи - MCP `mosuk-ui` (`get_component_guide`, `get_component_docs`)
+
+Не invent import paths. Глобальный CSS — `packages/styles` (`@mosuk-ui/styles`); CSS modules остаются рядом с фичей в `packages/react`.

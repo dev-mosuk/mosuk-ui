@@ -26,12 +26,14 @@ Rule: `.cursor/rules/components.mdc`
 ├── contexts/
 ├── hooks/
 ├── providers/   (при need)
-└── utilities/   (при need)
+├── utilities/   (при need)
+├── docs/overview.md
+└── demo/main.md          # tsx fence, только mosuk-ui/...
 ```
 
-Legacy kebab + `.partials/` — только правки существующих; не scaffold нового.
+Legacy kebab + `.partials/` — мигрировать к PascalCase + flat (DoD в корневом `AGENTS.md`); не scaffold нового в kebab.
 
-Импорты `@/`. Публичный API — `{Feature}/index.ts` → `mosuk-ui/components/{Feature}`. Feature `{Name}Skeleton` не создаём. Идиома, z-index и карта эталонов — в правиле.
+Импорты `@/`. Публичный API — `{Feature}/index.ts` → `mosuk-ui/components/{Feature}`. Kebab shim `{kebab}.ts` deprecated. Feature `{Name}Skeleton` не создаём. Идиома, z-index и карта эталонов — в правиле.
 
 Vendor UI (Yandex Maps, T-Bank) — `components/` или `blocks/`; SDK — `providers/`. См. [integrations/SKILL.md](../integrations/SKILL.md).
 

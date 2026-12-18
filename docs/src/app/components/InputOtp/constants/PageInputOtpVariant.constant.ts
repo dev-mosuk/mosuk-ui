@@ -1,0 +1,18 @@
+export const PageInputOtpVariantConstants = [
+  {
+    name: 'primary',
+    variant: 'primary' as const,
+  },
+  {
+    name: 'secondary',
+    variant: 'secondary' as const,
+  },
+  {
+    name: 'outline',
+    variant: 'outline' as const,
+  },
+  {
+    name: 'ghost',
+    variant: 'ghost' as const,
+  },
+];

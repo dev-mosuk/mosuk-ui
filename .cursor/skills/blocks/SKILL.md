@@ -16,23 +16,25 @@ Rule: `.cursor/rules/blocks.mdc`
 ```
 {Feature}/
 ├── index.ts
-├── types/
 ├── enums/
-├── components/
+├── components/          # {Feature}.tsx + parts; props в том же файле
 ├── styles/
 ├── constants/
 ├── contexts/
 ├── hooks/
+├── docs/                # markdown для агентов / build-docs
+├── demo/*.md            # примеры с import mosuk-ui/... (не dist/, не .tsx runtime)
 └── …
 ```
 
-Legacy: `hero-sheet/`, `yandex-map/` + `.partials/`.
+Эталон: `src/blocks/HeroSheet/`. Legacy ещё: `yandex-map/` + `.partials/`.  
+Deprecated import: `mosuk-ui/blocks/hero-sheet` → используй `mosuk-ui/blocks/HeroSheet`.
 
 Импорты `@/`. Публичный API — `mosuk-ui/blocks/{Feature}`. Leaf UI — в `components/`; сюда только составные блоки страницы.
 
 ## 1. Факты
 
-Эталон поведения — `src/blocks/hero-sheet/` или `src/blocks/yandex-map/`. Primitive — поиск в `@base-ui/react`. Props — components rule § Props naming / order / defaults (`constants/{Feature}*.constant.ts`).
+Эталон поведения — `src/blocks/HeroSheet/` (canonical) или `src/blocks/yandex-map/` (legacy). Primitive — поиск в `@base-ui/react`. Props — в `components/*.tsx` (без `*.interface.ts`); defaults — `constants/{Feature}*.constant.ts`.
 
 Это не вопросы пользователю.
 

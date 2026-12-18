@@ -1,0 +1,23 @@
+import { SectionProps } from '@/components/Section/components/component.interface';
+import styles from '@/components/Section/styles/styles.module.css';
+import classNames from 'classnames';
+import React, { ElementType } from 'react';
+
+export function Section<C = 'section'>({ as, ref, ...rest }: SectionProps<C>) {
+  const Component = (as ?? 'section') as ElementType;
+
+  return (
+    <Component
+      {...rest}
+      ref={ref}
+      className={classNames(
+        'mosuk-section',
+        'group/section',
+        styles.section,
+        rest?.className,
+      )}
+    >
+      {rest?.children}
+    </Component>
+  );
+}

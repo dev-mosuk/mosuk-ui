@@ -1,0 +1,44 @@
+import type { ApiItem } from '@/shared/app/components/Api';
+
+export const PageButtonActionsApiRootConstants: ApiItem[] = [
+  {
+    name: 'as',
+    typeSummary: 'union',
+    type: 'ElementType (default \'nav\')',
+    defaultValue: '\'nav\'',
+    description: 'Тег или компонент панели.',
+  },
+  {
+    name: 'orientation',
+    typeSummary: 'enum',
+    type: '\'horizontal\' | \'vertical\'',
+    defaultValue: '\'horizontal\'',
+    description: 'Ось группы.',
+  },
+  {
+    name: 'align',
+    typeSummary: 'enum',
+    type: '\'start\' | \'center\' | \'end\' | \'justify\'',
+    defaultValue: '\'end\'',
+    description: 'Выравнивание детей по оси.',
+  },
+  {
+    name: 'isDisabled',
+    typeSummary: 'boolean',
+    type: 'boolean',
+    defaultValue: 'false',
+    description: 'Помечает панель недоступной.',
+  },
+  {
+    name: 'className',
+    typeSummary: 'string',
+    type: 'string | undefined',
+    description: 'Дополнительные классы на корень.',
+  },
+  {
+    name: 'children',
+    typeSummary: 'node',
+    type: 'ReactNode',
+    description: 'Кнопки и другие действия.',
+  },
+];

@@ -1,0 +1,4 @@
+export const PageHintAnimationConstants = [
+  { name: 'none', animation: 'none' as const },
+  { name: 'shimmer', animation: 'shimmer' as const },
+];

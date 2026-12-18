@@ -7,223 +7,26 @@ globs:
 alwaysApply: false
 ---
 
-# styling — CSS Layers
+# styling
 
-Источник истины: [README.md](../../README.md) §1–3.
+Чеклист: `skills/styling/SKILL.md`. Источник слоёв: README §1–3.
 
-## Слои каскада
+## Каскад
 
 ```css
 @layer theme, base, mosuk-ui, components, utilities;
 ```
 
-Все стили компонентов — внутри `@layer mosuk-ui`.
+Стили компонентов - в `@layer mosuk-ui`.
 
-## Логические группы `@layer` в module
+## Группы в module
 
-Внутри `{feature}/.partials/styles/styles.module.css` каждый блок `@layer mosuk-ui` — **одна логическая группа**, не один класс. Дробим по **типу**, не по part.
+Один `@layer mosuk-ui` на логическую группу (Tokens / Component / Variant / Animation), не на каждый класс.
 
-| Группа | Комментарий | Содержимое |
-| ------ | ----------- | ---------- |
-| Tokens | `/* Tokens */` | `:root` / `[data-theme]` custom properties feature |
-| Component | `/* {Feature} */` (например `/* Popover */`) | все host и parts feature (`.trigger`, `.content`, `.arrow`, …) |
-| Variant | `/* Variant */` | `&[data-variant=…]` (light + dark) |
-| Animation | `/* Animation */` | отдельная motion-группа, когда есть |
-| Push | `/* Push */` | drawer-like push, когда есть |
+Эталоны: `button`, `drawer`, `popover` styles.module.css.
 
-```css
-/* Tokens */
-@layer mosuk-ui { /* --feature-* */ }
+## Инварианты
 
-/* Popover */
-@layer mosuk-ui {
-  .trigger { /* … */ }
-  .popover { /* … */ }
-  .content { /* … */ }
-}
-
-/* Variant */
-@layer mosuk-ui { /* &[data-variant] */ }
-```
-
-Запрещено: отдельный `@layer mosuk-ui` на каждый `.trigger` / `.content` / `.arrow` — это одна группа Component.
-
-Эталоны групп: `src/components/button/.partials/styles/styles.module.css`, `src/components/drawer/.partials/styles/styles.module.css`, `src/components/popover/.partials/styles/styles.module.css`.
-
-## Variant hierarchy (light / dark)
-
-Иерархия **заметности** одинакова в light и dark: `primary` заметнее `secondary`.  
-Не зеркалить номер токена («светлее в light → темнее в dark»).
-
-| | Light (на белом) | Dark (на zinc-950) |
-| --- | --- | --- |
-| primary (заметнее) | плотнее / сильнее контраст, напр. `zinc-100` | светлее поверхность, напр. `zinc-800` |
-| secondary (слабее) | слабее, напр. `zinc-50` | темнее / ближе к фону, напр. `zinc-900` |
-
-**Антипаттерн:** light `100` + `50` → dark `900` + `800` (primary становится слабее secondary).  
-**Корректно:** light `100` + `50` → dark `800` + `900`.
-
-То же для border / fade (`separator`, `input-group`), не только background.
-
-Эталоны: `src/components/input/.partials/styles/styles.module.css`, `src/components/segment/.partials/styles/styles.module.css`.
-
-## z-index
-
-| Диапазон | Назначение |
-| -------- | ---------- |
-| 0–49 | контент, карточки, формы |
-| 50 | popover, tooltip, context menu, chart tooltip |
-| 100 | drawer, dialog, toasts |
-
-## CSS module — шаблон
-
-```css
-@layer mosuk-ui {
-  .typography { /* … */ }
-  .typography .child { /* nested */ }
-}
-```
-
-- Host-класс нового кода — `.{feature}` в camelCase от folder (`typography` → `.typography`, `checkbox` → `.checkbox`, `input-mask` → `.inputMask`)
-- Legacy `.root` не мигрируем массово; при правке стилей feature можно переименовать host в том же PR
-- Вложенность через `.{feature} .child`, не глобальные селекторы
-- Файл: `{feature}/.partials/styles/styles.module.css`
-
-## CSS tree (host + nested)
-
-Один host-класс на блок (`.typography` / `.checkbox` / `.composer` / …). Состояния и варианты — nested под host: `&[data-…]`, `&:hover`, `&:disabled`. Дети — nested `.child` внутри host (или `.host .child`).
-
-```css
-.composer {
-  /* props… */
-  &[data-expanded='true'] { /* … */ }
-  .icon { /* … */ }
-  .textarea { /* … */ }
-}
-```
-
-В TSX: один `styles.composer` + `data-expanded={…}` на DOM — не второй класс модуля.
-
-Запрещено:
-
-- `*With*`, `*Expanded` / `*Active` как отдельные module-классы для того же узла
-- плоская сетка `composer {}` + `composerFoo {}` вместо дерева
-- `styles.composerWith…` в TSX вместо `data-*`
-
-Эталон дерева: `src/components/chat/.partials/styles/styles.module.css` → `.composer`.
-
-## Порядок свойств в CSS module
-
-Пустая строка между группами. Внутри группы — без пустых строк.
-
-`container: {name}` — первая декларация правила. Если дальше есть стили — пустая строка, затем группы ниже. Тип `/ inline-size` только когда ширина не от содержимого: слот родителя, `width: 100%`, блочный stretch. У `fit-content` и `inline-flex` по контенту тип не пишем.
-
-1. **overflow** — `overflow*`, `overscroll*`, `scrollbar-*`
-2. **position** — `position`, `inset*`, `top`/`right`/`bottom`/`left`, `z-index`
-3. **layout** — `display`, flex/grid props, `gap`, `align-*`, `justify-*`, `place-*`
-4. **size** — `width`/`height`, `min-*`/`max-*`, `flex-basis`/`grow`/`shrink`, `resize`
-5. **spacing** — `margin*`, `padding*`
-6. **type** — `color`, `font-*`, `line-height`, `text-*`, `white-space`, `letter-spacing`
-7. **background** — `background*`
-8. **border** — `border*`, `border-radius`, `outline`
-9. **shadow** — `box-shadow`
-10. **filters** — `opacity`, `filter`, `backdrop-filter`, `transform`
-11. **interaction** — `cursor`, `pointer-events`, `user-select`
-12. **motion** — `transition*`, `animation*`
-
-Запрещено: смешивать spacing/overflow в блок `display`/`grid`; склеивать background / border / shadow; сваливать filters / interaction / motion в одну кучу.
-
-Эталон порядка: `src/components/chat/.partials/styles/styles.module.css` → `.composer`.
-
-## classNames в TSX
-
-```tsx
-className={classNames(
-  'mosuk-typography',
-  'group/typography',
-  styles.typography,
-  rest?.className,
-)}
-```
-
-Порядок: **mosuk-{feature}** → **group/{feature}** → **styles.\*** → **rest.className** последним.
-
-`container: {name}` — первая декларация правила в CSS-модуле того же узла, затем пустая строка. `/ inline-size` — только если ширина не от содержимого. Имя — kebab (`typography`, `chat-composer`), не camelCase класса.
-
-Маркер `group/{feature}` — на **визуальном DOM-корне** feature (не на каждый sub-part, не на headless Root). Для Base UI portal-оверлеев (drawer/dialog/popover) host = **Portal**: класс `.portal` с `container` на нём.
-
-## Skeleton и стили
-
-Feature skeleton в `src/components/` нет. Стили shimmer — `src/components/skeleton/`.
-
-## Глобальные стили
-
-- `src/index.css` — объявление layers, `@theme`, imports
-- `src/styles/` — tokens, base — **не** дублировать в module без необходимости
-- Tailwind utility-классы в TSX — допустимы для layout; визуальные токены компонента — в module + layers
-
-## Typography
-
-- `font-size` — только `var(--text-*)` (`--text-4xs` … `--text-4xl` из `src/styles/theme/tailwindcss/style.css`)
-- `line-height` — только `var(--leading-*)` (named Tailwind scale из того же theme)
-- **Запрещено:** сырой unitless (`1`, `1.45`, …); `font-size` / `line-height` через `calc(var(--spacing) * N)`  
-  Исключение: относительный scale размера контрола (`calc(var(--spacing) * 0.375 * var(--button-size, var(--button-size-prop)))` и аналоги); `line-height: 1em` только для glyph/flip-анимации (эталон — `counter`)
-
-| Token | Значение | Роль |
-| --- | --- | --- |
-| `--leading-none` | `1` | Display (`h1`) / single-line UI |
-| `--leading-tight` | `1.25` | Крупные заголовки (`h2`–`h3`), compact UI |
-| `--leading-snug` | `1.375` | Средние заголовки (`h4`–`h5`) |
-| `--leading-normal` | `1.5` | Мелкий heading (`h6`) / default UI |
-| `--leading-relaxed` | `1.625` | Body / help / captions (`p1`–`p6`) |
-| `--leading-loose` | `2` | Резерв (разреженный текст) |
-
-Правило: чем крупнее кегль — тем плотнее leading. Эталон scale — `src/components/typography/`.
-
-## Colocated feature utilities
-
-Публичные Tailwind `@utility` feature (`button-size-*`, `button-variant-*`, …) **не** класть в CSS modules и **не** в `src/styles/utilities/`.
-
-| Роль | Файл |
-| --- | --- |
-| Writer (`@utility`) | legacy: `{feature}/.partials/styles/utilities.css`; canonical: `{Feature}/styles/utilities.css` (plain CSS, не `.module.css`) |
-| Consumer (токены) | legacy: `{feature}/.partials/styles/styles.module.css`; canonical: `{Feature}/styles/styles.module.css` |
-| Агрегатор components | [`src/styles/utilities/components/styles.css`](../../src/styles/utilities/components/styles.css) |
-| Агрегатор blocks | [`src/styles/utilities/blocks/styles.css`](../../src/styles/utilities/blocks/styles.css) |
-| Агрегатор layout | [`src/styles/utilities/layout/styles.css`](../../src/styles/utilities/layout/styles.css) |
-| Кросс-feature | `src/styles/utilities/style.css` — только scrollbar / `@custom-variant`, не button/input/… |
-
-- Module только consume: `var(--*-size, …)`, `&[data-variant]` + `:where(:global(.{feature}-variant-*))` в одних правилах (без дубля токенов)
-- **Обязательно:** при создании или изменении feature `utilities.css` — `@import` в нужный агрегатор (`utilities/components`, `utilities/blocks` или `utilities/layout`) **в том же PR**. Без регистрации Tailwind не увидит `@utility`
-- Size-утилита (`{feature}-size-*`) — один раз у владельца токена (`--input-size` → `input/`, не дублировать в `textarea` / `input-group`)
-- Эталоны: legacy `src/components/button/.partials/styles/utilities.css`; canonical `src/components/TextEditor/styles/utilities.css` — оба с `@import` в `utilities/components/styles.css`
-
-## Control size scale
-
-Приоритет: **публичный CSS/Tailwind `--*-size` > явный prop `size` > CSS-дефолт на host**.
-
-| Канал | Имя | Кто пишет |
-| --- | --- | --- |
-| Публичный override | `--button-size` | `button-size-*` / `md:button-size-*`, `[--button-size:12]`, `style` потребителя, предок |
-| Prop / CSS default | `--button-size-prop` | host module = дефолт; React inline **только если** `size != null` |
-
-- Consume: `var(--*-size, var(--*-size-prop))` (эталон — `button`)
-- Host: `--*-size-prop: N` в module; **не** класть публичный `--*-size` на `:root`
-- React: без `size = DEFAULT`; `data-size` и `--*-size-prop` в `style` только при `size != null`; публичный `--*-size` из компонента не писать
-- Constants `*_DEFAULT_SIZE` — документированное число = CSS `N`, не runtime default prop
-- Предпочтительный className API: `button-size-8 md:button-size-9` (не путать с Tailwind `size-*` = width/height)
-
-## Radius
-
-- `border-radius` — только `var(--radius-*)` (`--radius-xs` … `--radius-4xl` из `src/index.css`)
-- Pill / full: `9999px` или `calc(infinity * 1px)`
-- **Запрещено:** `border-radius: calc(var(--spacing) * N)`
-
-## Запрещено
-
-- Стили вне `@layer mosuk-ui` для component modules
-- Отдельный `@layer mosuk-ui` на каждый part одного Component (`.trigger` / `.content` / …) — см. «Логические группы»
-- Hardcoded z-index вне согласованных диапазонов README
-- CSS `!important` и Tailwind important-prefix (`!flex`, `!p-4`, …) **не использовать**. Только по **явному** запросу пользователя
-- Плоские state-классы модуля (`*With*`, `*Expanded`) вместо nested `&[data-*]`
-- `font-size` / `line-height` / `border-radius` из `calc(var(--spacing) * N)` (см. Typography / Radius)
+- Variant hierarchy одинакова в light/dark (primary заметнее secondary)
+- Без `!important` и Tailwind `!…` без явного запроса
+- z-index по роли (overlay/popover/…) - как у соседа в том же слое

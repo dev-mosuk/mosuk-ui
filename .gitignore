@@ -1,5 +1,14 @@
-/node_modules
-/dist
+/node_modules/
+/packages/*/node_modules/
+/packages/*/dist/
+/docs/node_modules/
+/docs/.next/
+/docs/out/
 
 /.playground/
 /.temp/
+.DS_Store
+
+.vscode/sftp.json
+docs/.env.development
+docs/.env.production
