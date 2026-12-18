@@ -1,0 +1,12 @@
+---
+description: Релиз kit — ветка X.Y.Z, тег v*, удаление ветки после ship
+alwaysApply: true
+---
+
+# release
+
+Полный чеклист: `skills/release/SKILL.md`.
+
+- Релиз: ветка `X.Y.Z` → merge в `main` → тег `vX.Y.Z` → Publish.
+- После успешного merge и push тега **удалить** ветку `X.Y.Z` local и `origin` (`git push origin --delete X.Y.Z`, `git branch -D`).
+- Не держать релизные ветки после ship. `main` и теги `v*` не удалять.

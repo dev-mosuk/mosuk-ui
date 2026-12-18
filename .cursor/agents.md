@@ -26,3 +26,5 @@
 4. MCP при нехватке локального skill
 
 Task: всегда `model: "composer-2.5"` (`skills/subagents/SKILL.md`).
+
+Релиз kit (`X.Y.Z`, тег `v*`, удаление ветки после ship): `skills/release/SKILL.md`, `rules/release.mdc`.

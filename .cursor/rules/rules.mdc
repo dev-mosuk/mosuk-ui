@@ -18,4 +18,5 @@ alwaysApply: true
 | Next: поведение | `skills/next-workflow/SKILL.md` |
 | Next: слой (pages, shared, api…) | MCP `next-js` `get_topic` |
 | Фича kit (props/guide) | MCP `@mosuk/ui` `get_component_guide` / `get_component_docs` |
+| Релиз / тег / npm / чистка веток | `skills/release/SKILL.md` |
 | Субагенты | `skills/subagents/SKILL.md` |
