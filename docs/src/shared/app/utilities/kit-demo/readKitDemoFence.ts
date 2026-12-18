@@ -31,8 +31,8 @@ function resolveMosukUiDocsDir(): string | null {
   const candidates = [
     path.resolve(process.cwd(), '..', 'packages', 'mcp', 'dist', 'docs'),
     path.resolve(process.cwd(), 'packages', 'mcp', 'dist', 'docs'),
-    path.resolve(process.cwd(), 'node_modules', '@mosuk-ui', 'mcp', 'docs'),
-    path.resolve(process.cwd(), '..', 'node_modules', '@mosuk-ui', 'mcp', 'docs'),
+    path.resolve(process.cwd(), 'node_modules', '@@mosuk/ui', 'mcp', 'docs'),
+    path.resolve(process.cwd(), '..', 'node_modules', '@@mosuk/ui', 'mcp', 'docs'),
   ];
 
   for (const docs of candidates) {

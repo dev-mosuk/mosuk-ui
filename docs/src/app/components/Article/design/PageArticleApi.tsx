@@ -3,8 +3,8 @@ import {
 } from '@/app/components/Article/constants/PageArticleApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageArticleApi() {
   // 0. Рендер

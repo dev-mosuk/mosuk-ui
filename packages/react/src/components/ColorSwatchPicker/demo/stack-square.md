@@ -1,6 +1,6 @@
 ```tsx
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatchPicker } from 'mosuk-ui/components/ColorSwatchPicker';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatchPicker } from '@mosuk/ui/components/ColorSwatchPicker';
 
 const colors = ['#22c55e', '#eab308', '#ef4444'].map((h) => parseColor(h));
 

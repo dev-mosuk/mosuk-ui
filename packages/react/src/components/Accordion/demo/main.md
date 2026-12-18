@@ -3,7 +3,7 @@
 
 import classNames from 'classnames';
 import { ChevronRight } from 'lucide-react';
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 
 export default function Example() {
   return (

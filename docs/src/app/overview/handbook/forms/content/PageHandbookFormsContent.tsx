@@ -6,13 +6,13 @@ import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import { Code } from '@/shared/app/components/Code';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHandbookFormsContent() {
   // 0. Данные
   const fieldsetCode = dedent`
-    import { Fieldset } from 'mosuk-ui/components/Fieldset';
+    import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
     <Fieldset>
       <Fieldset.Field>
@@ -26,16 +26,16 @@ export default function PageHandbookFormsContent() {
   `;
 
   const inputCode = dedent`
-    import { Input } from 'mosuk-ui/components/Input';
-    import { Textarea } from 'mosuk-ui/components/Textarea';
+    import { Input } from '@mosuk/ui/components/Input';
+    import { Textarea } from '@mosuk/ui/components/Textarea';
 
     <Input size={8} variant="outline" placeholder="Имя" />
     <Textarea rows={4} placeholder="Комментарий" />
   `;
 
   const inputGroupCode = dedent`
-    import { InputGroup } from 'mosuk-ui/components/InputGroup';
-    import { Input } from 'mosuk-ui/components/Input';
+    import { InputGroup } from '@mosuk/ui/components/InputGroup';
+    import { Input } from '@mosuk/ui/components/Input';
 
     <InputGroup size={8}>
       <InputGroup.Prefix>+7</InputGroup.Prefix>
@@ -45,7 +45,7 @@ export default function PageHandbookFormsContent() {
   `;
 
   const hintCode = dedent`
-    import { Hint } from 'mosuk-ui/components/Hint';
+    import { Hint } from '@mosuk/ui/components/Hint';
 
     <Hint variant="red">Обязательное поле</Hint>
   `;
@@ -73,7 +73,7 @@ export default function PageHandbookFormsContent() {
             Fieldset
           </Typography>
           <Typography variant='tertiary' type='p2'>
-            Import: {`mosuk-ui/components/Fieldset`}. Связывает label, control и
+            Import: {`@mosuk/ui/components/Fieldset`}. Связывает label, control и
             hint. Используйте слоты из доки, не плоский {`div`} + ручной{' '}
             {`htmlFor`}, если compound уже покрывает сценарий.
           </Typography>

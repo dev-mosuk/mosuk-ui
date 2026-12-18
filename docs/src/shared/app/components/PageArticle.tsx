@@ -4,8 +4,8 @@ import { Article } from '@/shared/app/components/Article';
 import useMenuNeighbors from '@/shared/app/hooks/menu-neighbors/hook';
 import classNames from 'classnames';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Button } from '@mosuk/ui/components/Button';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 

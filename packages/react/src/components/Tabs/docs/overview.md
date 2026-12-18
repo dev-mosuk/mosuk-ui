@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/tabs`.
+Устаревший путь (deprecated): `@mosuk/ui/components/tabs`.
 
 ## Когда использовать
 
@@ -44,8 +44,8 @@ import { Tabs } from 'mosuk-ui/components/Tabs';
 
 ```tsx
 import classNames from 'classnames';
-import { Tabs } from 'mosuk-ui/components/Tabs';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Tabs } from '@mosuk/ui/components/Tabs';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function SettingsTabs() {
   return (
@@ -79,7 +79,7 @@ export default function SettingsTabs() {
 
 ```tsx
 import { useState } from 'react';
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 
 export default function Controlled() {
   const [value, setValue] = useState<string | null>('one');
@@ -102,7 +102,7 @@ export default function Controlled() {
 ### Вертикальные вкладки
 
 ```tsx
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 
 export default function Vertical() {
   return (
@@ -124,7 +124,7 @@ export default function Vertical() {
 ### Separator и disabled
 
 ```tsx
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 
 export default function WithSeparator() {
   return (
@@ -148,7 +148,7 @@ export default function WithSeparator() {
 ### Вариант tertiary + контент secondary
 
 ```tsx
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 
 export default function Variants() {
   return (

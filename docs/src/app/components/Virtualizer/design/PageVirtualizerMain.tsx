@@ -1,15 +1,15 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 import {
   TableLayout,
   Virtualizer,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 
 type PageVirtualizerMainProps = {
   code: string;

@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
+import { ChartLegend } from '@mosuk/ui/components/ChartLegend';
 ```
 
 ## Анатомия

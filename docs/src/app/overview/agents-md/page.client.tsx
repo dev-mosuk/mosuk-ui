@@ -6,12 +6,12 @@ export default function PageAgentsMdClient() {
   return (
     <AgentsDocPage
       title='AGENTS.md'
-      description='Контракт пакета. Source of truth — mosuk-ui/AGENTS.md в npm; docs-сайт только читает его.'
+      description='Контракт пакета. Source of truth — @mosuk/ui/AGENTS.md в npm; docs-сайт только читает его.'
       sections={[
         {
           id: 'where',
           heading: 'Где лежит',
-          body: 'Source: packages/react/AGENTS.md. После install: node_modules/mosuk-ui/AGENTS.md. Не путать с .cursor/agents.md (только разработка кита).',
+          body: 'Source: packages/react/AGENTS.md. После install: node_modules/@mosuk/ui/AGENTS.md. Не путать с .cursor/agents.md (только разработка кита).',
         },
         {
           id: 'mcp',

@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageTabsVariantConstants } from '@/app/components/Tabs/constants/PageTabsVariant.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageTabsVariant() {

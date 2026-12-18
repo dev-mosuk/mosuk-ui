@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from '@mosuk/ui/components/NavigationMenu';
 
 export default function PageNavigationMenuVariant() {
   // 0. Рендер

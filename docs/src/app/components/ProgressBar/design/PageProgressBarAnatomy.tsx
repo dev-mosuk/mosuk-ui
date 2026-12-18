@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function PageProgressBarAnatomy() {
   // 0. Рендер

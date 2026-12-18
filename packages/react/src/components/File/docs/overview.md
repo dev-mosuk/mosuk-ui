@@ -1,11 +1,11 @@
 # File
 
-Импорт: `mosuk-ui/components/File`
+Импорт: `@mosuk/ui/components/File`
 
-Legacy (deprecated): `mosuk-ui/components/file` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/file` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 ```
 
 ## Когда использовать
@@ -15,7 +15,7 @@ import { File } from 'mosuk-ui/components/File';
 ## Anatomy
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 <File name='doc' extension='pdf' size={40} variant='secondary'>
   <File.View src='/preview.png' />
@@ -29,7 +29,7 @@ import { File } from 'mosuk-ui/components/File';
 ## Usage
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function AvatarFile() {
   return (
@@ -47,7 +47,7 @@ export default function AvatarFile() {
 ### Только иконка расширения
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function Example() {
   return (
@@ -61,7 +61,7 @@ export default function Example() {
 ### Ghost без заливки
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function Example() {
   return (
@@ -75,7 +75,7 @@ export default function Example() {
 ### Shimmer и press
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function Example() {
   return (
@@ -90,7 +90,7 @@ export default function Example() {
 ### isDisabled
 
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function Example() {
   return (
@@ -205,7 +205,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function Example() {
   return (

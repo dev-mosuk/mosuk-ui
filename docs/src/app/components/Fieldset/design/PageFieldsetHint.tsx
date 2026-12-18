@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 export default function PageFieldsetHint() {
   // 0. Рендер

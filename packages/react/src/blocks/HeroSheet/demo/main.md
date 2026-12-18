@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 import type { CSSProperties } from 'react';
 
 const sheetRadius =

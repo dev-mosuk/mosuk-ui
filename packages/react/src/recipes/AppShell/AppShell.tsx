@@ -1,9 +1,9 @@
 'use client';
 
-import { Button } from 'mosuk-ui/components/Button';
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
-import { Typography } from 'mosuk-ui/components/Typography';
-import { Resizable, usePanelRef } from 'mosuk-ui/layout/Resizable';
+import { Button } from '@mosuk/ui/components/Button';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
+import { Typography } from '@mosuk/ui/components/Typography';
+import { Resizable, usePanelRef } from '@mosuk/ui/layout/Resizable';
 import classNames from 'classnames';
 import { PanelLeftClose, PanelLeftOpen } from 'lucide-react';
 import { useState } from 'react';
@@ -24,7 +24,7 @@ const NAV_ITEMS = [
 ];
 
 /**
- * Recipe (not a public mosuk-ui export): Resizable + Button + ScrollShadow app shell.
+ * Recipe (not a public @mosuk/ui export): Resizable + Button + ScrollShadow app shell.
  * Collapse the left nav with the header button; drag handles resize panes.
  */
 export function AppShell() {

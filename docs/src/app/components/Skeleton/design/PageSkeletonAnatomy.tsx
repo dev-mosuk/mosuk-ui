@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function PageSkeletonAnatomy() {
   // 0. Рендер

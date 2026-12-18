@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 
 export default function PageSegmentAnatomy() {
   // 0. Рендер

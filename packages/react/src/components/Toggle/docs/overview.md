@@ -2,8 +2,8 @@
 
 Переключатель представления или режима: сегмент с подвижным indicator на Base UI Tabs. Каждый пункт — `Toggle.Button` (внутри `Button`), позиция подложки — `Toggle.Indicator`.
 
-Импорт: `import { Toggle } from 'mosuk-ui/components/Toggle';`  
-Legacy (deprecated): `mosuk-ui/components/toggle`.
+Импорт: `import { Toggle } from '@mosuk/ui/components/Toggle';`  
+Legacy (deprecated): `@mosuk/ui/components/toggle`.
 
 ## Когда использовать
 
@@ -30,7 +30,7 @@ Legacy (deprecated): `mosuk-ui/components/toggle`.
 'use client';
 
 import { LayoutGrid, List } from 'lucide-react';
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 import { useState } from 'react';
 
 export default function ViewToggle() {
@@ -61,7 +61,7 @@ export default function ViewToggle() {
 ### Вертикальный список опций
 
 ```tsx
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 
 export function VerticalToggle() {
   return (
@@ -77,7 +77,7 @@ export function VerticalToggle() {
 ### Вариант `outline`
 
 ```tsx
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 
 export function OutlineToggle() {
   return (
@@ -93,7 +93,7 @@ export function OutlineToggle() {
 ### Размер кнопок через `size` на корне
 
 ```tsx
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 
 export function CompactToggle() {
   return (

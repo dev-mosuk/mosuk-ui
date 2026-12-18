@@ -6,9 +6,9 @@ import { Npm } from '@/shared/app/components/icons/Npm';
 import useTheme from '@/shared/app/hooks/theme/hook';
 import classNames from 'classnames';
 import { Moon, Sun } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
-import { useScreenSize } from 'mosuk-ui/hooks/ScreenSize';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
+import { useScreenSize } from '@mosuk/ui/hooks/ScreenSize';
 import Link from 'next/link';
 import { HTMLAttributes, useEffect, useState } from 'react';
 
@@ -48,7 +48,7 @@ export function HeaderDesktop({
       <ButtonGroup size={8} variant={'secondary'} isDetached={true}>
         <Button
           as={Link}
-          href='https://www.npmjs.com/package/mosuk-ui'
+          href='https://www.npmjs.com/package/@mosuk/ui'
           target='_blank'
         >
           <Npm className={classNames('text-red-500')} />

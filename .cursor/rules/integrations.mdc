@@ -21,11 +21,11 @@ Architecture: [architecture.mdc](./architecture.mdc)
 
 | Что | Путь (legacy) | Новый greenfield | Публичный path (legacy) |
 | --- | ---- | -------------- | ------------------------ |
-| Yandex Maps UI | `blocks/yandex-map/` | `blocks/YandexMap/` | `mosuk-ui/blocks/yandex-map` |
-| Yandex Maps SDK | `providers/yandex-map/` | — (hyphenated) | `mosuk-ui/providers/yandex-map` |
-| Yandex Metrika SDK | `providers/yandex-metrika/` | — | `mosuk-ui/providers/yandex-metrika` |
-| T-Bank Terminal UI | `components/tbank-terminal/` | `components/TbankTerminal/` | `mosuk-ui/components/tbank-terminal` |
-| T-Bank SDK | `providers/tbank/` | — | `mosuk-ui/providers/tbank` |
+| Yandex Maps UI | `blocks/yandex-map/` | `blocks/YandexMap/` | `@mosuk/ui/blocks/yandex-map` |
+| Yandex Maps SDK | `providers/yandex-map/` | — (hyphenated) | `@mosuk/ui/providers/yandex-map` |
+| Yandex Metrika SDK | `providers/yandex-metrika/` | — | `@mosuk/ui/providers/yandex-metrika` |
+| T-Bank Terminal UI | `components/tbank-terminal/` | `components/TbankTerminal/` | `@mosuk/ui/components/tbank-terminal` |
+| T-Bank SDK | `providers/tbank/` | — | `@mosuk/ui/providers/tbank` |
 
 ## Layout
 

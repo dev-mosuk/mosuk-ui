@@ -2,7 +2,7 @@
 'use client';
 
 import { Check } from 'lucide-react';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 
 export default function Example() {
   return (

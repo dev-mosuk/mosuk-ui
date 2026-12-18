@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/empty`.
+Устаревший путь (deprecated): `@mosuk/ui/components/empty`.
 
 ## Когда использовать
 
@@ -34,7 +34,7 @@ import { Empty } from 'mosuk-ui/components/Empty';
 
 ```tsx
 import { Inbox } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 
 export default function NoItems({ onCreate }: { onCreate: () => void }) {
   return (
@@ -60,7 +60,7 @@ export default function NoItems({ onCreate }: { onCreate: () => void }) {
 
 ```tsx
 import { Search } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 
 export default function NoResults() {
   return (
@@ -78,7 +78,7 @@ export default function NoResults() {
 
 ```tsx
 import { FolderOpen } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 
 export default function FolderEmpty() {
   return (
@@ -103,7 +103,7 @@ export default function FolderEmpty() {
 
 ```tsx
 import { WifiOff } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 
 export default function Offline({ onRetry }: { onRetry: () => void }) {
   return (
@@ -126,7 +126,7 @@ export default function Offline({ onRetry }: { onRetry: () => void }) {
 ### Полиморфный корень
 
 ```tsx
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 
 export default function AsArticle() {
   return (

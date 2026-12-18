@@ -39,7 +39,7 @@ Exports → `.cursor/rules/exports.mdc`
 
 Legacy kebab + `.partials/` — только существующие blocks; не создавать новые.
 
-Импорты везде `@/`. Публичный API — `{Feature}/index.ts` → `mosuk-ui/blocks/{Feature}` (legacy: `mosuk-ui/blocks/hero-sheet`).
+Импорты везде `@/`. Публичный API — `{Feature}/index.ts` → `@mosuk/ui/blocks/{Feature}` (legacy: `@mosuk/ui/blocks/hero-sheet`).
 
 ## Идиома
 

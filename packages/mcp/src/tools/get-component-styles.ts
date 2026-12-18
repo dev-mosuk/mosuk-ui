@@ -27,7 +27,7 @@ export function registerGetComponentStyles(server: McpServer): void {
     {
       title: 'Get component styles',
       description:
-        'styles.module.css and utilities.css for a mosuk-ui feature (real CSS variables and data-*).',
+        'styles.module.css and utilities.css for a @mosuk/ui feature (real CSS variables and data-*).',
       inputSchema: {
         kind: z.enum(catalogKinds),
         slug: z.string().describe('Hyphenated feature slug, e.g. button'),

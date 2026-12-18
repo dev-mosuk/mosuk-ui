@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { X } from 'lucide-react';
-import { Drawer } from 'mosuk-ui/components/Drawer';
+import { Drawer } from '@mosuk/ui/components/Drawer';
 
 type PageDrawerMainProps = {
   code: string;

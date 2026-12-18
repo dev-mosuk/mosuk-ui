@@ -40,10 +40,11 @@ jobs:
           test "$KIT_VERSION" = "$TAG"
           test "$MCP_VERSION" = "$TAG"
 
-      - name: Publish mosuk-ui
+      - name: Publish @mosuk/ui
         working-directory: packages/react/dist
         run: npm publish --access public --provenance
 
       - name: Publish @mosuk/ui-mcp
         working-directory: packages/mcp/dist
         run: npm publish --access public --provenance
+

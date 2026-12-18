@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Публичная block-точка для T-Bank: реэкспорт `TBankProvider` для docs/MCP. Runtime — `mosuk-ui/providers/Tbank`.
+Публичная block-точка для T-Bank: реэкспорт `TBankProvider` для docs/MCP. Runtime — `@mosuk/ui/providers/Tbank`.
 
 ## Import
 
 ```ts
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 ```
 
 Дока: `dist/docs/blocks/TBankTerminal.md`.
@@ -15,7 +15,7 @@ import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
 ## Анатомия
 
 ```tsx
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 <TBankTerminal>{children}</TBankTerminal>
 ```
@@ -35,7 +35,7 @@ Children — платёжный flow UI; не задавайте vendor CSS vars
 ```tsx
 'use client';
 
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 export function Checkout({ children }: { children: React.ReactNode }) {
   return <TBankTerminal>{children}</TBankTerminal>;

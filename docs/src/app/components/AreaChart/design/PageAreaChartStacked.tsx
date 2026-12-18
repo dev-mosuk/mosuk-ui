@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 import { PageAreaChartDataConstants } from '@/app/components/AreaChart/constants/PageAreaChartData.constant';
 
 export default function PageAreaChartStacked() {

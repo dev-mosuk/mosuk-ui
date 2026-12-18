@@ -3,10 +3,10 @@
 Линейный график для непрерывных трендов и сравнения серий без заливки под кривой. Слоты осей, сетки и `Line` совместимы по смыслу с AreaChart, но визуал курсора и active dot настроен под линии.
 
 ```tsx
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/line-chart`.
+Legacy (deprecated): `@mosuk/ui/components/line-chart`.
 
 ## Когда использовать
 
@@ -45,7 +45,7 @@ Legacy (deprecated): `mosuk-ui/components/line-chart`.
 ```tsx
 'use client';
 
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 
 const LATENCY_MS = [
   { hour: '08', p95: 55 },
@@ -192,13 +192,13 @@ export default function Latency() {
 Узкие KPI-виджеты: `margin={{ top: 4, right: 4, bottom: 0, left: 0 }}` и `YAxis isHidden`. Длинные подписи X — `XAxis interval={0}` angle Recharts или сокращайте labels в data.
 ## Типичные ошибки интеграции (LineChart)
 
-- Импорт только из `mosuk-ui/components/LineChart` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/LineChart` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/LineChart/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/LineChart/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Reference: слоты LineChart
 

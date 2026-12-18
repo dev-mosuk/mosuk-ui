@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import PageCalendarShell from '@/app/components/Calendar/design/PageCalendarShell';
 import classNames from 'classnames';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 type PageCalendarMainProps = {
   code: string;

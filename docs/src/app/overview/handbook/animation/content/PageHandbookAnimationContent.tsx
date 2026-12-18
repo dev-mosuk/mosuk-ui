@@ -6,13 +6,13 @@ import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import { Code } from '@/shared/app/components/Code';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHandbookAnimationContent() {
   // 0. Данные
   const pressCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     <Button variant="primary" size={8} press="scale">
       Сохранить
@@ -26,7 +26,7 @@ export default function PageHandbookAnimationContent() {
   `;
 
   const animationCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     <Button variant="primary" size={8} isLoading animation="shimmer">
       Загрузка

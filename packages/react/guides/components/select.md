@@ -7,8 +7,8 @@
 ## Import
 
 ```ts
-import { Select } from 'mosuk-ui/components/Select';
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 ```
 
 ## Анатомия

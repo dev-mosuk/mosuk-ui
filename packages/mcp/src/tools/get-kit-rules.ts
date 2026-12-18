@@ -15,7 +15,7 @@ export function registerGetKitRules(server: McpServer): void {
     {
       title: 'Get kit rules',
       description:
-        'mosuk-ui contract: imports, is*/has*/can* props, providers, composition. Not Next.js project structure.',
+        '@mosuk/ui contract: imports, is*/has*/can* props, providers, composition. Not Next.js project structure.',
       inputSchema: {
         topic: z
           .enum(kitRuleTopics)

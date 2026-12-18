@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 ```
 
 ## Анатомия

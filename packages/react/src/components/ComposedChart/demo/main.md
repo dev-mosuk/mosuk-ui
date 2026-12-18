@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 
 const MIXED = [
   { day: 'Mon', orders: 120, revenue: 2400, target: 2600 },

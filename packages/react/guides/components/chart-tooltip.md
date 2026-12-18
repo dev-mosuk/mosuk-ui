@@ -7,7 +7,7 @@ UI tooltip для charts: compound Header/Item/Indicator/Label/Value + авто 
 ## Import
 
 ```ts
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from '@mosuk/ui/components/ChartTooltip';
 ```
 
 ## Анатомия

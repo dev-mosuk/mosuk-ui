@@ -3,12 +3,12 @@
 import { Article } from '@/shared/app/components/Article';
 import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
-import { Button } from 'mosuk-ui/components/Button';
-import { Toast } from 'mosuk-ui/components/Toast';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { Toast } from '@mosuk/ui/components/Toast';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export default function PageMainStack() {
   // 0. Рендер
@@ -150,7 +150,7 @@ function PageMainStackPreview() {
     toastsService.custom(
       <Toast>
         <span className={classNames('text-sm', 'font-light')}>
-          Toast из mosuk-ui/services/toasts
+          Toast из @mosuk/ui/services/toasts
         </span>
       </Toast>,
     );

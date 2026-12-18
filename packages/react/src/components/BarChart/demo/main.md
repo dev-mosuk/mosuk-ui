@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 
 const SALES_BY_MONTH = [
   { month: 'Jan', sales: 186 },

@@ -1,7 +1,7 @@
 'use client';
 
 import { PageArticle } from '@/shared/app/components/PageArticle';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageResizableArticle() {
   // 0. Рендер
@@ -14,7 +14,7 @@ export default function PageResizableArticle() {
 
       <Typography variant='tertiary' type='p3'>
         isDisabled на корне, панели и ручке мапится на disabled. Импорт:
-        mosuk-ui/layout/resizable.
+        @mosuk/ui/layout/resizable.
       </Typography>
     </PageArticle>
   );

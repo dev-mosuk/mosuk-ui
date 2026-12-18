@@ -3,10 +3,10 @@
 import { Article } from '@/shared/app/components/Article';
 import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export default function PageMainTreeShake() {
   // 0. Рендер
@@ -16,7 +16,7 @@ export default function PageMainTreeShake() {
         <Typography type='h4' id='tree-shake' className='scroll-mt-14'>Tree-shaking</Typography>
 
         <Typography variant='tertiary' type='p2'>
-          У пакета нет JS-входа вида import из корня mosuk-ui. Корень отдаёт
+          У пакета нет JS-входа вида import из корня @mosuk/ui. Корень отдаёт
           только стили. Каждый контрол импортируется своим путём, например{' '}
           <Link
             href='/components/button'
@@ -28,7 +28,7 @@ export default function PageMainTreeShake() {
           >
             Button
           </Link>{' '}
-          из mosuk-ui/components/button В бандл попадает только то, что вы
+          из @mosuk/ui/components/button В бандл попадает только то, что вы
           вызвали. Как поставить пакет - в{' '}
           <Link
             href='/overview/quick-start'

@@ -2,8 +2,8 @@
 
 import useSidebarToc from '@/shared/app/hooks/sidebar-toc/hook';
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Button } from '@mosuk/ui/components/Button';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 import type { HTMLAttributes } from 'react';
 

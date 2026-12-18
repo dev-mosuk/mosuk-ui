@@ -1,8 +1,8 @@
 'use client';
 
-import { Code } from 'mosuk-ui/components/Code';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Code } from '@mosuk/ui/components/Code';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHeroSheetStyling() {
   const vars = `--hero-sheet-progress

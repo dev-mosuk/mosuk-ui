@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 import { PageRadialChartDataConstants } from '@/app/components/RadialChart/constants/PageRadialChartData.constant';
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
+import { ChartLegend } from '@mosuk/ui/components/ChartLegend';
 
 export default function PageRadialChartWithLegend() {
   // 0. Рендер

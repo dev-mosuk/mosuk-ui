@@ -9,7 +9,7 @@
     "nest-js": {
       "url": "https://mcp.mosuk.ru/nest-js"
     },
-    "mosuk-ui": { 
+    "@mosuk/ui": { 
       "url": "https://mcp.mosuk.ru/mosuk-ui"
     }
   }

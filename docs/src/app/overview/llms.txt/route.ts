@@ -6,7 +6,7 @@ export const dynamic = 'force-dynamic';
 export async function GET() {
   const body =
     readKitDocsFile('llms.txt') ??
-    '# mosuk-ui\n\nRun npm run build in mosuk-ui to generate dist/docs/llms.txt.\n';
+    '# @mosuk/ui\n\nRun npm run build in @mosuk/ui to generate dist/docs/llms.txt.\n';
 
   return new Response(body, {
     headers: {

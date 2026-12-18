@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 ```
 
 ## Анатомия

@@ -1,9 +1,9 @@
 # Separator
 
-Импорт: `mosuk-ui/components/Separator`
+Импорт: `@mosuk/ui/components/Separator`
 
 ```tsx
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 ```
 
 ## Когда использовать
@@ -13,7 +13,7 @@ import { Separator } from 'mosuk-ui/components/Separator';
 ## Anatomy
 
 ```tsx
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 
 <Separator orientation="horizontal" variant="primary" />
 ```

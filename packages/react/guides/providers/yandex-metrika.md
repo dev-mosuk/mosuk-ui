@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 ```
 
 Дока: `dist/docs/providers/YandexMetrika.md`.
@@ -15,7 +15,7 @@ import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
 ## Анатомия
 
 ```tsx
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 <YandexMetrikaProvider counterId={Number(process.env.NEXT_PUBLIC_METRIKA_ID)}>
   {children}
@@ -37,7 +37,7 @@ Provider не рендерит UI; children без изменений. Не об
 ```tsx
 'use client';
 
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 export function AnalyticsRoot({ children }: { children: React.ReactNode }) {
   return (

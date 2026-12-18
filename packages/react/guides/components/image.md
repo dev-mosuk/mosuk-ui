@@ -7,7 +7,7 @@ Image.Loader/View/Fallback. size, variant на host.
 ## Import
 
 ```ts
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 ```
 
 ## Как собрать (агент)

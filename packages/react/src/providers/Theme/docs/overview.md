@@ -1,12 +1,12 @@
 # ThemeProvider
 
-Import: `mosuk-ui/providers/Theme`
+Import: `@mosuk/ui/providers/Theme`
 
-Legacy (deprecated): `mosuk-ui/providers/theme` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/providers/theme` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
-import { useTheme } from 'mosuk-ui/hooks/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
 ```
 
 ## Когда использовать
@@ -21,12 +21,12 @@ import { useTheme } from 'mosuk-ui/hooks/Theme';
 
 1. Подключите `ThemeProvider` как можно выше в клиентском дереве (часто корневой layout с `'use client'` или обёртка).
 2. Передайте `defaultTheme` и при необходимости `storageKey`.
-3. В потомках используйте `useTheme` из `mosuk-ui/hooks/Theme` — не импортируйте внутренний `ThemeContext`.
+3. В потомках используйте `useTheme` из `@mosuk/ui/hooks/Theme` — не импортируйте внутренний `ThemeContext`.
 
 ```tsx
 'use client';
 
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
 
 export function Providers({ children }: { children: React.ReactNode }) {
   return (
@@ -50,7 +50,7 @@ Enum `Theme` реэкспортируется из пакета провайде
 ```tsx
 'use client';
 
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
 
 export function ClientProviders({ children }: { children: React.ReactNode }) {
   return (
@@ -64,7 +64,7 @@ export function ClientProviders({ children }: { children: React.ReactNode }) {
 ### Фиксированная тема без storage
 
 ```tsx
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
 
 export function DarkOnlyShell({ children }: { children: React.ReactNode }) {
   return <ThemeProvider defaultTheme={Theme.Dark}>{children}</ThemeProvider>;
@@ -76,7 +76,7 @@ export function DarkOnlyShell({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { useTheme } from 'mosuk-ui/hooks/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
 
 export function CurrentThemeLabel() {
   const { theme } = useTheme();
@@ -149,7 +149,7 @@ import { ThemeContext } from '@/providers/Theme/contexts/Theme.context';
 ### Хорошо
 
 ```tsx
-import { useTheme } from 'mosuk-ui/hooks/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
 ```
 
 ### Плохо: хранить тему только в React state без провайдера kit

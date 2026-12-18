@@ -1,11 +1,11 @@
 # Fieldset
 
-Импорт: `mosuk-ui/components/Fieldset`
+Импорт: `@mosuk/ui/components/Fieldset`
 
-Legacy (deprecated): `mosuk-ui/components/fieldset` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/fieldset` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 ```
 
 ## Когда использовать
@@ -15,7 +15,7 @@ import { Fieldset } from 'mosuk-ui/components/Fieldset';
 ## Anatomy
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 <Fieldset>
   <Fieldset.Field>
@@ -33,7 +33,7 @@ import { Fieldset } from 'mosuk-ui/components/Fieldset';
 ```tsx
 'use client';
 
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 export default function EmailField() {
   return (
@@ -53,7 +53,7 @@ export default function EmailField() {
 ### Ошибка validation
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 export default function Example() {
   return (
@@ -71,7 +71,7 @@ export default function Example() {
 ### Несколько полей
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 export default function Example() {
   return (
@@ -92,7 +92,7 @@ export default function Example() {
 ### isDisabled на группе
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 export default function Example() {
   return (
@@ -109,8 +109,8 @@ export default function Example() {
 ### Кастомный контрол через as на Input
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 
 export default function Example() {
   return (

@@ -1,18 +1,18 @@
 # StorageCookieService
 
-Import: `mosuk-ui/services/StorageCookie`
+Import: `@mosuk/ui/services/StorageCookie`
 
-Legacy (deprecated): `mosuk-ui/services/storage-cookie` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/services/storage-cookie` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { StorageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { StorageCookieService } from '@mosuk/ui/services/StorageCookie';
 ```
 
 ## Когда использовать
 
 - Императивная запись/чтение JSON в cookie на клиенте (middleware, утилиты, обработчики).
 - Нужен singleton с методами `create`, `read`, `update`, `delete`.
-- React-компонентам удобнее `useStorageCookie` из `mosuk-ui/hooks/StorageCookie`.
+- React-компонентам удобнее `useStorageCookie` из `@mosuk/ui/hooks/StorageCookie`.
 
 ## Как подключить
 
@@ -21,7 +21,7 @@ import { StorageCookieService } from 'mosuk-ui/services/StorageCookie';
 3. Не импортируйте файлы `@/services/StorageCookie/service` напрямую.
 
 ```tsx
-import { StorageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { StorageCookieService } from '@mosuk/ui/services/StorageCookie';
 
 const storage = StorageCookieService.getInstance();
 
@@ -39,7 +39,7 @@ export function setFeatureFlag(enabled: boolean) {
 ### Чтение при старте клиента
 
 ```tsx
-import { StorageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { StorageCookieService } from '@mosuk/ui/services/StorageCookie';
 
 const storage = StorageCookieService.getInstance();
 
@@ -51,7 +51,7 @@ export function readThemeCookie(): 'light' | 'dark' | null {
 ### Обновление с secure
 
 ```tsx
-import { StorageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { StorageCookieService } from '@mosuk/ui/services/StorageCookie';
 
 const storage = StorageCookieService.getInstance();
 
@@ -63,7 +63,7 @@ export function patchSession(partial: { userId?: string }) {
 ### Удаление
 
 ```tsx
-import { StorageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { StorageCookieService } from '@mosuk/ui/services/StorageCookie';
 
 const storage = StorageCookieService.getInstance();
 

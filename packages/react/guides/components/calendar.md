@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 ```
 
 ## Анатомия

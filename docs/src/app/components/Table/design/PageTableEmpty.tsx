@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Inbox } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
-import { Table } from 'mosuk-ui/components/Table';
+import { Empty } from '@mosuk/ui/components/Empty';
+import { Table } from '@mosuk/ui/components/Table';
 
 export default function PageTableEmpty() {
   // 0. Рендер

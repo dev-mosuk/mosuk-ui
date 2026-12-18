@@ -1,9 +1,9 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
 import { X } from 'lucide-react';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 
 export default function PageMultiSelectAnatomy() {
   // 0. Рендер

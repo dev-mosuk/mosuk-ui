@@ -5,16 +5,16 @@ import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
 import dedent from 'dedent';
 import { Plus } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Button } from '@mosuk/ui/components/Button';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageQuickStartButton() {
   // 0. Данные
   const code = dedent`
     import { Plus } from 'lucide-react';
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     <Button variant='primary' size={8}>
       <Plus strokeWidth={2} />

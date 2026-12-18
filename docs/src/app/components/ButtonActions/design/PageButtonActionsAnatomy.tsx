@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export default function PageButtonActionsAnatomy() {
   // 0. Рендер

@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 
 const STACK_LINE = [
   { q: 'Q1', a: 30, b: 20, rate: 72 },

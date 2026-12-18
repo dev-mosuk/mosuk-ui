@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Phone, Store, Truck } from 'lucide-react';
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 import { useState } from 'react';
 
 type PageSegmentMainProps = {

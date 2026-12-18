@@ -1,11 +1,11 @@
 # MultiSelect
 
-Импорт: `mosuk-ui/components/MultiSelect`
+Импорт: `@mosuk/ui/components/MultiSelect`
 
-Legacy (deprecated): `mosuk-ui/components/multi-select`.
+Legacy (deprecated): `@mosuk/ui/components/multi-select`.
 
 ```tsx
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 ```
 
 ## Когда использовать
@@ -18,8 +18,8 @@ import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
 ## Anatomy
 
 ```tsx
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 
 <MultiSelect>
   <MultiSelect.Open>
@@ -50,8 +50,8 @@ import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 import { useState } from 'react';
 
 const options = [
@@ -100,8 +100,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 import { useState } from 'react';
 
 export default function Example() {
@@ -140,8 +140,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 
 export default function Example() {
   return (
@@ -164,8 +164,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 
 export default function Example() {
   return (

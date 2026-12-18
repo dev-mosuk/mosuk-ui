@@ -1,11 +1,11 @@
 # YandexMetrikaProvider
 
-Import: `mosuk-ui/providers/YandexMetrika`
+Import: `@mosuk/ui/providers/YandexMetrika`
 
-Legacy (deprecated): `mosuk-ui/providers/yandex-metrika` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/providers/yandex-metrika` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 ```
 
 ## Когда использовать
@@ -23,7 +23,7 @@ import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
 ```tsx
 'use client';
 
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 export function AnalyticsShell({ children }: { children: React.ReactNode }) {
   return (
@@ -45,7 +45,7 @@ export function AnalyticsShell({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 export function RootProviders({ children }: { children: React.ReactNode }) {
   const ymId = process.env.NEXT_PUBLIC_YM_ID;
@@ -61,7 +61,7 @@ export function RootProviders({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 export function MetrikaWithWebvisor({ children }: { children: React.ReactNode }) {
   return (

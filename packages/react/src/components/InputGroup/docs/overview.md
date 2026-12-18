@@ -1,11 +1,11 @@
 # InputGroup
 
-Импорт: `mosuk-ui/components/InputGroup`
+Импорт: `@mosuk/ui/components/InputGroup`
 
-Legacy (deprecated): `mosuk-ui/components/input-group` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/input-group` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
 ```
 
 ## Когда использовать
@@ -15,8 +15,8 @@ import { InputGroup } from 'mosuk-ui/components/InputGroup';
 ## Anatomy
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 
 <InputGroup>
   <InputGroup.Prefix>...</InputGroup.Prefix>
@@ -30,8 +30,8 @@ import { Input } from 'mosuk-ui/components/Input';
 ## Usage
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 import { Search } from 'lucide-react';
 
 export default function SearchRow() {
@@ -51,8 +51,8 @@ export default function SearchRow() {
 ### Префикс-иконка
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 import { Mail } from 'lucide-react';
 
 export default function Example() {
@@ -68,8 +68,8 @@ export default function Example() {
 ### Постфикс «₽»
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (
@@ -84,8 +84,8 @@ export default function Example() {
 ### Disabled на группе
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (
@@ -99,8 +99,8 @@ export default function Example() {
 ### Prefix + Postfix
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (
@@ -180,8 +180,8 @@ Prefix/postfix должны быть декоративными или дубл�
 ### Размеры secondary + search
 
 ```tsx
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (
@@ -199,9 +199,9 @@ export default function Example() {
 ### Совместно с Fieldset
 
 ```tsx
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Input } from 'mosuk-ui/components/Input';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (

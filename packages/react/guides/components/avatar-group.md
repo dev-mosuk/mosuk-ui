@@ -7,7 +7,7 @@ Avatar children; max + AvatarGroup.Count. overlap clip|ring.
 ## Import
 
 ```ts
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 ```
 
 ## Как собрать (агент)

@@ -21,7 +21,7 @@ export function registerGetDocs(server: McpServer): void {
     {
       title: 'Get docs',
       description:
-        'AGENTS.md, DESIGN.md, COMPOSITION.md, llms*.txt, feature markdown, or recipes from the installed mosuk-ui package.',
+        'AGENTS.md, DESIGN.md, COMPOSITION.md, llms*.txt, feature markdown, or recipes from the installed @mosuk/ui package.',
       inputSchema: {
         path: z
           .string()
@@ -38,7 +38,7 @@ export function registerGetDocs(server: McpServer): void {
         normalized.startsWith('overview/')
       ) {
         return mcpError({
-          error: 'App structure is not served by mosuk-ui.',
+          error: 'App structure is not served by @mosuk/ui.',
           next: 'Page folders and screen classNames are the next-js MCP.',
         });
       }

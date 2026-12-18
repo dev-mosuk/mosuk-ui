@@ -1,5 +1,5 @@
 import type { PageCalendarShellProps } from '@/app/components/Calendar/design/PageCalendarShell.interface';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 export default function PageCalendarShell({
   withYearPicker = false,

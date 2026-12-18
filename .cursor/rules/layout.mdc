@@ -36,7 +36,7 @@ Role tree — [architecture.mdc](./architecture.mdc) § Feature layout (этал
 └── …
 ```
 
-Импорты везде `@/` (например `@/layout/Resizable/Resizable`). Публичный API — `mosuk-ui/layout/{Feature}` (legacy: `mosuk-ui/layout/resizable`).
+Импорты везде `@/` (например `@/layout/Resizable/Resizable`). Публичный API — `@mosuk/ui/layout/{Feature}` (legacy: `@mosuk/ui/layout/resizable`).
 
 ## Идиома
 

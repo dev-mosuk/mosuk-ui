@@ -2,8 +2,8 @@
 
 Кнопка запускает одно действие: submit формы, подтверждение шага, CTA вроде «В корзину». Host уже задаёт типографику, gap и размер иконки.
 
-Импорт: `import { Button } from 'mosuk-ui/components/Button';`  
-Legacy (deprecated): `mosuk-ui/components/button`.
+Импорт: `import { Button } from '@mosuk/ui/components/Button';`  
+Legacy (deprecated): `@mosuk/ui/components/button`.
 
 ## Когда использовать
 
@@ -27,7 +27,7 @@ Legacy (deprecated): `mosuk-ui/components/button`.
 
 ```tsx
 import { Plus } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function AddItem({ onAdd }: { onAdd: () => void }) {
   return (
@@ -44,7 +44,7 @@ export function AddItem({ onAdd }: { onAdd: () => void }) {
 ### Варианты оформления
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function VariantRow() {
   return (
@@ -61,7 +61,7 @@ export function VariantRow() {
 
 ```tsx
 import { Settings } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function IconOnly() {
   return (
@@ -75,7 +75,7 @@ export function IconOnly() {
 ### Загрузка и блокировка
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function Saving({ isSaving }: { isSaving: boolean }) {
   return (

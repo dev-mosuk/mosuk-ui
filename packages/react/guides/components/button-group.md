@@ -3,10 +3,10 @@
 ## Import
 
 ```ts
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/button-group`.
+Legacy (deprecated): `@mosuk/ui/components/button-group`.
 
 ## Анатомия
 

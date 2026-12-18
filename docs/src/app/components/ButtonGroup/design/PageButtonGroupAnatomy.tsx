@@ -1,8 +1,8 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export default function PageButtonGroupAnatomy() {
   // 0. Рендер

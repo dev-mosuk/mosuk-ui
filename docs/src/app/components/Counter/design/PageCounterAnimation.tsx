@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageCounterAnimationConstants } from '@/app/components/Counter/constants/PageCounterAnimation.constant';
 import classNames from 'classnames';
-import { Counter } from 'mosuk-ui/components/Counter';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Counter } from '@mosuk/ui/components/Counter';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { useEffect, useState } from 'react';
 import { Fragment } from 'react/jsx-runtime';
 

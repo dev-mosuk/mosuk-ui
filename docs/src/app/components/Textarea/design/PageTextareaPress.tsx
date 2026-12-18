@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageTextareaPressConstants } from '@/app/components/Textarea/constants/PageTextareaPress.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageTextareaPress() {

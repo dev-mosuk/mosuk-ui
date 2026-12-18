@@ -1,8 +1,8 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
-import { storageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { useStorageCookie } from '@mosuk/ui/hooks/StorageCookie';
+import { storageCookieService } from '@mosuk/ui/services/StorageCookie';
 
 export default function PageStorageCookieSetup() {
   // 0. Рендер

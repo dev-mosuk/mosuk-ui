@@ -2,8 +2,8 @@
 
 Семантический контейнер статьи или карточки контента с вертикальной/горизонтальной раскладкой (`orientation`).
 
-Импорт: `import { Article } from 'mosuk-ui/components/Article';`  
-Legacy (deprecated): `mosuk-ui/components/article`.
+Импорт: `import { Article } from '@mosuk/ui/components/Article';`  
+Legacy (deprecated): `@mosuk/ui/components/article`.
 
 ## Когда использовать
 
@@ -24,8 +24,8 @@ Legacy (deprecated): `mosuk-ui/components/article`.
 По умолчанию `as='article'`, `orientation='vertical'`.
 
 ```tsx
-import { Article } from 'mosuk-ui/components/Article';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Article } from '@mosuk/ui/components/Article';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function NewsCard() {
   return (
@@ -47,8 +47,8 @@ export function NewsCard() {
 ### Вертикальная карточка
 
 ```tsx
-import { Article } from 'mosuk-ui/components/Article';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Article } from '@mosuk/ui/components/Article';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function VerticalPost() {
   return (
@@ -63,7 +63,7 @@ export function VerticalPost() {
 ### Горизонтальный список
 
 ```tsx
-import { Article } from 'mosuk-ui/components/Article';
+import { Article } from '@mosuk/ui/components/Article';
 
 export function HorizontalRow() {
   return (
@@ -78,7 +78,7 @@ export function HorizontalRow() {
 ### Disabled-состояние
 
 ```tsx
-import { Article } from 'mosuk-ui/components/Article';
+import { Article } from '@mosuk/ui/components/Article';
 
 export function DraftArticle() {
   return (

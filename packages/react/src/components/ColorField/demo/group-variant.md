@@ -1,6 +1,6 @@
 ```tsx
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (

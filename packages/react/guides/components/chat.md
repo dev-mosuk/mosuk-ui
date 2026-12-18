@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Chat';
+import { /* см. Anatomy */ } from '@mosuk/ui/components/Chat';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 <Chat>
   <Chat.Viewport>
@@ -50,7 +50,7 @@ import { Chat } from 'mosuk-ui/components/Chat';
 ```tsx
 import classNames from 'classnames';
 import { Send } from 'lucide-react';
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export default function Example() {
   return (
@@ -84,10 +84,10 @@ export default function Example() {
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `components/typography` → `mosuk-ui/components/typography`
+- `components/typography` → `@mosuk/ui/components/typography`

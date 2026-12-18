@@ -1,4 +1,4 @@
-# mosuk-ui monorepo
+# @mosuk/ui monorepo
 
 <!-- mcp-formed-at: 2026-12-17 -->
 
@@ -14,7 +14,7 @@
 | `packages/react/**` | kit: `skills/components`, `skills/blocks`, … + `rules/*.mdc` |
 | `packages/styles/**` | глобальный CSS: `skills/styling` |
 | Новый Next / `shared/api` | `skills/next-workflow` → MCP `next-js` `get_topic` |
-| Kit props / guide | MCP `mosuk-ui` (`get_component_guide`, `get_component_docs`) |
+| Kit props / guide | MCP `@mosuk/ui` (`get_component_guide`, `get_component_docs`) |
 
 Не создаём `.claude` / `CLAUDE.md` — правила только в `.cursor/`.
 

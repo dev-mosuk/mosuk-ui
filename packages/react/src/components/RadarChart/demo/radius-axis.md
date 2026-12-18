@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from '@mosuk/ui/components/RadarChart';
 
 const METRICS = [
   { k: 'SEO', score: 82 },

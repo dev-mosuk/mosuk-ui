@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 
 export default function PageTabsAnatomy() {
   // 0. Рендер

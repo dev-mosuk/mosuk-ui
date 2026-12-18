@@ -1,8 +1,8 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Input } from 'mosuk-ui/components/Input';
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
 
 export default function PageInputGroupAnatomy() {
   // 0. Рендер

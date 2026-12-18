@@ -1,11 +1,11 @@
 # HeroSheet
 
-Import: `mosuk-ui/blocks/HeroSheet`
+Import: `@mosuk/ui/blocks/HeroSheet`
 
-Legacy (deprecated): `mosuk-ui/blocks/hero-sheet` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/blocks/hero-sheet` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 ```
 
 ## Когда использовать
@@ -47,7 +47,7 @@ import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
 'use client';
 
 import classNames from 'classnames';
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 import type { CSSProperties } from 'react';
 
 const sheetRadius =
@@ -89,7 +89,7 @@ export default function ProductHero() {
 ```tsx
 'use client';
 
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 import { useState } from 'react';
 
 export function ControlledSheet() {
@@ -113,7 +113,7 @@ export function ControlledSheet() {
 ```tsx
 'use client';
 
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 
 export function HorizontalHero() {
   return (
@@ -134,7 +134,7 @@ export function HorizontalHero() {
 ```tsx
 'use client';
 
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 
 export function StaticHero() {
   return (
@@ -154,7 +154,7 @@ export function StaticHero() {
 ```tsx
 'use client';
 
-import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
+import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
 
 export function ProgressSync() {
   return (

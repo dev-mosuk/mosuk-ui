@@ -4,8 +4,8 @@ import {
 } from '@/app/components/Link/constants/PageLinkApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageLinkApi() {
   // 0. Рендер

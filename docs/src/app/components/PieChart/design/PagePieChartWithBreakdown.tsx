@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { PieChart } from 'mosuk-ui/components/PieChart';
+import { PieChart } from '@mosuk/ui/components/PieChart';
 import { PagePieChartDataConstants } from '@/app/components/PieChart/constants/PagePieChartData.constant';
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
+import { ChartLegend } from '@mosuk/ui/components/ChartLegend';
 
 export default function PagePieChartWithBreakdown() {
   // 0. Рендер

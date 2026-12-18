@@ -7,7 +7,7 @@ export default function PageAgentsMcpServerClient() {
   const mcpStdioJson = dedent`
     {
       "mcpServers": {
-        "mosuk-ui": {
+        "@mosuk/ui": {
           "command": "npx",
           "args": ["-y", "@mosuk/ui-mcp@latest"]
         }
@@ -18,7 +18,7 @@ export default function PageAgentsMcpServerClient() {
   const mcpHttpJson = dedent`
     {
       "mcpServers": {
-        "mosuk-ui": {
+        "@mosuk/ui": {
           "url": "https://ui.mosuk.ru/api/mcp"
         }
       }

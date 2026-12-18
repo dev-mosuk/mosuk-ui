@@ -2,8 +2,8 @@
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 import { useState } from 'react';
 
 export default function Example() {

@@ -2,7 +2,7 @@
 
 import { useDndContext } from '@dnd-kit/core';
 import classNames from 'classnames';
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 
 export type PageKanbanDropSlotProps = {
   columnId: string;

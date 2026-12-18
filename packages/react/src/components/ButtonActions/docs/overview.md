@@ -2,8 +2,8 @@
 
 Панель действий в форме, диалоге или sticky-footer: выравнивает ряд `Button` по оси и краю. По умолчанию `as='nav'` с flex-gap из kit-токена.
 
-Импорт: `import { ButtonActions } from 'mosuk-ui/components/ButtonActions';`  
-Legacy (deprecated): `mosuk-ui/components/button-actions`.
+Импорт: `import { ButtonActions } from '@mosuk/ui/components/ButtonActions';`  
+Legacy (deprecated): `@mosuk/ui/components/button-actions`.
 
 ## Когда использовать
 
@@ -24,8 +24,8 @@ Legacy (deprecated): `mosuk-ui/components/button-actions`.
 ## Usage
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export function FormFooter({ onCancel, onSave }: { onCancel: () => void; onSave: () => void }) {
   return (
@@ -46,8 +46,8 @@ export function FormFooter({ onCancel, onSave }: { onCancel: () => void; onSave:
 ### Выравнивание по концу (default `align='end'`)
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export function EndAligned() {
   return (
@@ -62,8 +62,8 @@ export function EndAligned() {
 ### Вертикальный стек
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export function VerticalActions() {
   return (
@@ -80,8 +80,8 @@ export function VerticalActions() {
 ### Justify между краями
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export function Justified() {
   return (

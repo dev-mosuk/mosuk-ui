@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 
 export default function PageCheckboxAnatomy() {
   // 0. Рендер

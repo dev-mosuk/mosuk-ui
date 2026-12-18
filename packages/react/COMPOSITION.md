@@ -1,4 +1,4 @@
-# COMPOSITION.md - mosuk-ui
+# COMPOSITION.md - @mosuk/ui
 
 Встроенные стили host-компонентов и что класть в `children`. Не перестилизовывать Tailwind то, что уже задаёт CSS module kit.
 
@@ -17,7 +17,7 @@
 
 ## Button
 
-Import: `mosuk-ui/components/Button`.
+Import: `@mosuk/ui/components/Button`.
 
 ### Встроено на host
 
@@ -67,7 +67,7 @@ Muted action — `variant` (`ghost`, `tertiary`, `outline`), не `text-zinc-*` 
 
 ## Chip
 
-Import: `mosuk-ui/components/chip`.
+Import: `@mosuk/ui/components/chip`.
 
 Тот же паттерн children, что **Button**: flex, `font-size` и `& :where(svg)` от **`--chip-size`** (default 6), `format` icon, variants fill/soft/…. Не оборачивать текст в `Typography`, не размерить svg вручную.
 
@@ -77,26 +77,26 @@ Import: `mosuk-ui/components/chip`.
 
 | Import | Узел | Заметка |
 | --- | --- | --- |
-| `mosuk-ui/components/toggle` | `Toggle.Button` | default `variant` ghost, `press` none; `size` из контекста `Toggle` |
-| `mosuk-ui/components/segment` | `Segment.Button` | горизонтально `size` может быть `segmentSize - 1` |
-| `mosuk-ui/components/tabs` | `Tabs.Header.Item` | ghost Button в header табов |
-| `mosuk-ui/components/empty` | `Empty.Button` | обёртка `<Button size={8} variant primary>` + класс empty |
+| `@mosuk/ui/components/toggle` | `Toggle.Button` | default `variant` ghost, `press` none; `size` из контекста `Toggle` |
+| `@mosuk/ui/components/segment` | `Segment.Button` | горизонтально `size` может быть `segmentSize - 1` |
+| `@mosuk/ui/components/tabs` | `Tabs.Header.Item` | ghost Button в header табов |
+| `@mosuk/ui/components/empty` | `Empty.Button` | обёртка `<Button size={8} variant primary>` + класс empty |
 
 ## Typography
 
-Import: `mosuk-ui/components/typography`.
+Import: `@mosuk/ui/components/typography`.
 
 Leaf для **текста страницы**: `type`, `variant`, `isMuted`, `isTruncate`. **Не** вкладывать Typography в Button / Chip / Toggle.Button / Segment.Button / Tabs.Header.Item для подписи. **Не** оборачивать кнопку в Typography ради отступов — layout снаружи actions.
 
 ## Link
 
-Import: `mosuk-ui/components/link`.
+Import: `@mosuk/ui/components/link`.
 
 `inline-flex` + gap; цвет через `variant`. Иконка — **`Link.Icon`**, не сырой svg с `size-*` / `shrink-0` (в CSS `.icon` = `1em`, `currentColor`).
 
 ## Input
 
-Import: `mosuk-ui/components/input`, `textarea`, `input-group`.
+Import: `@mosuk/ui/components/input`, `textarea`, `input-group`.
 
 Host стилизует поле: `--input-size`, `font-size: var(--text-sm)`, placeholder. Значение — нативный input/textarea, **без** Typography внутри. Иконки в `input-group` — по compound/CSS feature, не button-паттерн.
 

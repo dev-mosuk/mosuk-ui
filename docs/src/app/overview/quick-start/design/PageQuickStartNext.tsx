@@ -1,7 +1,7 @@
 import { Article } from '@/shared/app/components/Article';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageQuickStartNext() {

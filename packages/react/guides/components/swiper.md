@@ -7,7 +7,7 @@ Swiper.Slide + Prev/Next/Navigation. modules из swiper.
 ## Import
 
 ```ts
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 ```
 
 ## Как собрать (агент)

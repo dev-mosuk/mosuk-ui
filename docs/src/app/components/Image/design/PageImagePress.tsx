@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageImageImageConstants } from '@/app/components/Image/constants/PageImageImage.constant';
 import { PageImagePressConstants } from '@/app/components/Image/constants/PageImagePress.constant';
 import classNames from 'classnames';
-import { Image } from 'mosuk-ui/components/Image';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Image } from '@mosuk/ui/components/Image';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageImagePress() {

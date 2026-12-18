@@ -1,15 +1,15 @@
 ---
-description: Репозиторий сайта документации пакета mosuk-ui — структура кода, соглашения и шаблон страницы.
+description: Репозиторий сайта документации пакета @mosuk/ui — структура кода, соглашения и шаблон страницы.
 alwaysApply: true
 ---
 
 ## Назначение репозитория
 
-Проект — **документация (веб‑сайт) для пакета [mosuk-ui](https://www.npmjs.com/package/mosuk-ui)**. Здесь живут маршруты, тексты, примеры кода и обёртки вокруг компонентов дизайн‑системы.
+Проект — **документация (веб‑сайт) для пакета [@mosuk/ui](https://www.npmjs.com/package/@mosuk/ui)**. Здесь живут маршруты, тексты, примеры кода и обёртки вокруг компонентов дизайн‑системы.
 
-Зависимость kit: локально `"mosuk-ui": "file:../packages/react/dist"` (сейчас **1.0.32**), в CI/проде - версия с npm.
+Зависимость kit: локально `"@mosuk/ui": "file:../packages/react/dist"` (сейчас **1.0.32**), в CI/проде - версия с npm.
 
-Корень репозитория - monorepo `mosuk-ui` на уровень выше этой папки (`docs/`). Сборка kit - `packages/react`, стили - `packages/styles`. Локальная разработка docs на dist: из `docs/` — `npm run dev:ui` (build dist, линковка в `node_modules`, watch кита + Next).
+Корень репозитория - monorepo `@mosuk/ui` на уровень выше этой папки (`docs/`). Сборка kit - `packages/react`, стили - `packages/styles`. Локальная разработка docs на dist: из `docs/` — `npm run dev:ui` (build dist, линковка в `node_modules`, watch кита + Next).
 
 Onboarding-страницы живут под `src/app/overview/`; сайдбар делит их на Getting Started / Handbook / UI for Agents. MCP endpoint: `/api/mcp` (redirect со старого `/mcp`). LLMs feeds: `/overview/llms.txt`.
 
@@ -31,7 +31,7 @@ src/app/
 └── …
 ```
 
-URL зеркалят kit: `mosuk-ui/components/button` ↔ `/components/button`.
+URL зеркалят kit: `@mosuk/ui/components/button` ↔ `/components/button`.
 
 ---
 
@@ -72,8 +72,8 @@ components/button/
 | Preview + код | **Demo** | `@/shared/app/components/Demo` |
 | Таблица props | **Api** | `@/shared/app/components/Api` |
 | Блок кода | **Code** | `@/shared/app/components/Code` |
-| Секция | kit **Section** | `mosuk-ui/components/section` |
-| Текст | kit **Typography** | `mosuk-ui/components/typography` |
+| Секция | kit **Section** | `@mosuk/ui/components/section` |
+| Текст | kit **Typography** | `@mosuk/ui/components/typography` |
 
 **Правило:** видимый текст — через kit **Typography**; live preview и код — через **Demo** (`Demo.Preview` + `Demo.Code`).
 
@@ -130,7 +130,7 @@ shared/app/layout/
 ## Импорты
 
 - Только алиас **`@/`**.
-- Kit в примерах: `mosuk-ui/{components\|blocks\|providers\|hooks\|services}/{feature}`.
+- Kit в примерах: `@mosuk/ui/{components\|blocks\|providers\|hooks\|services}/{feature}`.
 - Docs primitives: `@/shared/app/components/Content` (и соседи).
 
 ---

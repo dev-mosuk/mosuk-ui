@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 const cities = [
   { id: 'msk', label: 'Москва' },

@@ -2,8 +2,8 @@ import { PageButtonApiConstants } from '@/app/components/Button/constants/PageBu
 import { PageButtonCssVarsConstants } from '@/app/components/Button/constants/PageButtonCssVars.constant';
 import { PageButtonDataAttributesConstants } from '@/app/components/Button/constants/PageButtonDataAttributes.constant';
 import { Api } from '@/shared/app/components/Api';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 
 export default function PageButtonApi() {

@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/progress-bar`.
+Устаревший путь (deprecated): `@mosuk/ui/components/progress-bar`.
 
 ## Когда использовать
 
@@ -33,7 +33,7 @@ import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
 Значение и диапазон — на `ProgressBar`. Индикатор заполнения — обязательный child `ProgressBar.Indicator` (span с заливкой). Без подписи добавьте `aria-label` на корень.
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function UploadProgress({ value }: { value: number }) {
   return (
@@ -56,7 +56,7 @@ export default function UploadProgress({ value }: { value: number }) {
 ### Контролируемое значение
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function Determinate() {
   return (
@@ -70,7 +70,7 @@ export default function Determinate() {
 ### Загрузка без процента
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function Indeterminate() {
   return (
@@ -84,7 +84,7 @@ export default function Indeterminate() {
 ### Размер и вариант
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function OutlineThin() {
   return (
@@ -98,7 +98,7 @@ export default function OutlineThin() {
 ### Кастомный диапазон
 
 ```tsx
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function CustomRange() {
   return (

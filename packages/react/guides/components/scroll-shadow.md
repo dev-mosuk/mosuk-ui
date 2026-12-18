@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
 
 <ScrollShadow orientation="vertical" size={40}>{children}</ScrollShadow>
 ```

@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 
 <Separator orientation="horizontal" variant="primary" />
 ```

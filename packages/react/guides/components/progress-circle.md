@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 ```
 
 ## Анатомия

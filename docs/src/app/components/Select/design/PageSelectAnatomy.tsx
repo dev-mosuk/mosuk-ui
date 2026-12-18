@@ -1,8 +1,8 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 export default function PageSelectAnatomy() {
   // 0. Рендер

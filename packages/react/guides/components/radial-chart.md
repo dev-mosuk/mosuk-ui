@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 ```
 
 ## Анатомия

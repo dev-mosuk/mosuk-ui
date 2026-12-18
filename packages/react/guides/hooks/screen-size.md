@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/hooks/ScreenSize';
+import { /* см. Anatomy */ } from '@mosuk/ui/hooks/ScreenSize';
 ```
 
 ## Анатомия
@@ -37,7 +37,7 @@ import { /* см. Anatomy */ } from 'mosuk-ui/hooks/ScreenSize';
 ## Anti-patterns
 
 - Вызов hook вне Provider
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 

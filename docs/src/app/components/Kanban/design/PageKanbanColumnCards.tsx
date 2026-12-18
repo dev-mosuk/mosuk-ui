@@ -4,7 +4,7 @@ import PageKanbanDropSlot from '@/app/components/Kanban/design/PageKanbanDropSlo
 import type { PageKanbanTask } from '@/app/components/Kanban/constants/PageKanbanTasks.constant';
 import classNames from 'classnames';
 import { GripVertical } from 'lucide-react';
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 import { Fragment } from 'react';
 
 export type PageKanbanColumnCardsProps = {

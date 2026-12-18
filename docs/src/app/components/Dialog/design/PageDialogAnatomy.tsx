@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 
 export default function PageDialogAnatomy() {
   // 0. Рендер

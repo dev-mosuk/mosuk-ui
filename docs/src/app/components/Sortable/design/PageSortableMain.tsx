@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageSortableItemsConstants } from '@/app/components/Sortable/constants/PageSortableItems.constant';
 import classNames from 'classnames';
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 import { useCallback, useState } from 'react';
 
 type PageSortableMainProps = {

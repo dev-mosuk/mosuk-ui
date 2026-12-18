@@ -12,6 +12,6 @@ alwaysApply: false
 
 - Оболочка: `Content`, `PageArticle`; секции - kit `Section`; текст - kit `Typography`
 - Preview/код - `Demo` / `Code`; не самодельный `pre`
-- Документируемый UI - импорт `mosuk-ui/…`, не копировать kit в `src/`
+- Документируемый UI - импорт `@mosuk/ui/…`, не копировать kit в `src/`
 - `key={index}`; блоки `// 0.` на русском в runtime-файлах
 - В UI-тексте короткое `-`, не длинное тире

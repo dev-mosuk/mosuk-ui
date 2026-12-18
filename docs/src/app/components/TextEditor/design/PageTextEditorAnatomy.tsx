@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 export default function PageTextEditorAnatomy() {
   // 0. Рендер

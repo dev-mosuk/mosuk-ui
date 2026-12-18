@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 import { Fragment } from 'react/jsx-runtime';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 
 export default function PageProgressBarValue() {
   // 0. Рендер

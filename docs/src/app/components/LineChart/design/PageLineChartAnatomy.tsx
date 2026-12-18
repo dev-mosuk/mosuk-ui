@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 
 export default function PageLineChartAnatomy() {
   // 0. Рендер

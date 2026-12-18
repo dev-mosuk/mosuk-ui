@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Checkbox';
+import { /* см. Anatomy */ } from '@mosuk/ui/components/Checkbox';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 
 <Checkbox>
   <Checkbox.Indicator />
@@ -37,7 +37,7 @@ import { Checkbox } from 'mosuk-ui/components/Checkbox';
 ```tsx
 import classNames from 'classnames';
 import { Check } from 'lucide-react';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 import { useState } from 'react';
 
 export default function Example() {
@@ -77,10 +77,10 @@ export default function Example() {
 - Parent overrides `--checkbox-*`
 - shrink-0 на каждой иконке
 - text-zinc-* вместо variant
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `components/switch` → `mosuk-ui/components/switch`
+- `components/switch` → `@mosuk/ui/components/switch`

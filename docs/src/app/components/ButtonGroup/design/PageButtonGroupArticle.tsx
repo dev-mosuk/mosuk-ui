@@ -1,7 +1,7 @@
 'use client';
 
 import { PageArticle } from '@/shared/app/components/PageArticle';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageButtonGroupArticle() {
   // 0. Рендер

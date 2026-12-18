@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 
 type PageColorSwatchMainProps = {

@@ -6,7 +6,7 @@ export default function PageAgentsLlmsTxtClient() {
   return (
     <AgentsDocPage
       title='LLMs.txt'
-      description='Сырые оглавления генерируются в mosuk-ui/dist/docs при build и отдаются с docs-сайта.'
+      description='Сырые оглавления генерируются в @mosuk/ui/dist/docs при build и отдаются с docs-сайта.'
       sections={[
         {
           id: 'urls',

@@ -2,7 +2,7 @@
 
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import classNames from 'classnames';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageToastArticle() {
@@ -15,7 +15,7 @@ export default function PageToastArticle() {
       </Typography>
 
       <Typography variant='tertiary' type='p3'>
-        Импорт - mosuk-ui/components/toast. Очередь -{' '}
+        Импорт - @mosuk/ui/components/toast. Очередь -{' '}
         <Link
           href='/providers/toasts'
           className={classNames(

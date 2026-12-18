@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import PageKanbanBoard from '@/app/components/Kanban/design/PageKanbanBoard';
 import { PageKanbanTasksConstants } from '@/app/components/Kanban/constants/PageKanbanTasks.constant';
 import usePageKanban from '@/app/components/Kanban/hooks/usePageKanban.hook';
 import classNames from 'classnames';
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 
 export default function PageKanbanEmpty() {
   // 0. Рендер

@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
 
 export default function PageContextMenuAnatomy() {
   // 0. Рендер

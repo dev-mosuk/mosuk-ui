@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 
 const STEPS = [
   { step: '1', value: 25, fill: 'var(--color-chart-1)' },

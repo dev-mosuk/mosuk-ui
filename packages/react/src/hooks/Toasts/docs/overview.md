@@ -1,12 +1,12 @@
 # useToasts
 
-Import: `mosuk-ui/hooks/Toasts`
+Import: `@mosuk/ui/hooks/Toasts`
 
-Legacy (deprecated): `mosuk-ui/hooks/toasts` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/hooks/toasts` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
 ```
 
 ## Когда использовать
@@ -15,7 +15,7 @@ import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
 - Сообщения должны идти через единый `ToastsApi` (типы primary, success, warning, danger, custom).
 - Вы уже обернули приложение в `ToastsProvider` и компонент `Toast` из kit для viewport.
 
-Для императивных вызовов вне React (утилиты, сервисы) используйте `toastsService` из `mosuk-ui/services/Toasts` вместе с тем же провайдером.
+Для императивных вызовов вне React (утилиты, сервисы) используйте `toastsService` из `@mosuk/ui/services/Toasts` вместе с тем же провайдером.
 
 ## Как подключить
 
@@ -26,8 +26,8 @@ import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
 ```tsx
 'use client';
 
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
 
 export function App({ children }: { children: React.ReactNode }) {
   return <ToastsProvider>{children}</ToastsProvider>;
@@ -60,7 +60,7 @@ export function SaveButton() {
 ```tsx
 'use client';
 
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 
 export function useSaveProfile() {
   const { toast } = useToasts();
@@ -77,8 +77,8 @@ export function useSaveProfile() {
 ```tsx
 'use client';
 
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
-import { Button } from 'mosuk-ui/components/Button';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function UndoDemo() {
   const { toast } = useToasts();
@@ -109,7 +109,7 @@ export function UndoDemo() {
 ```tsx
 'use client';
 
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 
 export function LongTask() {
   const { toast } = useToasts();

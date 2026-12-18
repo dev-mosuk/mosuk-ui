@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageStepperSizeConstants } from '@/app/components/Stepper/constants/PageStepperSize.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageStepperSize() {

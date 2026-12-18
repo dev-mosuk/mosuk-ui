@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/components/Skeleton';
+import { /* см. Anatomy */ } from '@mosuk/ui/components/Skeleton';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 <Skeleton />
 ```
@@ -48,7 +48,7 @@ import { Skeleton } from 'mosuk-ui/components/Skeleton';
 
 ```tsx
 import classNames from 'classnames';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function Example() {
   return (
@@ -64,7 +64,7 @@ export default function Example() {
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 

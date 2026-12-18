@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from '@mosuk/ui/components/NavigationMenu';
 
 export default function PageNavigationMenuAnatomy() {
   // 0. Рендер

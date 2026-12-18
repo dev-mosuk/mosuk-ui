@@ -7,9 +7,9 @@
 ## Import
 
 ```ts
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 ```
 
 Дока: `dist/docs/providers/Toasts.md`.
@@ -17,7 +17,7 @@ import { toastsService } from 'mosuk-ui/services/Toasts';
 ## Анатомия
 
 ```tsx
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   return <ToastsProvider>{children}</ToastsProvider>;
@@ -39,8 +39,8 @@ Viewport и анимации задаёт kit; z-index не переопреде
 ```tsx
 'use client';
 
-import { Button } from 'mosuk-ui/components/Button';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 
 export function SaveAction() {
   const { show } = useToasts();

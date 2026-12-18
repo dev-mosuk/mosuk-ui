@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 import { PageBarChartDataConstants } from '@/app/components/BarChart/constants/PageBarChartData.constant';
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from '@mosuk/ui/components/ChartTooltip';
 
 export default function PageBarChartCustomTooltip() {
   // 0. Рендер

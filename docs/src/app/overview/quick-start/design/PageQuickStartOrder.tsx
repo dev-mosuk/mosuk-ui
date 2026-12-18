@@ -1,8 +1,8 @@
 import { Article } from '@/shared/app/components/Article';
 import { Code } from '@/shared/app/components/Code';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageQuickStartOrder() {
   // 0. Рендер
@@ -16,7 +16,7 @@ export default function PageQuickStartOrder() {
           В корневом <code>layout.tsx</code> глобальный CSS - первый импорт.
           Комментарий <code>organize-imports-ignore</code> не даёт Prettier
           поднять AppLayout выше CSS. Кто первый объявил слой{' '}
-          <code>mosuk-ui</code>, тот фиксирует каскад.
+          <code>@mosuk/ui</code>, тот фиксирует каскад.
         </Typography>
       </Article>
       <PageQuickStartOrderCode />
@@ -29,7 +29,7 @@ function PageQuickStartOrderCode() {
   const code = dedent`
     // organize-imports-ignore -- layout.css выше providers: иначе слои kit едут.
     import '@/app/layout.css';
-    import { ThemeProvider } from 'mosuk-ui/providers/Theme';
+    import { ThemeProvider } from '@mosuk/ui/providers/Theme';
     import classNames from 'classnames';
     import { Nunito } from 'next/font/google';
 

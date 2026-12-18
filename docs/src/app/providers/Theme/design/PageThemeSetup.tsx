@@ -1,10 +1,10 @@
-import { Code } from 'mosuk-ui/components/Code';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Code } from '@mosuk/ui/components/Code';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageThemeSetup() {
   // 0. Данные
-  const code = `import { ThemeProvider } from 'mosuk-ui/providers/Theme';
+  const code = `import { ThemeProvider } from '@mosuk/ui/providers/Theme';
 
 export default function RootLayout({
   children,

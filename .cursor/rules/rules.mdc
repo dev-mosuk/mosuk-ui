@@ -1,5 +1,5 @@
 ---
-description: Маршрут агента monorepo mosuk-ui (packages + docs)
+description: Маршрут агента monorepo @mosuk/ui (packages + docs)
 alwaysApply: true
 ---
 
@@ -17,5 +17,5 @@ alwaysApply: true
 | Next: обзор / sync | `skills/next-overview/SKILL.md` |
 | Next: поведение | `skills/next-workflow/SKILL.md` |
 | Next: слой (pages, shared, api…) | MCP `next-js` `get_topic` |
-| Фича kit (props/guide) | MCP `mosuk-ui` `get_component_guide` / `get_component_docs` |
+| Фича kit (props/guide) | MCP `@mosuk/ui` `get_component_guide` / `get_component_docs` |
 | Субагенты | `skills/subagents/SKILL.md` |

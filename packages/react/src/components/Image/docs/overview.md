@@ -2,8 +2,8 @@
 
 Контейнер изображения с loader, cross-fade и fallback. Слоты: `Image.Loader`, `Image.View`, `Image.Fallback`.
 
-Импорт: `import { Image } from 'mosuk-ui/components/Image';`  
-Legacy (deprecated): `mosuk-ui/components/image`.
+Импорт: `import { Image } from '@mosuk/ui/components/Image';`  
+Legacy (deprecated): `@mosuk/ui/components/image`.
 
 ## Когда использовать
 
@@ -24,7 +24,7 @@ Legacy (deprecated): `mosuk-ui/components/image`.
 ## Usage
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function ProductImage({ src, title }: { src: string; title: string }) {
   return (
@@ -42,7 +42,7 @@ export function ProductImage({ src, title }: { src: string; title: string }) {
 ### Варианты рамки
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function OutlineImage() {
   return (
@@ -57,7 +57,7 @@ export function OutlineImage() {
 ### Shimmer при загрузке
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function ShimmerCard() {
   return (
@@ -72,7 +72,7 @@ export function ShimmerCard() {
 ### Press и disabled
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function ClickablePreview({ onOpen }: { onOpen: () => void }) {
   return (
@@ -87,7 +87,7 @@ export function ClickablePreview({ onOpen }: { onOpen: () => void }) {
 ### Только fallback
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function EmptyImage() {
   return (
@@ -101,7 +101,7 @@ export function EmptyImage() {
 ### Lazy loading
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function LazyThumb({ src, alt }: { src: string; alt: string }) {
   return (
@@ -116,7 +116,7 @@ export function LazyThumb({ src, alt }: { src: string; alt: string }) {
 ### Primary с тенью по умолчанию
 
 ```tsx
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export function PrimaryCard() {
   return (

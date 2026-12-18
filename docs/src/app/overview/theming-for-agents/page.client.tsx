@@ -11,7 +11,7 @@ export default function PageAgentsThemingClient() {
         {
           id: 'css',
           heading: 'Import',
-          body: '@import "mosuk-ui"; в CSS приложения первым. Слои: properties, theme, base, mosuk-ui, components, utilities.',
+          body: '@import "@mosuk/ui"; в CSS приложения первым. Слои: properties, theme, base, mosuk-ui, components, utilities.',
         },
         {
           id: 'primary',

@@ -1,11 +1,11 @@
 # Upload
 
-Импорт: `mosuk-ui/components/Upload`
+Импорт: `@mosuk/ui/components/Upload`
 
-Legacy (deprecated): `mosuk-ui/components/upload` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/upload` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 ```
 
 ## Когда использовать
@@ -15,7 +15,7 @@ import { Upload } from 'mosuk-ui/components/Upload';
 ## Anatomy
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 
 <Upload accept='image/*' onChange={(files) => {}}>
   <Upload.Open>
@@ -31,8 +31,8 @@ import { Upload } from 'mosuk-ui/components/Upload';
 ```tsx
 'use client';
 
-import { Upload } from 'mosuk-ui/components/Upload';
-import { Button } from 'mosuk-ui/components/Button';
+import { Upload } from '@mosuk/ui/components/Upload';
+import { Button } from '@mosuk/ui/components/Button';
 
 export default function PickImage() {
   return (
@@ -52,8 +52,8 @@ export default function PickImage() {
 ### Один файл
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
-import { Button } from 'mosuk-ui/components/Button';
+import { Upload } from '@mosuk/ui/components/Upload';
+import { Button } from '@mosuk/ui/components/Button';
 
 export default function Example() {
   return (
@@ -69,7 +69,7 @@ export default function Example() {
 ### multiple + capture
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 
 export default function Example() {
   return (
@@ -85,8 +85,8 @@ export default function Example() {
 ### isDisabled
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
-import { Button } from 'mosuk-ui/components/Button';
+import { Upload } from '@mosuk/ui/components/Upload';
+import { Button } from '@mosuk/ui/components/Button';
 
 export default function Example() {
   return (
@@ -102,7 +102,7 @@ export default function Example() {
 ### isRequired в форме
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 
 export default function Example() {
   return (
@@ -189,8 +189,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { Upload } from 'mosuk-ui/components/Upload';
-import { Button } from 'mosuk-ui/components/Button';
+import { Upload } from '@mosuk/ui/components/Upload';
+import { Button } from '@mosuk/ui/components/Button';
 import { useState } from 'react';
 
 export default function Example() {
@@ -213,7 +213,7 @@ export default function Example() {
 ### readOnly без disabled-стиля
 
 ```tsx
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 
 export default function Example() {
   return (

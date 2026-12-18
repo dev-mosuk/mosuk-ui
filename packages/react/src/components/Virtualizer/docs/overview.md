@@ -9,10 +9,10 @@ import {
   ListLayout,
   TableLayout,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/virtualizer`.
+Устаревший путь (deprecated): `@mosuk/ui/components/virtualizer`.
 
 ## Когда использовать
 
@@ -36,12 +36,12 @@ import {
 
 ```tsx
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 import {
   TableLayout,
   Virtualizer,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 
 const rows = Array.from({ length: 500 }, (_, i) => ({ id: String(i), name: `Row ${i}` }));
 
@@ -77,8 +77,8 @@ export default function VirtualTable() {
 ### Таблица по умолчанию
 
 ```tsx
-import { Table } from 'mosuk-ui/components/Table';
-import { TableLayout, Virtualizer, VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS } from 'mosuk-ui/components/Virtualizer';
+import { Table } from '@mosuk/ui/components/Table';
+import { TableLayout, Virtualizer, VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS } from '@mosuk/ui/components/Virtualizer';
 
 export default function DefaultTableVirtualizer({ children }: { children: React.ReactNode }) {
   return (
@@ -92,7 +92,7 @@ export default function DefaultTableVirtualizer({ children }: { children: React.
 ### List layout (RAC)
 
 ```tsx
-import { ListLayout, Virtualizer } from 'mosuk-ui/components/Virtualizer';
+import { ListLayout, Virtualizer } from '@mosuk/ui/components/Virtualizer';
 
 export default function VirtualList({ children }: { children: React.ReactNode }) {
   return <Virtualizer layout={ListLayout}>{children}</Virtualizer>;
@@ -102,7 +102,7 @@ export default function VirtualList({ children }: { children: React.ReactNode })
 ### Grid layout
 
 ```tsx
-import { GridLayout, Virtualizer } from 'mosuk-ui/components/Virtualizer';
+import { GridLayout, Virtualizer } from '@mosuk/ui/components/Virtualizer';
 
 export default function VirtualGrid({ children }: { children: React.ReactNode }) {
   return <Virtualizer layout={GridLayout}>{children}</Virtualizer>;

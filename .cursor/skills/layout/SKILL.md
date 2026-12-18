@@ -1,7 +1,7 @@
 ---
 name: layout
 description: >-
-  Creates mosuk-ui app-shell layout features in src/layout/{Feature}/ (Resizable).
+  Creates @mosuk/ui app-shell layout features in src/layout/{Feature}/ (Resizable).
   Use when building resizable panes or other app-shell layout primitives that are
   not leaf components or page blocks. When the API shape, public sub-parts, or
   exemplar are not named, ask one frontier round and wait before writing files.
@@ -28,7 +28,7 @@ Rule: `.cursor/rules/layout.mdc`
 
 Legacy: `resizable/` + `.partials/`.
 
-Импорты `@/`. Публичный API — `mosuk-ui/layout/{Feature}`. Leaf UI — `components/`; page blocks — `blocks/`.
+Импорты `@/`. Публичный API — `@mosuk/ui/layout/{Feature}`. Leaf UI — `components/`; page blocks — `blocks/`.
 
 ## 1. Факты
 

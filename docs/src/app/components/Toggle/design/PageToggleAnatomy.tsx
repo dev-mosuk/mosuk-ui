@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 
 export default function PageToggleAnatomy() {
   // 0. Рендер

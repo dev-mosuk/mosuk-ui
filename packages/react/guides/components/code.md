@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Code } from 'mosuk-ui/components/Code';
+import { Code } from '@mosuk/ui/components/Code';
 ```
 
 ## Как собрать (агент)

@@ -1,14 +1,14 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageSelectCitiesConstants } from '@/app/components/Select/constants/PageSelectCities.constant';
 import { PageSelectVariantConstants } from '@/app/components/Select/constants/PageSelectVariant.constant';
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageSelectVariant() {

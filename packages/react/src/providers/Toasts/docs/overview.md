@@ -1,13 +1,13 @@
 # ToastsProvider
 
-Import: `mosuk-ui/providers/Toasts`
+Import: `@mosuk/ui/providers/Toasts`
 
-Legacy (deprecated): `mosuk-ui/providers/toasts` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/providers/toasts` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
-import { Toast } from 'mosuk-ui/components/Toast';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
+import { Toast } from '@mosuk/ui/components/Toast';
 ```
 
 ## Когда использовать
@@ -27,8 +27,8 @@ import { Toast } from 'mosuk-ui/components/Toast';
 ```tsx
 'use client';
 
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
-import { Toast } from 'mosuk-ui/components/Toast';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
+import { Toast } from '@mosuk/ui/components/Toast';
 
 export function Providers({ children }: { children: React.ReactNode }) {
   return (
@@ -53,7 +53,7 @@ Props провайдера минимальны: только `children`.
 ```tsx
 'use client';
 
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
 
 export function Root({ children }: { children: React.ReactNode }) {
   return <ToastsProvider>{children}</ToastsProvider>;
@@ -65,8 +65,8 @@ export function Root({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 
 function Notify() {
   const { toast } = useToasts();
@@ -89,7 +89,7 @@ export function Demo() {
 ### Сервис вне компонента
 
 ```tsx
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 // после монтирования ToastsProvider:
 export function onNetworkError() {
@@ -116,7 +116,7 @@ export function onNetworkError() {
 | `manager` | Менеджер Base UI или `null` |
 | `toast` | `ToastsApi` |
 
-См. `mosuk-ui/services/Toasts` для полного описания `ToastsApi` и `ToastOptions`.
+См. `@mosuk/ui/services/Toasts` для полного описания `ToastsApi` и `ToastOptions`.
 
 ## Accessibility
 

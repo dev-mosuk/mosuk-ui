@@ -57,7 +57,7 @@ export function registerGetComponentSource(server: McpServer): void {
     {
       title: 'Get component source',
       description:
-        'Public .tsx sources for a mosuk-ui feature (from dist/agent snapshot or feature folder).',
+        'Public .tsx sources for a @mosuk/ui feature (from dist/agent snapshot or feature folder).',
       inputSchema: {
         kind: z.enum(catalogKinds),
         slug: z.string().describe('Hyphenated feature slug, e.g. button'),
@@ -80,7 +80,7 @@ export function registerGetComponentSource(server: McpServer): void {
       if (!sourceDir) {
         return mcpError({
           error: `No source snapshot for ${kind}/${entry.slug}.`,
-          next: 'Rebuild mosuk-ui (copy agent sources into dist/agent).',
+          next: 'Rebuild @mosuk/ui (copy agent sources into dist/agent).',
         });
       }
 

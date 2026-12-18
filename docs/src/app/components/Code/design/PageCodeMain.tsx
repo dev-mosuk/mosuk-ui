@@ -5,12 +5,12 @@ import { PageCodeSampleConstants } from '@/app/components/Code/constants/PageCod
 import usePageCodeSyntax from '@/app/components/Code/hooks/usePageCodeSyntax.hook';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Code } from 'mosuk-ui/components/Code';
-import { ThemeProvider } from 'mosuk-ui/providers/Theme';
-import { Button } from 'mosuk-ui/components/Button';
+import { Code } from '@mosuk/ui/components/Code';
+import { ThemeProvider } from '@mosuk/ui/providers/Theme';
+import { Button } from '@mosuk/ui/components/Button';
 
 type PageCodeMainProps = {
   code: string;

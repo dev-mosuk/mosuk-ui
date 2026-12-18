@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 
 const STACK = [
   { month: 'Jan', organic: 22, paid: 18 },

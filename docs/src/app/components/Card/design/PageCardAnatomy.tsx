@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Card } from 'mosuk-ui/components/Card';
+import { Card } from '@mosuk/ui/components/Card';
 
 export default function PageCardAnatomy() {
   // 0. Рендер

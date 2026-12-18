@@ -9,8 +9,8 @@ import {
 } from '@/app/components/BarChart/constants/PageBarChartApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageBarChartApi() {
   // 0. Рендер

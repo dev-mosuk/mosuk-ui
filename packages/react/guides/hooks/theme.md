@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/hooks/Theme';
+import { /* см. Anatomy */ } from '@mosuk/ui/hooks/Theme';
 ```
 
 ## Анатомия
@@ -33,9 +33,9 @@ import { /* см. Anatomy */ } from 'mosuk-ui/hooks/Theme';
 ```tsx
 import classNames from 'classnames';
 import { Moon, Sun } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { Theme } from 'mosuk-ui/providers/Theme';
+import { Button } from '@mosuk/ui/components/Button';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { Theme } from '@mosuk/ui/providers/Theme';
 
 export default function Example() {
   const { theme, setTheme } = useTheme();
@@ -57,10 +57,10 @@ export default function Example() {
 ## Anti-patterns
 
 - Вызов hook вне Provider
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `providers/theme` → `mosuk-ui/providers/theme`
+- `providers/theme` → `@mosuk/ui/providers/theme`

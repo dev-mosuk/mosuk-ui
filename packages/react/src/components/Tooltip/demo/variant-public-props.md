@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { Button } from 'mosuk-ui/components/Button';
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Button } from '@mosuk/ui/components/Button';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 
 export default function Example() {
   return (

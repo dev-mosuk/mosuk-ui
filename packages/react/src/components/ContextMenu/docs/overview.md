@@ -1,12 +1,12 @@
 # ContextMenu
 
-Импорт: `mosuk-ui/components/ContextMenu`
+Импорт: `@mosuk/ui/components/ContextMenu`
 
 ```tsx
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/context-menu` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/context-menu` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/context-menu` — тот же API, п�
 ## Anatomy
 
 ```tsx
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
 
 <ContextMenu>
   <ContextMenu.Open />

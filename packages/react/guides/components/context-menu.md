@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
 ```
 
 ## Анатомия
 
 ```tsx
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
 
 <ContextMenu>
   <ContextMenu.Open />

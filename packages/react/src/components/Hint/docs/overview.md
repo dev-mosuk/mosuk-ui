@@ -1,11 +1,11 @@
 # Hint
 
-Импорт: `mosuk-ui/components/Hint`
+Импорт: `@mosuk/ui/components/Hint`
 
-Legacy (deprecated): `mosuk-ui/components/hint` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/hint` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 ```
 
 ## Когда использовать
@@ -15,7 +15,7 @@ import { Hint } from 'mosuk-ui/components/Hint';
 ## Anatomy
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 // Hint — корень (default <p>)
 // Hint.ENUMS.Variant | Animation | Press
@@ -24,7 +24,7 @@ import { Hint } from 'mosuk-ui/components/Hint';
 ## Usage
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 import { Info } from 'lucide-react';
 
 export default function Example() {
@@ -42,7 +42,7 @@ export default function Example() {
 ### Вариант red
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 export default function Example() {
   return <Hint variant='red'>Обязательное поле</Hint>;
@@ -52,7 +52,7 @@ export default function Example() {
 ### С иконкой и press
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 import { AlertTriangle } from 'lucide-react';
 
 export default function Example() {
@@ -68,7 +68,7 @@ export default function Example() {
 ### Полиморфный as
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 export default function Example() {
   return (
@@ -84,7 +84,7 @@ export default function Example() {
 ### Длинная подсказка в форме
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 export default function Example() {
   return (
@@ -98,7 +98,7 @@ export default function Example() {
 ### Shimmer для заметного CTA-текста
 
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 export default function Example() {
   return (

@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 
 const LATENCY_MS = [
   { hour: '00', p95: 42 },

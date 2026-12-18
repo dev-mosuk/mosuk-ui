@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Moon, Sun } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { Theme, ThemeProvider } from 'mosuk-ui/providers/Theme';
+import { Button } from '@mosuk/ui/components/Button';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { Theme, ThemeProvider } from '@mosuk/ui/providers/Theme';
 
 type PageThemeMainProps = {
   code: string;
@@ -95,7 +95,7 @@ function PageThemeMainPreview() {
     <Demo.Preview
       className={classNames('flex items-center justify-center', 'h-48')}
     >
-      <ThemeProvider storageKey='mosuk-ui-docs-theme-demo'>
+      <ThemeProvider storageKey='@mosuk/ui-docs-theme-demo'>
         <PageThemeMainPreviewDemo />
       </ThemeProvider>
     </Demo.Preview>

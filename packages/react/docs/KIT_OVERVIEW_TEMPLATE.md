@@ -4,7 +4,7 @@
 
 ## Обязательные секции (порядок H2)
 
-1. **Usage** — `import { Feature } from 'mosuk-ui/{kind}/{Feature}'`, один end-to-end fence.
+1. **Usage** — `import { Feature } from '@mosuk/ui/{kind}/{Feature}'`, один end-to-end fence.
 2. **Anatomy** — публичное дерево compound из `index.ts`.
 3. **Examples** — `###` подсценарии (variant, disabled, controlled…).
 4. **Styling** — props / `data-*` / CSS variables / `className`; явно «kit задаёт» vs «потребитель не переопределяет на родителе».

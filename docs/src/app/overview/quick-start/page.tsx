@@ -2,7 +2,7 @@ import PageQuickStartClient from '@/app/overview/quick-start/page.client';
 
 export async function generateMetadata() {
   const title = `Быстрый старт`;
-  const description = `Install mosuk-ui, CSS import, ThemeProvider и первый Button.`;
+  const description = `Install @mosuk/ui, CSS import, ThemeProvider и первый Button.`;
 
   return {
     // SEO

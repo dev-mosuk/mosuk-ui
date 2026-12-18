@@ -2,7 +2,7 @@
 'use client';
 
 import { LayoutGrid, List, Table2 } from 'lucide-react';
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 import { useState } from 'react';
 
 export default function Example() {

@@ -1,5 +1,5 @@
 ```tsx
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 
 export function VerticalToggle() {
   return (

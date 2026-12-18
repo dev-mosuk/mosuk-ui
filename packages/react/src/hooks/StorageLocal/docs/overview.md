@@ -1,11 +1,11 @@
 # useStorageLocal
 
-Import: `mosuk-ui/hooks/StorageLocal`
+Import: `@mosuk/ui/hooks/StorageLocal`
 
-Legacy (deprecated): `mosuk-ui/hooks/storage-local` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/hooks/storage-local` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
 ```
 
 ## Когда использовать
@@ -14,7 +14,7 @@ import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
 - Ключ изолирован, данные — JSON-совместимые объекты.
 - CRUD через `create`, `read`, `update`, `delete` в компонентах.
 
-Вне React — `StorageLocalService` из `mosuk-ui/services/StorageLocal`.
+Вне React — `StorageLocalService` из `@mosuk/ui/services/StorageLocal`.
 
 ## Как подключить
 
@@ -25,7 +25,7 @@ import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
 ```tsx
 'use client';
 
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
 
 type Draft = { title: string };
 
@@ -52,7 +52,7 @@ export function DraftEditor() {
 ```tsx
 'use client';
 
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
 
 export function RememberTab() {
   const { create } = useStorageLocal<{ tab: string }>('settings-tab');
@@ -70,7 +70,7 @@ export function RememberTab() {
 ```tsx
 'use client';
 
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
 
 export function ClearDraft() {
   const { delete: clear } = useStorageLocal('draft');
@@ -88,7 +88,7 @@ export function ClearDraft() {
 ```tsx
 'use client';
 
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
 
 export function SyncButton() {
   const { read, value } = useStorageLocal<number[]>('cart-ids');

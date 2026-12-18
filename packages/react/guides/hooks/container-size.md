@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 ```
 
 ## Как подключить
@@ -21,7 +21,7 @@ import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
 ```tsx
 'use client';
 
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 import { useRef } from 'react';
 
 export function Card() {

@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 ```
 
 ## Анатомия

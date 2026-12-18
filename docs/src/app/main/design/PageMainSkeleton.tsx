@@ -3,12 +3,12 @@
 import { Article } from '@/shared/app/components/Article';
 import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 import { ShoppingCart } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Button } from '@mosuk/ui/components/Button';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function PageMainSkeleton() {
   // 0. Рендер
@@ -41,7 +41,7 @@ export default function PageMainSkeleton() {
           >
             Button
           </Link>
-          , путь импорта mosuk-ui/components/skeleton
+          , путь импорта @mosuk/ui/components/skeleton
         </Typography>
       </Article>
 

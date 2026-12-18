@@ -6,8 +6,8 @@ import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import { Code } from '@/shared/app/components/Code';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHandbookCustomizationContent() {
   // 0. Данные
@@ -21,8 +21,8 @@ export default function PageHandbookCustomizationContent() {
   `;
 
   const propsCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
-    import { Chip } from 'mosuk-ui/components/Chip';
+    import { Button } from '@mosuk/ui/components/Button';
+    import { Chip } from '@mosuk/ui/components/Chip';
 
     <Button variant="outline" size={7} />
     <Chip variant="soft" size={6} />
@@ -39,7 +39,7 @@ export default function PageHandbookCustomizationContent() {
   `;
 
   const hostClassNameCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     <Button variant="primary" size={8} className="w-full" />
   `;
@@ -47,7 +47,7 @@ export default function PageHandbookCustomizationContent() {
   const primitiveCode = dedent`
     // Последний шаг: обёртка приложения со своим CSS module,
     // когда нужен другой контракт children или не-kit разметка.
-    // Не копируйте исходники mosuk-ui в src/ приложения.
+    // Не копируйте исходники @mosuk/ui в src/ приложения.
   `;
 
   // 1. Рендер
@@ -67,7 +67,7 @@ export default function PageHandbookCustomizationContent() {
           </Typography>
           <Typography variant='tertiary' type='p2'>
             props → CSS vars на контейнере → {`className`} host → свой примитив.
-            В mosuk-ui нет {`createTheme`}: light/dark и палитра задаются
+            В @mosuk/ui нет {`createTheme`}: light/dark и палитра задаются
             подключением стилей пакета и {`ThemeProvider`}, точечные overrides -
             через переменные и variants.
           </Typography>

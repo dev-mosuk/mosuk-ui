@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/blocks/HeroSheet';
+import { /* см. Anatomy */ } from '@mosuk/ui/blocks/HeroSheet';
 ```
 
 ## Анатомия
@@ -36,10 +36,10 @@ import { /* см. Anatomy */ } from 'mosuk-ui/blocks/HeroSheet';
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `components/drawer` → `mosuk-ui/components/drawer`
+- `components/drawer` → `@mosuk/ui/components/drawer`

@@ -1,7 +1,7 @@
 import { PageObserverApiConstants } from '@/app/components/Observer/constants/PageObserverApi.constant';
 import { Api } from '@/shared/app/components/Api';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageObserverApi() {
   // 0. Рендер

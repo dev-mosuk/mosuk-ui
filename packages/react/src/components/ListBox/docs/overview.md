@@ -1,11 +1,11 @@
 # ListBox
 
-Импорт: `mosuk-ui/components/ListBox`
+Импорт: `@mosuk/ui/components/ListBox`
 
-Legacy (deprecated): `mosuk-ui/components/list-box`.
+Legacy (deprecated): `@mosuk/ui/components/list-box`.
 
 ```tsx
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 ```
 
 ## Когда использовать
@@ -19,7 +19,7 @@ import { ListBox } from 'mosuk-ui/components/ListBox';
 ## Anatomy
 
 ```tsx
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 
 <ListBox>
   <ListBox.Item>
@@ -57,7 +57,7 @@ import { ListBox } from 'mosuk-ui/components/ListBox';
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 import { useState } from 'react';
 
 const items = [
@@ -86,7 +86,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 import { useState } from 'react';
 
 export default function Example() {
@@ -112,7 +112,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 
 export default function Example() {
   return (
@@ -130,7 +130,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 
 export default function Example() {
   return (

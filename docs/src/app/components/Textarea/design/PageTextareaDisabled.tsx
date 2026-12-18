@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageTextareaDisabledConstants } from '@/app/components/Textarea/constants/PageTextareaDisabled.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageTextareaDisabled() {

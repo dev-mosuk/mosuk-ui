@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { PieChart } from 'mosuk-ui/components/PieChart';
+import { PieChart } from '@mosuk/ui/components/PieChart';
 
 const CHANNEL_MIX = [
   { name: 'Organic', value: 45 },

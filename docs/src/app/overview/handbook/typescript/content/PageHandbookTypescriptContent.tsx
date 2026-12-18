@@ -6,15 +6,15 @@ import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import { Code } from '@/shared/app/components/Code';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHandbookTypescriptContent() {
   // 0. Данные
   const compoundCode = dedent`
-    import { Tabs } from 'mosuk-ui/components/Tabs';
-    import { Fieldset } from 'mosuk-ui/components/Fieldset';
-    import { Popover } from 'mosuk-ui/components/Popover';
+    import { Tabs } from '@mosuk/ui/components/Tabs';
+    import { Fieldset } from '@mosuk/ui/components/Fieldset';
+    import { Popover } from '@mosuk/ui/components/Popover';
 
     <Tabs.Header>
       <Tabs.Header.Item value="a">One</Tabs.Header.Item>
@@ -25,8 +25,8 @@ export default function PageHandbookTypescriptContent() {
   `;
 
   const propsNamespaceCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
-    import { Input } from 'mosuk-ui/components/Input';
+    import { Button } from '@mosuk/ui/components/Button';
+    import { Input } from '@mosuk/ui/components/Input';
 
     type SubmitProps = Button.Props<'button'>;
 
@@ -36,14 +36,14 @@ export default function PageHandbookTypescriptContent() {
   `;
 
   const enumsCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     const variant = Button.ENUMS.Variant.Primary;
   `;
 
   const pickOmitCode = dedent`
-    import type { Select } from 'mosuk-ui/components/Select';
-    import type { InputGroup } from 'mosuk-ui/components/InputGroup';
+    import type { Select } from '@mosuk/ui/components/Select';
+    import type { InputGroup } from '@mosuk/ui/components/InputGroup';
 
     type SelectOpenProps = Select.Open.Props &
       Pick<InputGroup.Props, 'variant' | 'size'>;

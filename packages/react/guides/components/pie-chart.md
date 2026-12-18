@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { PieChart } from 'mosuk-ui/components/PieChart';
+import { PieChart } from '@mosuk/ui/components/PieChart';
 ```
 
 ## Анатомия

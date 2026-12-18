@@ -1,11 +1,11 @@
 # StorageLocalService
 
-Import: `mosuk-ui/services/StorageLocal`
+Import: `@mosuk/ui/services/StorageLocal`
 
-Legacy (deprecated): `mosuk-ui/services/storage-local` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/services/storage-local` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { StorageLocalService } from 'mosuk-ui/services/StorageLocal';
+import { StorageLocalService } from '@mosuk/ui/services/StorageLocal';
 ```
 
 ## Когда использовать
@@ -21,7 +21,7 @@ import { StorageLocalService } from 'mosuk-ui/services/StorageLocal';
 3. Не импортируйте `@/services/StorageLocal/service`.
 
 ```tsx
-import { StorageLocalService } from 'mosuk-ui/services/StorageLocal';
+import { StorageLocalService } from '@mosuk/ui/services/StorageLocal';
 
 const storage = StorageLocalService.getInstance();
 
@@ -39,7 +39,7 @@ export function persistCart(ids: string[]) {
 ### Миграция ключа
 
 ```tsx
-import { StorageLocalService } from 'mosuk-ui/services/StorageLocal';
+import { StorageLocalService } from '@mosuk/ui/services/StorageLocal';
 
 const storage = StorageLocalService.getInstance();
 
@@ -55,7 +55,7 @@ export function migrateV1toV2() {
 ### Прочитать без React
 
 ```tsx
-import { StorageLocalService } from 'mosuk-ui/services/StorageLocal';
+import { StorageLocalService } from '@mosuk/ui/services/StorageLocal';
 
 const storage = StorageLocalService.getInstance();
 

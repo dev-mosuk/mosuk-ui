@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 
 export default function Example() {
   return (

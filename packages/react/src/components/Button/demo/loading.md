@@ -1,5 +1,5 @@
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function Saving({ isSaving }: { isSaving: boolean }) {
   return (

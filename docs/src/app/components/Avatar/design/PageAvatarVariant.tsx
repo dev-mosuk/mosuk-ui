@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageAvatarVariantConstants } from '@/app/components/Avatar/constants/PageAvatarVariant.constant';
 import classNames from 'classnames';
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageAvatarVariant() {

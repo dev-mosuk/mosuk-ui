@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Toast } from 'mosuk-ui/components/Toast';
+import { Toast } from '@mosuk/ui/components/Toast';
 
 export default function PageToastAnatomy() {
   // 0. Рендер

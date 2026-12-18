@@ -2,7 +2,7 @@ import PageHandbookClient from '@/app/overview/handbook/page.client';
 
 export async function generateMetadata() {
   const title = `Handbook`;
-  const description = `Подробный разбор конвенций mosuk-ui и приложения: shared, components, pages, naming, styling.`;
+  const description = `Подробный разбор конвенций @mosuk/ui и приложения: shared, components, pages, naming, styling.`;
 
   return {
     title: title,

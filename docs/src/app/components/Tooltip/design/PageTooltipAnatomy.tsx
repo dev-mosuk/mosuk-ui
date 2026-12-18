@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 
 export default function PageTooltipAnatomy() {
   // 0. Рендер

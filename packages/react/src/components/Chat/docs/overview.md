@@ -1,11 +1,11 @@
 # Chat
 
-Import: `mosuk-ui/components/Chat`
+Import: `@mosuk/ui/components/Chat`
 
-Legacy (deprecated): `mosuk-ui/components/chat` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/chat` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Chat, useChat } from 'mosuk-ui/components/Chat';
+import { Chat, useChat } from '@mosuk/ui/components/Chat';
 ```
 
 ## Когда использовать
@@ -97,7 +97,7 @@ import { Chat, useChat } from 'mosuk-ui/components/Chat';
 ```tsx
 'use client';
 
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export function AssistantChat() {
   return (
@@ -125,7 +125,7 @@ export function AssistantChat() {
 ```tsx
 'use client';
 
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export function MessageStates() {
   return (
@@ -148,7 +148,7 @@ export function MessageStates() {
 ```tsx
 'use client';
 
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 const hints = ['Сводка', 'План', 'Код'];
 
@@ -174,14 +174,14 @@ export function ComposerSuggestions() {
 ```tsx
 'use client';
 
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export function ToolBlock() {
   return (
     <Chat.Tool state={Chat.Tool.ENUMS.State.Result}>
       <Chat.Tool.Trigger>Поиск</Chat.Tool.Trigger>
       <Chat.Tool.Content>
-        <Chat.Tool.Args>{`{ "q": "mosuk-ui" }`}</Chat.Tool.Args>
+        <Chat.Tool.Args>{`{ "q": "@mosuk/ui" }`}</Chat.Tool.Args>
         <Chat.Tool.Result>3 результата</Chat.Tool.Result>
       </Chat.Tool.Content>
     </Chat.Tool>
@@ -194,7 +194,7 @@ export function ToolBlock() {
 ```tsx
 'use client';
 
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export function SourcesBlock() {
   return (
@@ -213,8 +213,8 @@ export function SourcesBlock() {
 ```tsx
 'use client';
 
-import { useChat } from 'mosuk-ui/components/Chat';
-import { Button } from 'mosuk-ui/components/Button';
+import { useChat } from '@mosuk/ui/components/Chat';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function StopGeneration() {
   const { isPending, stop } = useChat();
@@ -342,4 +342,4 @@ function Orphan() {
 
 ### Хорошо
 
-`mosuk-ui/components/Chat` и `useChat`.
+`@mosuk/ui/components/Chat` и `useChat`.

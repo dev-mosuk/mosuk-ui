@@ -6,13 +6,13 @@ import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import { Code } from '@/shared/app/components/Code';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHandbookCompositionContent() {
   // 0. Данные
   const buttonGoodCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
     import { Plus } from 'lucide-react';
 
     <Button variant="ghost" size={8} onClick={onAddClick}>
@@ -22,8 +22,8 @@ export default function PageHandbookCompositionContent() {
   `;
 
   const buttonBadCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
-    import { Typography } from 'mosuk-ui/components/Typography';
+    import { Button } from '@mosuk/ui/components/Button';
+    import { Typography } from '@mosuk/ui/components/Typography';
     import { Plus } from 'lucide-react';
     import classNames from 'classnames';
 
@@ -41,7 +41,7 @@ export default function PageHandbookCompositionContent() {
   `;
 
   const chipCode = dedent`
-    import { Chip } from 'mosuk-ui/components/Chip';
+    import { Chip } from '@mosuk/ui/components/Chip';
     import { Tag } from 'lucide-react';
 
     <Chip variant="soft" size={6}>
@@ -51,10 +51,10 @@ export default function PageHandbookCompositionContent() {
   `;
 
   const buttonFamilyCode = dedent`
-    import { Toggle } from 'mosuk-ui/components/Toggle';
-    import { Segment } from 'mosuk-ui/components/Segment';
-    import { Tabs } from 'mosuk-ui/components/Tabs';
-    import { Empty } from 'mosuk-ui/components/Empty';
+    import { Toggle } from '@mosuk/ui/components/Toggle';
+    import { Segment } from '@mosuk/ui/components/Segment';
+    import { Tabs } from '@mosuk/ui/components/Tabs';
+    import { Empty } from '@mosuk/ui/components/Empty';
 
     // Внутри - тот же Button: иконка + текст, без Typography
     <Toggle.Button>Сохранить</Toggle.Button>
@@ -64,7 +64,7 @@ export default function PageHandbookCompositionContent() {
   `;
 
   const typographyCode = dedent`
-    import { Typography } from 'mosuk-ui/components/Typography';
+    import { Typography } from '@mosuk/ui/components/Typography';
 
     <Typography type="p2" variant="secondary" isMuted>
       Текст страницы, не подпись внутри Button.
@@ -108,7 +108,7 @@ export default function PageHandbookCompositionContent() {
             Button
           </Typography>
           <Typography variant='tertiary' type='p2'>
-            Import: {`mosuk-ui/components/Button`}. На host уже flex, gap от{' '}
+            Import: {`@mosuk/ui/components/Button`}. На host уже flex, gap от{' '}
             {`--button-size`}, {`font-size`} и padding от prop {`size`},{' '}
             {`variant`} через CSS vars, svg через {`& :where(svg)`} с{' '}
             {`color: inherit`}. Props вместо utility на children:{' '}
@@ -139,7 +139,7 @@ export default function PageHandbookCompositionContent() {
             Chip
           </Typography>
           <Typography variant='tertiary' type='p2'>
-            Import: {`mosuk-ui/components/Chip`}. Тот же паттерн children, что
+            Import: {`@mosuk/ui/components/Chip`}. Тот же паттерн children, что
             Button: flex, {`font-size`} и svg от {`--chip-size`} (default 6),{' '}
             {`format`} icon, variants fill/soft/…. Не оборачивать текст в
             Typography, не размерить svg вручную.

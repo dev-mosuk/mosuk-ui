@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Drawer } from 'mosuk-ui/components/Drawer';
+import { Drawer } from '@mosuk/ui/components/Drawer';
 
 export default function PageDrawerAnatomy() {
   // 0. Рендер

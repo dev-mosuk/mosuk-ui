@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { CircleCheck } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Toast } from 'mosuk-ui/components/Toast';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { Toast } from '@mosuk/ui/components/Toast';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 type PageToastMainProps = {
   code: string;

@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 
 const REVENUE_BY_MONTH = [
   { month: 'Jan', value: 28 },

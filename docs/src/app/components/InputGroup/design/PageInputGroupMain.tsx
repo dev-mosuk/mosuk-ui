@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Search } from 'lucide-react';
-import { Input } from 'mosuk-ui/components/Input';
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
+import { Input } from '@mosuk/ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
 
 type PageInputGroupMainProps = {
   code: string;

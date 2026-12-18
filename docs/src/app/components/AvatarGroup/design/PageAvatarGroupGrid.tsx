@@ -1,15 +1,15 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageAvatarGroupGridConstants } from '@/app/components/AvatarGroup/constants/PageAvatarGroupGrid.constant';
 import { PageAvatarGroupPeopleConstants } from '@/app/components/AvatarGroup/constants/PageAvatarGroupPeople.constant';
 import { PageAvatarImageConstants } from '@/app/components/Avatar/constants/PageAvatarImage.constant';
 import classNames from 'classnames';
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageAvatarGroupGrid() {

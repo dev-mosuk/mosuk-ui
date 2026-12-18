@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 ```
 
 ## Анатомия

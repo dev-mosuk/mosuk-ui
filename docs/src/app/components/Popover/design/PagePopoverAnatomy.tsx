@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Popover } from 'mosuk-ui/components/Popover';
+import { Popover } from '@mosuk/ui/components/Popover';
 
 export default function PagePopoverAnatomy() {
   // 0. Рендер

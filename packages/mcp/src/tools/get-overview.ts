@@ -13,7 +13,7 @@ export function registerGetOverview(server: McpServer): void {
     {
       title: 'Get overview',
       description:
-        'Install/sync overview for mosuk-ui: catalog, guides, rules, fallback without MCP.',
+        'Install/sync overview for @mosuk/ui: catalog, guides, rules, fallback without MCP.',
     },
     async () => {
       const candidates = [

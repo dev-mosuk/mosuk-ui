@@ -2,12 +2,12 @@
 
 ## Назначение
 
-Слайдер в ячейке: Label, Value, Track. Экспорт **`CellSlider`** из `mosuk-ui/components/SliderCell`.
+Слайдер в ячейке: Label, Value, Track. Экспорт **`CellSlider`** из `@mosuk/ui/components/SliderCell`.
 
 ## Import
 
 ```ts
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 ```
 
 ## Анатомия
@@ -36,7 +36,7 @@ import { CellSlider } from 'mosuk-ui/components/SliderCell';
 ## Bad
 
 ```tsx
-import { SliderCell } from 'mosuk-ui/components/SliderCell';
+import { SliderCell } from '@mosuk/ui/components/SliderCell';
 ```
 
 ## Good

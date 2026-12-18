@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Info } from 'lucide-react';
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 type PageHintMainProps = {
   code: string;

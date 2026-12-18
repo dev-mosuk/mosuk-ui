@@ -3,10 +3,10 @@
 Кольцевые и дуговые диаграммы на базе Recharts `RadialBarChart`: прогресс-кольца, gauge и сегментированные дуги. Геометрия задаётся **на корне** (`innerRadius`, `outerRadius`, `startAngle`, `endAngle`).
 
 ```tsx
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/radial-chart`.
+Legacy (deprecated): `@mosuk/ui/components/radial-chart`.
 
 ## Когда использовать
 
@@ -54,7 +54,7 @@ Legacy (deprecated): `mosuk-ui/components/radial-chart`.
 ```tsx
 'use client';
 
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 
 const PROGRESS = [{ name: 'Storage', value: 72 }];
 
@@ -192,13 +192,13 @@ export default function StorageRing() {
 Кольцо визуально круглое, если `className` задаёт равные width/height. Прямоугольный контейнер исказит SVG — избегайте `w-full` без `max-w-*` и фиксированной высоты.
 ## Типичные ошибки интеграции (RadialChart)
 
-- Импорт только из `mosuk-ui/components/RadialChart` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/RadialChart` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/RadialChart/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/RadialChart/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Reference: пропы только на RadialChart
 

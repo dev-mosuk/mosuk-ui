@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Observer } from 'mosuk-ui/components/Observer';
+import { Observer } from '@mosuk/ui/components/Observer';
 import { useEffect, useRef, useState } from 'react';
 
 type PageObserverMainProps = {

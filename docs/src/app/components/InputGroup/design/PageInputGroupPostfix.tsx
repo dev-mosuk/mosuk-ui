@@ -1,15 +1,15 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageInputGroupPostfixConstants } from '@/app/components/InputGroup/constants/PageInputGroupPostfix.constant';
 import classNames from 'classnames';
 import { Eye, EyeOff, Mail } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Input } from 'mosuk-ui/components/Input';
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Button } from '@mosuk/ui/components/Button';
+import { Input } from '@mosuk/ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { useState } from 'react';
 import { Fragment } from 'react/jsx-runtime';
 

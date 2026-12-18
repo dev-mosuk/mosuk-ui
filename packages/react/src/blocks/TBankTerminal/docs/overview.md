@@ -1,12 +1,12 @@
 # TBankTerminal
 
-Import: `mosuk-ui/blocks/TBankTerminal`
+Import: `@mosuk/ui/blocks/TBankTerminal`
 
 ```tsx
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 ```
 
-Эквивалент `TBankProvider` из `mosuk-ui/providers/Tbank` — публичное имя block для документации и страниц оплаты.
+Эквивалент `TBankProvider` из `@mosuk/ui/providers/Tbank` — публичное имя block для документации и страниц оплаты.
 
 ## Когда использовать
 
@@ -31,7 +31,7 @@ import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
 ```tsx
 'use client';
 
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 export default function Checkout({ children }: { children: React.ReactNode }) {
   return <TBankTerminal>{children}</TBankTerminal>;
@@ -45,7 +45,7 @@ export default function Checkout({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 export function PayPage() {
   return (
@@ -62,7 +62,7 @@ export function PayPage() {
 ```tsx
 'use client';
 
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 export function ShopLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -76,8 +76,8 @@ export function ShopLayout({ children }: { children: React.ReactNode }) {
 ### Алиас провайдера
 
 ```tsx
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 // TBankTerminal === TBankProvider по поведению
 ```
@@ -129,7 +129,7 @@ import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
 
 | Модуль | Связь |
 | --- | --- |
-| `mosuk-ui/providers/Tbank` | Тот же `TBankProvider`, другое имя импорта. |
+| `@mosuk/ui/providers/Tbank` | Тот же `TBankProvider`, другое имя импорта. |
 | Checkout UI продукта | Инициализация виджетов после `integration` в контексте. |
 
 ## Поведение загрузки

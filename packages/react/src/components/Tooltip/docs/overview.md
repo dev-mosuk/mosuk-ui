@@ -1,12 +1,12 @@
 # Tooltip
 
-Импорт: `mosuk-ui/components/Tooltip`
+Импорт: `@mosuk/ui/components/Tooltip`
 
 ```tsx
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/tooltip` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/tooltip` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/tooltip` — тот же API, пред
 ## Anatomy
 
 ```tsx
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 
 <Tooltip>
   <Tooltip.Open />

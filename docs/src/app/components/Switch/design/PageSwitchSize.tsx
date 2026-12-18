@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageSwitchSizeConstants } from '@/app/components/Switch/constants/PageSwitchSize.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Switch } from '@mosuk/ui/components/Switch';
 import { useState } from 'react';
 import { Fragment } from 'react/jsx-runtime';
 

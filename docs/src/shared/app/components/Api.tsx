@@ -3,7 +3,7 @@
 import styles from '@/shared/app/components/Api.module.css';
 import classNames from 'classnames';
 import { ChevronDown } from 'lucide-react';
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 import type { HTMLAttributes, ReactNode } from 'react';
 
 export type ApiItem = {

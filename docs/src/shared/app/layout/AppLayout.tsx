@@ -4,7 +4,7 @@ import useHtmlScrollPages from '@/shared/app/hooks/html-scroll-pages/hook';
 import { HeaderDesktop } from '@/shared/app/layout/HeaderDesktop';
 import { SidebarDesktop } from '@/shared/app/layout/SidebarDesktop';
 import classNames from 'classnames';
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   // 0. Скролл html при смене страницы

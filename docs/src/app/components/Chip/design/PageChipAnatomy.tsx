@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Chip } from 'mosuk-ui/components/Chip';
+import { Chip } from '@mosuk/ui/components/Chip';
 
 export default function PageChipAnatomy() {
   // 0. Рендер

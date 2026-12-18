@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Resizable, usePanelRef, useGroupRef } from 'mosuk-ui/layout/Resizable';
+import { Resizable, usePanelRef, useGroupRef } from '@mosuk/ui/layout/Resizable';
 ```
 
 ## Анатомия

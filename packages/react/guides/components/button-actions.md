@@ -3,10 +3,10 @@
 ## Import
 
 ```ts
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/button-actions`.
+Legacy (deprecated): `@mosuk/ui/components/button-actions`.
 
 ## Анатомия
 

@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 
 export default function Example() {
   return (

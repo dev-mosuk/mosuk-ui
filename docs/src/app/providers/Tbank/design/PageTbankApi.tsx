@@ -1,7 +1,7 @@
 import { PageTbankApiConstants } from '@/app/providers/Tbank/constants/PageTbankApi.constant';
 import { Api } from '@/shared/app/components/Api';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageTbankApi() {
   // 0. Рендер

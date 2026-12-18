@@ -3,7 +3,7 @@ import PageAgentsThemingClient from '@/app/overview/theming-for-agents/page.clie
 export async function generateMetadata() {
   return {
     title: `Theming`,
-    description: `Тема и CSS-слои mosuk-ui.`,
+    description: `Тема и CSS-слои @mosuk/ui.`,
   };
 }
 

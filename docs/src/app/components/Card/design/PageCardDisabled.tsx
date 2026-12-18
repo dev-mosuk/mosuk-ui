@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageCardDisabledConstants } from '@/app/components/Card/constants/PageCardDisabled.constant';
 import classNames from 'classnames';
-import { Card } from 'mosuk-ui/components/Card';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Card } from '@mosuk/ui/components/Card';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageCardDisabled() {

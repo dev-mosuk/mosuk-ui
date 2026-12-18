@@ -1,11 +1,11 @@
 # useScreenSize
 
-Import: `mosuk-ui/hooks/ScreenSize`
+Import: `@mosuk/ui/hooks/ScreenSize`
 
-Legacy (deprecated): `mosuk-ui/hooks/screen-size` — тот же API, предпочитайте PascalCase-pуть.
+Legacy (deprecated): `@mosuk/ui/hooks/screen-size` — тот же API, предпочитайте PascalCase-pуть.
 
 ```tsx
-import { useScreenSize } from 'mosuk-ui/hooks/ScreenSize';
+import { useScreenSize } from '@mosuk/ui/hooks/ScreenSize';
 ```
 
 ## Когда использовать
@@ -25,7 +25,7 @@ import { useScreenSize } from 'mosuk-ui/hooks/ScreenSize';
 ```tsx
 'use client';
 
-import { useScreenSize } from 'mosuk-ui/hooks/ScreenSize';
+import { useScreenSize } from '@mosuk/ui/hooks/ScreenSize';
 
 export function AdaptiveHint() {
   const { isMobile, size } = useScreenSize();
@@ -49,7 +49,7 @@ export function AdaptiveHint() {
 ```tsx
 'use client';
 
-import { useScreenSize } from 'mosuk-ui/hooks/ScreenSize';
+import { useScreenSize } from '@mosuk/ui/hooks/ScreenSize';
 
 export function Columns() {
   const { isDesktop } = useScreenSize();
@@ -67,7 +67,7 @@ export function Columns() {
 ```tsx
 'use client';
 
-import { useScreenSize, ScreenSize } from 'mosuk-ui/hooks/ScreenSize';
+import { useScreenSize, ScreenSize } from '@mosuk/ui/hooks/ScreenSize';
 
 export function StepperDensity() {
   const { size } = useScreenSize();
@@ -85,7 +85,7 @@ export function StepperDensity() {
 ```tsx
 'use client';
 
-import { useScreenSize } from 'mosuk-ui/hooks/ScreenSize';
+import { useScreenSize } from '@mosuk/ui/hooks/ScreenSize';
 
 export function Toolbar() {
   const { isTablet, isMobile } = useScreenSize();

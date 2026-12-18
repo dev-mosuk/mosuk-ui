@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageEmptyButtonsConstants } from '@/app/components/Empty/constants/PageEmptyButtons.constant';
 import classNames from 'classnames';
 import { Inbox } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Empty } from '@mosuk/ui/components/Empty';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageEmptyButtons() {

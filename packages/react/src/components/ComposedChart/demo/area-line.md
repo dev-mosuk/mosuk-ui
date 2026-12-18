@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 
 const TREND = [
   { m: 'Jan', base: 400, forecast: 420 },

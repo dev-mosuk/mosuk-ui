@@ -2,7 +2,7 @@
 'use client';
 
 import { CheckCircle, ShoppingBag } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 import { useState } from 'react';
 
 export default function Example() {

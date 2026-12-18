@@ -18,7 +18,7 @@ Rule: `.cursor/rules/architecture.mdc`
 - [ ] Sub-parts: components/{Feature}{Part}.tsx (legacy: {part}-{child}/ под .partials)
 - [ ] Типы: types/{Feature}.types.ts; enums/enums/{Feature}.enums.ts; суффиксы .constant.ts, .context.ts, .provider.tsx, use*.hook.ts
 - [ ] Export: named через index.ts feature
-- [ ] Imports: `@/` везде в `src/`; потребитель — mosuk-ui/components/{Feature}
+- [ ] Imports: `@/` везде в `src/`; потребитель — @mosuk/ui/components/{Feature}
 - [ ] Public booleans → `is*` / `has*` / `can*` (components rule § Props naming)
 - [ ] OwnProps order → § Props order; defaults → constants/{Feature}*.constant.ts (§ Props defaults)
 - [ ] playgrounds/** — не трогать, пока пользователь явно не попросил

@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 
 export default function PageTextareaAnatomy() {
   // 0. Рендер

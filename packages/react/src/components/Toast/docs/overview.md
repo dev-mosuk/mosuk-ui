@@ -3,12 +3,12 @@
 Импорт:
 
 ```tsx
-import { Toast } from 'mosuk-ui/components/Toast';
+import { Toast } from '@mosuk/ui/components/Toast';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/toast`.
+Устаревший путь (deprecated): `@mosuk/ui/components/toast`.
 
-Уведомления в viewport обычно через `toastsService` (`mosuk-ui/services/Toasts`) и `Toast.Item`; `Toast` — корень одного уведомления на Base UI Toast.
+Уведомления в viewport обычно через `toastsService` (`@mosuk/ui/services/Toasts`) и `Toast.Item`; `Toast` — корень одного уведомления на Base UI Toast.
 
 ## Когда использовать
 
@@ -34,8 +34,8 @@ import { Toast } from 'mosuk-ui/components/Toast';
 ```tsx
 import classNames from 'classnames';
 import { CircleCheck } from 'lucide-react';
-import { Toast } from 'mosuk-ui/components/Toast';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { Toast } from '@mosuk/ui/components/Toast';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export function notifySaved() {
   toastsService.custom(
@@ -57,7 +57,7 @@ export function notifySaved() {
 ### Item с типом
 
 ```tsx
-import { Toast } from 'mosuk-ui/components/Toast';
+import { Toast } from '@mosuk/ui/components/Toast';
 
 export default function SuccessToast({ toast }: { toast: Parameters<typeof Toast.Item>[0]['toast'] }) {
   return (
@@ -71,7 +71,7 @@ export default function SuccessToast({ toast }: { toast: Parameters<typeof Toast
 ### Кастомный контент и Close
 
 ```tsx
-import { Toast } from 'mosuk-ui/components/Toast';
+import { Toast } from '@mosuk/ui/components/Toast';
 
 export default function CustomToast({ toast }: { toast: NonNullable<Parameters<typeof Toast>[0]['toast']> }) {
   return (
@@ -86,7 +86,7 @@ export default function CustomToast({ toast }: { toast: NonNullable<Parameters<t
 ### Disabled root
 
 ```tsx
-import { Toast } from 'mosuk-ui/components/Toast';
+import { Toast } from '@mosuk/ui/components/Toast';
 
 export default function DisabledToast({ toast }: { toast: NonNullable<Parameters<typeof Toast>[0]['toast']> }) {
   return (
@@ -100,8 +100,8 @@ export default function DisabledToast({ toast }: { toast: NonNullable<Parameters
 ### Через сервис (preview)
 
 ```tsx
-import { Toast } from 'mosuk-ui/components/Toast';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { Toast } from '@mosuk/ui/components/Toast';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export function showPrimary() {
   toastsService.custom(

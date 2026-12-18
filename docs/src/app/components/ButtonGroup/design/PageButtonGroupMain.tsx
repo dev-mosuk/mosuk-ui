@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { AlignCenter, AlignLeft, AlignRight } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 type PageButtonGroupMainProps = {
   code: string;

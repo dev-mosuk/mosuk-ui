@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { ChevronDown } from 'lucide-react';
-import { Popover } from 'mosuk-ui/components/Popover';
+import { Popover } from '@mosuk/ui/components/Popover';
 import { useState } from 'react';
 
 export default function PagePopoverControlled() {

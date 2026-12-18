@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/progress-circle`.
+Устаревший путь (deprecated): `@mosuk/ui/components/progress-circle`.
 
 ## Когда использовать
 
@@ -29,7 +29,7 @@ import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
 ## Usage
 
 ```tsx
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 
 export default function SaveProgress({ value }: { value: number }) {
   return (
@@ -45,7 +45,7 @@ export default function SaveProgress({ value }: { value: number }) {
 ### С числом в центре
 
 ```tsx
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 
 export default function WithLabel({ value }: { value: number }) {
   return (
@@ -60,7 +60,7 @@ export default function WithLabel({ value }: { value: number }) {
 ### Неопределённый
 
 ```tsx
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 
 export default function Spinning() {
   return (
@@ -74,7 +74,7 @@ export default function Spinning() {
 ### Outline и толщина
 
 ```tsx
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 
 export default function Thick() {
   return (

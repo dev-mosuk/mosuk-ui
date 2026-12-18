@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 
 export default function PageBarChartAnatomy() {
   // 0. Рендер

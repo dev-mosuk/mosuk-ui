@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from '@mosuk/ui/components/ChartTooltip';
 
 export default function Variants() {
   return (

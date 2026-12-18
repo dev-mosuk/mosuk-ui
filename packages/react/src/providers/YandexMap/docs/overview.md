@@ -1,12 +1,12 @@
 # YandexMapProvider
 
-Import: `mosuk-ui/providers/YandexMap`
+Import: `@mosuk/ui/providers/YandexMap`
 
-Legacy (deprecated): `mosuk-ui/providers/yandex-map` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/providers/yandex-map` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
 ```
 
 ## Когда использовать
@@ -20,14 +20,14 @@ import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
 ## Как подключить
 
 1. Оберните дерево с картой в `YandexMapProvider` с `apiKey`.
-2. Внутри рендерите `YandexMap` из `mosuk-ui/blocks/YandexMap`.
+2. Внутри рендерите `YandexMap` из `@mosuk/ui/blocks/YandexMap`.
 3. Не импортируйте `YandexMapContext` — контекст используется только внутри block.
 
 ```tsx
 'use client';
 
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
 
 export function MapPage() {
   return (
@@ -52,8 +52,8 @@ export function MapPage() {
 ```tsx
 'use client';
 
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
 
 export function OfficeMap() {
   const center: [number, number] = [37.617644, 55.755819];
@@ -77,7 +77,7 @@ export function OfficeMap() {
 ```tsx
 'use client';
 
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 // состояние loading/error доступно внутри block-компонентов через контекст;
 // на уровне страницы показывайте Skeleton, пока apiKey пуст:

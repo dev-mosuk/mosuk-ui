@@ -3,11 +3,11 @@
 import { Article } from '@/shared/app/components/Article';
 import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
-import { Button } from 'mosuk-ui/components/Button';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Button } from '@mosuk/ui/components/Button';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageMainAs() {

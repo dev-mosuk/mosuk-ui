@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 import { Fragment } from 'react/jsx-runtime';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 
 export default function PageCounterAs() {
   // 0. Рендер

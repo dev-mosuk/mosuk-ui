@@ -2,8 +2,8 @@
 
 Список пар «термин — значение» (как dl) с точками-лидерами. Состав: `Specifications.Item` + `Term` / `Separator` / `Value`.
 
-Импорт: `import { Specifications } from 'mosuk-ui/components/Specifications';`  
-Legacy (deprecated): `mosuk-ui/components/specifications`.
+Импорт: `import { Specifications } from '@mosuk/ui/components/Specifications';`  
+Legacy (deprecated): `@mosuk/ui/components/specifications`.
 
 ## Когда использовать
 
@@ -26,7 +26,7 @@ Legacy (deprecated): `mosuk-ui/components/specifications`.
 ## Usage
 
 ```tsx
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 
 export function ProductSpecs() {
   return (
@@ -51,7 +51,7 @@ export function ProductSpecs() {
 ### Короткий список
 
 ```tsx
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 
 export function ShortList() {
   return (
@@ -69,7 +69,7 @@ export function ShortList() {
 ### Длинные подписи
 
 ```tsx
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 
 export function LongLabels() {
   return (
@@ -87,7 +87,7 @@ export function LongLabels() {
 ### Несколько колонок значений
 
 ```tsx
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 
 export function MultiValue() {
   return (
@@ -105,8 +105,8 @@ export function MultiValue() {
 ### Смешение с Typography
 
 ```tsx
-import { Specifications } from 'mosuk-ui/components/Specifications';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Specifications } from '@mosuk/ui/components/Specifications';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function WithHeading() {
   return (
@@ -121,7 +121,7 @@ export function WithHeading() {
 ### Пустое значение
 
 ```tsx
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 
 export function EmptyValue() {
   return (

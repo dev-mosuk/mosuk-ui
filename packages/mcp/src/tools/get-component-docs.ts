@@ -19,7 +19,7 @@ export function registerGetComponentDocs(server: McpServer): void {
     {
       title: 'Get component docs',
       description:
-        'Markdown docs for a mosuk-ui feature from mosuk-ui/docs/{kind}/{slug}.md.',
+        'Markdown docs for a @mosuk/ui feature from @mosuk/ui/docs/{kind}/{slug}.md.',
       inputSchema: {
         kind: z.enum(catalogKinds),
         slug: z.string().describe('Hyphenated feature slug, e.g. button'),
@@ -47,7 +47,7 @@ export function registerGetComponentDocs(server: McpServer): void {
           `Page: ${entry.pageUrl}`,
           '',
           !fs.existsSync(docsDir)
-            ? 'Docs folder missing: run `npm run build` in mosuk-ui.'
+            ? 'Docs folder missing: run `npm run build` in @mosuk/ui.'
             : `No markdown yet at docs/${kind}/${entry.slug}.md.`,
           '',
         ].join('\n');
@@ -61,7 +61,7 @@ export function registerGetComponentDocs(server: McpServer): void {
 
       return mcpText(markdown, {
         ...entry,
-        source: 'mosuk-ui/docs',
+        source: '@mosuk/ui/docs',
       });
     },
   );

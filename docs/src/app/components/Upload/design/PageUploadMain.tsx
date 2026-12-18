@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Paperclip } from 'lucide-react';
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 import { useState } from 'react';
 
 type PageUploadMainProps = {

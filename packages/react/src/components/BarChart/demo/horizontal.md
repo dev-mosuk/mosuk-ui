@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 
 const TOP_PAGES = [
   { page: '/pricing', views: 1240 },

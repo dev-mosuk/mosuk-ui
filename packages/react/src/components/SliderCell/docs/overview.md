@@ -1,11 +1,11 @@
 # SliderCell
 
-Импорт: `mosuk-ui/components/SliderCell`
+Импорт: `@mosuk/ui/components/SliderCell`
 
-Legacy (deprecated): `mosuk-ui/components/slider-cell`.
+Legacy (deprecated): `@mosuk/ui/components/slider-cell`.
 
 ```tsx
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 ```
 
 Публичное имя экспорта из `index.ts` — **`CellSlider`** (папка фичи `SliderCell`).
@@ -20,7 +20,7 @@ import { CellSlider } from 'mosuk-ui/components/SliderCell';
 ## Anatomy
 
 ```tsx
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 
 <CellSlider>
   <CellSlider.Label />
@@ -58,7 +58,7 @@ import { CellSlider } from 'mosuk-ui/components/SliderCell';
 'use client';
 
 import classNames from 'classnames';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 
 export default function Example() {
   return (
@@ -80,7 +80,7 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 import { useState } from 'react';
 
 export default function Example() {
@@ -111,7 +111,7 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 
 export default function Example() {
   return (
@@ -133,7 +133,7 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 
 export default function Example() {
   return (

@@ -7,7 +7,7 @@ Specifications.Item.Term + Separator + Value. Не table для тех же да
 ## Import
 
 ```ts
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 ```
 
 ## Как собрать (агент)

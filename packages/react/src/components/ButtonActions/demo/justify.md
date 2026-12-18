@@ -1,6 +1,6 @@
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export function Justified() {
   return (

@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export default function PageKeyboardAnatomy() {
   // 0. Рендер

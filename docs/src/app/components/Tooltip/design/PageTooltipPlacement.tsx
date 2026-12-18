@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageTooltipPlacementConstants } from '@/app/components/Tooltip/constants/PageTooltipPlacement.constant';
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Button } from '@mosuk/ui/components/Button';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageTooltipPlacement() {

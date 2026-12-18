@@ -5,11 +5,11 @@ import { PageCodeLanguageConstants } from '@/app/components/Code/constants/PageC
 import usePageCodeSyntax from '@/app/components/Code/hooks/usePageCodeSyntax.hook';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Code } from 'mosuk-ui/components/Code';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Code } from '@mosuk/ui/components/Code';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageCodeLanguage() {
@@ -95,7 +95,7 @@ export default function Example() {
     <>
       <Code language='tsx' code={'const n = 1;'} />
       <Code language='css' code={'.root { color: red; }'} />
-      <Code language='bash' code={'npm install mosuk-ui'} />
+      <Code language='bash' code={'npm install @mosuk/ui'} />
       <Code language='json' code={'{ "ok": true }'} />
     </>
   );

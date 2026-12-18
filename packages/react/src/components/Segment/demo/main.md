@@ -2,7 +2,7 @@
 'use client';
 
 import { Store, Truck } from 'lucide-react';
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 import { useState } from 'react';
 
 export default function Example() {

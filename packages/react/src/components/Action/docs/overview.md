@@ -2,8 +2,8 @@
 
 `Action` — кликабельная поверхность без вида кнопки: карточка, плитка, строка списка. Даёт press/highlight/ripple и shimmer, не подменяя типографику и layout children.
 
-Импорт: `import { Action } from 'mosuk-ui/components/Action';`  
-Legacy (deprecated): `mosuk-ui/components/action`.
+Импорт: `import { Action } from '@mosuk/ui/components/Action';`  
+Legacy (deprecated): `@mosuk/ui/components/action`.
 
 ## Когда использовать
 
@@ -22,7 +22,7 @@ Legacy (deprecated): `mosuk-ui/components/action`.
 ## Usage
 
 ```tsx
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 
 export function ClickableTile({ onOpen }: { onOpen: () => void }) {
   return (
@@ -42,7 +42,7 @@ export function ClickableTile({ onOpen }: { onOpen: () => void }) {
 ### Press highlight на плитке
 
 ```tsx
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 
 export function HighlightTile() {
   return (
@@ -56,7 +56,7 @@ export function HighlightTile() {
 ### Ripple и shimmer
 
 ```tsx
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 
 export function ShimmerCard() {
   return (
@@ -74,7 +74,7 @@ export function ShimmerCard() {
 ### Как `button` с блокировкой
 
 ```tsx
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 
 export function DisabledAction() {
   return (

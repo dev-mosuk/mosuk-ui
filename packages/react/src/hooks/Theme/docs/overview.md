@@ -1,12 +1,12 @@
 # useTheme
 
-Import: `mosuk-ui/hooks/Theme`
+Import: `@mosuk/ui/hooks/Theme`
 
-Legacy (deprecated): `mosuk-ui/hooks/theme` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/hooks/theme` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
 ```
 
 ## Когда использовать
@@ -19,15 +19,15 @@ import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
 
 ## Как подключить
 
-1. Оберните приложение (или layout) в `ThemeProvider` из `mosuk-ui/providers/Theme`.
+1. Оберните приложение (или layout) в `ThemeProvider` из `@mosuk/ui/providers/Theme`.
 2. Внутри дерева вызывайте `useTheme()` — хук читает контекст провайдера.
 3. Не импортируйте внутренние модули `@/providers/Theme/context` и файлы `.partials`.
 
 ```tsx
 'use client';
 
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   return (
@@ -66,9 +66,9 @@ export function ThemeToggle() {
 ```tsx
 'use client';
 
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { Theme } from 'mosuk-ui/providers/Theme';
-import { Button } from 'mosuk-ui/components/Button';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { Theme } from '@mosuk/ui/providers/Theme';
+import { Button } from '@mosuk/ui/components/Button';
 import { Moon, Sun } from 'lucide-react';
 
 export function HeaderThemeButton() {
@@ -93,8 +93,8 @@ export function HeaderThemeButton() {
 ```tsx
 'use client';
 
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { Theme } from 'mosuk-ui/providers/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { Theme } from '@mosuk/ui/providers/Theme';
 import { useEffect } from 'react';
 
 export function SyncThemeToAnalytics() {
@@ -112,7 +112,7 @@ export function SyncThemeToAnalytics() {
 ### Начальная тема из провайдера
 
 ```tsx
-import { ThemeProvider, Theme } from 'mosuk-ui/providers/Theme';
+import { ThemeProvider, Theme } from '@mosuk/ui/providers/Theme';
 
 export function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -136,7 +136,7 @@ export function RootLayout({ children }: { children: React.ReactNode }) {
 | `theme` | `Theme` | Текущая тема (`light` \| `dark`). |
 | `setTheme` | `(theme: Theme \| \`${Theme}\`) => void` | Устанавливает тему и сохраняет при наличии `storageKey` у провайдера. |
 
-### `ThemeProvider` (`mosuk-ui/providers/Theme`)
+### `ThemeProvider` (`@mosuk/ui/providers/Theme`)
 
 | Prop | Тип | По умолчанию | Описание |
 | --- | --- | --- | --- |
@@ -185,7 +185,7 @@ import { ThemeContext } from '@/providers/Theme/contexts/Theme.context';
 ### Хорошо
 
 ```tsx
-import { useTheme } from 'mosuk-ui/hooks/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
 ```
 
 ### Плохо: дублировать логику `data-theme` вручную

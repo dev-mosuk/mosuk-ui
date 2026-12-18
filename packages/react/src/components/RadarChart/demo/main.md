@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from '@mosuk/ui/components/RadarChart';
 
 const SKILLS = [
   { skill: 'Speed', a: 78, b: 62 },

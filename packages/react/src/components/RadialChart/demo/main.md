@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 
 const PROGRESS = [{ name: 'Storage', value: 72, fill: 'var(--color-chart-2)' }];
 

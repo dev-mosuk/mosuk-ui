@@ -126,7 +126,7 @@ function buildLlmsTxt(
   features: Array<{ kind: string; slug: string }>,
 ): string {
   const lines = [
-    '# mosuk-ui',
+    '# @mosuk/ui',
     '',
     '> UI kit for Next.js + Tailwind CSS 4. Import subpaths only.',
     '',
@@ -142,7 +142,7 @@ function buildLlmsTxt(
 
   for (const feature of features) {
     lines.push(
-      `- [${feature.kind}/${feature.slug}](./${feature.kind}/${feature.slug}.md): mosuk-ui/${feature.kind}/${feature.slug}`,
+      `- [${feature.kind}/${feature.slug}](./${feature.kind}/${feature.slug}.md): @mosuk/ui/${feature.kind}/${feature.slug}`,
     );
   }
 
@@ -160,7 +160,7 @@ function buildLlmsFull(
   features: Array<{ kind: string; slug: string; body: string }>,
 ): string {
   const lines = [
-    '# mosuk-ui — full feature docs',
+    '# @mosuk/ui — full feature docs',
     '',
     '> Concatenated kit-md from src/**/docs and demo/*.md (build-docs).',
     '',
@@ -181,11 +181,11 @@ function buildLlmsFull(
 function buildLlmsComponentsTxt(
   features: Array<{ kind: string; slug: string }>,
 ): string {
-  const lines = ['# mosuk-ui components', ''];
+  const lines = ['# @mosuk/ui components', ''];
 
   for (const feature of features.filter((f) => f.kind === 'components')) {
     lines.push(
-      `- ${feature.slug}: mosuk-ui/components/${feature.slug} → components/${feature.slug}.md`,
+      `- ${feature.slug}: @mosuk/ui/components/${feature.slug} → components/${feature.slug}.md`,
     );
   }
 
@@ -269,7 +269,7 @@ async function publishRecipes(
     const parts: string[] = [
       `# Recipe: ${entry.name}`,
       '',
-      `Source: packages/react/src/recipes/${entry.name}/ (not a public mosuk-ui export).`,
+      `Source: packages/react/src/recipes/${entry.name}/ (not a public @mosuk/ui export).`,
       '',
     ];
 

@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatchPicker } from 'mosuk-ui/components/ColorSwatchPicker';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatchPicker } from '@mosuk/ui/components/ColorSwatchPicker';
 import { Check } from 'lucide-react';
 import { useState } from 'react';
 import type { Color } from 'react-stately/Color';

@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 ```
 
 ## Анатомия

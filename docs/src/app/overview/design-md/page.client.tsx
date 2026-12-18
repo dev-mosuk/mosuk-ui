@@ -6,12 +6,12 @@ export default function PageAgentsDesignMdClient() {
   return (
     <AgentsDocPage
       title='DESIGN.md'
-      description='Токены и визуальный контракт. Source of truth — mosuk-ui/DESIGN.md и COMPOSITION.md в npm.'
+      description='Токены и визуальный контракт. Source of truth — @mosuk/ui/DESIGN.md и COMPOSITION.md в npm.'
       sections={[
         {
           id: 'where',
           heading: 'Где лежит',
-          body: 'node_modules/mosuk-ui/DESIGN.md и node_modules/mosuk-ui/COMPOSITION.md. Docs-сайт не хранит копии.',
+          body: 'node_modules/@mosuk/ui/DESIGN.md и node_modules/@mosuk/ui/COMPOSITION.md. Docs-сайт не хранит копии.',
         },
         {
           id: 'mcp',

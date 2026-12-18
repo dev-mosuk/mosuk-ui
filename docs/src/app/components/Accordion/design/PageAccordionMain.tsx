@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageAccordionItemsConstants } from '@/app/components/Accordion/constants/PageAccordionItems.constant';
 import PageAccordionItemList from '@/app/components/Accordion/design/PageAccordionItemList';
 import classNames from 'classnames';
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 import { ChevronRight } from 'lucide-react';
 
 type PageAccordionMainProps = {

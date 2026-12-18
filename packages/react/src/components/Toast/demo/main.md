@@ -3,8 +3,8 @@
 
 import classNames from 'classnames';
 import { CircleCheck } from 'lucide-react';
-import { Toast } from 'mosuk-ui/components/Toast';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { Toast } from '@mosuk/ui/components/Toast';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export default function Example() {
   const handleShow = () => {

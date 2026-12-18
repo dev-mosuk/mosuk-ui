@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
 
 export default function PageScrollShadowAnatomy() {
   // 0. Рендер

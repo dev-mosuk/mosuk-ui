@@ -1,11 +1,11 @@
 # useStorageCookie
 
-Import: `mosuk-ui/hooks/StorageCookie`
+Import: `@mosuk/ui/hooks/StorageCookie`
 
-Legacy (deprecated): `mosuk-ui/hooks/storage-cookie` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/hooks/storage-cookie` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
+import { useStorageCookie } from '@mosuk/ui/hooks/StorageCookie';
 ```
 
 ## Когда использовать
@@ -14,7 +14,7 @@ import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
 - Значение должно обновляться при внешних изменениях cookie (хук опрашивает раз в секунду).
 - CRUD через единый API: `create`, `read`, `update`, `delete`.
 
-Для императивного доступа без React используйте `StorageCookieService` из `mosuk-ui/services/StorageCookie`.
+Для императивного доступа без React используйте `StorageCookieService` из `@mosuk/ui/services/StorageCookie`.
 
 ## Как подключить
 
@@ -25,7 +25,7 @@ import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
 ```tsx
 'use client';
 
-import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
+import { useStorageCookie } from '@mosuk/ui/hooks/StorageCookie';
 
 type Consent = { analytics: boolean };
 
@@ -66,7 +66,7 @@ export function CookieConsent() {
 ```tsx
 'use client';
 
-import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
+import { useStorageCookie } from '@mosuk/ui/hooks/StorageCookie';
 
 export function SetLocale() {
   const { create } = useStorageCookie<{ locale: string }>('locale');
@@ -84,7 +84,7 @@ export function SetLocale() {
 ```tsx
 'use client';
 
-import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
+import { useStorageCookie } from '@mosuk/ui/hooks/StorageCookie';
 
 export function RefreshBanner() {
   const { read, value } = useStorageCookie<{ dismissed: boolean }>('banner');
@@ -105,7 +105,7 @@ export function RefreshBanner() {
 ```tsx
 'use client';
 
-import { useStorageCookie } from 'mosuk-ui/hooks/StorageCookie';
+import { useStorageCookie } from '@mosuk/ui/hooks/StorageCookie';
 
 export function LogoutCookie() {
   const { delete: remove } = useStorageCookie('session');

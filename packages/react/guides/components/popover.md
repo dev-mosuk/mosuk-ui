@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Popover } from 'mosuk-ui/components/Popover';
+import { Popover } from '@mosuk/ui/components/Popover';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Popover } from 'mosuk-ui/components/Popover';
+import { Popover } from '@mosuk/ui/components/Popover';
 
 <Popover>
   <Popover.Open />

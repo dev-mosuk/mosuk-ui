@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { Article } from 'mosuk-ui/components/Article';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Article } from '@mosuk/ui/components/Article';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function Scenario() {
   return (

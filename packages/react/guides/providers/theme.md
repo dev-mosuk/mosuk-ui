@@ -7,8 +7,8 @@
 ## Import
 
 ```ts
-import { ThemeProvider } from 'mosuk-ui/providers/Theme';
-import { useTheme } from 'mosuk-ui/hooks/Theme';
+import { ThemeProvider } from '@mosuk/ui/providers/Theme';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
 ```
 
 Дока: `dist/docs/providers/Theme.md`. Hook guide: `hooks/theme.md`.
@@ -16,7 +16,7 @@ import { useTheme } from 'mosuk-ui/hooks/Theme';
 ## Анатомия
 
 ```tsx
-import { ThemeProvider } from 'mosuk-ui/providers/Theme';
+import { ThemeProvider } from '@mosuk/ui/providers/Theme';
 
 export function RootLayout({ children }: { children: React.ReactNode }) {
   return <ThemeProvider>{children}</ThemeProvider>;
@@ -38,9 +38,9 @@ export function RootLayout({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { Button } from 'mosuk-ui/components/Button';
-import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { Theme, ThemeProvider } from 'mosuk-ui/providers/Theme';
+import { Button } from '@mosuk/ui/components/Button';
+import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { Theme, ThemeProvider } from '@mosuk/ui/providers/Theme';
 
 export function ThemeToggle() {
   const { theme, setTheme } = useTheme();

@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Badge } from 'mosuk-ui/components/Badge';
+import { Badge } from '@mosuk/ui/components/Badge';
 
 export default function PageBadgeAnatomy() {
   // 0. Рендер

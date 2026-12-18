@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 
 export default function Example() {
   return (

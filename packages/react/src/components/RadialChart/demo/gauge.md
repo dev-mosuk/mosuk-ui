@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { RadialChart } from 'mosuk-ui/components/RadialChart';
+import { RadialChart } from '@mosuk/ui/components/RadialChart';
 
 const GAUGE = [{ label: 'CPU', usage: 64 }];
 

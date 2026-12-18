@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 
 const KPI = [
   { i: 1, v: 12 },

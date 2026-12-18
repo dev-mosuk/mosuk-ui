@@ -1,6 +1,6 @@
 ```tsx
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 
 const color = parseColor('#e8792e');
 

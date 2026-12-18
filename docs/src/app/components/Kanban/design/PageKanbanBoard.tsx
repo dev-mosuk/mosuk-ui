@@ -5,7 +5,7 @@ import { PageKanbanColumnsConstants } from '@/app/components/Kanban/constants/Pa
 import type { PageKanbanTask } from '@/app/components/Kanban/constants/PageKanbanTasks.constant';
 import classNames from 'classnames';
 import { MoreHorizontal } from 'lucide-react';
-import { Kanban, type UseKanbanReturn } from 'mosuk-ui/components/Kanban';
+import { Kanban, type UseKanbanReturn } from '@mosuk/ui/components/Kanban';
 
 export type PageKanbanBoardProps = {
   kanban: UseKanbanReturn<PageKanbanTask>;

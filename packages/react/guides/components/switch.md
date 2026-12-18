@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Switch } from '@mosuk/ui/components/Switch';
 ```
 
 ## Анатомия

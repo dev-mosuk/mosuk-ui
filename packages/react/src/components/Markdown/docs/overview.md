@@ -2,8 +2,8 @@
 
 Рендер markdown-строки через Streamdown: заголовки, списки, код, math (KaTeX). Children — **строка**, не ReactNode.
 
-Импорт: `import { Markdown } from 'mosuk-ui/components/Markdown';`  
-Legacy (deprecated): `mosuk-ui/components/markdown`.
+Импорт: `import { Markdown } from '@mosuk/ui/components/Markdown';`  
+Legacy (deprecated): `@mosuk/ui/components/markdown`.
 
 ## Когда использовать
 
@@ -22,7 +22,7 @@ Legacy (deprecated): `mosuk-ui/components/markdown`.
 ## Usage
 
 ```tsx
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 const md = `## Заголовок
 
@@ -38,7 +38,7 @@ export function Answer({ text }: { text: string }) {
 ### Статический текст
 
 ```tsx
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 export function StaticBlock() {
   return (
@@ -50,7 +50,7 @@ export function StaticBlock() {
 ### Потоковый режим
 
 ```tsx
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 export function StreamingAnswer({ partial }: { partial: string }) {
   return <Markdown isStreaming>{partial}</Markdown>;
@@ -60,7 +60,7 @@ export function StreamingAnswer({ partial }: { partial: string }) {
 ### Блок кода внутри MD
 
 ```tsx
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 export function WithFence() {
   const md = '```ts\nconst a = 1;\n```';
@@ -71,7 +71,7 @@ export function WithFence() {
 ### Math
 
 ```tsx
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 export function Formula() {
   return <Markdown>{'Интеграл: $E=mc^2$'}</Markdown>;
@@ -118,7 +118,7 @@ export function Formula() {
 ### Дополнительный className на корне
 
 ```tsx
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 export function Narrow() {
   const content = 'Текст в колонке.';

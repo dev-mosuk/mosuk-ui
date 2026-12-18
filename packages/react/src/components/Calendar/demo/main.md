@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 export default function Example() {
   return (

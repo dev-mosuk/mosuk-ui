@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 
 export default function Example() {
   return (

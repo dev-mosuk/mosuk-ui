@@ -1,12 +1,12 @@
 # Card
 
-Импорт: `mosuk-ui/components/Card`
+Импорт: `@mosuk/ui/components/Card`
 
 ```tsx
-import { Card } from 'mosuk-ui/components/Card';
+import { Card } from '@mosuk/ui/components/Card';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/card` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/card` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/card` — тот же API, предп�
 ## Anatomy
 
 ```tsx
-import { Card } from 'mosuk-ui/components/Card';
+import { Card } from '@mosuk/ui/components/Card';
 
 <Card variant="primary" press="scale">{children}</Card>
 ```

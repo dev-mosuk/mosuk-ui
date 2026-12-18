@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 ```
 
 ## Анатомия

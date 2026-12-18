@@ -5,7 +5,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 
 /**
- * Resolve installed / sibling mosuk-ui package root (the published `dist/` layout).
+ * Resolve installed / sibling @mosuk/ui package root (the published `dist/` layout).
  */
 export function resolveMosukUiPackageRoot(): string | null {
   const sibling = path.resolve(
@@ -30,10 +30,10 @@ export function resolveMosukUiPackageRoot(): string | null {
   }
 
   try {
-    return path.dirname(require.resolve('mosuk-ui/package.json'));
+    return path.dirname(require.resolve('@mosuk/ui/package.json'));
   } catch {
     try {
-      return path.dirname(require.resolve('mosuk-ui/index.css'));
+      return path.dirname(require.resolve('@mosuk/ui/index.css'));
     } catch {
       return null;
     }

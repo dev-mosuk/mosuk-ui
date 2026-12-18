@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Kanban, useKanban } from 'mosuk-ui/components/Kanban';
+import { Kanban, useKanban } from '@mosuk/ui/components/Kanban';
 ```
 
 ## Анатомия

@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Stepper, useStepperStep } from 'mosuk-ui/components/Stepper';
+import { Stepper, useStepperStep } from '@mosuk/ui/components/Stepper';
 ```
 
 ## Анатомия

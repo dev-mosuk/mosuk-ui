@@ -1,11 +1,11 @@
 # TextEditor
 
-Импорт: `mosuk-ui/components/TextEditor`
+Импорт: `@mosuk/ui/components/TextEditor`
 
-Legacy (deprecated): `mosuk-ui/components/text-editor` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/text-editor` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 ```
 
 ## Когда использовать
@@ -17,7 +17,7 @@ Rich-text на TipTap: статьи, заметки, комментарии с �
 Части из `index.ts`:
 
 ```tsx
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 <TextEditor>
   <TextEditor.Toolbar>
@@ -36,7 +36,7 @@ import { TextEditor } from 'mosuk-ui/components/TextEditor';
 ```tsx
 'use client';
 
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 export default function ArticleEditor() {
   return (
@@ -67,7 +67,7 @@ export default function ArticleEditor() {
 ### Минимальный toolbar
 
 ```tsx
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 export default function Example() {
   return (
@@ -85,7 +85,7 @@ export default function Example() {
 ### secondary variant
 
 ```tsx
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 export default function Example() {
   return (
@@ -99,7 +99,7 @@ export default function Example() {
 ### isReadOnly просмотр
 
 ```tsx
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 export default function Example() {
   return (
@@ -113,7 +113,7 @@ export default function Example() {
 ### Align + LinkPopover
 
 ```tsx
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 
 export default function Example() {
   return (

@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageInputAsConstants } from '@/app/components/Input/constants/PageInputAs.constant';
 import classNames from 'classnames';
-import { Input } from 'mosuk-ui/components/Input';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Input } from '@mosuk/ui/components/Input';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageInputAs() {

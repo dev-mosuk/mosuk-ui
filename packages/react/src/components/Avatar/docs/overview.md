@@ -2,8 +2,8 @@
 
 Круглый (или squircle) аватар с фото, инициалами и состояниями загрузки. Слоты: `Avatar.View`, `Avatar.Fallback`.
 
-Импорт: `import { Avatar } from 'mosuk-ui/components/Avatar';`  
-Legacy (deprecated): `mosuk-ui/components/avatar`.
+Импорт: `import { Avatar } from '@mosuk/ui/components/Avatar';`  
+Legacy (deprecated): `@mosuk/ui/components/avatar`.
 
 ## Когда использовать
 
@@ -25,7 +25,7 @@ Legacy (deprecated): `mosuk-ui/components/avatar`.
 По умолчанию `size={10}`, `variant='secondary'`.
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 
 export function UserAvatar({ name, src }: { name: string; src: string }) {
   const initials = name
@@ -48,7 +48,7 @@ export function UserAvatar({ name, src }: { name: string; src: string }) {
 ### Варианты рамки
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 
 export function AvatarVariants() {
   return (
@@ -67,7 +67,7 @@ export function AvatarVariants() {
 ### Размер и анимация
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 
 export function LargeAvatar() {
   return (
@@ -82,7 +82,7 @@ export function LargeAvatar() {
 ### Только инициалы
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 
 export function InitialsOnly() {
   return (
@@ -96,7 +96,7 @@ export function InitialsOnly() {
 ### Disabled
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 
 export function BlockedUser() {
   return (
@@ -110,7 +110,7 @@ export function BlockedUser() {
 ### Tertiary и ghost
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 
 export function SoftVariants() {
   return (

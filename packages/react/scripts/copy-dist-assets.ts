@@ -4,6 +4,7 @@ import * as path from 'path';
 async function exists(filePath: string): Promise<boolean> {
   try {
     await fs.access(filePath);
+
     return true;
   } catch {
     return false;
@@ -40,6 +41,7 @@ const PUBLISH_PACKAGE_FIELDS = [
   'author',
   'license',
   'type',
+  'publishConfig',
   'dependencies',
   'peerDependencies',
   'peerDependenciesMeta',
@@ -98,10 +100,14 @@ export async function updateExports(root = process.cwd()) {
     const match = key.match(
       /^\.\/(components|blocks|hooks|providers|services|layout)\/([^/]+)$/,
     );
-    if (!match) continue;
+    if (!match) {
+      continue;
+    }
     const [, kind, slug] = match;
     const kebab = toKebabSlug(slug);
-    if (kebab === slug) continue;
+    if (kebab === slug) {
+      continue;
+    }
     const kebabKey = `./${kind}/${kebab}`;
     if (!exportMap[kebabKey]) {
       exportMap[kebabKey] = exportMap[key];
@@ -175,11 +181,17 @@ export async function syncUtilitiesBarrels(root = process.cwd()) {
     for (const entry of entries.sort((a, b) =>
       a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }),
     )) {
-      if (!entry.isDirectory()) continue;
+      if (!entry.isDirectory()) {
+        continue;
+      }
       const util = path.join(kindDir, entry.name, 'styles', 'utilities.css');
-      if (!(await exists(util))) continue;
+      if (!(await exists(util))) {
+        continue;
+      }
       const body = (await fs.readFile(util, 'utf-8')).trim();
-      if (!body) continue;
+      if (!body) {
+        continue;
+      }
       parts.push(`/* ${kind}/${entry.name} */\n${body}`);
     }
 
@@ -202,8 +214,11 @@ export async function copyDistCss(root = process.cwd()) {
   const stylesPkg = stylesPackageRoot(root);
 
   await syncUtilitiesBarrels(root);
-  // Self-contained publish: ship a full CSS copy inside mosuk-ui dist.
-  await copy(path.join(stylesPkg, 'index.css'), path.join(distDir, 'index.css'));
+  // Self-contained publish: ship a full CSS copy inside @mosuk/ui dist.
+  await copy(
+    path.join(stylesPkg, 'index.css'),
+    path.join(distDir, 'index.css'),
+  );
   await copy(path.join(stylesPkg, 'styles'), path.join(distDir, 'styles'));
 
   async function copyCssModules(srcRoot: string, destRoot: string) {
@@ -214,7 +229,9 @@ export async function copyDistCss(root = process.cwd()) {
       if (item.isDirectory()) {
         await copyCssModules(srcPath, destPath);
       } else if (item.isFile() && item.name.endsWith('.css')) {
-        if (item.name === 'index.css') continue;
+        if (item.name === 'index.css') {
+          continue;
+        }
         await fs.mkdir(path.dirname(destPath), { recursive: true });
         await fs.copyFile(srcPath, destPath);
       }
@@ -237,7 +254,10 @@ export async function writeDistPackage(root = process.cwd()) {
 
   const distPkg: Record<string, unknown> = {};
   for (const field of PUBLISH_PACKAGE_FIELDS) {
-    if (rootPkg[field] === undefined) continue;
+    if (rootPkg[field] === undefined) {
+      continue;
+    }
+
     if (field === 'dependencies' && rootPkg.dependencies) {
       const deps = { ...(rootPkg.dependencies as Record<string, string>) };
       for (const name of DIST_OMIT_DEPENDENCIES) {
@@ -344,6 +364,7 @@ export async function copyAgentSources(root = process.cwd()): Promise<number> {
   }
 
   console.log(`copy-agent-sources: ${total} .tsx file(s) → dist/agent`);
+
   return total;
 }
 
@@ -400,8 +421,14 @@ export async function assertNoAliasImports(root = process.cwd()) {
         await walk(full);
         continue;
       }
-      if (!entry.isFile()) continue;
-      if (!/\.(js|jsx|mjs|cjs|d\.ts)$/.test(entry.name)) continue;
+
+      if (!entry.isFile()) {
+        continue;
+      }
+
+      if (!/\.(js|jsx|mjs|cjs|d\.ts)$/.test(entry.name)) {
+        continue;
+      }
       const text = await fs.readFile(full, 'utf-8');
       if (text.includes("'@/") || text.includes('"@/')) {
         leftover.push(path.relative(distDir, full));

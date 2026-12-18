@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export default function Scenario() {
   return (

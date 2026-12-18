@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageFileImageConstants } from '@/app/components/File/constants/PageFileImage.constant';
 import classNames from 'classnames';
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 type PageFileMainProps = {
   code: string;

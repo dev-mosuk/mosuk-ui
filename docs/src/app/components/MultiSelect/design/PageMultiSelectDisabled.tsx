@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import PageMultiSelectChipsRow from '@/app/components/MultiSelect/design/PageMultiSelectChipsRow';
 import { PageMultiSelectCitiesConstants } from '@/app/components/MultiSelect/constants/PageMultiSelectCities.constant';
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { MultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { MultiSelect } from '@mosuk/ui/components/MultiSelect';
 
 export default function PageMultiSelectDisabled() {
   // 0. Рендер

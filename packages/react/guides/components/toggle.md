@@ -3,10 +3,10 @@
 ## Import
 
 ```ts
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/toggle`.
+Legacy (deprecated): `@mosuk/ui/components/toggle`.
 
 ## Анатомия
 

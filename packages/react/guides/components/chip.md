@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Chip } from 'mosuk-ui/components/Chip';
+import { Chip } from '@mosuk/ui/components/Chip';
 ```
 
 ## Анатомия

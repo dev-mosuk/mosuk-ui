@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
+import { Breadcrumbs } from '@mosuk/ui/components/Breadcrumbs';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
+import { Breadcrumbs } from '@mosuk/ui/components/Breadcrumbs';
 
 <Breadcrumbs>
   <Breadcrumbs.Button />

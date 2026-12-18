@@ -7,8 +7,8 @@
 ## Import
 
 ```ts
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 ```
 
 ## Анатомия

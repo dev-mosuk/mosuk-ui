@@ -1,9 +1,9 @@
 # Observer
 
-Импорт: `mosuk-ui/components/Observer`
+Импорт: `@mosuk/ui/components/Observer`
 
 ```tsx
-import { Observer } from 'mosuk-ui/components/Observer';
+import { Observer } from '@mosuk/ui/components/Observer';
 ```
 
 ## Когда использовать
@@ -13,7 +13,7 @@ Sticky/aside колонка (TOC).
 ## Anatomy
 
 ```tsx
-import { Observer } from 'mosuk-ui/components/Observer';
+import { Observer } from '@mosuk/ui/components/Observer';
 
 <Observer as="aside">…</Observer>
 ```

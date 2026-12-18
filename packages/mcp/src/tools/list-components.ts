@@ -19,7 +19,7 @@ export function registerListComponents(server: McpServer): void {
     {
       title: 'List components',
       description:
-        'List mosuk-ui catalog entries (slug, importPath, docsUrl, pageUrl). Optional kind filter.',
+        'List @mosuk/ui catalog entries (slug, importPath, docsUrl, pageUrl). Optional kind filter.',
       inputSchema: {
         kind: z
           .enum(catalogKinds)

@@ -3,10 +3,10 @@
 Cartesian-график, на котором можно совместить **Bar**, **Line** и **Area** с общими осями. Подходит для метрик в разных единицах через `yAxisId` и `orientation`.
 
 ```tsx
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/composed-chart`.
+Legacy (deprecated): `@mosuk/ui/components/composed-chart`.
 
 ## Когда использовать
 
@@ -47,7 +47,7 @@ Legacy (deprecated): `mosuk-ui/components/composed-chart`.
 ```tsx
 'use client';
 
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 
 const MIXED = [
   { day: 'Mon', orders: 120, revenue: 2400 },
@@ -190,13 +190,13 @@ export default function OrdersRevenue() {
 
 ## Типичные ошибки интеграции (ComposedChart)
 
-- Импорт только из `mosuk-ui/components/ComposedChart` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/ComposedChart` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/ComposedChart/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/ComposedChart/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Reference: уникальные слоты ComposedChart
 

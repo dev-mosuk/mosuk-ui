@@ -1,11 +1,11 @@
 # ColorSwatch
 
-Import: `mosuk-ui/components/ColorSwatch`
+Import: `@mosuk/ui/components/ColorSwatch`
 
-Legacy (deprecated): `mosuk-ui/components/color-swatch` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/color-swatch` — тот же API, предпочитайте PascalCase.
 
 ```tsx
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 ```
 
 ## Когда использовать
@@ -19,8 +19,8 @@ import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
 ## Anatomy
 
 ```tsx
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 <ColorSwatch color={parseColor('#3b82f6')} size='md' shape='circle' />
 ```
@@ -29,11 +29,11 @@ import { parseColor } from 'mosuk-ui/components/ColorPicker';
 
 ## Usage
 
-Значение цвета передаётся пропом `color` типа `Color` из `react-stately` (удобно создавать через `parseColor` из `mosuk-ui/components/ColorPicker`).
+Значение цвета передаётся пропом `color` типа `Color` из `react-stately` (удобно создавать через `parseColor` из `@mosuk/ui/components/ColorPicker`).
 
 ```tsx
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Preview({ hex }: { hex: string }) {
   return <ColorSwatch color={parseColor(hex)} aria-label={`Цвет ${hex}`} />;
@@ -49,8 +49,8 @@ export default function Preview({ hex }: { hex: string }) {
 ```tsx
 'use client';
 
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 
 export default function Example() {
@@ -70,8 +70,8 @@ export default function Example() {
 ### Размеры
 
 ```tsx
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 const c = parseColor('#6366f1');
 
@@ -91,8 +91,8 @@ export default function Example() {
 ### Квадрат и прозрачность
 
 ```tsx
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   const color = parseColor('hsla(200, 80%, 50%, 0.45)');

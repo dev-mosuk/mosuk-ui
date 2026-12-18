@@ -7,7 +7,7 @@ Reorder списка через dnd-kit: `Sortable` + `Sortable.Item` (+ Handle,
 ## Import
 
 ```ts
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 ```
 
 ## Анатомия

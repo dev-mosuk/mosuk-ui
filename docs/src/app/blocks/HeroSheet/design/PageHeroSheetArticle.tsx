@@ -1,14 +1,14 @@
 'use client';
 
 import { PageArticle } from '@/shared/app/components/PageArticle';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHeroSheetArticle() {
   // 0. Рендер
   return (
     <PageArticle title='HeroSheet'>
       <Typography variant='tertiary' type='p3'>
-        Import: mosuk-ui/blocks/HeroSheet. Связывает hero и панель Sheet, которая
+        Import: @mosuk/ui/blocks/HeroSheet. Связывает hero и панель Sheet, которая
         наезжает на него по скроллу или за ручку. Слоты: Hero, Backdrop, Sheet и
         Sheet.Handle.
       </Typography>

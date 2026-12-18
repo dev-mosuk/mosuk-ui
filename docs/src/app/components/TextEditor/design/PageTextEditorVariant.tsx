@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageTextEditorVariantConstants } from '@/app/components/TextEditor/constants/PageTextEditorVariant.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { TextEditor } from 'mosuk-ui/components/TextEditor';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { TextEditor } from '@mosuk/ui/components/TextEditor';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageTextEditorVariant() {

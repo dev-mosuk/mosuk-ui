@@ -19,7 +19,7 @@ export function registerGetComponentGuide(server: McpServer): void {
     {
       title: 'Get component agent guide',
       description:
-        'Prose workflow for a mosuk-ui feature: назначение, анатомия, как собрать, anti-patterns.',
+        'Prose workflow for a @mosuk/ui feature: назначение, анатомия, как собрать, anti-patterns.',
       inputSchema: {
         kind: z.enum(catalogKinds),
         slug: z.string().describe('Hyphenated feature slug, e.g. button'),
@@ -51,7 +51,7 @@ export function registerGetComponentGuide(server: McpServer): void {
       return mcpText(markdown, {
         kind,
         slug: normalized,
-        importPath: entry?.importPath ?? `mosuk-ui/${kind}/${normalized}`,
+        importPath: entry?.importPath ?? `@mosuk/ui/${kind}/${normalized}`,
         next: 'get_component_docs for full Props and Example tables.',
       });
     },

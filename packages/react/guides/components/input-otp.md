@@ -3,10 +3,10 @@
 ## Import
 
 ```ts
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/input-otp` — prefer PascalCase path.
+Legacy (deprecated): `@mosuk/ui/components/input-otp` — prefer PascalCase path.
 
 ## Назначение
 
@@ -16,7 +16,7 @@ Legacy (deprecated): `mosuk-ui/components/input-otp` — prefer PascalCase path.
 
 1. `get_component_docs` kind `components` slug `input-otp`.
 2. Props и CSS — только из overview; родитель **не** задаёт внутренние `--*`.
-3. Demo fences: только `mosuk-ui/...` imports.
+3. Demo fences: только `@mosuk/ui/...` imports.
 
 ## Стилизация
 
@@ -37,7 +37,7 @@ Legacy (deprecated): `mosuk-ui/components/input-otp` — prefer PascalCase path.
 ## Документация в репозитории
 
 - Overview: `packages/react/src/components/<Feature>/docs/overview.md` (русский, CSS variables, API).
-- Demo: `demo/main.md` и `demo/*.md` — один tsx fence, импорты `mosuk-ui/components/<Feature>`.
+- Demo: `demo/main.md` и `demo/*.md` — один tsx fence, импорты `@mosuk/ui/components/<Feature>`.
 
 ## Проверка перед PR
 

@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Tooltip } from 'mosuk-ui/components/Tooltip';
+import { Tooltip } from '@mosuk/ui/components/Tooltip';
 
 <Tooltip>
   <Tooltip.Open />

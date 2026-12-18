@@ -1,12 +1,12 @@
 # Breadcrumbs
 
-Импорт: `mosuk-ui/components/Breadcrumbs`
+Импорт: `@mosuk/ui/components/Breadcrumbs`
 
 ```tsx
-import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
+import { Breadcrumbs } from '@mosuk/ui/components/Breadcrumbs';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/breadcrumbs` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/breadcrumbs` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/breadcrumbs` — тот же API, пр
 ## Anatomy
 
 ```tsx
-import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
+import { Breadcrumbs } from '@mosuk/ui/components/Breadcrumbs';
 
 <Breadcrumbs>
   <Breadcrumbs.Button />

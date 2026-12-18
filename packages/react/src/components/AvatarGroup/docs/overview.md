@@ -2,8 +2,8 @@
 
 Группа аватаров с наложением, лимитом `max` и ячейкой «+N» (`AvatarGroup.Count`). Наследует `size` / `variant` на дочерние `Avatar`.
 
-Импорт: `import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';`  
-Legacy (deprecated): `mosuk-ui/components/avatar-group`.
+Импорт: `import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';`  
+Legacy (deprecated): `@mosuk/ui/components/avatar-group`.
 
 ## Когда использовать
 
@@ -25,8 +25,8 @@ Legacy (deprecated): `mosuk-ui/components/avatar-group`.
 ## Usage
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export function Team({ users }: { users: { id: string; name: string }[] }) {
   return (
@@ -42,15 +42,15 @@ export function Team({ users }: { users: { id: string; name: string }[] }) {
 }
 ```
 
-Примечание: импорт `Avatar` — `mosuk-ui/components/Avatar`; `AvatarGroup` — отдельный subpath.
+Примечание: импорт `Avatar` — `@mosuk/ui/components/Avatar`; `AvatarGroup` — отдельный subpath.
 
 ## Examples
 
 ### Overlap
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export function OverlapStack() {
   return (
@@ -66,8 +66,8 @@ export function OverlapStack() {
 ### Max и Count
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export function WithOverflow() {
   return (
@@ -84,8 +84,8 @@ export function WithOverflow() {
 ### Grid
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export function GridAvatars() {
   return (
@@ -100,8 +100,8 @@ export function GridAvatars() {
 ### Размер и variant группы
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export function SmallPrimary() {
   return (
@@ -115,8 +115,8 @@ export function SmallPrimary() {
 ### Ring overlap
 
 ```tsx
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export function RingStack() {
   return (

@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 ```
 
 ## Анатомия

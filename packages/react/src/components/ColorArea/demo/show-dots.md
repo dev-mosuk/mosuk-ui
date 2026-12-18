@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (

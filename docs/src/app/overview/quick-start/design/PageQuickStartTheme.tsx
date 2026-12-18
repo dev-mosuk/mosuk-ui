@@ -2,15 +2,15 @@ import { Article } from '@/shared/app/components/Article';
 import { Code } from '@/shared/app/components/Code';
 import classNames from 'classnames';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageQuickStartTheme() {
   // 0. Данные
   const code = dedent`
-    import { ThemeProvider } from 'mosuk-ui/providers/Theme';
-    import { useTheme } from 'mosuk-ui/hooks/Theme';
+    import { ThemeProvider } from '@mosuk/ui/providers/Theme';
+    import { useTheme } from '@mosuk/ui/hooks/Theme';
 
     // ThemeProvider пишет data-theme на <html> (light | dark).
     const { theme, setTheme } = useTheme();

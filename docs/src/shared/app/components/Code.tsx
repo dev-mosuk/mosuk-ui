@@ -3,9 +3,9 @@
 import { CodeIconConstants } from '@/shared/app/components/CodeIcons.constant';
 import classNames from 'classnames';
 import { Check, CheckCircle, Copy } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Code as KitCode } from 'mosuk-ui/components/Code';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { Code as KitCode } from '@mosuk/ui/components/Code';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 import type { HTMLAttributes } from 'react';
 import { useState } from 'react';
 

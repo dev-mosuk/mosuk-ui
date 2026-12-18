@@ -4,8 +4,8 @@ import { Article } from '@/shared/app/components/Article';
 import { Code } from '@/shared/app/components/Code';
 import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 type AgentsDocPageProps = {
   title: string;

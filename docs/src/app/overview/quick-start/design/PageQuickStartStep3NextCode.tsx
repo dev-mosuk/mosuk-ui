@@ -4,7 +4,7 @@ import dedent from 'dedent';
 export default function PageQuickStartStep3NextCode() {
   // 0. Данные
   const code = dedent`
-   @import "mosuk-ui";
+   @import "@mosuk/ui";
 
    :root {
         --color-primary-50: #f2f4fc;

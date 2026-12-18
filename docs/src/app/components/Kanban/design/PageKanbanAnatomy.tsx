@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Kanban, useKanban } from 'mosuk-ui/components/Kanban';
+import { Kanban, useKanban } from '@mosuk/ui/components/Kanban';
 
 export default function PageKanbanAnatomy() {
   // 0. Рендер

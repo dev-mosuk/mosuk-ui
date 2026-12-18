@@ -9,4 +9,4 @@ alwaysApply: false
 
 Слои (`pages`, `shared`, `api-client`, `design`…) - MCP `https://mcp.mosuk.ru/next-js` → `get_topic`. Не разворачивать полный next-бандл в этот workspace без запроса.
 
-Kit в приложении - MCP `mosuk-ui`, не копировать `mosuk-ui/src`.
+Kit в приложении - MCP `@mosuk/ui`, не копировать `@mosuk/ui/src`.

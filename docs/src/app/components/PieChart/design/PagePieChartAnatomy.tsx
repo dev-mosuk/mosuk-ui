@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { PieChart } from 'mosuk-ui/components/PieChart';
+import { PieChart } from '@mosuk/ui/components/PieChart';
 
 export default function PagePieChartAnatomy() {
   // 0. Рендер

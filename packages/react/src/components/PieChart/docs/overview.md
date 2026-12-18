@@ -3,10 +3,10 @@
 Круговая диаграмма и donut для долей от целого. **Данные передаются в `PieChart.Pie`**, не на корень; цвет сегментов — через `PieChart.Cell`.
 
 ```tsx
-import { PieChart } from 'mosuk-ui/components/PieChart';
+import { PieChart } from '@mosuk/ui/components/PieChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/pie-chart`.
+Legacy (deprecated): `@mosuk/ui/components/pie-chart`.
 
 ## Когда использовать
 
@@ -51,7 +51,7 @@ Legacy (deprecated): `mosuk-ui/components/pie-chart`.
 ```tsx
 'use client';
 
-import { PieChart } from 'mosuk-ui/components/PieChart';
+import { PieChart } from '@mosuk/ui/components/PieChart';
 
 const CHANNEL_MIX = [
   { name: 'Organic', value: 45 },
@@ -198,13 +198,13 @@ Kit не ставит `data-*` на корне PieChart.
 
 ## Типичные ошибки интеграции (PieChart)
 
-- Импорт только из `mosuk-ui/components/PieChart` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/PieChart` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/PieChart/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/PieChart/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Reference: data flow PieChart
 

@@ -25,7 +25,7 @@ export function getValidColorSpace(
   if (requiredSpace) {
     if (colorSpace && colorSpace !== requiredSpace) {
       warnInDev(
-        `[mosuk-ui ColorSlider] Invalid combination: channel="${channel}" requires colorSpace="${requiredSpace}", ` +
+        `[@mosuk/ui ColorSlider] Invalid combination: channel="${channel}" requires colorSpace="${requiredSpace}", ` +
           `but received colorSpace="${colorSpace}". Auto-correcting to "${requiredSpace}".`,
       );
     }
@@ -36,7 +36,7 @@ export function getValidColorSpace(
   if (HSL_HSB_ONLY_CHANNELS.has(channel)) {
     if (colorSpace === 'rgb') {
       warnInDev(
-        `[mosuk-ui ColorSlider] Invalid combination: channel="${channel}" is not available in RGB color space. ` +
+        `[@mosuk/ui ColorSlider] Invalid combination: channel="${channel}" is not available in RGB color space. ` +
           `Use colorSpace="hsl" or colorSpace="hsb" instead. Auto-correcting to "hsl".`,
       );
 

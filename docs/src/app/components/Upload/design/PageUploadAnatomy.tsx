@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Upload } from 'mosuk-ui/components/Upload';
+import { Upload } from '@mosuk/ui/components/Upload';
 
 export default function PageUploadAnatomy() {
   // 0. Рендер

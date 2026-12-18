@@ -7,7 +7,7 @@ Imperative API вне React (ответ API, не из render). Provider дол�
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/services/StorageCookie';
+import { /* см. Anatomy */ } from '@mosuk/ui/services/StorageCookie';
 ```
 
 ## Анатомия
@@ -36,10 +36,10 @@ import { /* см. Anatomy */ } from 'mosuk-ui/services/StorageCookie';
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `hooks/storage-cookie` → `mosuk-ui/hooks/storage-cookie`
+- `hooks/storage-cookie` → `@mosuk/ui/hooks/storage-cookie`

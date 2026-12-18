@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
 ```
 
 ## Анатомия
@@ -39,8 +39,8 @@ Kit задаёт `--color-area-background` и `--color-area-thumb-color` в `sty
 ## Пример
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 
 <ColorPicker defaultValue={parseColor('hsl(220, 85%, 55%)')}>
   <ColorArea className='h-40 w-64'>

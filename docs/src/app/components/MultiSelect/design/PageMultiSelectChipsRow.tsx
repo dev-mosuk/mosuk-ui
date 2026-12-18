@@ -1,7 +1,7 @@
 'use client';
 
 import { X } from 'lucide-react';
-import { MultiSelect, useMultiSelect } from 'mosuk-ui/components/MultiSelect';
+import { MultiSelect, useMultiSelect } from '@mosuk/ui/components/MultiSelect';
 
 export default function PageMultiSelectChipsRow() {
   // 0. Данные

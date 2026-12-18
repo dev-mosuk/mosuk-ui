@@ -1,11 +1,11 @@
 # Select
 
-Импорт: `mosuk-ui/components/Select`
+Импорт: `@mosuk/ui/components/Select`
 
-Legacy (deprecated): `mosuk-ui/components/select`.
+Legacy (deprecated): `@mosuk/ui/components/select`.
 
 ```tsx
-import { Select } from 'mosuk-ui/components/Select';
+import { Select } from '@mosuk/ui/components/Select';
 ```
 
 ## Когда использовать
@@ -18,8 +18,8 @@ import { Select } from 'mosuk-ui/components/Select';
 ## Anatomy
 
 ```tsx
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 <Select>
   <Select.Open>
@@ -68,8 +68,8 @@ import { Select } from 'mosuk-ui/components/Select';
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 const cities = [
   { id: 'msk', label: 'Москва' },
@@ -105,8 +105,8 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 import { useState } from 'react';
 
 const items = [
@@ -146,8 +146,8 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 export default function Example() {
   return (
@@ -174,8 +174,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 export default function Example() {
   return (

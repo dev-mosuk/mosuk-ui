@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { YandexMetrikaProvider } from 'mosuk-ui/providers/YandexMetrika';
+import { YandexMetrikaProvider } from '@mosuk/ui/providers/YandexMetrika';
 
 type PageYandexMetrikaMainProps = {
   code: string;

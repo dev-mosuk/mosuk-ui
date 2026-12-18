@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { Check } from 'lucide-react';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { useState } from 'react';
 
 export default function PageCheckboxControlled() {

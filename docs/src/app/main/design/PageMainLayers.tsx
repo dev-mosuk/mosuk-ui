@@ -3,11 +3,11 @@
 import { Article } from '@/shared/app/components/Article';
 import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
-import { Button } from 'mosuk-ui/components/Button';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Button } from '@mosuk/ui/components/Button';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageMainLayers() {
@@ -21,7 +21,7 @@ export default function PageMainLayers() {
 
         <Typography variant='tertiary' type='p2'>
           Каскад фиксирован: theme, base, mosuk-ui, components, utilities.
-          Дефолт кнопки лежит в слое mosuk-ui (CSS module компонента). Ваш
+          Дефолт кнопки лежит в слое @mosuk/ui (CSS module компонента). Ваш
           module в @layer components и классы Tailwind в utilities всегда
           сильнее, без !important. Порядок подключения - в шаге «Подключите
           стили»{' '}
@@ -35,7 +35,7 @@ export default function PageMainLayers() {
           >
             быстрого старта
           </Link>
-          . Фон html и скроллбар задаёт theme/html в бандле mosuk-ui.
+          . Фон html и скроллбар задаёт theme/html в бандле @mosuk/ui.
         </Typography>
 
         <Typography variant='tertiary' type='p2'>

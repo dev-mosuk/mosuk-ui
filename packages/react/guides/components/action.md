@@ -3,10 +3,10 @@
 ## Import
 
 ```ts
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/action`.
+Legacy (deprecated): `@mosuk/ui/components/action`.
 
 ## Анатомия
 

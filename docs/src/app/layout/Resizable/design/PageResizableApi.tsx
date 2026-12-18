@@ -6,8 +6,8 @@ import {
 } from '@/app/layout/Resizable/constants/PageResizableApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageResizableApi() {
   // 0. Рендер

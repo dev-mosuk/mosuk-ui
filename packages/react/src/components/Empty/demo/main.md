@@ -2,7 +2,7 @@
 'use client';
 
 import { Inbox } from 'lucide-react';
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 
 export default function Example() {
   return (

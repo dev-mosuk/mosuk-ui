@@ -1,5 +1,5 @@
 ```tsx
-import { File } from 'mosuk-ui/components/File';
+import { File } from '@mosuk/ui/components/File';
 
 export default function Example() {
   return (

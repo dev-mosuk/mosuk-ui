@@ -6,8 +6,8 @@ import { Article } from '@/shared/app/components/Article';
 import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageHandbookContent() {
@@ -16,7 +16,7 @@ export default function PageHandbookContent() {
     <Content toc={PageHandbookTocConstants}>
       <PageArticle title='Handbook'>
         <Typography variant='tertiary' type='p3'>
-          Как пользоваться mosuk-ui: composition, глобальные и компонентные
+          Как пользоваться @mosuk/ui: composition, глобальные и компонентные
           стили, анимация, кастомизация, формы и TypeScript. Читайте главы по
           порядку.
         </Typography>

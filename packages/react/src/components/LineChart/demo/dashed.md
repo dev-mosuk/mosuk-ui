@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 
 const PLAN_FACT = [
   { w: 'W1', plan: 100, fact: 92 },

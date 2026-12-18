@@ -1,11 +1,11 @@
 # InputOtp
 
-Импорт: `mosuk-ui/components/InputOtp`
+Импорт: `@mosuk/ui/components/InputOtp`
 
-Legacy (deprecated): `mosuk-ui/components/input-otp` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/input-otp` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 ```
 
 ## Когда использовать
@@ -17,7 +17,7 @@ import { InputOtp } from 'mosuk-ui/components/InputOtp';
 Только части из `index.ts`:
 
 ```tsx
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 
 <InputOtp length={6}>
   <InputOtp.Input />
@@ -34,7 +34,7 @@ import { InputOtp } from 'mosuk-ui/components/InputOtp';
 ```tsx
 'use client';
 
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 import { useState } from 'react';
 
 export default function OtpForm() {
@@ -61,7 +61,7 @@ export default function OtpForm() {
 ### Шесть слотов outline
 
 ```tsx
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 
 export default function Example() {
   return (
@@ -80,7 +80,7 @@ export default function Example() {
 ### Маска и numeric
 
 ```tsx
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 
 export default function Example() {
   return (
@@ -99,7 +99,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 
 export default function Example() {
   return (
@@ -120,7 +120,7 @@ export default function Example() {
 ### Отдельный size на слоте
 
 ```tsx
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 
 export default function Example() {
   return (

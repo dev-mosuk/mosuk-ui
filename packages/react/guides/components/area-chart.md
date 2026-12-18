@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 ```
 
 ## Анатомия

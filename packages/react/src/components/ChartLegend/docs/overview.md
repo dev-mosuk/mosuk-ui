@@ -3,10 +3,10 @@
 Текстовая легенда к графикам: ряд `Item` с цветным маркером и подписью. Форма маркера (`dot` | `line`) задаётся на корне; тон палитры — на `Indicator`.
 
 ```tsx
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
+import { ChartLegend } from '@mosuk/ui/components/ChartLegend';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/chart-legend`.
+Legacy (deprecated): `@mosuk/ui/components/chart-legend`.
 
 ## Когда использовать
 
@@ -49,7 +49,7 @@ Legacy (deprecated): `mosuk-ui/components/chart-legend`.
 ```tsx
 'use client';
 
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
+import { ChartLegend } from '@mosuk/ui/components/ChartLegend';
 
 export default function RevenueLegend() {
   return (
@@ -183,13 +183,13 @@ export default function RevenueLegend() {
 Согласуйте порядок tone с `fill`/`stroke` серий. Легенду ставьте рядом с графиком, который она описывает.
 ## Типичные ошибки интеграции (ChartLegend)
 
-- Импорт только из `mosuk-ui/components/ChartLegend` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/ChartLegend` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/ChartLegend/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/ChartLegend/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Согласование с ChartTooltip
 

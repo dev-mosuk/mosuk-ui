@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Card } from 'mosuk-ui/components/Card';
+import { Card } from '@mosuk/ui/components/Card';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Card } from 'mosuk-ui/components/Card';
+import { Card } from '@mosuk/ui/components/Card';
 
 <Card variant="primary" press="scale">{children}</Card>
 ```

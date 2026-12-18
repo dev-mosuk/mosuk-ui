@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { PieChart } from 'mosuk-ui/components/PieChart';
-import { ChartLegend } from 'mosuk-ui/components/ChartLegend';
+import { PieChart } from '@mosuk/ui/components/PieChart';
+import { ChartLegend } from '@mosuk/ui/components/ChartLegend';
 
 const PLANES = [
   { plan: 'Free', seats: 120 },

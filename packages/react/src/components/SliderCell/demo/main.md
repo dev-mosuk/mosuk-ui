@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 
 export default function Example() {
   return (

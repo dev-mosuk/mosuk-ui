@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 ```
 
 ## Анатомия

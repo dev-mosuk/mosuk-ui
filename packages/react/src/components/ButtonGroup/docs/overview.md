@@ -2,8 +2,8 @@
 
 Группа `Button` с общим `variant` / `size` и слитой или отсоединённой (`isDetached`) геометрией. Между кнопками — опциональный `ButtonGroup.Separator`.
 
-Импорт: `import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';`  
-Legacy (deprecated): `mosuk-ui/components/button-group`.
+Импорт: `import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';`  
+Legacy (deprecated): `@mosuk/ui/components/button-group`.
 
 ## Когда использовать
 
@@ -26,8 +26,8 @@ Legacy (deprecated): `mosuk-ui/components/button-group`.
 
 ```tsx
 import { AlignCenter, AlignLeft, AlignRight } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export function AlignToolbar() {
   return (
@@ -56,8 +56,8 @@ export function AlignToolbar() {
 ### Detached-капсула
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export function DetachedGroup() {
   return (
@@ -73,8 +73,8 @@ export function DetachedGroup() {
 ### Вертикальная колонка
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export function VerticalGroup() {
   return (
@@ -90,8 +90,8 @@ export function VerticalGroup() {
 ### Общий `isDisabled`
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export function DisabledGroup() {
   return (
@@ -106,8 +106,8 @@ export function DisabledGroup() {
 ### Override variant на одной кнопке
 
 ```tsx
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export function MixedVariant() {
   return (

@@ -17,7 +17,7 @@ Rule: `.cursor/rules/exports.mdc`
 - [ ] Типы namespace — из types/{Feature}.types.ts (canonical)
 - [ ] export namespace {Name} { export type Props; export namespace Sub { … } }
 - [ ] Feature `{Name}Skeleton` не экспортируем
-- [ ] Subpath: mosuk-ui/components/{Feature} (legacy kebab без переименования)
+- [ ] Subpath: @mosuk/ui/components/{Feature} (legacy kebab без переименования)
 - [ ] index.ts подхватится в dist exports при следующем build (не запускать build в этом скилле)
 ```
 

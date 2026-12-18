@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { InputOtp } from 'mosuk-ui/components/InputOtp';
+import { InputOtp } from '@mosuk/ui/components/InputOtp';
 
 export default function PageInputOtpAnatomy() {
   // 0. Рендер

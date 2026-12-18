@@ -1,8 +1,8 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
-import { storageLocalService } from 'mosuk-ui/services/StorageLocal';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
+import { storageLocalService } from '@mosuk/ui/services/StorageLocal';
 
 export default function PageStorageLocalSetup() {
   // 0. Рендер

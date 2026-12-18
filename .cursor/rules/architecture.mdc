@@ -1,5 +1,5 @@
 ---
-description: Нейминг, структура src, маркеры . ( ) [ ] для mosuk-ui
+description: Нейминг, структура src, маркеры . ( ) [ ] для @mosuk/ui
 alwaysApply: true
 ---
 
@@ -14,7 +14,7 @@ alwaysApply: true
 | `components/`, `blocks/`, `layout/` | PascalCase | kebab |
 | `hooks/`, `services/`, `providers/`, `utilities/` | hyphenated | hyphenated |
 
-Subpath нового UI = имя папки (`mosuk-ui/components/TextEditor`). Не держать kebab+PascalCase одной фичи на case-insensitive FS.
+Subpath нового UI = имя папки (`@mosuk/ui/components/TextEditor`). Не держать kebab+PascalCase одной фичи на case-insensitive FS.
 
 ## Маркеры
 

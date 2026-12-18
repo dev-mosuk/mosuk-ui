@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { Sortable, arrayMove, useSortable } from 'mosuk-ui/components/Sortable';
+import { Sortable, arrayMove, useSortable } from '@mosuk/ui/components/Sortable';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/sortable`.
+Устаревший путь (deprecated): `@mosuk/ui/components/sortable`.
 
 Re-export: `arrayMove`, `useSortable` из `@dnd-kit/sortable`.
 
@@ -36,7 +36,7 @@ Re-export: `arrayMove`, `useSortable` из `@dnd-kit/sortable`.
 ```tsx
 import classNames from 'classnames';
 import { useCallback, useState } from 'react';
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 
 type Row = { id: string; label: string };
 
@@ -74,7 +74,7 @@ export default function OrderedList() {
 ```tsx
 import { GripVertical } from 'lucide-react';
 import classNames from 'classnames';
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 
 export function RowWithHandle({ item }: { item: { id: string; label: string } }) {
   return (
@@ -91,7 +91,7 @@ export function RowWithHandle({ item }: { item: { id: string; label: string } })
 ### Strategy vertical
 
 ```tsx
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 
 export default function VerticalSortable(props: React.ComponentProps<typeof Sortable>) {
   return (
@@ -103,7 +103,7 @@ export default function VerticalSortable(props: React.ComponentProps<typeof Sort
 ### onValueCommit
 
 ```tsx
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 
 export function logCommit(
   _items: unknown[],
@@ -116,7 +116,7 @@ export function logCommit(
 ### Disabled item
 
 ```tsx
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 
 export function LockedItem({ id, children }: { id: string; children: React.ReactNode }) {
   return (

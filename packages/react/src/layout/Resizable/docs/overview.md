@@ -1,9 +1,9 @@
 # Resizable
 
-Импорт: `mosuk-ui/layout/Resizable`
+Импорт: `@mosuk/ui/layout/Resizable`
 
 ```tsx
-import { Resizable } from 'mosuk-ui/layout/Resizable';
+import { Resizable } from '@mosuk/ui/layout/Resizable';
 ```
 
 ## Когда использовать
@@ -13,7 +13,7 @@ Split panes с drag handle.
 ## Anatomy
 
 ```tsx
-import { Resizable } from 'mosuk-ui/layout/Resizable';
+import { Resizable } from '@mosuk/ui/layout/Resizable';
 
 <Resizable>
   <Resizable.Panel />

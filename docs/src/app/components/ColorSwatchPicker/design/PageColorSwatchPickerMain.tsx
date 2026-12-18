@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatchPicker } from 'mosuk-ui/components/ColorSwatchPicker';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatchPicker } from '@mosuk/ui/components/ColorSwatchPicker';
 import { Check } from 'lucide-react';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { useState } from 'react';
 import type { Color } from 'react-stately/Color';

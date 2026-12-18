@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Kanban, useKanban } from 'mosuk-ui/components/Kanban';
+import { Kanban, useKanban } from '@mosuk/ui/components/Kanban';
 
 type Task = { id: string; title: string; columnId: string };
 

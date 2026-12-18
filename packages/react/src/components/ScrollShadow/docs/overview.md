@@ -1,9 +1,9 @@
 # ScrollShadow
 
-Импорт: `mosuk-ui/components/ScrollShadow`
+Импорт: `@mosuk/ui/components/ScrollShadow`
 
 ```tsx
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
 ```
 
 ## Когда использовать
@@ -13,7 +13,7 @@ import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
 ## Anatomy
 
 ```tsx
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
 
 <ScrollShadow orientation="vertical" size={40}>{children}</ScrollShadow>
 ```

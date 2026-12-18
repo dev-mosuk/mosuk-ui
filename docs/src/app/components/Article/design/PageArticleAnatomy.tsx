@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Article } from 'mosuk-ui/components/Article';
+import { Article } from '@mosuk/ui/components/Article';
 
 export default function PageArticleAnatomy() {
   // 0. Рендер

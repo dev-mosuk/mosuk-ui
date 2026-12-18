@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Code as KitCode } from 'mosuk-ui/components/Code';
+import { Code as KitCode } from '@mosuk/ui/components/Code';
 
 export default function PageCodeAnatomy() {
   // 0. Рендер

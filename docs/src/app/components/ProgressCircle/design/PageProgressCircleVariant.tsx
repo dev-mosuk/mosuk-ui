@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageProgressCircleVariantConstants } from '@/app/components/ProgressCircle/constants/PageProgressCircleVariant.constant';
 import classNames from 'classnames';
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageProgressCircleVariant() {

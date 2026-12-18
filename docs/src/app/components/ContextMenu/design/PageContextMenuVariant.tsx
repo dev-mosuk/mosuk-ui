@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageContextMenuVariantConstants } from '@/app/components/ContextMenu/constants/PageContextMenuVariant.constant';
 import classNames from 'classnames';
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageContextMenuVariant() {

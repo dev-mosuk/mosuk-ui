@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function Example() {
   return (

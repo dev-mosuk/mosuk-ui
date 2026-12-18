@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
+import { Breadcrumbs } from '@mosuk/ui/components/Breadcrumbs';
 
 export default function PageBreadcrumbsAnatomy() {
   // 0. Рендер

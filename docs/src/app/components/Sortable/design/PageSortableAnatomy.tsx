@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 
 export default function PageSortableAnatomy() {
   // 0. Рендер

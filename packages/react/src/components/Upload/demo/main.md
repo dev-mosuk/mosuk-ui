@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { Upload } from 'mosuk-ui/components/Upload';
-import { Button } from 'mosuk-ui/components/Button';
+import { Upload } from '@mosuk/ui/components/Upload';
+import { Button } from '@mosuk/ui/components/Button';
 
 export default function Example() {
   return (

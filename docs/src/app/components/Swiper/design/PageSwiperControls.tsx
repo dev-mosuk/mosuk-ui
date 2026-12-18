@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageSwiperSlidesConstants } from '@/app/components/Swiper/constants/PageSwiperSlides.constant';
 import classNames from 'classnames';
-import { Swiper } from 'mosuk-ui/components/Swiper';
-import { Button } from 'mosuk-ui/components/Button';
+import { Swiper } from '@mosuk/ui/components/Swiper';
+import { Button } from '@mosuk/ui/components/Button';
 
 export default function PageSwiperControls() {
   // 0. Рендер

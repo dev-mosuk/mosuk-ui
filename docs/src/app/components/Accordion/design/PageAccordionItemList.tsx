@@ -3,9 +3,9 @@
 import { PageAccordionItemsConstants } from '@/app/components/Accordion/constants/PageAccordionItems.constant';
 import classNames from 'classnames';
 import { ChevronRight } from 'lucide-react';
-import { Accordion } from 'mosuk-ui/components/Accordion';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Specifications } from 'mosuk-ui/components/Specifications';
+import { Accordion } from '@mosuk/ui/components/Accordion';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Specifications } from '@mosuk/ui/components/Specifications';
 import { Fragment } from 'react';
 
 type Items = typeof PageAccordionItemsConstants;

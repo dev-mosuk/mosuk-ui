@@ -3,8 +3,8 @@
 import { PageHintApiConstants } from '@/app/components/Hint/constants/PageHintApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHintApi() {
   // 0. Рендер

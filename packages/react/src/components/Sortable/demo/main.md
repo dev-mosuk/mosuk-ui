@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Sortable } from 'mosuk-ui/components/Sortable';
+import { Sortable } from '@mosuk/ui/components/Sortable';
 import { useCallback, useState } from 'react';
 
 type Item = { id: string; label: string };

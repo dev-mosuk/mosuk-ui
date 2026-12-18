@@ -2,8 +2,8 @@
 
 Сегментированный control с залитым треком и скользящим indicator: выбор способа доставки, периода, фильтра. API зеркален `Toggle`, визуал — «капсула» с фоном `segment-bg`.
 
-Импорт: `import { Segment } from 'mosuk-ui/components/Segment';`  
-Legacy (deprecated): `mosuk-ui/components/segment`.
+Импорт: `import { Segment } from '@mosuk/ui/components/Segment';`  
+Legacy (deprecated): `@mosuk/ui/components/segment`.
 
 ## Когда использовать
 
@@ -29,7 +29,7 @@ Legacy (deprecated): `mosuk-ui/components/segment`.
 'use client';
 
 import { Store, Truck } from 'lucide-react';
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 import { useState } from 'react';
 
 export default function DeliveryMethod() {
@@ -56,7 +56,7 @@ export default function DeliveryMethod() {
 ### Ghost на прозрачном фоне
 
 ```tsx
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 
 export function GhostSegment() {
   return (
@@ -72,7 +72,7 @@ export function GhostSegment() {
 ### Разделитель между парами кнопок
 
 ```tsx
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 
 export function WithSeparator() {
   return (
@@ -90,7 +90,7 @@ export function WithSeparator() {
 ### Вертикальный segment
 
 ```tsx
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 
 export function VerticalSegment() {
   return (
@@ -106,7 +106,7 @@ export function VerticalSegment() {
 ### Размер трека
 
 ```tsx
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 
 export function LargeSegment() {
   return (

@@ -7,7 +7,7 @@ Avatar.View + Avatar.Fallback. size/variant на host.
 ## Import
 
 ```ts
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 ```
 
 ## Как собрать (агент)

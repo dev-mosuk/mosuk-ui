@@ -2,12 +2,12 @@
 'use client';
 
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 import {
   TableLayout,
   Virtualizer,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 
 const rows = Array.from({ length: 120 }, (_, index) => ({
   id: String(index),

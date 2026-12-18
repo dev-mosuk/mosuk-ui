@@ -2,8 +2,8 @@
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 
 const cities = [
   { id: 'msk', label: 'Москва' },

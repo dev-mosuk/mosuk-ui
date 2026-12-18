@@ -2,11 +2,11 @@
 'use client';
 
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Dialog } from 'mosuk-ui/components/Dialog';
-import { Input } from 'mosuk-ui/components/Input';
-import { ListBox } from 'mosuk-ui/components/ListBox';
-import { Select } from 'mosuk-ui/components/Select';
+import { Button } from '@mosuk/ui/components/Button';
+import { Dialog } from '@mosuk/ui/components/Dialog';
+import { Input } from '@mosuk/ui/components/Input';
+import { ListBox } from '@mosuk/ui/components/ListBox';
+import { Select } from '@mosuk/ui/components/Select';
 import { useState } from 'react';
 
 const cities = [

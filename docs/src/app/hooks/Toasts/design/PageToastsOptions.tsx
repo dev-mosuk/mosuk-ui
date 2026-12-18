@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { CircleMinus } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 
 export default function PageToastsOptions() {
   // 0. Рендер

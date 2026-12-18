@@ -29,7 +29,7 @@ const nextConfig: NextConfig = {
     root: path.resolve(process.cwd(), '..'),
     resolveAlias: {
       // Demos under packages/react/src must resolve the published package.
-      'mosuk-ui': path.resolve(process.cwd(), 'node_modules/mosuk-ui'),
+      '@mosuk/ui': path.resolve(process.cwd(), 'node_modules/@mosuk/ui'),
     },
   },
   webpack: (config: {
@@ -38,7 +38,7 @@ const nextConfig: NextConfig = {
     config.resolve = config.resolve ?? {};
     config.resolve.alias = {
       ...config.resolve.alias,
-      'mosuk-ui': path.resolve(process.cwd(), 'node_modules/mosuk-ui'),
+      '@mosuk/ui': path.resolve(process.cwd(), 'node_modules/@mosuk/ui'),
     };
     return config;
   },
@@ -72,7 +72,7 @@ const nextConfig: NextConfig = {
     ],
   },
 
-  transpilePackages: ['mosuk-ui'],
+  transpilePackages: ['@mosuk/ui'],
 
   async redirects() {
     const permanent = true;

@@ -7,16 +7,16 @@ import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import classNames from 'classnames';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageIntroductionContent() {
   // 0. Данные
   const importCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
-    import { HeroSheet } from 'mosuk-ui/blocks/HeroSheet';
-    import { ThemeProvider } from 'mosuk-ui/providers/Theme';
+    import { Button } from '@mosuk/ui/components/Button';
+    import { HeroSheet } from '@mosuk/ui/blocks/HeroSheet';
+    import { ThemeProvider } from '@mosuk/ui/providers/Theme';
   `;
 
   // 1. Рендер
@@ -24,7 +24,7 @@ export default function PageIntroductionContent() {
     <Content toc={PageIntroductionTocConstants}>
       <PageArticle title='Введение'>
         <Typography variant='tertiary' type='p3'>
-          mosuk-ui - styled UI-kit для Next.js и Tailwind CSS 4. Внешность уже
+          @mosuk/ui - styled UI-kit для Next.js и Tailwind CSS 4. Внешность уже
           в пакете, кастомизация - через props, CSS-переменные и host className.
         </Typography>
       </PageArticle>
@@ -36,7 +36,7 @@ export default function PageIntroductionContent() {
           </Typography>
           <Typography variant='tertiary' type='p2'>
             Компоненты уже выглядят готово: CSS modules в слое{' '}
-            <code>mosuk-ui</code>, токены в <code>@theme</code>. Нет{' '}
+            <code>@mosuk/ui</code>, токены в <code>@theme</code>. Нет{' '}
             <code>createTheme</code> и Theme Builder. Dark mode - атрибут{' '}
             <code>data-theme</code> и ThemeProvider (только light | dark).
             Brand - override <code>--color-primary-*</code> после импорта CSS.
@@ -51,7 +51,7 @@ export default function PageIntroductionContent() {
           </Typography>
           <Typography variant='tertiary' type='p2'>
             Корневого JS-барреля нет. Только subpath PascalCase:{' '}
-            <code>mosuk-ui/&#123;components|blocks|providers|hooks|services|layout&#125;/Feature</code>
+            <code>@mosuk/ui/&#123;components|blocks|providers|hooks|services|layout&#125;/Feature</code>
             . Legacy kebab ещё резолвится, но deprecated.
           </Typography>
         </Article>
@@ -64,7 +64,7 @@ export default function PageIntroductionContent() {
             Стили
           </Typography>
           <Typography variant='tertiary' type='p2'>
-            Глобально - один <code>@import &apos;mosuk-ui&apos;</code>, слои и
+            Глобально - один <code>@import &apos;@mosuk/ui&apos;</code>, слои и
             токены. На компоненте - props (<code>variant</code>,{' '}
             <code>size</code>), затем host <code>className</code> для layout.
             Full-designed host (Button, Chip) не перестилизовывайте через

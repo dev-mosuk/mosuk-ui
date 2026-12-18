@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 
 <Dialog>
   <Dialog.Open />

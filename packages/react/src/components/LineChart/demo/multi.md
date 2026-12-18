@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { LineChart } from 'mosuk-ui/components/LineChart';
+import { LineChart } from '@mosuk/ui/components/LineChart';
 
 const CPU_MEM = [
   { t: '1', cpu: 32, mem: 48 },

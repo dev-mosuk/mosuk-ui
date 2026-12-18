@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Fieldset } from 'mosuk-ui/components/Fieldset';
+import { Fieldset } from '@mosuk/ui/components/Fieldset';
 
 export default function PageFieldsetAnatomy() {
   // 0. Рендер

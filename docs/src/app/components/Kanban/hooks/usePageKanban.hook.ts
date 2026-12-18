@@ -1,7 +1,7 @@
 'use client';
 
 import type { PageKanbanTask } from '@/app/components/Kanban/constants/PageKanbanTasks.constant';
-import { useKanban } from 'mosuk-ui/components/Kanban';
+import { useKanban } from '@mosuk/ui/components/Kanban';
 import { useCallback } from 'react';
 
 export default function usePageKanban(

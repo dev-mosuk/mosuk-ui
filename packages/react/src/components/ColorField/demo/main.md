@@ -1,9 +1,9 @@
 ```tsx
 'use client';
 
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 import type { Color } from 'react-stately/Color';
 

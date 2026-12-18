@@ -1,12 +1,12 @@
 # YandexMap
 
-Import: `mosuk-ui/blocks/YandexMap`
+Import: `@mosuk/ui/blocks/YandexMap`
 
-Legacy (deprecated): `mosuk-ui/blocks/yandex-map` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/blocks/yandex-map` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 ```
 
 ## Когда использовать
@@ -46,8 +46,8 @@ import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
 ```tsx
 'use client';
 
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 export function StoreMap() {
   const center: [number, number] = [37.62, 55.75];
@@ -73,8 +73,8 @@ export function StoreMap() {
 ```tsx
 'use client';
 
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 export function MinimalMap({ apiKey }: { apiKey: string }) {
   return (
@@ -90,8 +90,8 @@ export function MinimalMap({ apiKey }: { apiKey: string }) {
 ```tsx
 'use client';
 
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 export function ZoomableMap({ apiKey }: { apiKey: string }) {
   return (
@@ -112,8 +112,8 @@ export function ZoomableMap({ apiKey }: { apiKey: string }) {
 ```tsx
 'use client';
 
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 const points: [number, number][] = [
   [37.61, 55.75],

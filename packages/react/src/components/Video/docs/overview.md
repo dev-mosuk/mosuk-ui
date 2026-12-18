@@ -2,8 +2,8 @@
 
 Стилизованный `<video>` с рамкой, скруглением и фоном placeholder из kit.
 
-Импорт: `import { Video } from 'mosuk-ui/components/Video';`  
-Legacy (deprecated): `mosuk-ui/components/video`.
+Импорт: `import { Video } from '@mosuk/ui/components/Video';`  
+Legacy (deprecated): `@mosuk/ui/components/video`.
 
 ## Когда использовать
 
@@ -24,7 +24,7 @@ Legacy (deprecated): `mosuk-ui/components/video`.
 Принимает стандартные атрибуты `HTMLVideoElement`.
 
 ```tsx
-import { Video } from 'mosuk-ui/components/Video';
+import { Video } from '@mosuk/ui/components/Video';
 
 export function ProductClip() {
   return (
@@ -45,7 +45,7 @@ export function ProductClip() {
 ### С постером и подписью
 
 ```tsx
-import { Video } from 'mosuk-ui/components/Video';
+import { Video } from '@mosuk/ui/components/Video';
 
 export function WithPoster() {
   return (
@@ -60,7 +60,7 @@ export function WithPoster() {
 ### Несколько источников
 
 ```tsx
-import { Video } from 'mosuk-ui/components/Video';
+import { Video } from '@mosuk/ui/components/Video';
 
 export function MultiSource() {
   return (
@@ -75,7 +75,7 @@ export function MultiSource() {
 ### Автовоспроизведение (осторожно)
 
 ```tsx
-import { Video } from 'mosuk-ui/components/Video';
+import { Video } from '@mosuk/ui/components/Video';
 
 export function MutedLoop() {
   return (

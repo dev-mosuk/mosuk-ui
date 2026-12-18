@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 ```
 
 ## Анатомия

@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Video } from 'mosuk-ui/components/Video';
+import { Video } from '@mosuk/ui/components/Video';
 
 export default function PageVideoAnatomy() {
   // 0. Рендер

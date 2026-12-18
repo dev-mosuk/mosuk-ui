@@ -2,10 +2,10 @@
 
 import classNames from 'classnames';
 import { PanelLeftClose, PanelLeftOpen } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
-import { Typography } from 'mosuk-ui/components/Typography';
-import { Resizable, usePanelRef } from 'mosuk-ui/layout/Resizable';
+import { Button } from '@mosuk/ui/components/Button';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
+import { Typography } from '@mosuk/ui/components/Typography';
+import { Resizable, usePanelRef } from '@mosuk/ui/layout/Resizable';
 import { useState } from 'react';
 
 const NAV_ITEMS = [
@@ -24,7 +24,7 @@ const NAV_ITEMS = [
 ];
 
 /**
- * Recipe preview for docs (not a public mosuk-ui export).
+ * Recipe preview for docs (not a public @mosuk/ui export).
  * Agent source: packages/react/src/recipes/AppShell + dist/docs/recipes/app-shell.md.
  */
 export function AppShell() {

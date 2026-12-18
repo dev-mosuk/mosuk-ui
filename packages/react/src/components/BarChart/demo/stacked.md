@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 
 const REGIONS = [
   { quarter: 'Q1', emea: 40, apac: 28, na: 52 },

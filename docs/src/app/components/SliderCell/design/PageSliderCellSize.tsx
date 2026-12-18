@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageSliderCellSizeConstants } from '@/app/components/SliderCell/constants/PageSliderCellSize.constant';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { CellSlider } from 'mosuk-ui/components/SliderCell';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { CellSlider } from '@mosuk/ui/components/SliderCell';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageSliderCellSize() {

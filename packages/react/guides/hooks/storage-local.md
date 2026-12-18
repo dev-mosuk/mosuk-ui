@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/hooks/StorageLocal';
+import { /* см. Anatomy */ } from '@mosuk/ui/hooks/StorageLocal';
 ```
 
 ## Анатомия
@@ -37,10 +37,10 @@ import { /* см. Anatomy */ } from 'mosuk-ui/hooks/StorageLocal';
 ## Anti-patterns
 
 - Вызов hook вне Provider
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `services/storage-local` → `mosuk-ui/services/storage-local`
+- `services/storage-local` → `@mosuk/ui/services/storage-local`

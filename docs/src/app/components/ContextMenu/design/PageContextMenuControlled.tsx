@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { ContextMenu } from 'mosuk-ui/components/ContextMenu';
+import { ContextMenu } from '@mosuk/ui/components/ContextMenu';
 import { useState } from 'react';
 
 export default function PageContextMenuControlled() {

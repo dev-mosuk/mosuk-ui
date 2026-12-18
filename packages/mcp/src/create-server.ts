@@ -10,8 +10,8 @@ import { registerGetThemeVariables } from '@/tools/get-theme-variables';
 import { registerListComponents } from '@/tools/list-components';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 
-const INSTRUCTIONS = `You are assembling an interface from the mosuk-ui package.
-Import only mosuk-ui/{components|blocks|providers|hooks|services|layout}/{feature}.
+const INSTRUCTIONS = `You are assembling an interface from the @mosuk/ui package.
+Import only @mosuk/ui/{components|blocks|providers|hooks|services|layout}/{feature}.
 Use list_components / get_component / get_component_guide / get_component_docs /
 get_component_source / get_component_styles / get_theme_variables.
 stdio: npx -y @mosuk/ui-mcp@latest
@@ -20,7 +20,7 @@ Page structure is the next-js MCP, not this server.`;
 
 export function createMosukUiMcpServer(): McpServer {
   const server = new McpServer(
-    { name: 'mosuk-ui', version: '1.0.34' },
+    { name: '@mosuk/ui', version: '1.0.34' },
     { instructions: INSTRUCTIONS },
   );
 

@@ -7,11 +7,11 @@ import { PageCodeSampleConstants } from '@/app/components/Code/constants/PageCod
 import usePageCodeSyntax from '@/app/components/Code/hooks/usePageCodeSyntax.hook';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Code } from 'mosuk-ui/components/Code';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Code } from '@mosuk/ui/components/Code';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageCodeWrap() {

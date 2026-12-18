@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/blocks/YandexMap';
+import { /* см. Anatomy */ } from '@mosuk/ui/blocks/YandexMap';
 ```
 
 ## Анатомия
@@ -31,8 +31,8 @@ import { /* см. Anatomy */ } from 'mosuk-ui/blocks/YandexMap';
 Фрагмент из docs; полный код — `get_component_docs`.
 
 ```tsx
-import { YandexMap } from 'mosuk-ui/blocks/YandexMap';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMap } from '@mosuk/ui/blocks/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 export default function Example() {
   return (
@@ -51,10 +51,10 @@ export default function Example() {
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `providers/yandex-map` → `mosuk-ui/providers/yandex-map`
+- `providers/yandex-map` → `@mosuk/ui/providers/yandex-map`

@@ -1,11 +1,11 @@
 # ColorField
 
-Import: `mosuk-ui/components/ColorField`
+Import: `@mosuk/ui/components/ColorField`
 
-Legacy (deprecated): `mosuk-ui/components/color-field` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/color-field` — тот же API, предпочитайте PascalCase.
 
 ```tsx
-import { ColorField } from 'mosuk-ui/components/ColorField';
+import { ColorField } from '@mosuk/ui/components/ColorField';
 ```
 
 ## Когда использовать
@@ -19,7 +19,7 @@ import { ColorField } from 'mosuk-ui/components/ColorField';
 ## Anatomy
 
 ```tsx
-import { ColorField } from 'mosuk-ui/components/ColorField';
+import { ColorField } from '@mosuk/ui/components/ColorField';
 
 <ColorField value={color} onChange={setColor} aria-label='Цвет'>
   <ColorField.Group variant='secondary' isFullWidth>
@@ -44,9 +44,9 @@ Enum: `ColorField.ENUMS.GroupVariant` → `primary` \| `secondary`.
 ```tsx
 'use client';
 
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 import type { Color } from 'react-stately/Color';
 
@@ -75,9 +75,9 @@ Label, description, error — из react-aria (`Label`, `Text`, `FieldError`) к
 ```tsx
 'use client';
 
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 
 export default function Example() {
@@ -99,8 +99,8 @@ export default function Example() {
 ### Вариант `primary`
 
 ```tsx
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (
@@ -116,8 +116,8 @@ export default function Example() {
 ### Суффикс и ширина
 
 ```tsx
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (
@@ -134,8 +134,8 @@ export default function Example() {
 ### Отключено и обязательное
 
 ```tsx
-import { ColorField } from 'mosuk-ui/components/ColorField';
-import { parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorField } from '@mosuk/ui/components/ColorField';
+import { parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (

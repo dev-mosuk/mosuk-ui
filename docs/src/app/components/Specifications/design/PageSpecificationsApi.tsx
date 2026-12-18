@@ -7,8 +7,8 @@ import {
 } from '@/app/components/Specifications/constants/PageSpecificationsApi.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageSpecificationsApi() {
   // 0. Рендер

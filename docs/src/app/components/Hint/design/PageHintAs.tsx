@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageHintAsConstants } from '@/app/components/Hint/constants/PageHintAs.constant';
 import classNames from 'classnames';
 import { Info } from 'lucide-react';
-import { Hint } from 'mosuk-ui/components/Hint';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Hint } from '@mosuk/ui/components/Hint';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageHintAs() {

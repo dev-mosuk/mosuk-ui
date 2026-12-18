@@ -1,9 +1,12 @@
 {
-  "name": "mosuk-ui",
+  "name": "@mosuk/ui",
   "version": "1.0.34",
   "author": "mosuk",
   "license": "MIT",
   "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.build.json && node --loader ts-node/esm scripts/build-dist.ts",
     "build:docs": "node --loader ts-node/esm scripts/build-docs.ts",
@@ -73,7 +76,7 @@
     "eslint": "^10.4.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.5",
-    "mosuk-ui": "file:dist",
+    "@mosuk/ui": "file:dist",
     "prettier": "^3.8.3",
     "prettier-plugin-organize-imports": "^4.3.0",
     "recharts": "^3.0.0",

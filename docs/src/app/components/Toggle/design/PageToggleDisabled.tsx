@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageToggleDisabledConstants } from '@/app/components/Toggle/constants/PageToggleDisabled.constant';
 import classNames from 'classnames';
 import { LayoutGrid, List, Table2 } from 'lucide-react';
-import { Separator } from 'mosuk-ui/components/Separator';
-import { Toggle } from 'mosuk-ui/components/Toggle';
+import { Separator } from '@mosuk/ui/components/Separator';
+import { Toggle } from '@mosuk/ui/components/Toggle';
 import { Fragment, useState } from 'react';
 
 export default function PageToggleDisabled() {

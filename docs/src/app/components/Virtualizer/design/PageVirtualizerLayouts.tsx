@@ -1,15 +1,15 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import {
   GridLayout,
   ListLayout,
   TableLayout,
   Virtualizer,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 
 export default function PageVirtualizerLayouts() {
   // 0. Рендер

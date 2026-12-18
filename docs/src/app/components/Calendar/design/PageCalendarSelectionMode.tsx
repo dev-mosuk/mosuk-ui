@@ -1,15 +1,15 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import PageCalendarShell from '@/app/components/Calendar/design/PageCalendarShell';
 import { PageCalendarSelectionModeConstants } from '@/app/components/Calendar/constants/PageCalendarSelectionMode.constant';
 import { getLocalTimeZone, today } from '@internationalized/date';
 import classNames from 'classnames';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 export default function PageCalendarSelectionMode() {
   // 0. Рендер

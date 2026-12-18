@@ -1,5 +1,5 @@
 import type { Cookie } from '@/shared/app/providers/cookie/context/context.interface';
-import { storageCookieService } from 'mosuk-ui/services/StorageCookie';
+import { storageCookieService } from '@mosuk/ui/services/StorageCookie';
 
 const COOKIE_KEY = 'cookie';
 

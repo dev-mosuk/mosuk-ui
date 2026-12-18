@@ -1,12 +1,12 @@
 # Accordion
 
-Импорт: `mosuk-ui/components/Accordion`
+Импорт: `@mosuk/ui/components/Accordion`
 
 ```tsx
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/accordion` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/accordion` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -21,7 +21,7 @@ Legacy (deprecated): `mosuk-ui/components/accordion` — тот же API, пре
 Составные части — только из `index.ts`:
 
 ```tsx
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 
 <Accordion>
   <Accordion.Item value="…">
@@ -43,7 +43,7 @@ import { Accordion } from 'mosuk-ui/components/Accordion';
 ```tsx
 import classNames from 'classnames';
 import { ChevronRight } from 'lucide-react';
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 
 export default function ProductDetails() {
   return (

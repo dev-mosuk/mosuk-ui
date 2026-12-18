@@ -2,7 +2,7 @@ import PageHandbookStylingClient from '@/app/overview/handbook/styling/page.clie
 
 export async function generateMetadata() {
   const title = `Styling`;
-  const description = `Слои, токены, dark, host, data-* и className в mosuk-ui.`;
+  const description = `Слои, токены, dark, host, data-* и className в @mosuk/ui.`;
 
   return {
     title: title,

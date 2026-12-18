@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from '@mosuk/ui/components/ChartTooltip';
 
 export default function PageChartTooltipAnatomy() {
   // 0. Рендер

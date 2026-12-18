@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from '@mosuk/ui/components/RadarChart';
 
 const POINTS = [{ axis: 'A', v: 40 }, { axis: 'B', v: 70 }, { axis: 'C', v: 55 }];
 

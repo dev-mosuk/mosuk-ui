@@ -1,11 +1,11 @@
 # Slider
 
-Импорт: `mosuk-ui/components/Slider`
+Импорт: `@mosuk/ui/components/Slider`
 
-Legacy (deprecated): `mosuk-ui/components/slider`.
+Legacy (deprecated): `@mosuk/ui/components/slider`.
 
 ```tsx
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 ```
 
 ## Когда использовать
@@ -13,14 +13,14 @@ import { Slider } from 'mosuk-ui/components/Slider';
 - Выбор числа или диапазона на ограниченной шкале: громкость, процент, фильтр цены.
 - Когда важна визуальная шкала и перетаскивание, а не точный ввод с клавиатуры (для точного числа добавьте `Slider.Value` или поле рядом).
 
-Для компактного «поля» со слайдером внутри ячейки — `CellSlider` (`mosuk-ui/components/SliderCell`). Для дискретного списка значений без шкалы — `Select` / `ListBox`.
+Для компактного «поля» со слайдером внутри ячейки — `CellSlider` (`@mosuk/ui/components/SliderCell`). Для дискретного списка значений без шкалы — `Select` / `ListBox`.
 
 ## Anatomy
 
 Из `index.ts`:
 
 ```tsx
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 
 <Slider>
   <Slider.Value />
@@ -69,7 +69,7 @@ import { Slider } from 'mosuk-ui/components/Slider';
 'use client';
 
 import classNames from 'classnames';
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 
 export default function Example() {
   return (
@@ -90,7 +90,7 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 
 export default function Example() {
   return (
@@ -118,7 +118,7 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 
 export default function Example() {
   return (
@@ -145,7 +145,7 @@ export default function Example() {
 'use client';
 
 import classNames from 'classnames';
-import { Slider } from 'mosuk-ui/components/Slider';
+import { Slider } from '@mosuk/ui/components/Slider';
 
 export default function Example() {
   return (

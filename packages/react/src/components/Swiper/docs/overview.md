@@ -2,8 +2,8 @@
 
 Обёртка над swiper/react с kit-навигацией: `Swiper.Slide`, `Swiper.Prev` / `Next`, `Swiper.Navigation`, `Swiper.Hover`.
 
-Импорт: `import { Swiper } from 'mosuk-ui/components/Swiper';`  
-Legacy (deprecated): `mosuk-ui/components/swiper`.
+Импорт: `import { Swiper } from '@mosuk/ui/components/Swiper';`  
+Legacy (deprecated): `@mosuk/ui/components/swiper`.
 
 Также реэкспорт: `useSwiper`, `useSwiperSlide` из `swiper/react`.
 
@@ -31,7 +31,7 @@ Legacy (deprecated): `mosuk-ui/components/swiper`.
 ## Usage
 
 ```tsx
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 import { Keyboard, Mousewheel } from 'swiper/modules';
 
 export function Gallery({ slides }: { slides: string[] }) {
@@ -54,7 +54,7 @@ export function Gallery({ slides }: { slides: string[] }) {
 ### Точки навигации
 
 ```tsx
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 
 export function WithDots() {
   return (
@@ -72,7 +72,7 @@ export function WithDots() {
 ### Overflow visible
 
 ```tsx
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 
 export function PeekSlides() {
   return (
@@ -87,7 +87,7 @@ export function PeekSlides() {
 ### Hover-стрелки
 
 ```tsx
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 
 export function HoverNav() {
   return (
@@ -105,7 +105,7 @@ export function HoverNav() {
 ### Сброс неактивных слайдов
 
 ```tsx
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 
 export function ResetInactive() {
   return (
@@ -120,7 +120,7 @@ export function ResetInactive() {
 ### Вертикальная ориентация Navigation
 
 ```tsx
-import { Swiper } from 'mosuk-ui/components/Swiper';
+import { Swiper } from '@mosuk/ui/components/Swiper';
 
 export function VerticalNav() {
   return (
@@ -179,7 +179,7 @@ export function VerticalNav() {
 
 ### Swiper.Slide / Prev / Next / Hover / Navigation / Navigation.Dot
 
-См. типы в `mosuk-ui/components/Swiper` namespace.
+См. типы в `@mosuk/ui/components/Swiper` namespace.
 
 ## Accessibility
 

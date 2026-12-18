@@ -1,8 +1,8 @@
 'use client';
 
 import { Code } from '@/shared/app/components/Code';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 
 const badParent = `export function Bad() {

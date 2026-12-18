@@ -2,8 +2,8 @@
 
 Контейнер-обёртка для контрола с индикатором: счётчик, точка статуса, метка «новое». Визуал индикатора — `Badge.Dot`.
 
-Импорт: `import { Badge } from 'mosuk-ui/components/Badge';`  
-Legacy (deprecated): `mosuk-ui/components/badge`.
+Импорт: `import { Badge } from '@mosuk/ui/components/Badge';`  
+Legacy (deprecated): `@mosuk/ui/components/badge`.
 
 ## Когда использовать
 
@@ -27,8 +27,8 @@ Legacy (deprecated): `mosuk-ui/components/badge`.
 `Badge` — layout host (`mosuk-badge`). `Badge.Dot` принимает `variant`, `size`, `placement`, `press` и опционально children (число).
 
 ```tsx
-import { Badge } from 'mosuk-ui/components/Badge';
-import { Button } from 'mosuk-ui/components/Button';
+import { Badge } from '@mosuk/ui/components/Badge';
+import { Button } from '@mosuk/ui/components/Button';
 import { Bell } from 'lucide-react';
 
 export function InboxButton({ count }: { count: number }) {
@@ -50,7 +50,7 @@ export function InboxButton({ count }: { count: number }) {
 ### Точка без числа
 
 ```tsx
-import { Badge } from 'mosuk-ui/components/Badge';
+import { Badge } from '@mosuk/ui/components/Badge';
 
 export function StatusDot() {
   return (
@@ -65,7 +65,7 @@ export function StatusDot() {
 ### Размер и вариант
 
 ```tsx
-import { Badge } from 'mosuk-ui/components/Badge';
+import { Badge } from '@mosuk/ui/components/Badge';
 
 export function OutlineCount() {
   return (
@@ -82,7 +82,7 @@ export function OutlineCount() {
 ### Углы размещения
 
 ```tsx
-import { Badge } from 'mosuk-ui/components/Badge';
+import { Badge } from '@mosuk/ui/components/Badge';
 
 export function Placements() {
   return (
@@ -97,7 +97,7 @@ export function Placements() {
 ### Press на точке
 
 ```tsx
-import { Badge } from 'mosuk-ui/components/Badge';
+import { Badge } from '@mosuk/ui/components/Badge';
 
 export function DotPress() {
   return <Badge.Dot press="scale" variant="ghost" />;
@@ -107,8 +107,8 @@ export function DotPress() {
 ### Ghost-счётчик на кнопке
 
 ```tsx
-import { Badge } from 'mosuk-ui/components/Badge';
-import { Button } from 'mosuk-ui/components/Button';
+import { Badge } from '@mosuk/ui/components/Badge';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function GhostBadge() {
   return (

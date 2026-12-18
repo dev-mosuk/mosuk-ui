@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PagePopoverVariantConstants } from '@/app/components/Popover/constants/PagePopoverVariant.constant';
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Popover } from 'mosuk-ui/components/Popover';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Button } from '@mosuk/ui/components/Button';
+import { Popover } from '@mosuk/ui/components/Popover';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PagePopoverVariant() {

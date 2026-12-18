@@ -1,8 +1,8 @@
 import { PageChartTooltipStylingConstants } from '@/app/components/ChartTooltip/constants/PageChartTooltipStyling.constant';
 import { Api } from '@/shared/app/components/Api';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageChartTooltipStyling() {
   return (

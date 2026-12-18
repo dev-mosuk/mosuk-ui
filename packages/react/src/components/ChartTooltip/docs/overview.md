@@ -3,10 +3,10 @@
 Всплывающая подсказка для графиков в стиле kit Tooltip: compound-разметка (`Header`, `Item`, `Indicator`, `Label`, `Value`) и авто-сборщик `Content` для Recharts.
 
 ```tsx
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from '@mosuk/ui/components/ChartTooltip';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/chart-tooltip`.
+Legacy (deprecated): `@mosuk/ui/components/chart-tooltip`.
 
 ## Когда использовать
 
@@ -53,7 +53,7 @@ Legacy (deprecated): `mosuk-ui/components/chart-tooltip`.
 ```tsx
 'use client';
 
-import { ChartTooltip } from 'mosuk-ui/components/ChartTooltip';
+import { ChartTooltip } from '@mosuk/ui/components/ChartTooltip';
 
 export default function ManualTooltip() {
   return (
@@ -204,13 +204,13 @@ Composition-only: `children`, стандартные HTML attrs на соотв�
 `.chartTooltip` и wrapper charts: `z-index: 50`.
 ## Типичные ошибки интеграции (ChartTooltip)
 
-- Импорт только из `mosuk-ui/components/ChartTooltip` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/ChartTooltip` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/ChartTooltip/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/ChartTooltip/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Reference: ChartTooltip vs Tooltip
 

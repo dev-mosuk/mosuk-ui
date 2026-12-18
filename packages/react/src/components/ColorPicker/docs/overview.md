@@ -1,11 +1,11 @@
 # ColorPicker
 
-Import: `mosuk-ui/components/ColorPicker`
+Import: `@mosuk/ui/components/ColorPicker`
 
-Legacy (deprecated): `mosuk-ui/components/color-picker` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/color-picker` — тот же API, предпочитайте PascalCase.
 
 ```tsx
-import { ColorPicker, parseColor, getColorChannels } from 'mosuk-ui/components/ColorPicker';
+import { ColorPicker, parseColor, getColorChannels } from '@mosuk/ui/components/ColorPicker';
 ```
 
 ## Когда использовать
@@ -19,7 +19,7 @@ import { ColorPicker, parseColor, getColorChannels } from 'mosuk-ui/components/C
 ## Anatomy
 
 ```tsx
-import { ColorPicker } from 'mosuk-ui/components/ColorPicker';
+import { ColorPicker } from '@mosuk/ui/components/ColorPicker';
 
 <ColorPicker value={color} onChange={setColor}>
   <ColorPicker.Trigger aria-label='Цвет'>{/* ColorSwatch, текст */}</ColorPicker.Trigger>
@@ -42,10 +42,10 @@ import { ColorPicker } from 'mosuk-ui/components/ColorPicker';
 ```tsx
 'use client';
 
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 
 export default function Example() {
@@ -80,8 +80,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 
 export default function Example() {
@@ -103,8 +103,8 @@ export default function Example() {
 ### Placement
 
 ```tsx
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 
 export default function Example() {
   return (
@@ -123,9 +123,9 @@ export default function Example() {
 ### Неуправляемый default
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 
 export default function Example() {
   return (
@@ -146,8 +146,8 @@ export default function Example() {
 ### Disabled
 
 ```tsx
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 
 export default function Example() {
   const color = parseColor('#64748b');

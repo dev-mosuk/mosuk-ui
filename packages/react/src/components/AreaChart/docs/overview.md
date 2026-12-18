@@ -1,12 +1,12 @@
 # AreaChart
 
-Линейный график с заливкой под кривой. Обёртка над Recharts с токенами mosuk-ui для сетки, осей, курсора и активной точки.
+Линейный график с заливкой под кривой. Обёртка над Recharts с токенами @mosuk/ui для сетки, осей, курсора и активной точки.
 
 ```tsx
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/area-chart` — тот же API, предпочтительен PascalCase путь.
+Legacy (deprecated): `@mosuk/ui/components/area-chart` — тот же API, предпочтительен PascalCase путь.
 
 ## Когда использовать
 
@@ -56,7 +56,7 @@ Legacy (deprecated): `mosuk-ui/components/area-chart` — тот же API, пр�
 ```tsx
 'use client';
 
-import { AreaChart } from 'mosuk-ui/components/AreaChart';
+import { AreaChart } from '@mosuk/ui/components/AreaChart';
 
 const REVENUE_BY_MONTH = [
   { month: 'Jan', value: 28 },

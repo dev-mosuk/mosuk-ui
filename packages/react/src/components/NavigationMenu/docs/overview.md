@@ -1,12 +1,12 @@
 # NavigationMenu
 
-Импорт: `mosuk-ui/components/NavigationMenu`
+Импорт: `@mosuk/ui/components/NavigationMenu`
 
 ```tsx
-import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from '@mosuk/ui/components/NavigationMenu';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/navigation-menu` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/navigation-menu` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/navigation-menu` — тот же API, 
 ## Anatomy
 
 ```tsx
-import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from '@mosuk/ui/components/NavigationMenu';
 
 <NavigationMenu>
   <NavigationMenu.List>

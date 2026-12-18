@@ -3,10 +3,10 @@
 import { Article } from '@/shared/app/components/Article';
 import { Demo } from '@/shared/app/components/Demo';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function PageMainEntries() {
   // 0. Рендер

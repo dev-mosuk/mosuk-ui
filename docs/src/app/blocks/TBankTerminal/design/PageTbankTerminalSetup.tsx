@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Demo } from '@/shared/app/components/Demo';
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
 
 export default function PageTbankTerminalSetup() {
   // 0. Рендер

@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
 
 export default function Example() {
   return (

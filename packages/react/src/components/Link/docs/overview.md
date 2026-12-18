@@ -2,8 +2,8 @@
 
 Текстовая ссылка с вариантами цвета и подчёркивания. Иконка после текста — только через `Link.Icon`, не произвольный svg сбоку.
 
-Импорт: `import { Link } from 'mosuk-ui/components/Link';`  
-Legacy (deprecated): `mosuk-ui/components/link`.
+Импорт: `import { Link } from '@mosuk/ui/components/Link';`  
+Legacy (deprecated): `@mosuk/ui/components/link`.
 
 ## Когда использовать
 
@@ -27,7 +27,7 @@ Legacy (deprecated): `mosuk-ui/components/link`.
 По умолчанию `variant='primary'`, `underline='hover'`.
 
 ```tsx
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 
 export function DocLink() {
   return (
@@ -44,7 +44,7 @@ export function DocLink() {
 ### Варианты цвета
 
 ```tsx
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 
 export function LinkVariants() {
   return (
@@ -66,7 +66,7 @@ export function LinkVariants() {
 ### Подчёркивание
 
 ```tsx
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 
 export function UnderlineModes() {
   return (
@@ -89,7 +89,7 @@ export function UnderlineModes() {
 
 ```tsx
 import NextLink from 'next/link';
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 
 export function AppLink({ href, label }: { href: string; label: string }) {
   return (
@@ -103,7 +103,7 @@ export function AppLink({ href, label }: { href: string; label: string }) {
 ### Недоступная ссылка
 
 ```tsx
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 
 export function DisabledNav() {
   return (
@@ -117,7 +117,7 @@ export function DisabledNav() {
 ### Внешний URL с иконкой
 
 ```tsx
-import { Link } from 'mosuk-ui/components/Link';
+import { Link } from '@mosuk/ui/components/Link';
 
 export function External() {
   return (

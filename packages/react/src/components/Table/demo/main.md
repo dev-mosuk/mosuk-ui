@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 
 const rows = [
   { name: 'Аня', role: 'Admin', status: 'Active' },

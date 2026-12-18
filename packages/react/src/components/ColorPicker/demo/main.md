@@ -1,10 +1,10 @@
 ```tsx
 'use client';
 
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
-import { ColorSwatch } from 'mosuk-ui/components/ColorSwatch';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
+import { ColorSwatch } from '@mosuk/ui/components/ColorSwatch';
 import { useState } from 'react';
 
 export default function Example() {

@@ -2,8 +2,8 @@
 
 Компактный action-host: фильтры, теги с действием, иконные переключатели. Типографика и размер иконки встроены — children: иконка lucide + строка.
 
-Импорт: `import { Chip } from 'mosuk-ui/components/Chip';`  
-Legacy (deprecated): `mosuk-ui/components/chip`.
+Импорт: `import { Chip } from '@mosuk/ui/components/Chip';`  
+Legacy (deprecated): `@mosuk/ui/components/chip`.
 
 ## Когда использовать
 
@@ -25,7 +25,7 @@ Legacy (deprecated): `mosuk-ui/components/chip`.
 
 ```tsx
 import { X } from 'lucide-react';
-import { Chip } from 'mosuk-ui/components/Chip';
+import { Chip } from '@mosuk/ui/components/Chip';
 
 export function ActiveFilter({ onClear }: { onClear: () => void }) {
   return (
@@ -42,7 +42,7 @@ export function ActiveFilter({ onClear }: { onClear: () => void }) {
 ### Варианты и цвет
 
 ```tsx
-import { Chip } from 'mosuk-ui/components/Chip';
+import { Chip } from '@mosuk/ui/components/Chip';
 
 export function ChipRow() {
   return (
@@ -66,7 +66,7 @@ export function ChipRow() {
 
 ```tsx
 import { Filter } from 'lucide-react';
-import { Chip } from 'mosuk-ui/components/Chip';
+import { Chip } from '@mosuk/ui/components/Chip';
 
 export function FilterIcon({ onOpen }: { onOpen: () => void }) {
   return (
@@ -80,7 +80,7 @@ export function FilterIcon({ onOpen }: { onOpen: () => void }) {
 ### Загрузка и disabled
 
 ```tsx
-import { Chip } from 'mosuk-ui/components/Chip';
+import { Chip } from '@mosuk/ui/components/Chip';
 
 export function SavingChip({ isSaving }: { isSaving: boolean }) {
   return (

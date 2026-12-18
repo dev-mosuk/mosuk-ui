@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 import { useState } from 'react';
 
 export default function Example() {

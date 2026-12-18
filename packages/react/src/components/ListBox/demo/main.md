@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 
 export default function Example() {
   return (

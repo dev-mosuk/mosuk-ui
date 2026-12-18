@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 
 export default function PageListBoxAnatomy() {
   // 0. Рендер

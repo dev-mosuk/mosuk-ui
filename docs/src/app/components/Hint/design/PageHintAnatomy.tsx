@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 export default function PageHintAnatomy() {
   // 0. Рендер

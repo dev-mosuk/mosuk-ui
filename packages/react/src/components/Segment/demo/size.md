@@ -1,5 +1,5 @@
 ```tsx
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 
 export function LargeSegment() {
   return (

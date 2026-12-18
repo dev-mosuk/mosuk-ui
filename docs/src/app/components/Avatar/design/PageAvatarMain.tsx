@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageAvatarImageConstants } from '@/app/components/Avatar/constants/PageAvatarImage.constant';
 import classNames from 'classnames';
-import { Avatar } from 'mosuk-ui/components/Avatar';
+import { Avatar } from '@mosuk/ui/components/Avatar';
 import avatar from '@/app/components/Avatar/images/avatar.jpg';
 
 type PageAvatarMainProps = {

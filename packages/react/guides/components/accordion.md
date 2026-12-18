@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 ```
 
 ## Анатомия

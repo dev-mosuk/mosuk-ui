@@ -1,12 +1,12 @@
 # toastsService
 
-Import: `mosuk-ui/services/Toasts`
+Import: `@mosuk/ui/services/Toasts`
 
-Legacy (deprecated): `mosuk-ui/services/toasts` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/services/toasts` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { toastsService, ToastsService } from 'mosuk-ui/services/Toasts';
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
+import { toastsService, ToastsService } from '@mosuk/ui/services/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
 ```
 
 ## Когда использовать
@@ -22,13 +22,13 @@ import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
 1. Смонтируйте `ToastsProvider` и viewport `Toast` в приложении.
 2. Импортируйте `toastsService` из публичного subpath.
 3. Вызывайте методы после гидратации клиента; до регистрации менеджера вызовы могут вернуть `undefined`.
-4. Не импортируйте внутренний `service.ts` напрямую — только `mosuk-ui/services/Toasts`.
+4. Не импортируйте внутренний `service.ts` напрямую — только `@mosuk/ui/services/Toasts`.
 
 ```tsx
 'use client';
 
-import { ToastsProvider } from 'mosuk-ui/providers/Toasts';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { ToastsProvider } from '@mosuk/ui/providers/Toasts';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export function bootstrap() {
   return (
@@ -52,7 +52,7 @@ export function reportError(message: string) {
 ### Ошибка сети в fetch
 
 ```tsx
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export async function apiGet(url: string) {
   const res = await fetch(url);
@@ -67,7 +67,7 @@ export async function apiGet(url: string) {
 ### Кастомный контент
 
 ```tsx
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export function showUploadProgress() {
   toastsService.custom(
@@ -82,7 +82,7 @@ export function showUploadProgress() {
 ### Закрытие по id
 
 ```tsx
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export async function longJob() {
   const id = toastsService.primary('Подождите…');
@@ -168,4 +168,4 @@ toastsService.success('Приложение стартует'); // manager null
 
 ### Хорошо
 
-`mosuk-ui/services/Toasts`
+`@mosuk/ui/services/Toasts`

@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 export default function PageYandexMapSetup() {
   // 0. Рендер

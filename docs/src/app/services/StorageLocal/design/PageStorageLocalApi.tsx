@@ -1,7 +1,7 @@
 import { PageStorageLocalApiConstants } from '@/app/services/StorageLocal/constants/PageStorageLocalApi.constant';
 import { Api } from '@/shared/app/components/Api';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageStorageLocalApi() {
   // 0. Рендер

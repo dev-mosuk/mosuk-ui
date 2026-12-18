@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from '@mosuk/ui/components/RadarChart';
 
 export default function PageRadarChartAnatomy() {
   // 0. Рендер

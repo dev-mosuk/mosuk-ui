@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 
 export default function PageComposedChartAnatomy() {
   // 0. Рендер

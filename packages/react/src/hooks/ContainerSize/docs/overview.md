@@ -1,11 +1,11 @@
 # useContainerSize
 
-Import: `mosuk-ui/hooks/ContainerSize`
+Import: `@mosuk/ui/hooks/ContainerSize`
 
-Legacy (deprecated): `mosuk-ui/hooks/container-size` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/hooks/container-size` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 ```
 
 ## Когда использовать
@@ -25,7 +25,7 @@ import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
 ```tsx
 'use client';
 
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 import { useRef } from 'react';
 
 export function ResponsiveCard() {
@@ -54,7 +54,7 @@ Enum: `useContainerSize.ENUMS.Size`.
 ```tsx
 'use client';
 
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 import { useRef } from 'react';
 
 export function SidebarPanel() {
@@ -74,7 +74,7 @@ export function SidebarPanel() {
 ```tsx
 'use client';
 
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 import { useRef } from 'react';
 
 export function TableHost() {
@@ -94,7 +94,7 @@ export function TableHost() {
 ```tsx
 'use client';
 
-import { useContainerSize } from 'mosuk-ui/hooks/ContainerSize';
+import { useContainerSize } from '@mosuk/ui/hooks/ContainerSize';
 import { useRef } from 'react';
 
 export function DebugContainer() {

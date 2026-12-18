@@ -3,10 +3,10 @@
 Столбчатая диаграмма для сравнения величин по категориям. Поддерживает вертикальные и горизонтальные бары (`layout`), стеки и группы через Recharts `Bar`.
 
 ```tsx
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/bar-chart`.
+Legacy (deprecated): `@mosuk/ui/components/bar-chart`.
 
 ## Когда использовать
 
@@ -51,7 +51,7 @@ Legacy (deprecated): `mosuk-ui/components/bar-chart`.
 ```tsx
 'use client';
 
-import { BarChart } from 'mosuk-ui/components/BarChart';
+import { BarChart } from '@mosuk/ui/components/BarChart';
 
 const SALES_BY_MONTH = [
   { month: 'Jan', sales: 186 },

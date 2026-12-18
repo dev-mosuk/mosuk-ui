@@ -47,7 +47,7 @@ function entryFromKindSlug(kind: CatalogKind, slug: string): CatalogEntry {
   return {
     kind,
     slug,
-    importPath: `mosuk-ui/${kind}/${feature}`,
+    importPath: `@mosuk/ui/${kind}/${feature}`,
     docsUrl: `${DOCS_ORIGIN}/docs/${kind}/${slug}.md`,
     pageUrl: `${DOCS_ORIGIN}/${kind}/${feature}`,
   };

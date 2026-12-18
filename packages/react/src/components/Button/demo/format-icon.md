@@ -1,6 +1,6 @@
 ```tsx
 import { Settings } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
+import { Button } from '@mosuk/ui/components/Button';
 
 export function IconOnly() {
   return (

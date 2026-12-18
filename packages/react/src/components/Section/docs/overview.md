@@ -1,9 +1,9 @@
 # Section
 
-Импорт: `mosuk-ui/components/Section`
+Импорт: `@mosuk/ui/components/Section`
 
 ```tsx
-import { Section } from 'mosuk-ui/components/Section';
+import { Section } from '@mosuk/ui/components/Section';
 ```
 
 ## Когда использовать
@@ -13,7 +13,7 @@ import { Section } from 'mosuk-ui/components/Section';
 ## Anatomy
 
 ```tsx
-import { Section } from 'mosuk-ui/components/Section';
+import { Section } from '@mosuk/ui/components/Section';
 
 <Section>…</Section>
 ```

@@ -1,11 +1,11 @@
 # Textarea
 
-Импорт: `mosuk-ui/components/Textarea`
+Импорт: `@mosuk/ui/components/Textarea`
 
-Legacy (deprecated): `mosuk-ui/components/textarea` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/textarea` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 ```
 
 ## Когда использовать
@@ -15,7 +15,7 @@ import { Textarea } from 'mosuk-ui/components/Textarea';
 ## Anatomy
 
 ```tsx
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 
 // Textarea — host (по умолчанию <textarea>)
 // Textarea.ENUMS.Variant | Press | Animation
@@ -26,7 +26,7 @@ import { Textarea } from 'mosuk-ui/components/Textarea';
 ```tsx
 'use client';
 
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 import { useState } from 'react';
 
 export default function CommentBox() {
@@ -52,7 +52,7 @@ export default function CommentBox() {
 ### Авто-высота
 
 ```tsx
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 
 export default function Example() {
   return (
@@ -64,7 +64,7 @@ export default function Example() {
 ### Ghost без рамки
 
 ```tsx
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 
 export default function Example() {
   return <Textarea variant='ghost' size={8} defaultValue='Заметка' className='w-full' />;
@@ -74,7 +74,7 @@ export default function Example() {
 ### Ошибка и readonly
 
 ```tsx
-import { Textarea } from 'mosuk-ui/components/Textarea';
+import { Textarea } from '@mosuk/ui/components/Textarea';
 
 export default function Example() {
   return (

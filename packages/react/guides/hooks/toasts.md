@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/hooks/Toasts';
+import { /* см. Anatomy */ } from '@mosuk/ui/hooks/Toasts';
 ```
 
 ## Анатомия
@@ -32,8 +32,8 @@ import { /* см. Anatomy */ } from 'mosuk-ui/hooks/Toasts';
 
 ```tsx
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 
 export default function Example() {
   const { toast } = useToasts();
@@ -63,12 +63,12 @@ export default function Example() {
 ## Anti-patterns
 
 - Вызов hook вне Provider
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `providers/toasts` → `mosuk-ui/providers/toasts`
-- `services/toasts` → `mosuk-ui/services/toasts`
-- `components/toast` → `mosuk-ui/components/toast`
+- `providers/toasts` → `@mosuk/ui/providers/toasts`
+- `services/toasts` → `@mosuk/ui/services/toasts`
+- `components/toast` → `@mosuk/ui/components/toast`

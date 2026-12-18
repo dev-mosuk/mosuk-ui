@@ -1,12 +1,12 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageFileVariantConstants } from '@/app/components/File/constants/PageFileVariant.constant';
 import classNames from 'classnames';
-import { File } from 'mosuk-ui/components/File';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { File } from '@mosuk/ui/components/File';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageFileVariant() {

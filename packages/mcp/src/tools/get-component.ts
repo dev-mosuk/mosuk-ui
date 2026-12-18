@@ -15,7 +15,7 @@ export function registerGetComponent(server: McpServer): void {
     {
       title: 'Get component',
       description:
-        'Import path and docs URL for a mosuk-ui feature slug. Does not describe Next.js project folders.',
+        'Import path and docs URL for a @mosuk/ui feature slug. Does not describe Next.js project folders.',
       inputSchema: {
         kind: z.enum(catalogKinds),
         slug: z

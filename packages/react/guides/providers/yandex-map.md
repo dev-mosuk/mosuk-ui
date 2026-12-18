@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 ```
 
 Дока: `dist/docs/providers/YandexMap.md`. Block: `blocks/yandex-map.md`.
@@ -15,7 +15,7 @@ import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
 ## Анатомия
 
 ```tsx
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 <YandexMapProvider apiKey={process.env.NEXT_PUBLIC_YANDEX_MAPS_KEY!}>
   {children}
@@ -37,7 +37,7 @@ Container height задавайте layout-классом на host карты, 
 ```tsx
 'use client';
 
-import { YandexMapProvider } from 'mosuk-ui/providers/YandexMap';
+import { YandexMapProvider } from '@mosuk/ui/providers/YandexMap';
 
 export function MapShell({ children }: { children: React.ReactNode }) {
   return <YandexMapProvider apiKey="">{children}</YandexMapProvider>;

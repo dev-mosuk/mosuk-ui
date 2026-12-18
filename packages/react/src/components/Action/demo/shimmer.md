@@ -1,5 +1,5 @@
 ```tsx
-import { Action } from 'mosuk-ui/components/Action';
+import { Action } from '@mosuk/ui/components/Action';
 
 export function ShimmerCard() {
   return (

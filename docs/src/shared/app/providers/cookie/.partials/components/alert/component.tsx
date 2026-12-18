@@ -3,8 +3,8 @@
 import { CookieAlertProps } from '@/shared/app/providers/cookie/.partials/components/alert/component.interface';
 import classNames from 'classnames';
 import { Cookie } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Toast } from 'mosuk-ui/components/Toast';
+import { Button } from '@mosuk/ui/components/Button';
+import { Toast } from '@mosuk/ui/components/Toast';
 
 export default function CookieAlert({ onConfirm, ...rest }: CookieAlertProps) {
   return (

@@ -7,15 +7,15 @@
 ## Import
 
 ```ts
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
 ```
 
-Дока: `dist/docs/providers/Tbank.md`. Block surface: `mosuk-ui/blocks/TBankTerminal`.
+Дока: `dist/docs/providers/Tbank.md`. Block surface: `@mosuk/ui/blocks/TBankTerminal`.
 
 ## Анатомия
 
 ```tsx
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
 
 <TBankProvider terminalKey="…" /* см. API */>
   {children}
@@ -37,7 +37,7 @@ SDK iframe/container стилизует vendor + kit shell; не задавай�
 ```tsx
 'use client';
 
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
 
 export function PayPage({ children }: { children: React.ReactNode }) {
   return <TBankProvider>{children}</TBankProvider>;

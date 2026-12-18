@@ -21,9 +21,9 @@ alwaysApply: false
 
 Эталон дерева и `index.ts` — `src/components/TextEditor/`.
 
-Потребитель (новый): `mosuk-ui/components/TextEditor`, `mosuk-ui/blocks/HeroSheet`, `mosuk-ui/layout/Resizable` (без `/component`).
+Потребитель (новый): `@mosuk/ui/components/TextEditor`, `@mosuk/ui/blocks/HeroSheet`, `@mosuk/ui/layout/Resizable` (без `/component`).
 
-Legacy subpath сохраняется: `mosuk-ui/components/button`, `mosuk-ui/blocks/hero-sheet`, `mosuk-ui/layout/resizable`.
+Legacy subpath сохраняется: `@mosuk/ui/components/button`, `@mosuk/ui/blocks/hero-sheet`, `@mosuk/ui/layout/resizable`.
 
 ## Compound component (новый canonical)
 
@@ -101,7 +101,7 @@ export namespace InputOtp {
 
 ## Skeleton
 
-Feature `{Name}Skeleton` не экспортируем. Shimmer-примитив — `mosuk-ui/components/skeleton`.
+Feature `{Name}Skeleton` не экспортируем. Shimmer-примитив — `@mosuk/ui/components/skeleton`.
 
 ## Provider export
 
@@ -137,7 +137,7 @@ export namespace ToastsService {
 
 ### Потребление в Next.js (CRM, npm link)
 
-- **Публиковать и линковать `dist/`**, не `src/`: `npm run link:dist` → в CRM `npm link mosuk-ui`
+- **Публиковать и линковать `dist/`**, не `src/`: `npm run link:dist` → в CRM `npm link @mosuk/ui`
 - `src/` с `@/` импортами — только для разработки библиотеки; Next.js потребителя резолвит `@/` в **свой** `src/`
 - Watch при link: `npm run build:watch` (запускает пользователь; агент не перезапускает build на каждый diff)
 - Deps/peers — только корневой `package.json`; `dist/package.json` + exports — артефакт build

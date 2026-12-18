@@ -2,8 +2,8 @@
 
 Кратко: зачем фича.
 
-Импорт: `import { {{Export}} } from 'mosuk-ui/{{kind}}/{{Feature}}';`  
-Legacy (deprecated): `mosuk-ui/{{kind}}/{{kebab}}`.
+Импорт: `import { {{Export}} } from '@mosuk/ui/{{kind}}/{{Feature}}';`  
+Legacy (deprecated): `@mosuk/ui/{{kind}}/{{kebab}}`.
 
 ## Usage
 

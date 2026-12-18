@@ -3,10 +3,10 @@
 Импорт (рекомендуется):
 
 ```tsx
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/skeleton` — тот же API, используйте PascalCase.
+Устаревший путь (deprecated): `@mosuk/ui/components/skeleton` — тот же API, используйте PascalCase.
 
 ## Когда использовать
 
@@ -32,7 +32,7 @@ import { Skeleton } from 'mosuk-ui/components/Skeleton';
 
 ```tsx
 import classNames from 'classnames';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function CardSkeleton() {
   return (
@@ -55,7 +55,7 @@ export default function CardSkeleton() {
 
 ```tsx
 import classNames from 'classnames';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function TextLines() {
   return (
@@ -71,7 +71,7 @@ export default function TextLines() {
 
 ```tsx
 import classNames from 'classnames';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function ProfileRow() {
   return (
@@ -90,7 +90,7 @@ export default function ProfileRow() {
 
 ```tsx
 import classNames from 'classnames';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export default function GridSkeleton() {
   return (

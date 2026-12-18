@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { type PageTableRow, PageTableRowsConstants } from '@/app/components/Table/constants/PageTableRows.constant';
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 import { useMemo, useState } from 'react';
 
 export default function PageTableSortable() {

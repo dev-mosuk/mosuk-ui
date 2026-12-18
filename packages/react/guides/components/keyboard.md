@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 ```
 
 ## Как собрать (агент)

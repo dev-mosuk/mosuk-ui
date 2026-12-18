@@ -1,5 +1,5 @@
 ```tsx
-import { Hint } from 'mosuk-ui/components/Hint';
+import { Hint } from '@mosuk/ui/components/Hint';
 
 export default function Example() {
   return (

@@ -96,12 +96,12 @@ export const PageResizableApiHooksConstants: ApiItem[] = [
     name: 'useGroupRef',
     typeSummary: 'hook',
     type: 'из react-resizable-panels',
-    description: 'Реф группы панелей. Реэкспорт из mosuk-ui/layout/resizable.',
+    description: 'Реф группы панелей. Реэкспорт из @mosuk/ui/layout/resizable.',
   },
   {
     name: 'usePanelRef',
     typeSummary: 'hook',
     type: 'из react-resizable-panels',
-    description: 'Реф панели. Реэкспорт из mosuk-ui/layout/resizable.',
+    description: 'Реф панели. Реэкспорт из @mosuk/ui/layout/resizable.',
   },
 ];

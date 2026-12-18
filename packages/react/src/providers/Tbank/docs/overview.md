@@ -1,14 +1,14 @@
 # TBankProvider
 
-Import: `mosuk-ui/providers/Tbank`
+Import: `@mosuk/ui/providers/Tbank`
 
-Legacy (deprecated): `mosuk-ui/providers/tbank` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/providers/tbank` — тот же API, предпочитайте PascalCase-путь.
 
-Блок-алиас для документации терминала: `mosuk-ui/blocks/TBankTerminal` реэкспортирует этот провайдер.
+Блок-алиас для документации терминала: `@mosuk/ui/blocks/TBankTerminal` реэкспортирует этот провайдер.
 
 ```tsx
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 ```
 
 ## Когда использовать
@@ -26,7 +26,7 @@ import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
 ```tsx
 'use client';
 
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
 
 export function CheckoutLayout({ children }: { children: React.ReactNode }) {
   return <TBankProvider>{children}</TBankProvider>;
@@ -44,7 +44,7 @@ export function CheckoutLayout({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { TBankTerminal } from 'mosuk-ui/blocks/TBankTerminal';
+import { TBankTerminal } from '@mosuk/ui/blocks/TBankTerminal';
 
 export function PaymentPage({ children }: { children: React.ReactNode }) {
   return <TBankTerminal>{children}</TBankTerminal>;
@@ -56,8 +56,8 @@ export function PaymentPage({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
-import { Skeleton } from 'mosuk-ui/components/Skeleton';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
+import { Skeleton } from '@mosuk/ui/components/Skeleton';
 
 export function PayWithSkeleton({ children }: { children: React.ReactNode }) {
   return (
@@ -74,7 +74,7 @@ export function PayWithSkeleton({ children }: { children: React.ReactNode }) {
 ```tsx
 'use client';
 
-import { TBankProvider } from 'mosuk-ui/providers/Tbank';
+import { TBankProvider } from '@mosuk/ui/providers/Tbank';
 
 export function PayShell({ children }: { children: React.ReactNode }) {
   return (

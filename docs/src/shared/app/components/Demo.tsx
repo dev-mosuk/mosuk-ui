@@ -2,9 +2,9 @@
 
 import classNames from 'classnames';
 import { Check, CheckCircle, ChevronDown, ChevronUp, Copy } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { Code } from 'mosuk-ui/components/Code';
-import { useToasts } from 'mosuk-ui/hooks/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { Code } from '@mosuk/ui/components/Code';
+import { useToasts } from '@mosuk/ui/hooks/Toasts';
 import {
   createContext,
   useContext,

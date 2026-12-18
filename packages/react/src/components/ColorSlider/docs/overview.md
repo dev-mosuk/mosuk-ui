@@ -1,11 +1,11 @@
 # ColorSlider
 
-Import: `mosuk-ui/components/ColorSlider`
+Import: `@mosuk/ui/components/ColorSlider`
 
-Legacy (deprecated): `mosuk-ui/components/color-slider` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/color-slider` — тот же API, предпочитайте PascalCase.
 
 ```tsx
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 ```
 
 ## Когда использовать
@@ -19,7 +19,7 @@ import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
 ## Anatomy
 
 ```tsx
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 
 <ColorSlider channel='hue'>
   <ColorSlider.Output />
@@ -43,8 +43,8 @@ Enum: `ColorSlider.ENUMS.Orientation` → `horizontal` \| `vertical`.
 Внутри picker (контекст цвета общий):
 
 ```tsx
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (
@@ -68,8 +68,8 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 import { useState } from 'react';
 
 export default function Example() {
@@ -97,8 +97,8 @@ export default function Example() {
 ### С Output
 
 ```tsx
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 
 export default function Example() {
   return (
@@ -117,8 +117,8 @@ export default function Example() {
 ### Вертикальный
 
 ```tsx
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 
 export default function Example() {
   return (
@@ -136,8 +136,8 @@ export default function Example() {
 ### RGB-канал
 
 ```tsx
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 
 export default function Example() {
   return (

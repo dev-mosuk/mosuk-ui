@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/table`.
+Устаревший путь (deprecated): `@mosuk/ui/components/table`.
 
 ## Когда использовать
 
@@ -61,7 +61,7 @@ import { Table } from 'mosuk-ui/components/Table';
 
 ```tsx
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 
 type Row = { id: string; name: string; role: string };
 
@@ -98,7 +98,7 @@ export default function UsersTable() {
 ### Sortable column
 
 ```tsx
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 
 export function SortableHeader() {
   return (
@@ -113,7 +113,7 @@ export function SortableHeader() {
 ### Sticky column
 
 ```tsx
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 
 export function StickyNameCell({ children }: { children: React.ReactNode }) {
   return (
@@ -127,7 +127,7 @@ export function StickyNameCell({ children }: { children: React.ReactNode }) {
 ### Load more
 
 ```tsx
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 
 export function MoreRow({ onLoad }: { onLoad: () => void }) {
   return (
@@ -141,7 +141,7 @@ export function MoreRow({ onLoad }: { onLoad: () => void }) {
 ### Resizable scroll
 
 ```tsx
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 
 export default function ResizableTable({ children }: { children: React.ReactNode }) {
   return (

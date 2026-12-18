@@ -1,5 +1,5 @@
 ---
-description: CSS Layers, z-index и mosuk-* классы в mosuk-ui
+description: CSS Layers, z-index и mosuk-* классы в @mosuk/ui
 globs:
   - 'src/**/*.module.css'
   - 'src/index.css'

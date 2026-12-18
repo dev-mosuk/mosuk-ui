@@ -1,8 +1,8 @@
 import PageQuickStartStep2NextCode from '@/app/overview/quick-start/design/PageQuickStartStep2NextCode';
 import { Article } from '@/shared/app/components/Article';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 export default function PageQuickStartStep2() {

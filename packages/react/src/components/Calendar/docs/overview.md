@@ -1,11 +1,11 @@
 # Calendar
 
-Импорт: `mosuk-ui/components/Calendar`
+Импорт: `@mosuk/ui/components/Calendar`
 
-Legacy (deprecated): `mosuk-ui/components/calendar`.
+Legacy (deprecated): `@mosuk/ui/components/calendar`.
 
 ```tsx
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 ```
 
 ## Когда использовать
@@ -18,7 +18,7 @@ import { Calendar } from 'mosuk-ui/components/Calendar';
 ## Anatomy
 
 ```tsx
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 <Calendar>
   <Calendar.Header>
@@ -54,7 +54,7 @@ import { Calendar } from 'mosuk-ui/components/Calendar';
 
 ```tsx
 import { CalendarDate } from '@internationalized/date';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 <Calendar
   variant='outline'
@@ -75,7 +75,7 @@ Year picker: `isYearPickerOpen` / `onYearPickerOpenChange` / `defaultYearPickerO
 
 import { CalendarDate } from '@internationalized/date';
 import classNames from 'classnames';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 import { useState } from 'react';
 
 export default function Example() {
@@ -115,7 +115,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 export default function Example() {
   return (
@@ -140,7 +140,7 @@ export default function Example() {
 'use client';
 
 import { CalendarDate } from '@internationalized/date';
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 import { isWeekend } from '@internationalized/date';
 
 export default function Example() {
@@ -168,7 +168,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { Calendar } from 'mosuk-ui/components/Calendar';
+import { Calendar } from '@mosuk/ui/components/Calendar';
 
 export default function Example() {
   return (

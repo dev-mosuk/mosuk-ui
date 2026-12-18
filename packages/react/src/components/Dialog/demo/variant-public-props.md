@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 
 export default function Example() {
   return (

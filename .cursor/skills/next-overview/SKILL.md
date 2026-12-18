@@ -6,7 +6,7 @@ description: >-
 
 # Обзор MCP next-js
 
-Структура Next App Router: `app/`, `shared/api/`, design, hooks. Kit props - MCP `/mosuk-ui`.
+Структура Next App Router: `app/`, `shared/api/`, design, hooks. Kit props - MCP `/@mosuk/ui`.
 
 MCP: `https://mcp.mosuk.ru/next-js`
 
@@ -19,7 +19,7 @@ MCP: `https://mcp.mosuk.ru/next-js`
 ## `.cursor` в другом проекте
 
 1. `package.json` + `next.config.*`.
-2. Полный frontend → `/start` profile `frontend` (next-js + mosuk-ui).
+2. Полный frontend → `/start` profile `frontend` (next-js + @mosuk/ui).
 3. Только next → `sync_cursor` на next-js.
 4. Штамп `<!-- mcp-formed-at: … -->` в `agents.md`.
 

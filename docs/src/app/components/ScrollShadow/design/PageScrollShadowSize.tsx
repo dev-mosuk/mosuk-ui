@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageScrollShadowLinesConstants } from '@/app/components/ScrollShadow/constants/PageScrollShadowLines.constant';
 import { PageScrollShadowSizeConstants } from '@/app/components/ScrollShadow/constants/PageScrollShadowSize.constant';
 import classNames from 'classnames';
-import { ScrollShadow } from 'mosuk-ui/components/ScrollShadow';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { ScrollShadow } from '@mosuk/ui/components/ScrollShadow';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageScrollShadowSize() {

@@ -1,12 +1,12 @@
 # Popover
 
-Импорт: `mosuk-ui/components/Popover`
+Импорт: `@mosuk/ui/components/Popover`
 
 ```tsx
-import { Popover } from 'mosuk-ui/components/Popover';
+import { Popover } from '@mosuk/ui/components/Popover';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/popover` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/popover` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/popover` — тот же API, пред
 ## Anatomy
 
 ```tsx
-import { Popover } from 'mosuk-ui/components/Popover';
+import { Popover } from '@mosuk/ui/components/Popover';
 
 <Popover>
   <Popover.Open />

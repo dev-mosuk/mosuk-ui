@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { Stepper, useStepperStep } from 'mosuk-ui/components/Stepper';
+import { Stepper, useStepperStep } from '@mosuk/ui/components/Stepper';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/stepper`.
+Устаревший путь (deprecated): `@mosuk/ui/components/stepper`.
 
 ## Когда использовать
 
@@ -31,7 +31,7 @@ import { Stepper, useStepperStep } from 'mosuk-ui/components/Stepper';
 ## Usage
 
 ```tsx
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 
 export default function CheckoutStepper({ step }: { step: number }) {
   return (
@@ -49,7 +49,7 @@ export default function CheckoutStepper({ step }: { step: number }) {
 ### Uncontrolled
 
 ```tsx
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 
 export default function DefaultStepper() {
   return (
@@ -65,7 +65,7 @@ export default function DefaultStepper() {
 ### Вертикальный outline
 
 ```tsx
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 
 export default function VerticalOutline() {
   return (
@@ -80,7 +80,7 @@ export default function VerticalOutline() {
 ### Progress ring
 
 ```tsx
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 
 export default function WithProgress({ step }: { step: number }) {
   const total = 4;
@@ -98,7 +98,7 @@ export default function WithProgress({ step }: { step: number }) {
 ### useStepperStep внутри Step
 
 ```tsx
-import { Stepper, useStepperStep } from 'mosuk-ui/components/Stepper';
+import { Stepper, useStepperStep } from '@mosuk/ui/components/Stepper';
 
 function StepLabel({ children }: { children: React.ReactNode }) {
   const { status } = useStepperStep();

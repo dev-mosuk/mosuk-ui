@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Resizable } from 'mosuk-ui/layout/Resizable';
+import { Resizable } from '@mosuk/ui/layout/Resizable';
 
 export default function Example() {
   return (

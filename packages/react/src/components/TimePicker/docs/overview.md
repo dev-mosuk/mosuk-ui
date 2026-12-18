@@ -1,11 +1,11 @@
 # TimePicker
 
-Импорт: `mosuk-ui/components/TimePicker`
+Импорт: `@mosuk/ui/components/TimePicker`
 
-Legacy (deprecated): `mosuk-ui/components/time-picker`.
+Legacy (deprecated): `@mosuk/ui/components/time-picker`.
 
 ```tsx
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 ```
 
 ## Когда использовать
@@ -20,7 +20,7 @@ import { TimePicker } from 'mosuk-ui/components/TimePicker';
 Leaf-компонент: один экспорт `TimePicker` без compound-слотов (`index.ts`).
 
 ```tsx
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 
 <TimePicker />
 ```
@@ -29,7 +29,7 @@ import { TimePicker } from 'mosuk-ui/components/TimePicker';
 
 ```tsx
 import { Time } from '@internationalized/date';
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 
 <TimePicker
   value={time}
@@ -48,7 +48,7 @@ import { TimePicker } from 'mosuk-ui/components/TimePicker';
 ```tsx
 'use client';
 
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 
 export default function Example() {
   return <TimePicker placeholder='--:--' />;
@@ -62,7 +62,7 @@ export default function Example() {
 
 import { Time } from '@internationalized/date';
 import classNames from 'classnames';
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 import { useState } from 'react';
 
 export default function Example() {
@@ -84,7 +84,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
 
 export default function Example() {
   return (

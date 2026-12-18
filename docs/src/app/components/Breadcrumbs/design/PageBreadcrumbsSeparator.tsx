@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageBreadcrumbsSeparatorConstants } from '@/app/components/Breadcrumbs/constants/PageBreadcrumbsSeparator.constant';
 import classNames from 'classnames';
 import { ChevronRight, Circle, Slash } from 'lucide-react';
-import { Breadcrumbs } from 'mosuk-ui/components/Breadcrumbs';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Breadcrumbs } from '@mosuk/ui/components/Breadcrumbs';
+import { Separator } from '@mosuk/ui/components/Separator';
 import Link from 'next/link';
 import { Fragment } from 'react/jsx-runtime';
 

@@ -7,7 +7,7 @@ Imperative API вне React (ответ API, не из render). Provider дол�
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/services/Toasts';
+import { /* см. Anatomy */ } from '@mosuk/ui/services/Toasts';
 ```
 
 ## Анатомия
@@ -32,8 +32,8 @@ import { /* см. Anatomy */ } from 'mosuk-ui/services/Toasts';
 
 ```tsx
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { toastsService } from 'mosuk-ui/services/Toasts';
+import { Button } from '@mosuk/ui/components/Button';
+import { toastsService } from '@mosuk/ui/services/Toasts';
 
 export default function Example() {
   return (
@@ -60,11 +60,11 @@ export default function Example() {
 
 ## Anti-patterns
 
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `providers/toasts` → `mosuk-ui/providers/toasts`
-- `hooks/toasts` → `mosuk-ui/hooks/toasts`
+- `providers/toasts` → `@mosuk/ui/providers/toasts`
+- `hooks/toasts` → `@mosuk/ui/hooks/toasts`

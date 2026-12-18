@@ -85,7 +85,7 @@ function extractTsxFenceFromMain(source: string): string | null {
 async function main() {
   const appRoot = process.cwd();
   const srcApp = path.join(appRoot, 'src', 'app');
-  const kitSrc = path.join(appRoot, '..', 'mosuk-ui', 'src');
+  const kitSrc = path.join(appRoot, '..', '@mosuk/ui', 'src');
   const redirects: Array<{ source: string; destination: string }> = [];
 
   for (const area of AREAS) {
@@ -143,7 +143,7 @@ async function main() {
           }
         }
         if (fence && fence.trim().length > 40) {
-          const hasImport = /from 'mosuk-ui\//.test(fence);
+          const hasImport = /from '@mosuk\/ui\//.test(fence);
           const body = hasImport
             ? `\`\`\`tsx\n${fence.trim()}\n\`\`\`\n`
             : `\`\`\`tsx\n'use client';\n\n${fence.trim()}\n\`\`\`\n`;

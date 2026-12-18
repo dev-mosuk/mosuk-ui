@@ -1,11 +1,11 @@
 # Input
 
-Импорт: `mosuk-ui/components/Input`
+Импорт: `@mosuk/ui/components/Input`
 
-Legacy (deprecated): `mosuk-ui/components/input` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/input` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 ```
 
 ## Когда использовать
@@ -19,7 +19,7 @@ import { Input } from 'mosuk-ui/components/Input';
 Публичная поверхность — один корневой компонент и namespace типов:
 
 ```tsx
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 
 // Input — host (по умолчанию <input>)
 // Input.ENUMS.Variant | Press | Animation
@@ -32,7 +32,7 @@ import { Input } from 'mosuk-ui/components/Input';
 ```tsx
 'use client';
 
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 import { useState } from 'react';
 
 export default function EmailField() {
@@ -59,7 +59,7 @@ export default function EmailField() {
 ```tsx
 'use client';
 
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 import { useState } from 'react';
 
 export default function Example() {
@@ -80,7 +80,7 @@ export default function Example() {
 ### Ошибка через isDanger
 
 ```tsx
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (
@@ -99,7 +99,7 @@ export default function Example() {
 ### Press ripple и полиморфность as
 
 ```tsx
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 
 export default function Example() {
   return (

@@ -2,8 +2,8 @@
 
 Анимированное отображение числа: смена цифр (`animation='count'`) или flip-эффект (`animation='flip'`). Обязательный prop `value`.
 
-Импорт: `import { Counter } from 'mosuk-ui/components/Counter';`  
-Legacy (deprecated): `mosuk-ui/components/counter`.
+Импорт: `import { Counter } from '@mosuk/ui/components/Counter';`  
+Legacy (deprecated): `@mosuk/ui/components/counter`.
 
 ## Когда использовать
 
@@ -22,7 +22,7 @@ Legacy (deprecated): `mosuk-ui/components/counter`.
 ## Usage
 
 ```tsx
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 
 export function CartTotal({ total }: { total: number }) {
   return (
@@ -36,7 +36,7 @@ export function CartTotal({ total }: { total: number }) {
 ### Count-анимация
 
 ```tsx
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 
 export function LiveCount({ n }: { n: number }) {
   return <Counter value={n} animation="count" />;
@@ -46,7 +46,7 @@ export function LiveCount({ n }: { n: number }) {
 ### Flip-анимация
 
 ```tsx
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 
 export function Odometer({ miles }: { miles: number }) {
   return <Counter value={miles} animation="flip" />;
@@ -56,7 +56,7 @@ export function Odometer({ miles }: { miles: number }) {
 ### Дробные значения
 
 ```tsx
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 
 export function Price({ amount }: { amount: number }) {
   return <Counter value={amount} animation="count" />;
@@ -66,7 +66,7 @@ export function Price({ amount }: { amount: number }) {
 ### Полиморфный тег
 
 ```tsx
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 
 export function StrongKpi({ value }: { value: number }) {
   return (

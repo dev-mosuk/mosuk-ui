@@ -2,9 +2,9 @@
 
 import { Demo } from '@/shared/app/components/Demo';
 import { Time } from '@internationalized/date';
-import { TimePicker } from 'mosuk-ui/components/TimePicker';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { TimePicker } from '@mosuk/ui/components/TimePicker';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
 import { useState } from 'react';
 

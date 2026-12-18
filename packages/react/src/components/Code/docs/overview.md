@@ -2,8 +2,8 @@
 
 Подсветка синтаксиса для блоков и сниппетов (react-syntax-highlighter). Передайте строку `code` и параметры отображения.
 
-Импорт: `import { Code } from 'mosuk-ui/components/Code';`  
-Legacy (deprecated): `mosuk-ui/components/code`.
+Импорт: `import { Code } from '@mosuk/ui/components/Code';`  
+Legacy (deprecated): `@mosuk/ui/components/code`.
 
 ## Когда использовать
 
@@ -22,7 +22,7 @@ Legacy (deprecated): `mosuk-ui/components/code`.
 Обязательный prop `code`. Остальное — тонкая обёртка над SyntaxHighlighter.
 
 ```tsx
-import { Code } from 'mosuk-ui/components/Code';
+import { Code } from '@mosuk/ui/components/Code';
 
 const snippet = `export function hello() {
   return 'world';
@@ -40,7 +40,7 @@ export function Snippet() {
 ### TypeScript с номерами строк
 
 ```tsx
-import { Code } from 'mosuk-ui/components/Code';
+import { Code } from '@mosuk/ui/components/Code';
 
 export function TsBlock() {
   return (
@@ -56,12 +56,12 @@ export function TsBlock() {
 ### Bash без inline-стилей highlighter
 
 ```tsx
-import { Code } from 'mosuk-ui/components/Code';
+import { Code } from '@mosuk/ui/components/Code';
 
 export function Shell() {
   return (
     <Code
-      code={'npm install mosuk-ui'}
+      code={'npm install @mosuk/ui'}
       language="bash"
       isInlineStyles={false}
     />
@@ -72,7 +72,7 @@ export function Shell() {
 ### Перенос длинных строк
 
 ```tsx
-import { Code } from 'mosuk-ui/components/Code';
+import { Code } from '@mosuk/ui/components/Code';
 
 export function Wrapped() {
   return (
@@ -89,7 +89,7 @@ export function Wrapped() {
 ### Кастомная тема `syntax`
 
 ```tsx
-import { Code } from 'mosuk-ui/components/Code';
+import { Code } from '@mosuk/ui/components/Code';
 import { oneDark } from 'react-syntax-highlighter/dist/esm/styles/prism';
 
 export function Dark() {

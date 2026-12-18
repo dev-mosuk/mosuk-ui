@@ -1,16 +1,16 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageTableVirtualizationConstants } from '@/app/components/Table/constants/PageTableVirtualization.constant';
 import classNames from 'classnames';
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 import {
   TableLayout,
   Virtualizer,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 
 export default function PageTableVirtualization() {
   // 0. Рендер
@@ -22,7 +22,7 @@ export default function PageTableVirtualization() {
 
       <Typography variant='tertiary' type='p3'>
         Для тысяч строк в памяти оберните Table в Virtualizer из
-        mosuk-ui/components/virtualizer. Для пагинации с сервера и Table.Body.LoadMore
+        @mosuk/ui/components/virtualizer. Для пагинации с сервера и Table.Body.LoadMore
         виртуализация не нужна.
       </Typography>
 

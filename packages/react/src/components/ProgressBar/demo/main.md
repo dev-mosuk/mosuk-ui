@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { ProgressBar } from 'mosuk-ui/components/ProgressBar';
+import { ProgressBar } from '@mosuk/ui/components/ProgressBar';
 
 export default function Example() {
   return (

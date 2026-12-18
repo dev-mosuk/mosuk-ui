@@ -341,7 +341,7 @@ export const PageTableApiVirtualizerConstants: ApiItem[] = [
     name: 'layout',
     typeSummary: 'class',
     type: 'TableLayout | ListLayout | …',
-    description: 'Класс layout из mosuk-ui/components/virtualizer.',
+    description: 'Класс layout из @mosuk/ui/components/virtualizer.',
   },
   {
     name: 'layoutOptions',

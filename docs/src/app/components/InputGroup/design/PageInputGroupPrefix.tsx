@@ -1,14 +1,14 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageInputGroupPrefixConstants } from '@/app/components/InputGroup/constants/PageInputGroupPrefix.constant';
 import classNames from 'classnames';
 import { Search } from 'lucide-react';
-import { Input } from 'mosuk-ui/components/Input';
-import { InputGroup } from 'mosuk-ui/components/InputGroup';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Input } from '@mosuk/ui/components/Input';
+import { InputGroup } from '@mosuk/ui/components/InputGroup';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment } from 'react/jsx-runtime';
 
 export default function PageInputGroupPrefix() {

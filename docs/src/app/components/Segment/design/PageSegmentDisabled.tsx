@@ -1,13 +1,13 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { PageSegmentDisabledConstants } from '@/app/components/Segment/constants/PageSegmentDisabled.constant';
 import classNames from 'classnames';
 import { Phone, Store, Truck } from 'lucide-react';
-import { Segment } from 'mosuk-ui/components/Segment';
-import { Separator } from 'mosuk-ui/components/Separator';
+import { Segment } from '@mosuk/ui/components/Segment';
+import { Separator } from '@mosuk/ui/components/Separator';
 import { Fragment, useState } from 'react';
 
 export default function PageSegmentDisabled() {

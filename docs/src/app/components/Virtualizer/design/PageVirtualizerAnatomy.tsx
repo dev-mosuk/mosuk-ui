@@ -1,5 +1,5 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
 import {
   GridLayout,
@@ -7,7 +7,7 @@ import {
   TableLayout,
   Virtualizer,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
+} from '@mosuk/ui/components/Virtualizer';
 
 export default function PageVirtualizerAnatomy() {
   // 0. Рендер

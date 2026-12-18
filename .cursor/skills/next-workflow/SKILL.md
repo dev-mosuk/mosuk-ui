@@ -30,4 +30,4 @@ description: >-
 
 ## Дальше
 
-Слои - MCP `next-js` `get_topic`. Kit - MCP `mosuk-ui`.
+Слои - MCP `next-js` `get_topic`. Kit - MCP `@mosuk/ui`.

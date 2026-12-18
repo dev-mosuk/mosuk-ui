@@ -3,8 +3,8 @@
 
 import { X } from 'lucide-react';
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Button } from '@mosuk/ui/components/Button';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 
 export default function Example() {
   return (

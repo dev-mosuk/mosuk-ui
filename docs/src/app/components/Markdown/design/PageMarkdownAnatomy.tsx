@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 
 export default function PageMarkdownAnatomy() {
   // 0. Рендер

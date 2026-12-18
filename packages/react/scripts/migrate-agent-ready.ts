@@ -76,8 +76,8 @@ async function rewriteFileImports(
     ],
     [new RegExp(`@/${kind}/${kebab}/`, 'g'), `@/${kind}/${feature}/`],
     [
-      new RegExp(`mosuk-ui/${kind}/${kebab}(?=['"/])`, 'g'),
-      `mosuk-ui/${kind}/${feature}`,
+      new RegExp(`@mosuk/ui/${kind}/${kebab}(?=['"/])`, 'g'),
+      `@mosuk/ui/${kind}/${feature}`,
     ],
   ];
 
@@ -148,18 +148,18 @@ async function ensureDocsDemo(
     const exportName = exportNameFromFeature(feature);
     const body = `# ${feature}
 
-Import: \`mosuk-ui/${kind}/${feature}\`
+Import: \`@mosuk/ui/${kind}/${feature}\`
 
 \`\`\`tsx
-import { ${exportName} } from 'mosuk-ui/${kind}/${feature}';
+import { ${exportName} } from '@mosuk/ui/${kind}/${feature}';
 \`\`\`
 
-Legacy (deprecated): \`mosuk-ui/${kind}/${kebab}\` — same API, prefer PascalCase path.
+Legacy (deprecated): \`@mosuk/ui/${kind}/${kebab}\` — same API, prefer PascalCase path.
 
 ## Usage
 
 \`\`\`tsx
-import { ${exportName} } from 'mosuk-ui/${kind}/${feature}';
+import { ${exportName} } from '@mosuk/ui/${kind}/${feature}';
 
 export default function Example() {
   return <${exportName} />;
@@ -181,7 +181,7 @@ export default function Example() {
     const body = `\`\`\`tsx
 'use client';
 
-import { ${exportName} } from 'mosuk-ui/${kind}/${feature}';
+import { ${exportName} } from '@mosuk/ui/${kind}/${feature}';
 
 export default function Example() {
   return <${exportName} />;
@@ -209,7 +209,7 @@ async function writeShim(
   await fs.writeFile(
     shimPath,
     `/**
- * @deprecated Use \`mosuk-ui/${kind}/${feature}\` instead.
+ * @deprecated Use \`@mosuk/ui/${kind}/${feature}\` instead.
  * Legacy kebab subpath kept for backwards compatibility.
  */
 export * from './${feature}/index.js';

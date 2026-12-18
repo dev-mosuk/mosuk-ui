@@ -3,10 +3,10 @@
 Импорт:
 
 ```tsx
-import { Kanban, useKanban, useKanbanColumn } from 'mosuk-ui/components/Kanban';
+import { Kanban, useKanban, useKanbanColumn } from '@mosuk/ui/components/Kanban';
 ```
 
-Устаревший путь (deprecated): `mosuk-ui/components/kanban`.
+Устаревший путь (deprecated): `@mosuk/ui/components/kanban`.
 
 ## Когда использовать
 
@@ -46,7 +46,7 @@ const kanban = useKanban({ … });
 
 ```tsx
 import classNames from 'classnames';
-import { Kanban, useKanban } from 'mosuk-ui/components/Kanban';
+import { Kanban, useKanban } from '@mosuk/ui/components/Kanban';
 
 type Task = { id: string; title: string; columnId: string };
 
@@ -86,7 +86,7 @@ export default function Board() {
 ### Count и actions
 
 ```tsx
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 
 export function ColumnHeader({ label, count }: { label: string; count: number }) {
   return (
@@ -103,7 +103,7 @@ export function ColumnHeader({ label, count }: { label: string; count: number })
 
 ```tsx
 import { GripVertical } from 'lucide-react';
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 
 export function DraggableCard({ id, title }: { id: string; title: string }) {
   return (
@@ -120,7 +120,7 @@ export function DraggableCard({ id, title }: { id: string; title: string }) {
 ### Empty column
 
 ```tsx
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 
 export function EmptyTodo() {
   return (
@@ -134,7 +134,7 @@ export function EmptyTodo() {
 ### Overlay render prop
 
 ```tsx
-import { Kanban } from 'mosuk-ui/components/Kanban';
+import { Kanban } from '@mosuk/ui/components/Kanban';
 
 export function BoardOverlay() {
   return (

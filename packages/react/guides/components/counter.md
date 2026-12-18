@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Counter } from 'mosuk-ui/components/Counter';
+import { Counter } from '@mosuk/ui/components/Counter';
 ```
 
 ## Как собрать (агент)

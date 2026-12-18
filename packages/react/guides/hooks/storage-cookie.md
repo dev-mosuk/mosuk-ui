@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { /* см. Anatomy */ } from 'mosuk-ui/hooks/StorageCookie';
+import { /* см. Anatomy */ } from '@mosuk/ui/hooks/StorageCookie';
 ```
 
 ## Анатомия
@@ -37,10 +37,10 @@ import { /* см. Anatomy */ } from 'mosuk-ui/hooks/StorageCookie';
 ## Anti-patterns
 
 - Вызов hook вне Provider
-- Копия исходников mosuk-ui в `src/`
+- Копия исходников @mosuk/ui в `src/`
 - Выдуманные compound-слоты
 - Публичные DOM-props (`disabled`) вместо `is*`
 
 ## Соседи
 
-- `services/storage-cookie` → `mosuk-ui/services/storage-cookie`
+- `services/storage-cookie` → `@mosuk/ui/services/storage-cookie`

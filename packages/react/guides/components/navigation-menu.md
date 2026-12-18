@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from '@mosuk/ui/components/NavigationMenu';
 ```
 
 ## Анатомия
 
 ```tsx
-import { NavigationMenu } from 'mosuk-ui/components/NavigationMenu';
+import { NavigationMenu } from '@mosuk/ui/components/NavigationMenu';
 
 <NavigationMenu>
   <NavigationMenu.List>

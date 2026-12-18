@@ -14,7 +14,7 @@ export function registerGetThemeVariables(server: McpServer): void {
     {
       title: 'Get theme variables',
       description:
-        'Theme tokens from mosuk-ui styles (colors, radius, spacing, type). Not per-component CSS.',
+        'Theme tokens from @mosuk/ui styles (colors, radius, spacing, type). Not per-component CSS.',
       inputSchema: {
         filter: z
           .string()
@@ -28,7 +28,7 @@ export function registerGetThemeVariables(server: McpServer): void {
       if (!fs.existsSync(file)) {
         return mcpError({
           error: 'Theme CSS missing in package (styles/theme/tailwindcss/style.css).',
-          next: 'Rebuild mosuk-ui so styles are copied into dist.',
+          next: 'Rebuild @mosuk/ui so styles are copied into dist.',
         });
       }
 

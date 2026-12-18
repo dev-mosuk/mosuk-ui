@@ -2,8 +2,8 @@
 
 Типографика задаёт масштаб, цвет и поведение текста на странице: заголовки, параграфы, подписи и muted copy.
 
-Импорт: `import { Typography } from 'mosuk-ui/components/Typography';`  
-Legacy (deprecated): `mosuk-ui/components/typography`.
+Импорт: `import { Typography } from '@mosuk/ui/components/Typography';`  
+Legacy (deprecated): `@mosuk/ui/components/typography`.
 
 ## Когда использовать
 
@@ -24,7 +24,7 @@ Legacy (deprecated): `mosuk-ui/components/typography`.
 По умолчанию `type='p2'`, `variant='secondary'`. Семантический тег выводится из `type`, если не задан `as`.
 
 ```tsx
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function SectionLead() {
   return (
@@ -46,7 +46,7 @@ export function SectionLead() {
 ### Шкала заголовков и текста
 
 ```tsx
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function TypeScale() {
   return (
@@ -65,7 +65,7 @@ export function TypeScale() {
 ### Вариант цвета и выравнивание
 
 ```tsx
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function StatusLine() {
   return (
@@ -79,7 +79,7 @@ export function StatusLine() {
 ### Обрезка и shimmer
 
 ```tsx
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export function SkeletonTitle() {
   return (

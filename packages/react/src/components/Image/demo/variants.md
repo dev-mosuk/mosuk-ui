@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { Image } from 'mosuk-ui/components/Image';
+import { Image } from '@mosuk/ui/components/Image';
 
 export default function Scenario() {
   return (

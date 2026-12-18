@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonActions } from 'mosuk-ui/components/ButtonActions';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonActions } from '@mosuk/ui/components/ButtonActions';
 
 export default function Example() {
   return (

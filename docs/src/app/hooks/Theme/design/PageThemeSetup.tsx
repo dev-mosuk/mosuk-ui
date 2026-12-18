@@ -1,11 +1,11 @@
-import { Code } from 'mosuk-ui/components/Code';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Code } from '@mosuk/ui/components/Code';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageThemeSetup() {
   // 0. Данные
-  const code = `import { useTheme } from 'mosuk-ui/hooks/Theme';
-import { Theme } from 'mosuk-ui/providers/Theme';
+  const code = `import { useTheme } from '@mosuk/ui/hooks/Theme';
+import { Theme } from '@mosuk/ui/providers/Theme';
 
 export default function Example() {
   const { theme, setTheme } = useTheme();

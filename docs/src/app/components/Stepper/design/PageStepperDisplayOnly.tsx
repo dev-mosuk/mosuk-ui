@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Stepper } from 'mosuk-ui/components/Stepper';
+import { Stepper } from '@mosuk/ui/components/Stepper';
 
 export default function PageStepperDisplayOnly() {
   // 0. Рендер

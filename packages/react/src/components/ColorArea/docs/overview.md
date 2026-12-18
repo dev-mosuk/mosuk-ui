@@ -1,11 +1,11 @@
 # ColorArea
 
-Import: `mosuk-ui/components/ColorArea`
+Import: `@mosuk/ui/components/ColorArea`
 
-Legacy (deprecated): `mosuk-ui/components/color-area` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/color-area` — тот же API, предпочитайте PascalCase.
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
 ```
 
 ## Когда использовать
@@ -19,7 +19,7 @@ import { ColorArea } from 'mosuk-ui/components/ColorArea';
 ## Anatomy
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
 
 <ColorArea>
   <ColorArea.Thumb />
@@ -36,8 +36,8 @@ import { ColorArea } from 'mosuk-ui/components/ColorArea';
 Минимальная сборка внутри picker:
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (
@@ -59,9 +59,9 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
-import { ColorSlider } from 'mosuk-ui/components/ColorSlider';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
+import { ColorSlider } from '@mosuk/ui/components/ColorSlider';
 import { useState } from 'react';
 
 export default function Example() {
@@ -88,8 +88,8 @@ export default function Example() {
 ### Сетка точек (`isShowDots`)
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (
@@ -105,8 +105,8 @@ export default function Example() {
 ### Отключённое состояние
 
 ```tsx
-import { ColorArea } from 'mosuk-ui/components/ColorArea';
-import { ColorPicker, parseColor } from 'mosuk-ui/components/ColorPicker';
+import { ColorArea } from '@mosuk/ui/components/ColorArea';
+import { ColorPicker, parseColor } from '@mosuk/ui/components/ColorPicker';
 
 export default function Example() {
   return (

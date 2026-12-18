@@ -2,7 +2,7 @@
 'use client';
 
 import classNames from 'classnames';
-import { Accordion } from 'mosuk-ui/components/Accordion';
+import { Accordion } from '@mosuk/ui/components/Accordion';
 
 export default function Example() {
   return (

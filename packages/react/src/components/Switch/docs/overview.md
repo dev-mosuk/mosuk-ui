@@ -1,11 +1,11 @@
 # Switch
 
-Импорт: `mosuk-ui/components/Switch`
+Импорт: `@mosuk/ui/components/Switch`
 
-Legacy (deprecated): `mosuk-ui/components/switch`.
+Legacy (deprecated): `@mosuk/ui/components/switch`.
 
 ```tsx
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Switch } from '@mosuk/ui/components/Switch';
 ```
 
 ## Когда использовать
@@ -18,7 +18,7 @@ import { Switch } from 'mosuk-ui/components/Switch';
 ## Anatomy
 
 ```tsx
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Switch } from '@mosuk/ui/components/Switch';
 
 <Switch>
   <Switch.Thumb />
@@ -52,7 +52,7 @@ import { Switch } from 'mosuk-ui/components/Switch';
 'use client';
 
 import classNames from 'classnames';
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Switch } from '@mosuk/ui/components/Switch';
 import { useState } from 'react';
 
 export default function Example() {
@@ -79,7 +79,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Switch } from '@mosuk/ui/components/Switch';
 import { useState } from 'react';
 
 export default function Example() {
@@ -98,7 +98,7 @@ export default function Example() {
 ```tsx
 'use client';
 
-import { Switch } from 'mosuk-ui/components/Switch';
+import { Switch } from '@mosuk/ui/components/Switch';
 
 export default function Example() {
   return (

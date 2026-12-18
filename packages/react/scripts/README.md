@@ -1,6 +1,6 @@
 # scripts/
 
-Сборка npm-пакета `mosuk-ui` в `dist/`. Это не runtime API и не helpers компонентов.
+Сборка npm-пакета `@mosuk/ui` в `dist/`. Это не runtime API и не helpers компонентов.
 
 | Файл | Роль |
 | --- | --- |

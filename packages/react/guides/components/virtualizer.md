@@ -11,8 +11,8 @@ import {
   Virtualizer,
   TableLayout,
   VIRTUALIZER_TABLE_DEFAULT_LAYOUT_OPTIONS,
-} from 'mosuk-ui/components/Virtualizer';
-import { Table } from 'mosuk-ui/components/Table';
+} from '@mosuk/ui/components/Virtualizer';
+import { Table } from '@mosuk/ui/components/Table';
 ```
 
 ## Анатомия

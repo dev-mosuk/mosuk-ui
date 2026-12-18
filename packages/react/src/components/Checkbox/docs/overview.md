@@ -1,11 +1,11 @@
 # Checkbox
 
-Импорт: `mosuk-ui/components/Checkbox`
+Импорт: `@mosuk/ui/components/Checkbox`
 
-Legacy (deprecated): `mosuk-ui/components/checkbox` — тот же API, предпочитайте PascalCase-путь.
+Legacy (deprecated): `@mosuk/ui/components/checkbox` — тот же API, предпочитайте PascalCase-путь.
 
 ```tsx
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 ```
 
 ## Когда использовать
@@ -21,7 +21,7 @@ import { Checkbox } from 'mosuk-ui/components/Checkbox';
 Публичный API из `index.ts`:
 
 ```tsx
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 
 <Checkbox>
   <Checkbox.Indicator>{/* иконка, например Lucide Check */}</Checkbox.Indicator>
@@ -58,7 +58,7 @@ import { Checkbox } from 'mosuk-ui/components/Checkbox';
 
 import classNames from 'classnames';
 import { Check } from 'lucide-react';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 import { useState } from 'react';
 
 export default function Example() {
@@ -92,7 +92,7 @@ export default function Example() {
 'use client';
 
 import { Check, Minus } from 'lucide-react';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 import { useMemo, useState } from 'react';
 
 export default function Example() {
@@ -147,7 +147,7 @@ export default function Example() {
 'use client';
 
 import { Check } from 'lucide-react';
-import { Checkbox } from 'mosuk-ui/components/Checkbox';
+import { Checkbox } from '@mosuk/ui/components/Checkbox';
 
 export default function Example() {
   return (

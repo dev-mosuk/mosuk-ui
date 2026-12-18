@@ -5,8 +5,8 @@ import { Article } from '@/shared/app/components/Article';
 import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import classNames from 'classnames';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import Link from 'next/link';
 
 const toc = [
@@ -20,7 +20,7 @@ export default function PageRecipeAppShellClient() {
       <PageArticle title='App shell'>
         <Typography variant='tertiary' type='p3'>
           Обезличенный макет: три Resizable.Panel, кнопка сворачивает боковую
-          панель, длинный список в ScrollShadow. Не публичный экспорт mosuk-ui —
+          панель, длинный список в ScrollShadow. Не публичный экспорт @mosuk/ui —
           для агентов get_docs recipes/app-shell.md.
         </Typography>
       </PageArticle>

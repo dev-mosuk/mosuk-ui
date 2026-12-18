@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Empty } from 'mosuk-ui/components/Empty';
+import { Empty } from '@mosuk/ui/components/Empty';
 ```
 
 ## Анатомия

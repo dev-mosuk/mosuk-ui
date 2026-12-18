@@ -7,13 +7,13 @@ Sticky/aside колонка (TOC).
 ## Import
 
 ```ts
-import { Observer } from 'mosuk-ui/components/Observer';
+import { Observer } from '@mosuk/ui/components/Observer';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Observer } from 'mosuk-ui/components/Observer';
+import { Observer } from '@mosuk/ui/components/Observer';
 
 <Observer as="aside">…</Observer>
 ```

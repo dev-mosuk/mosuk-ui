@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Video } from 'mosuk-ui/components/Video';
+import { Video } from '@mosuk/ui/components/Video';
 ```
 
 ## Как собрать (агент)

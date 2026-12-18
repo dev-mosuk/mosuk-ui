@@ -1,8 +1,8 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export default function PageAvatarGroupAnatomy() {
   // 0. Рендер

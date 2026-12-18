@@ -1,11 +1,11 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Button } from 'mosuk-ui/components/Button';
-import { useStorageLocal } from 'mosuk-ui/hooks/StorageLocal';
+import { Button } from '@mosuk/ui/components/Button';
+import { useStorageLocal } from '@mosuk/ui/hooks/StorageLocal';
 
 type PageStorageLocalMainProps = {
   code: string;

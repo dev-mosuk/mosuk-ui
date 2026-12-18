@@ -2,8 +2,8 @@
 
 Визуализация сочетаний клавиш для подсказок UI и документации. Состав: `Keyboard.Key`, `Keyboard.Symbol`.
 
-Импорт: `import { Keyboard } from 'mosuk-ui/components/Keyboard';`  
-Legacy (deprecated): `mosuk-ui/components/keyboard`.
+Импорт: `import { Keyboard } from '@mosuk/ui/components/Keyboard';`  
+Legacy (deprecated): `@mosuk/ui/components/keyboard`.
 
 ## Когда использовать
 
@@ -27,7 +27,7 @@ Legacy (deprecated): `mosuk-ui/components/keyboard`.
 Host по умолчанию `as='kbd'`, `variant='secondary'`.
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function SearchShortcut() {
   return (
@@ -44,7 +44,7 @@ export function SearchShortcut() {
 ### Символы modifier
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function Modifiers() {
   return (
@@ -60,7 +60,7 @@ export function Modifiers() {
 ### Текстовая клавиша Enter
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function EnterRow() {
   return (
@@ -74,7 +74,7 @@ export function EnterRow() {
 ### Вариант оформления
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function PrimaryKbd() {
   return (
@@ -88,7 +88,7 @@ export function PrimaryKbd() {
 ### Win и Alt на Windows-подсказках
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function WinShortcut() {
   return (
@@ -103,7 +103,7 @@ export function WinShortcut() {
 ### Несколько групп
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function Chord() {
   return (
@@ -124,7 +124,7 @@ export function Chord() {
 ### Пробел и функциональные клавиши
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function FunctionRow() {
   return (
@@ -139,7 +139,7 @@ export function FunctionRow() {
 ### Стрелки навигации
 
 ```tsx
-import { Keyboard } from 'mosuk-ui/components/Keyboard';
+import { Keyboard } from '@mosuk/ui/components/Keyboard';
 
 export function Arrows() {
   return (

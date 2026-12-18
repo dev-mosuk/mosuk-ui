@@ -1,12 +1,12 @@
 # Dialog
 
-Импорт: `mosuk-ui/components/Dialog`
+Импорт: `@mosuk/ui/components/Dialog`
 
 ```tsx
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/dialog` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/dialog` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Legacy (deprecated): `mosuk-ui/components/dialog` — тот же API, пред�
 ## Anatomy
 
 ```tsx
-import { Dialog } from 'mosuk-ui/components/Dialog';
+import { Dialog } from '@mosuk/ui/components/Dialog';
 
 <Dialog>
   <Dialog.Open />

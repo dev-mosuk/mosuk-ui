@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Badge } from 'mosuk-ui/components/Badge';
+import { Badge } from '@mosuk/ui/components/Badge';
 ```
 
 ## Анатомия

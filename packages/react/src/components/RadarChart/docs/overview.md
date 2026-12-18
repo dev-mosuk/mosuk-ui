@@ -3,10 +3,10 @@
 «Паутинка» для сравнения нескольких метрик по осям от центра. Подходит для профилей качества, бенчмарков и сравнения двух сущностей по одним критериям.
 
 ```tsx
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from '@mosuk/ui/components/RadarChart';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/radar-chart`.
+Legacy (deprecated): `@mosuk/ui/components/radar-chart`.
 
 ## Когда использовать
 
@@ -48,7 +48,7 @@ Legacy (deprecated): `mosuk-ui/components/radar-chart`.
 ```tsx
 'use client';
 
-import { RadarChart } from 'mosuk-ui/components/RadarChart';
+import { RadarChart } from '@mosuk/ui/components/RadarChart';
 
 const SKILLS = [
   { skill: 'Speed', a: 78, b: 62 },
@@ -180,13 +180,13 @@ export default function CompareTeams() {
 
 ## Типичные ошибки интеграции (RadarChart)
 
-- Импорт только из `mosuk-ui/components/RadarChart` (PascalCase), не из legacy kebab в новом коде.
+- Импорт только из `@mosuk/ui/components/RadarChart` (PascalCase), не из legacy kebab в новом коде.
 - Клиентский boundary: графики и legend/tooltip с интерактивом — директива `'use client'` в примере приложения.
 - Не задавайте высоту только на родителе без `h-full` на chart host, если родитель flex без flex-1.
 
 ## Демо в kit
 
-См. `packages/react/src/components/RadarChart/demo/*.md` — fence с `mosuk-ui/...` для docs-сайта и MCP после сборки.
+См. `packages/react/src/components/RadarChart/demo/*.md` — fence с `@mosuk/ui/...` для docs-сайта и MCP после сборки.
 
 ## Polar axis cheat sheet
 

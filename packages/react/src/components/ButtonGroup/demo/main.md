@@ -1,7 +1,7 @@
 ```tsx
 import { AlignCenter, AlignLeft, AlignRight } from 'lucide-react';
-import { Button } from 'mosuk-ui/components/Button';
-import { ButtonGroup } from 'mosuk-ui/components/ButtonGroup';
+import { Button } from '@mosuk/ui/components/Button';
+import { ButtonGroup } from '@mosuk/ui/components/ButtonGroup';
 
 export default function Example() {
   return (

@@ -7,7 +7,7 @@ children — string MD only. `isStreaming` для потока.
 ## Import
 
 ```ts
-import { Markdown } from 'mosuk-ui/components/Markdown';
+import { Markdown } from '@mosuk/ui/components/Markdown';
 ```
 
 ## Как собрать (агент)

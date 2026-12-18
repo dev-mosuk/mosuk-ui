@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { ListBox } from 'mosuk-ui/components/ListBox';
+import { ListBox } from '@mosuk/ui/components/ListBox';
 ```
 
 ## Анатомия

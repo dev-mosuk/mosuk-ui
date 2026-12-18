@@ -6,8 +6,8 @@ import { Code } from '@/shared/app/components/Code';
 import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
 import dedent from 'dedent';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 
 export default function PageHandbookStylingContent() {
   // 0. Данные
@@ -20,10 +20,10 @@ export default function PageHandbookStylingContent() {
 
   const setupCode = dedent`
     /* globals.css */
-    @import 'mosuk-ui';
+    @import '@mosuk/ui';
 
     /* layout.tsx - CSS первым импортом */
-    import { Theme, ThemeProvider } from 'mosuk-ui/providers/Theme';
+    import { Theme, ThemeProvider } from '@mosuk/ui/providers/Theme';
 
     <ThemeProvider defaultTheme={Theme.Light} storageKey="mosuk-ui-theme">
       {children}
@@ -95,7 +95,7 @@ export default function PageHandbookStylingContent() {
   `;
 
   const propsUtilityCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     // Consumer: props
     <Button variant="primary" size={8} />
@@ -105,7 +105,7 @@ export default function PageHandbookStylingContent() {
   `;
 
   const classNameCode = dedent`
-    import { Button } from 'mosuk-ui/components/Button';
+    import { Button } from '@mosuk/ui/components/Button';
 
     // На full-designed host - только layout контекста
     <Button variant="primary" size={8} className="w-full mt-4" />

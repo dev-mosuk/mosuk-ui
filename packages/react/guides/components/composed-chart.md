@@ -7,7 +7,7 @@ Bar + Line + Area на общих осях. Две шкалы: `yAxisId` + вт�
 ## Import
 
 ```ts
-import { ComposedChart } from 'mosuk-ui/components/ComposedChart';
+import { ComposedChart } from '@mosuk/ui/components/ComposedChart';
 ```
 
 ## Анатомия

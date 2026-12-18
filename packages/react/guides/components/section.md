@@ -7,13 +7,13 @@
 ## Import
 
 ```ts
-import { Section } from 'mosuk-ui/components/Section';
+import { Section } from '@mosuk/ui/components/Section';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Section } from 'mosuk-ui/components/Section';
+import { Section } from '@mosuk/ui/components/Section';
 
 <Section>…</Section>
 ```

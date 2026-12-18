@@ -7,13 +7,13 @@ Sheet с края экрана, часто mobile.
 ## Import
 
 ```ts
-import { Drawer } from 'mosuk-ui/components/Drawer';
+import { Drawer } from '@mosuk/ui/components/Drawer';
 ```
 
 ## Анатомия
 
 ```tsx
-import { Drawer } from 'mosuk-ui/components/Drawer';
+import { Drawer } from '@mosuk/ui/components/Drawer';
 
 <Drawer>
   <Drawer.Open />

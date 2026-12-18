@@ -89,7 +89,7 @@ Re-export из `.partials/hook`; типы из `.partials/hook.interface.ts`.
 ## Правила
 
 1. Hooks **не** содержат JSX (кроме rare render hooks — избегать)
-2. **Не** axios/SWR в mosuk-ui hooks — это CRM app concern
+2. **Не** axios/SWR в @mosuk/ui hooks — это CRM app concern
 3. Side effects — в provider; hook читает context/state
 4. Feature-local hooks в `{Feature}/hooks/` (canonical) или `{feature}/.partials/hooks/` (legacy)
 

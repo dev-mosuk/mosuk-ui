@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Table } from 'mosuk-ui/components/Table';
+import { Table } from '@mosuk/ui/components/Table';
 ```
 
 ## Анатомия

@@ -1,6 +1,6 @@
-# Обзор MCP mosuk-ui
+# Обзор MCP @mosuk/ui
 
-Контракт пакета `mosuk-ui`: импорты, props `is*`/`on*`, providers, composition. Структура Next-приложения — MCP next-js.
+Контракт пакета `@mosuk/ui`: импорты, props `is*`/`on*`, providers, composition. Структура Next-приложения — MCP next-js.
 
 stdio: `npx -y @mosuk/ui-mcp@latest`  
 HTTP: `https://ui.mosuk.ru/api/mcp`
@@ -16,7 +16,7 @@ HTTP: `https://ui.mosuk.ru/api/mcp`
 
 ## Установка `.cursor`
 
-1. Проверить `.cursor/skills/mosuk-ui/`: `SKILL.md`, `CATALOG.md`, опционально `guides/`, `rules/mosuk-ui/`.
+1. Проверить `.cursor/skills/@mosuk/ui/`: `SKILL.md`, `CATALOG.md`, опционально `guides/`, `rules/@mosuk/ui/`.
 2. **Контракт kit** → `get_overview` (инструкции + ссылки на `get_docs`).
 3. **Guides по фичам** → `get_component_guide` (без отдельного sync-tool на этом сервере).
 4. После `npx -y @mosuk/ui-mcp@latest` — доки идут в пакете MCP (`docs/llms.txt`, `docs/llms-full.txt`, `guides/*`).
@@ -27,7 +27,7 @@ HTTP: `https://ui.mosuk.ru/api/mcp`
 
 1. Read docs из установленного `@mosuk/ui-mcp` (`docs/llms-full.txt` или `guides/composition.md`).
 2. Работа с фичей: `get_component_guide` / `docs/components/Button.md` → не scaffold без guide.
-3. Не выдумывать subpath импорта; индекс — `skills/mosuk-ui/CATALOG.md` или `llms-components.txt`.
+3. Не выдумывать subpath импорта; индекс — `skills/@mosuk/ui/CATALOG.md` или `llms-components.txt`.
 
 ## Связанные серверы
 

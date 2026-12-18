@@ -1,12 +1,12 @@
 # Drawer
 
-Импорт: `mosuk-ui/components/Drawer`
+Импорт: `@mosuk/ui/components/Drawer`
 
 ```tsx
-import { Drawer } from 'mosuk-ui/components/Drawer';
+import { Drawer } from '@mosuk/ui/components/Drawer';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/drawer` — тот же API, предпочитайте PascalCase.
+Legacy (deprecated): `@mosuk/ui/components/drawer` — тот же API, предпочитайте PascalCase.
 
 ## Когда использовать
 
@@ -15,7 +15,7 @@ Sheet с края экрана, часто mobile.
 ## Anatomy
 
 ```tsx
-import { Drawer } from 'mosuk-ui/components/Drawer';
+import { Drawer } from '@mosuk/ui/components/Drawer';
 
 <Drawer>
   <Drawer.Open />

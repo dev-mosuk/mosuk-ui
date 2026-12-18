@@ -1,10 +1,10 @@
 'use client';
 
 import { Demo } from '@/shared/app/components/Demo';
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import classNames from 'classnames';
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export default function PageChatMedia() {
   // 0. Рендер

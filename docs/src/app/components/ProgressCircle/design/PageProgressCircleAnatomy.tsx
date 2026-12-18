@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { ProgressCircle } from 'mosuk-ui/components/ProgressCircle';
+import { ProgressCircle } from '@mosuk/ui/components/ProgressCircle';
 
 export default function PageProgressCircleAnatomy() {
   // 0. Рендер

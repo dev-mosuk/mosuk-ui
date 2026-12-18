@@ -1,7 +1,7 @@
 ```tsx
 'use client';
 
-import { Input } from 'mosuk-ui/components/Input';
+import { Input } from '@mosuk/ui/components/Input';
 import { useState } from 'react';
 
 export default function Example() {

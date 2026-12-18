@@ -12,10 +12,10 @@ export type KitRuleTopic = (typeof kitRuleTopics)[number];
 
 const rulesByTopic: Record<Exclude<KitRuleTopic, 'all'>, string[]> = {
   imports: [
-    'Импорт только mosuk-ui/{components|blocks|providers|hooks|services|layout}/{feature}.',
+    'Импорт только @mosuk/ui/{components|blocks|providers|hooks|services|layout}/{feature}.',
     'Не копировать исходники kit в src/ приложения.',
     'Путь не выдумывать: slug брать из list_components.',
-    'Если slug нет в каталоге MCP, проверить node_modules/mosuk-ui: exports в package.json и папки components, blocks, providers, hooks, services, layout.',
+    'Если slug нет в каталоге MCP, проверить node_modules/@mosuk/ui: exports в package.json и папки components, blocks, providers, hooks, services, layout.',
     'breadcrumbs — components/Breadcrumbs. HeroSheet — blocks/HeroSheet (legacy kebab deprecated).',
   ],
   props: [
@@ -29,8 +29,8 @@ const rulesByTopic: Record<Exclude<KitRuleTopic, 'all'>, string[]> = {
   providers: [
     'Глобальное состояние kit: *Provider в root layout, use* внутри дерева, *Service снаружи дерева.',
     'Внутренний contexts/ пакета в приложение не импортировать.',
-    'Leaf UI — mosuk-ui/components/{slug}. Блоки — mosuk-ui/blocks/{slug}. Layout — mosuk-ui/layout/{slug}.',
-    'Скелетон — mosuk-ui/components/Skeleton.',
+    'Leaf UI — @mosuk/ui/components/{slug}. Блоки — @mosuk/ui/blocks/{slug}. Layout — @mosuk/ui/layout/{slug}.',
+    'Скелетон — @mosuk/ui/components/Skeleton.',
   ],
   composition: [
     'Перед импортом feature: get_component_guide(kind, slug).',
@@ -54,7 +54,7 @@ export function getKitRules(topic: KitRuleTopic = 'all'): {
 const examplesByTopic: Record<Exclude<KitRuleTopic, 'all'>, string> = {
   imports: [
     '```ts',
-    "import { Button } from 'mosuk-ui/components/Button';",
+    "import { Button } from '@mosuk/ui/components/Button';",
     '```',
   ].join('\n'),
   props: [
@@ -82,14 +82,14 @@ export function kitRulesMarkdown(topic: KitRuleTopic = 'all'): string {
     .filter((example) => example.length > 0);
 
   const lines = [
-    '# mosuk-ui',
+    '# @mosuk/ui',
     '',
     'Контракт библиотеки. Куда класть экран в приложении, этот текст не описывает.',
     '',
     ...rules.map((rule) => `- ${rule}`),
     '',
     ...examples.flatMap((example) => [example, '']),
-    'Каталог, markdown, исходники, стили и тема: MCP `mosuk-ui`.',
+    'Каталог, markdown, исходники, стили и тема: MCP `@mosuk/ui-mcp`.',
   ];
 
   if (topic === 'all') {

@@ -3,10 +3,10 @@
 ## Import
 
 ```ts
-import { Segment } from 'mosuk-ui/components/Segment';
+import { Segment } from '@mosuk/ui/components/Segment';
 ```
 
-Legacy (deprecated): `mosuk-ui/components/segment`.
+Legacy (deprecated): `@mosuk/ui/components/segment`.
 
 ## Анатомия
 

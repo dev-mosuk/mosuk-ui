@@ -1,7 +1,7 @@
-import { Section } from 'mosuk-ui/components/Section';
-import { Typography } from 'mosuk-ui/components/Typography';
+import { Section } from '@mosuk/ui/components/Section';
+import { Typography } from '@mosuk/ui/components/Typography';
 import { Code } from '@/shared/app/components/Code';
-import { Chat } from 'mosuk-ui/components/Chat';
+import { Chat } from '@mosuk/ui/components/Chat';
 
 export default function PageChatAnatomy() {
   // 0. Рендер

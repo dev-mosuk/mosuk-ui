@@ -82,7 +82,7 @@ async function writeCatalogJson(): Promise<void> {
   const kitPkgPath = path.join(kitDist, 'package.json');
   if (!(await exists(kitPkgPath))) {
     throw new Error(
-      `Missing kit dist package.json at ${kitPkgPath}. Build mosuk-ui first.`,
+      `Missing kit dist package.json at ${kitPkgPath}. Build @mosuk/ui first.`,
     );
   }
 
@@ -158,7 +158,7 @@ async function ensureStdioExecutable(): Promise<void> {
 async function main(): Promise<void> {
   if (!(await exists(kitDist))) {
     throw new Error(
-      `Kit dist missing at ${kitDist}. Run mosuk-ui build before @mosuk/ui-mcp.`,
+      `Kit dist missing at ${kitDist}. Run @mosuk/ui build before @mosuk/ui-mcp.`,
     );
   }
 
@@ -197,7 +197,7 @@ async function main(): Promise<void> {
   await stripKitAgentArtifacts();
 
   console.log(
-    'assemble-content: docs/guides/agent/catalog/styles → @mosuk/ui-mcp dist; stripped from mosuk-ui dist',
+    'assemble-content: docs/guides/agent/catalog/styles → @mosuk/ui-mcp dist; stripped from @mosuk/ui dist',
   );
 }
 

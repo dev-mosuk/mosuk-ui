@@ -1,8 +1,8 @@
 ```tsx
 'use client';
 
-import { Avatar } from 'mosuk-ui/components/Avatar';
-import { AvatarGroup } from 'mosuk-ui/components/AvatarGroup';
+import { Avatar } from '@mosuk/ui/components/Avatar';
+import { AvatarGroup } from '@mosuk/ui/components/AvatarGroup';
 
 export default function Scenario() {
   return (

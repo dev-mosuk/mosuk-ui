@@ -7,7 +7,7 @@
 ## Import
 
 ```ts
-import { Tabs } from 'mosuk-ui/components/Tabs';
+import { Tabs } from '@mosuk/ui/components/Tabs';
 ```
 
 ## Анатомия
