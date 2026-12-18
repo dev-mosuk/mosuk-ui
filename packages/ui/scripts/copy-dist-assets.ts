@@ -41,6 +41,7 @@ const PUBLISH_PACKAGE_FIELDS = [
   'author',
   'license',
   'type',
+  'repository',
   'publishConfig',
   'dependencies',
   'peerDependencies',

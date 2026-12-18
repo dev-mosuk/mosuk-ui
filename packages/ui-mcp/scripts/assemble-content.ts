@@ -52,6 +52,7 @@ async function writeDistPackage(): Promise<void> {
     author: rootPkg.author,
     license: rootPkg.license,
     type: rootPkg.type,
+    repository: rootPkg.repository,
     publishConfig: rootPkg.publishConfig,
     bin: {
       'mosuk-ui-mcp': './mosuk-ui-mcp.js',

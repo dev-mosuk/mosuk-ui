@@ -4,6 +4,10 @@
   "author": "mosuk",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-mosuk/mosuk-ui"
+  },
   "publishConfig": {
     "access": "public"
   },
