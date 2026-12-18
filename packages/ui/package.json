@@ -1,6 +1,6 @@
 {
   "name": "@mosuk/ui",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "author": "mosuk",
   "license": "MIT",
   "type": "module",
@@ -8,11 +8,11 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json && node --loader ts-node/esm scripts/build-dist.ts",
+    "build": "tsc6 -p tsconfig.build.json && node --loader ts-node/esm scripts/build-dist.ts",
     "build:docs": "node --loader ts-node/esm scripts/build-docs.ts",
     "docs:gaps": "node --loader ts-node/esm scripts/list-docs-gaps.ts",
     "docs:validate": "node --loader ts-node/esm scripts/validate-docs-overview.ts",
-    "watch": "npx --yes concurrently -k -n tsc,alias,css \"tsc -w -p tsconfig.build.json --preserveWatchOutput\" \"tsc-alias -w -p tsconfig.build.json\" \"node --loader ts-node/esm scripts/watch-dist-assets.ts\"",
+    "watch": "npx --yes concurrently -k -n tsc,alias,css \"tsc6 -w -p tsconfig.build.json --preserveWatchOutput\" \"tsc-alias -w -p tsconfig.build.json\" \"node --loader ts-node/esm scripts/watch-dist-assets.ts\"",
     "dev": "npm run build && npm run watch",
     "watch:assets": "node --loader ts-node/esm scripts/watch-dist-assets.ts",
     "lint": "eslint src",
@@ -70,7 +70,6 @@
     "@types/react-syntax-highlighter": "^15.5.13",
     "@typescript-eslint/eslint-plugin": "^8.59.4",
     "@typescript-eslint/parser": "^8.59.4",
-    "@typescript/native": "npm:typescript@7.0.2",
     "@yandex/ymaps3-types": "^1.0.17595433",
     "eslint": "^10.4.0",
     "eslint-config-prettier": "^10.1.8",

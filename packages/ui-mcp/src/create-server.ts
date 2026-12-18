@@ -20,7 +20,7 @@ Page structure is the next-js MCP, not this server.`;
 
 export function createMosukUiMcpServer(): McpServer {
   const server = new McpServer(
-    { name: '@mosuk/ui', version: '1.0.34' },
+    { name: '@mosuk/ui', version: '1.0.35' },
     { instructions: INSTRUCTIONS },
   );
 

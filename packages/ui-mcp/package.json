@@ -1,6 +1,6 @@
 {
   "name": "@mosuk/ui-mcp",
-  "version": "1.0.34",
+  "version": "1.0.35",
   "author": "mosuk",
   "license": "MIT",
   "type": "module",
@@ -23,7 +23,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.build.json && tsc-alias -p tsconfig.build.json && node --loader ts-node/esm scripts/assemble-content.ts",
+    "build": "tsc6 -p tsconfig.build.json && tsc-alias -p tsconfig.build.json && node --loader ts-node/esm scripts/assemble-content.ts",
     "assemble": "node --loader ts-node/esm scripts/assemble-content.ts"
   },
   "dependencies": {
