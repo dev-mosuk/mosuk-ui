@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "dotenv -e .env.development -e .env.production -- sh -c 'next dev --turbopack --hostname 0.0.0.0 --port $SERVICE_PORT'",
-    "dev:ui": "npm --prefix ../packages/react run build && npm install ../packages/react/dist && npx concurrently -k -n kit,docs -c cyan,magenta \"npm --prefix ../packages/react run watch\" \"npm run dev\"",
+    "dev:ui": "npm --prefix ../packages/react run build && npm install ../packages/react/dist --no-save && npx concurrently -k -n kit,docs -c cyan,magenta \"npm --prefix ../packages/react run watch\" \"npm run dev\"",
     "build": "next build",
     "start": "dotenv -e .env.production -- sh -c 'next start --hostname 0.0.0.0 --port $SERVICE_PORT'",
     "lint": "eslint .",

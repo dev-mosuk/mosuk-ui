@@ -1,13 +1,13 @@
 'use client';
 
+import { AppShell } from '@/app/recipes/app-shell/AppShell';
 import { Article } from '@/shared/app/components/Article';
 import { Content } from '@/shared/app/components/Content';
 import { PageArticle } from '@/shared/app/components/PageArticle';
-import { AppShell } from '@kit-src/recipes/AppShell/AppShell';
 import classNames from 'classnames';
-import Link from 'next/link';
 import { Section } from 'mosuk-ui/components/Section';
 import { Typography } from 'mosuk-ui/components/Typography';
+import Link from 'next/link';
 
 const toc = [
   { id: 'preview', label: 'Preview' },
@@ -20,8 +20,8 @@ export default function PageRecipeAppShellClient() {
       <PageArticle title='App shell'>
         <Typography variant='tertiary' type='p3'>
           Обезличенный макет: три Resizable.Panel, кнопка сворачивает боковую
-          панель, длинный список в ScrollShadow. Не публичный экспорт
-          mosuk-ui — исходник в packages/react/src/recipes/AppShell.
+          панель, длинный список в ScrollShadow. Не публичный экспорт mosuk-ui —
+          для агентов get_docs recipes/app-shell.md.
         </Typography>
       </PageArticle>
 

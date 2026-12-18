@@ -12,3 +12,5 @@
 .vscode/sftp.json
 docs/.env.development
 docs/.env.production
+
+/.ui.mosuk.ru/
