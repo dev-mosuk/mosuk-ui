@@ -4,6 +4,7 @@
 
     --avatar-group-overlap: calc(var(--spacing) * 2);
     --avatar-group-seam: 2px;
+    --avatar-group-ring: var(--color-white);
 
     display: inline-flex;
     align-items: center;
@@ -27,7 +28,7 @@
     &:where(:global(.avatar-group-overlap-ring)):not([data-grid]) .count {
       position: relative;
 
-      box-shadow: 0 0 0 var(--avatar-group-seam) var(--color-white);
+      box-shadow: 0 0 0 var(--avatar-group-seam) var(--avatar-group-ring);
     }
 
     &[data-overlap='clip']:not([data-grid])
@@ -122,5 +123,13 @@
 
   .count {
     flex-shrink: 0;
+  }
+}
+
+@layer mosuk-ui {
+  :global([data-theme='dark']) {
+    .avatarGroup {
+      --avatar-group-ring: var(--color-zinc-950);
+    }
   }
 }

@@ -4,7 +4,7 @@
     --tooltip-bg: var(--color-white);
     --tooltip-color: var(--color-black);
 
-    --tooltip-border: var(--color-zinc-100);
+    --tooltip-border: transparent;
     --tooltip-radius: var(--radius-xl);
     --tooltip-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 3%, transparent);
   }
@@ -13,7 +13,7 @@
     --tooltip-bg: var(--color-zinc-900);
     --tooltip-color: var(--color-white);
 
-    --tooltip-border: var(--color-zinc-800);
+    --tooltip-border: transparent;
     --tooltip-radius: var(--radius-xl);
     --tooltip-shadow: 0 0 #0000;
   }
@@ -128,7 +128,7 @@
     &:where(:global(.tooltip-variant-primary)) {
       --tooltip-bg: var(--color-white);
       --tooltip-color: var(--color-black);
-      --tooltip-border: var(--color-zinc-100);
+      --tooltip-border: transparent;
       --tooltip-shadow: 0 0 50px -12px color-mix(in oklab, var(--color-black) 3%, transparent);
     }
 
@@ -136,7 +136,7 @@
     &:where(:global(.tooltip-variant-secondary)) {
       --tooltip-bg: var(--color-zinc-50);
       --tooltip-color: var(--color-black);
-      --tooltip-border: var(--color-zinc-100);
+      --tooltip-border: transparent;
       --tooltip-shadow: 0 0 #0000;
     }
 
@@ -144,7 +144,7 @@
     &:where(:global(.tooltip-variant-tertiary)) {
       --tooltip-bg: var(--color-zinc-100);
       --tooltip-color: var(--color-black);
-      --tooltip-border: color-mix(in oklab, var(--color-zinc-200) 50%, transparent);
+      --tooltip-border: transparent;
       --tooltip-shadow: 0 0 #0000;
     }
   }
@@ -156,7 +156,7 @@
       &:where(:global(.tooltip-variant-primary)) {
         --tooltip-bg: var(--color-zinc-900);
         --tooltip-color: var(--color-white);
-        --tooltip-border: var(--color-zinc-800);
+        --tooltip-border: transparent;
         --tooltip-shadow: 0 0 #0000;
       }
 
@@ -164,7 +164,7 @@
       &:where(:global(.tooltip-variant-secondary)) {
         --tooltip-bg: var(--color-zinc-800);
         --tooltip-color: var(--color-white);
-        --tooltip-border: var(--color-zinc-700);
+        --tooltip-border: transparent;
         --tooltip-shadow: 0 0 #0000;
       }
 
@@ -172,7 +172,7 @@
       &:where(:global(.tooltip-variant-tertiary)) {
         --tooltip-bg: var(--color-zinc-700);
         --tooltip-color: var(--color-white);
-        --tooltip-border: var(--color-zinc-600);
+        --tooltip-border: transparent;
         --tooltip-shadow: 0 0 #0000;
       }
     }

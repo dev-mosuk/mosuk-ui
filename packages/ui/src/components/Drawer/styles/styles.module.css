@@ -4,7 +4,7 @@
 
     --drawer-bg: var(--color-white);
     --drawer-color: var(--color-black);
-    --drawer-border: var(--color-zinc-100);
+    --drawer-border: transparent;
     --drawer-shadow:
       0 0 6px -1px color-mix(in oklab, var(--color-black) 2%, transparent),
       0 0 4px -2px color-mix(in oklab, var(--color-black) 2%, transparent);
@@ -13,7 +13,7 @@
   :global([data-theme='dark']) {
     --drawer-bg: var(--color-zinc-950);
     --drawer-color: var(--color-white);
-    --drawer-border: var(--color-zinc-900);
+    --drawer-border: transparent;
     --drawer-shadow: 0 0 #0000;
   }
 }
@@ -450,7 +450,7 @@
     &:where(:global(.drawer-variant-primary)) {
       --drawer-bg: var(--color-white);
       --drawer-color: var(--color-black);
-      --drawer-border: var(--color-zinc-100);
+      --drawer-border: transparent;
       --drawer-shadow:
         0 0 6px -1px color-mix(in oklab, var(--color-black) 2%, transparent),
         0 0 4px -2px color-mix(in oklab, var(--color-black) 2%, transparent);
@@ -460,7 +460,7 @@
     &:where(:global(.drawer-variant-secondary)) {
       --drawer-bg: var(--color-gray-50);
       --drawer-color: var(--color-black);
-      --drawer-border: var(--color-zinc-100);
+      --drawer-border: transparent;
       --drawer-shadow: 0 0 #0000;
     }
 
@@ -468,7 +468,7 @@
     &:where(:global(.drawer-variant-tertiary)) {
       --drawer-bg: var(--color-gray-100);
       --drawer-color: var(--color-black);
-      --drawer-border: var(--color-zinc-200);
+      --drawer-border: transparent;
       --drawer-shadow: 0 0 #0000;
     }
   }
@@ -479,7 +479,7 @@
       &:where(:global(.drawer-variant-primary)) {
         --drawer-bg: var(--color-zinc-950);
         --drawer-color: var(--color-white);
-        --drawer-border: var(--color-zinc-900);
+        --drawer-border: transparent;
         --drawer-shadow: 0 0 #0000;
       }
 
@@ -487,7 +487,7 @@
       &:where(:global(.drawer-variant-secondary)) {
         --drawer-bg: var(--color-zinc-900);
         --drawer-color: var(--color-white);
-        --drawer-border: var(--color-zinc-800);
+        --drawer-border: transparent;
         --drawer-shadow: 0 0 #0000;
       }
 
@@ -495,7 +495,7 @@
       &:where(:global(.drawer-variant-tertiary)) {
         --drawer-bg: var(--color-zinc-800);
         --drawer-color: var(--color-white);
-        --drawer-border: var(--color-zinc-700);
+        --drawer-border: transparent;
         --drawer-shadow: 0 0 #0000;
       }
     }

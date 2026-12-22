@@ -149,6 +149,7 @@ export function RingStack() {
 | `--avatar-group-overlap-mode` | utilities |
 | `--avatar-group-cut-*` | overlap seam |
 | `--avatar-group-seam` | module |
+| `--avatar-group-ring` | module |
 
 Не задавайте `--avatar-group-overlap` на внешнем layout.
 
