@@ -7,6 +7,8 @@ description: >-
 
 # mosuk-ui
 
+Композиция kit: поле, строка идентичности, тулбар, empty, одна primary. Полные экраны приложения — MCP next-js. Рецепты: `get_docs recipes/field.md` и соседние `recipes/row.md`, `recipes/toolbar.md`, `recipes/empty.md`.
+
 ## Когда читать
 
 Любой JSX/CSS, где появляется `@mosuk/ui`. Правки репозитория `mosuk-ui` (`packages/ui`) — этот skill не применять.

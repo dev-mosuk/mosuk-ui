@@ -1,6 +1,6 @@
 # Обзор MCP @mosuk/ui
 
-Контракт пакета `@mosuk/ui`: импорты, props `is*`/`on*`, providers, composition. Структура Next-приложения — MCP next-js.
+Контракт пакета `@mosuk/ui`: импорты, props `is*`/`on*`, providers, composition поля, строки, тулбара и empty. Полные экраны приложения — MCP next-js.
 
 stdio: `npx -y @mosuk/ui-mcp@latest`  
 HTTP: `https://ui.mosuk.ru/mcp`

@@ -164,6 +164,7 @@ async function main(): Promise<void> {
   await writeDistPackage();
 
   await copyDir(path.join(kitDist, 'docs'), path.join(mcpDist, 'docs'));
+  await copyDir(path.join(mcpRoot, 'src', 'recipes'), path.join(mcpDist, 'docs', 'recipes'));
   await copyDir(path.join(kitDist, 'guides'), path.join(mcpDist, 'guides'));
   await copyDir(path.join(kitDist, 'agent'), path.join(mcpDist, 'agent'));
   await copyDir(path.join(mcpRoot, 'cursor'), path.join(mcpDist, 'cursor'));

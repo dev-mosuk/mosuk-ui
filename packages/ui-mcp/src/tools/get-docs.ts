@@ -12,6 +12,10 @@ const suggestions = [
   'llms-components.txt',
   'docs/components/button.md',
   'recipes/app-shell.md',
+  'recipes/field.md',
+  'recipes/row.md',
+  'recipes/toolbar.md',
+  'recipes/empty.md',
 ];
 
 export function registerGetDocs(server: McpServer): void {
